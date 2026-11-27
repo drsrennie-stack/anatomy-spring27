@@ -101,3 +101,10 @@ Buttons: white on dark maroon terra cotta #8B3A2E (7.66:1, AAA), hover #6E2D24 (
 - The page now shows only the current week (picked from today's date) and "Coming up". The full-semester chart, search, exam filters and "done" marks were removed, so the page no longer uses localStorage.
 - Day-type circles: TBL (white on navy #0B1530, 17.9:1), Walkthrough "WT" (white on terra-dark #A0522D, 5.6:1), Exam (white on maroon #8B3A2E, 8.0:1), No class (gray #4A5A63 text in a dashed gray ring on off-white, 7.0:1). Circles are aria-hidden; every circle sits next to a written label ("Mon Jan 25: TBL 1"), so meaning never depends on color.
 - Each day is an article with an h3; competency lists use buttons with aria-expanded and aria-controls. Skip link goes to #week. Verified at 390px with no horizontal scroll and no console errors.
+
+## Addendum, Nov 27, 2026: Learning Guide (learning-guide.html)
+
+- Same tokens and fonts as the course map. Text pairs: navy #0B1530 on off-white (17.9:1), gray #4A5A63 (7.0:1), terra-dark #A0522D labels (5.9:1), maroon #8B3A2E current-module marker and CTA (white on maroon 8.0:1).
+- Landmarks: skip link to main, six sections each with an h2, footer columns with h2. External links say "(opens in a new tab)" to screen readers; same-domain links use target="_top".
+- Module pickers are labeled groups; the current module has aria-current and a visible underline, not color alone.
+- Verified at 1200px and 390px (no horizontal scroll, no console errors). Iframe height-sender id bio004-learning-guide-sp27.
