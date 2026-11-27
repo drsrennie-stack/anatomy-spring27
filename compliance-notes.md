@@ -70,3 +70,14 @@ Not yet tested with a screen reader. Verified in code and in the browser: landma
 ## 7. Reviewer
 
 Prepared by Claude for Dr. Sharilyn Rennie. Pending her review.
+
+## Addendum, November 27, 2026: L01 walkthrough and map guide
+
+Files: `walkthroughs/L01-language-of-anatomy.html`, `index.html` (new "How to use this map" section, walkthrough and traditional lecture links).
+
+- Same PRIMARY palette and contrast pairs as above. Gold is used only for the presenter-notes border.
+- Every Predict box has a labeled textarea (label for/id). Reveal buttons and glossary terms use aria-expanded and aria-controls. Escape closes open definitions. "Reveal all answers" and "Presenter notes" use aria-pressed and announce changes in a polite live region.
+- Headings: one h1, an h2 per step, h3 inside cards. Skip link to the steps. Step list in a nav landmark.
+- Reflow verified at 390px with no horizontal scroll (tables wrap and hyphenate on phones).
+- Print view shows every answer and hides buttons.
+- Not yet tested with a screen reader.
