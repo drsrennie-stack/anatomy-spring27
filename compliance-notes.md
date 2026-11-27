@@ -94,3 +94,4 @@ Palette note: navy tokens are the dark navy #0B1530 and #060A18 (per Dr. Rennie,
 ## Addendum: minimalist restyle (November 27, 2026)
 
 `index.html` restyled after Dr. Rennie's minimalist reference: centered hero, thin navy, terra-dark and gold rules over three pattern columns, no dark bands or filled cards, underlined inputs. Text pairs now used: navy #0B1530 on off-white (17.27:1, AAA), gray #4A5A63 on off-white (about 6.9:1, AA normal, AAA large), terra-dark on off-white (5.38:1, AA) for small uppercase labels, white on navy (18.04:1) for pressed buttons. Gold appears only as rules and underlines, never as text. Reflow at 390px verified, no console errors.
+Buttons: white on dark maroon terra cotta #8B3A2E (7.66:1, AAA), hover #6E2D24 (10.18:1). Pressed state is navy with a gold underline, so state is shown by more than color alone (aria-pressed for screen readers).

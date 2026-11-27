@@ -11,7 +11,7 @@
 <style>
 :root{
   --navy:#0B1530; --navy-deep:#060A18; --navy-tint:#ECEFF4;
-  --gold:#B8924A; --terra:#C2734D; --terra-dark:#A0522D;
+  --gold:#B8924A; --maroon:#8B3A2E; --maroon-hover:#6E2D24; --terra:#C2734D; --terra-dark:#A0522D;
   --white:#FFFFFF; --offwhite:#FAFAF9; --gray:#4A5A63; --rule:#D5D8DE;
   --jak:'Plus Jakarta Sans',system-ui,-apple-system,'Segoe UI',sans-serif;
   color-scheme:light;
@@ -57,9 +57,11 @@ a:hover{color:var(--terra-dark)}
 .tour b{font-weight:600}
 /* tools */
 .exams{display:flex;flex-wrap:wrap;gap:8px 10px;list-style:none;margin:0 0 22px;padding:0}
-.btn{font:inherit;font-size:15px;font-weight:500;color:var(--navy);background:transparent;border:1px solid var(--rule);border-radius:4px;padding:8px 14px;min-height:44px;cursor:pointer}
-.btn:hover{border-color:var(--navy)}
-.btn[aria-pressed="true"]{background:var(--navy);border-color:var(--navy);color:var(--white)}
+.btn{font:inherit;font-size:15px;font-weight:500;color:var(--white);background:var(--maroon);border:1px solid var(--maroon);border-radius:4px;padding:8px 14px;min-height:44px;cursor:pointer}
+.btn:hover{background:var(--maroon-hover);border-color:var(--maroon-hover)}
+.btn[aria-pressed="true"]{background:var(--navy);border-color:var(--navy);color:var(--white);box-shadow:inset 0 -3px 0 var(--gold)}
+.cta{display:inline-flex;align-items:center;gap:12px;margin-top:32px;font-family:var(--jak);font-size:19px;font-weight:500;color:var(--white);background:var(--maroon);border-radius:4px;padding:14px 30px;text-decoration:none;box-shadow:0 2px 6px rgba(0,0,0,.12)}
+.cta:hover{background:var(--maroon-hover);color:var(--white)}
 .exams .btn{font-size:14px}
 .tools{display:grid;grid-template-columns:1.3fr 1fr auto;gap:24px;align-items:end}
 @media (max-width:820px){.tools{grid-template-columns:1fr;gap:16px}}
@@ -103,8 +105,8 @@ ul.b li{margin:0 0 6px}
 .comps li{padding:2px 0}
 .comps .n{display:inline-block;min-width:2.6em;font-weight:700}
 .comps mark{background:var(--navy-tint);color:var(--navy)}
-.donebtn{font:inherit;font-size:13px;font-weight:500;color:var(--navy);background:transparent;border:1px solid var(--rule);border-radius:4px;padding:4px 12px;min-height:36px;margin-top:12px;cursor:pointer}
-.donebtn:hover{border-color:var(--navy)}
+.donebtn{font:inherit;font-size:13px;font-weight:500;color:var(--white);background:var(--maroon);border:1px solid var(--maroon);border-radius:4px;padding:4px 12px;min-height:36px;margin-top:12px;cursor:pointer}
+.donebtn:hover{background:var(--maroon-hover)}
 .donebtn[aria-pressed="true"]{background:var(--navy);border-color:var(--navy);color:var(--white)}
 .exam-cell{font-family:var(--jak);font-weight:500;font-size:17px}
 footer{margin-top:56px;border-top:1px solid var(--rule);padding-top:16px;font-size:14px;color:var(--gray);text-align:center}
@@ -131,6 +133,7 @@ footer{margin-top:56px;border-top:1px solid var(--rule);padding-top:16px;font-si
   <h1>Course Map</h1>
   <p class="tagline">Same rhythm every week. Prepare, retrieve, draw it from memory.</p>
   <p class="meta">BIO 004 Human Anatomy · Spring 2027, Monday and Wednesday · Dr. Sharilyn Rennie</p>
+  <a class="cta" href="#chart" id="goNext">Go to my next class <span aria-hidden="true">&rsaquo;</span></a>
   <hr>
 </header>
 
@@ -316,6 +319,7 @@ footer{margin-top:56px;border-top:1px solid var(--rule);padding-top:16px;font-si
   document.getElementById('hideDone').addEventListener('change', apply);
   document.getElementById('clear').addEventListener('click', function(){ document.getElementById('q').value=''; sel.value='all'; document.getElementById('hideDone').checked=false; apply(); document.getElementById('q').focus(); });
   apply();
+  if (nowIdx>=0){ var g=document.getElementById('goNext'); g.setAttribute('href','#d-'+days[nowIdx].date); g.addEventListener('click',function(e){ var r=document.getElementById('d-'+days[nowIdx].date); if(!r) return; e.preventDefault(); r.scrollIntoView({block:'start'}); var b=r.querySelector('.donebtn'); if(b) b.focus({preventScroll:true}); }); }
 })();
 </script>
 <script>
