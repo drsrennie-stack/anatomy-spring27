@@ -39,7 +39,7 @@ a:hover{color:var(--terra-dark)}
 .col{border-top:2px solid var(--navy);padding-top:18px}
 .col.t{border-top-color:var(--terra-dark)}
 .col.g{border-top-color:var(--gold)}
-.col h2{font-family:var(--jak);font-weight:500;font-size:21px;margin:0 0 6px}
+.col h3,.col h2{font-family:var(--jak);font-weight:500;font-size:21px;margin:0 0 6px}
 .col p{margin:0;color:var(--navy);font-weight:300}
 .col .how{font-size:15px;color:var(--gray);margin-top:10px;font-weight:400}
 /* sections */
@@ -72,43 +72,38 @@ input[type=search],select{width:100%;font:inherit;color:var(--navy);background:t
 .check label{margin:0;font-size:15px;font-weight:400;letter-spacing:0;text-transform:none;color:var(--navy)}
 .status{margin:16px 0 0;font-size:15px;color:var(--gray)}
 #clear{margin-top:10px}
-/* chart */
-.chart{margin:0}
-table{width:100%;border-collapse:collapse;font-size:15px}
-thead th{text-align:left;font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--gray);padding:8px 14px 10px 0;border-bottom:1px solid var(--navy)}
-thead tr.grp th{font-size:13px;color:var(--navy);padding:0 14px 6px 0;border-bottom:0}
-thead tr.grp th.lec{border-top:2px solid var(--navy);padding-top:10px}
-thead tr.grp th.lab{border-top:2px solid var(--terra-dark);padding-top:10px}
-thead tr.grp th.blank{border:0}
-th.labcol,td.labcol{padding-left:18px!important;border-left:1px solid var(--rule)}
-tbody td{padding:18px 14px 18px 0;vertical-align:top;border-bottom:1px solid var(--rule)}
-tbody tr.wk td{font-size:11px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--terra-dark);padding:28px 0 8px;border-bottom:1px solid var(--navy)}
-tbody tr.off td{color:var(--gray);font-weight:300}
-tbody tr.now td.dayc{box-shadow:inset 3px 0 0 var(--gold);padding-left:12px}
-tbody tr.done td{color:var(--gray)}
-.dayc{min-width:140px}
-.dhd{display:block}
-.dhd .tile{display:none}
-.dhd .dt{font-family:var(--jak);font-weight:500;font-size:18px;line-height:1.2;margin:0}
-.dhd .md{font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--gray);margin:4px 0 0}
-.tag{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--terra-dark);margin:6px 8px 0 0}
-ul.b{margin:0;padding:0;list-style:none}
-ul.b li{margin:0 0 6px}
-.lt{font-weight:500;display:block;margin:0 0 6px}
+/* this week */
+.wkhd{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 18px;margin:0 0 8px}
+.wkhd .wn{font-family:var(--jak);font-weight:300;font-size:clamp(34px,5vw,48px);line-height:1;margin:0}
+.wkhd .wd{font-size:17px;color:var(--gray);margin:0}
+.dots{display:flex;flex-wrap:wrap;gap:10px 22px;list-style:none;margin:14px 0 28px;padding:0}
+.dots li{display:flex;align-items:center;gap:8px;font-size:15px}
+.dot{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;font-size:10px;font-weight:700;letter-spacing:.04em;color:var(--white);background:var(--navy);flex:none}
+.dot.walk{background:var(--terra-dark)}
+.dot.exam{background:var(--maroon)}
+.dot.off{background:transparent;color:var(--gray);border:2px dashed var(--gray)}
+.days{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+@media (max-width:820px){.days{grid-template-columns:1fr;gap:44px}}
+.day{border-top:2px solid var(--navy);padding-top:16px}
+.day.walk{border-top-color:var(--terra-dark)}
+.day.exam{border-top-color:var(--maroon)}
+.day.off{border-top:2px dashed var(--gray);color:var(--gray)}
+.dayhd{display:flex;align-items:center;gap:12px;margin:0 0 14px}
+.dayhd h3{font-family:var(--jak);font-weight:500;font-size:21px;line-height:1.2;margin:0}
+.dayhd .ty{display:block;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--gray);margin-top:2px}
+.part{margin:0 0 18px}
+.part h4{font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--terra-dark);margin:0 0 6px}
+.lt{font-weight:500;display:block;margin:0 0 4px}
 .ch{color:var(--gray);font-weight:300}
 .sl{font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--gray);margin:10px 0 2px}
-.chip{display:inline;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--navy);border-bottom:2px solid var(--gold);padding:0 0 1px}
-.chip.dk{border-bottom-color:var(--navy)}
-.chip.tr{color:var(--terra-dark);border-bottom-color:var(--terra-dark)}
+ul.b{margin:0;padding:0;list-style:none}
+ul.b li{margin:0 0 5px}
 .toggle{font:inherit;font-size:14px;font-weight:500;color:var(--navy);background:none;border:0;padding:6px 0;cursor:pointer;text-decoration:underline;text-decoration-color:var(--terra-dark);text-underline-offset:3px;min-height:32px;text-align:left}
 .comps{margin:2px 0 0;padding:0;list-style:none;font-size:14px;font-weight:300}
 .comps li{padding:2px 0}
 .comps .n{display:inline-block;min-width:2.6em;font-weight:700}
-.comps mark{background:var(--navy-tint);color:var(--navy)}
-.donebtn{font:inherit;font-size:13px;font-weight:500;color:var(--white);background:var(--maroon);border:1px solid var(--maroon);border-radius:4px;padding:4px 12px;min-height:36px;margin-top:12px;cursor:pointer}
-.donebtn:hover{background:var(--maroon-hover)}
-.donebtn[aria-pressed="true"]{background:var(--navy);border-color:var(--navy);color:var(--white)}
-.exam-cell{font-family:var(--jak);font-weight:500;font-size:17px}
+.exam-cell{font-family:var(--jak);font-weight:500;font-size:18px}
+.quiz{font-weight:500;color:var(--maroon)}
 footer{margin-top:56px;border-top:1px solid var(--rule);padding-top:16px;font-size:14px;color:var(--gray);text-align:center}
 @media (max-width:860px){
   thead{display:none}
@@ -122,38 +117,28 @@ footer{margin-top:56px;border-top:1px solid var(--rule);padding-top:16px;font-si
   tbody td:empty{display:none}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
-@media print{.tools,.skip,#nextCard,.donebtn,.exams{display:none}.comps[hidden]{display:block!important}}
+@media print{.skip,.cta{display:none}.comps[hidden]{display:block!important}}
+.ph{display:flex;align-items:center;gap:10px}
 </style>
 </head>
 <body>
-<a class="skip" href="#chart">Skip to the class days</a>
+<a class="skip" href="#week">Skip to this week</a>
 <div class="wrap">
 <header class="hero">
   <div class="mark" aria-hidden="true"><svg width="40" height="40" viewBox="0 0 40 40" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="8" width="30" height="27" rx="2"/><path d="M5 16h30M13 4v8M27 4v8M12 24l5 5 11-10"/></svg></div>
   <h1>Course Map</h1>
   <p class="tagline">Same rhythm every week. Prepare, retrieve, draw it from memory.</p>
   <p class="meta">BIO 004 Human Anatomy · Spring 2027, Monday and Wednesday · Dr. Sharilyn Rennie</p>
-  <a class="cta" href="#chart" id="goNext">Go to my next class <span aria-hidden="true">&rsaquo;</span></a>
+  <a class="cta" href="#week" id="goNext" target="_top">See this week <span aria-hidden="true">&rsaquo;</span></a>
   <hr>
 </header>
 
 <main id="main">
-<section class="cols" aria-label="The weekly pattern">
-  <div class="col">
-    <h2>Monday: TBL</h2>
-    <p>Prepare the worksheet and slides. In lecture: iRAT, tRAT, appeals, then the application activity.</p>
-    <p class="how">Lab ends with a lab brain dump.</p>
-  </div>
-  <div class="col t">
-    <h2>Wednesday: Walkthrough</h2>
-    <p>We work through the slides together while you fill in your worksheet.</p>
-    <p class="how">Lecture ends with a lecture brain dump.</p>
-  </div>
-  <div class="col g">
-    <h2>Lab: hands on</h2>
-    <p>Models first, then you tag the structures yourself. No TBL in lab.</p>
-    <p class="how">Lab quizzes and five practicals.</p>
-  </div>
+<section class="sec" id="week" tabindex="-1" aria-labelledby="weekH">
+  <h2 id="weekH" class="sr">This week</h2>
+  <div class="wkhd"><p class="wn" id="wn"></p><p class="wd" id="wd"></p></div>
+  <ul class="dots" id="dots" aria-label="This week's class days"></ul>
+  <div class="days" id="days"></div>
 </section>
 
 <section class="sec" id="nextCard" aria-labelledby="nextH">
@@ -161,44 +146,29 @@ footer{margin-top:56px;border-top:1px solid var(--rule);padding-top:16px;font-si
   <div class="next" id="nextBox" aria-live="polite"></div>
 </section>
 
-<section class="sec" aria-labelledby="tourH">
-  <h2 id="tourH">How to use this map</h2>
-  <ol class="tour">
-    <li><b>Check "Coming up"</b> for your next class and next exam.</li>
-    <li><b>Find your day in the chart.</b> Do everything in the "Before class" columns before you walk in.</li>
-    <li><b>Pick an exam</b> to show only the days it covers. Pick it again to show every day.</li>
-    <li><b>Search a competency</b> by number (58) or word (femur). Its day opens with the match highlighted.</li>
-    <li><b>Mark a day done</b> after you have drawn it from memory and checked it. Turn on "Hide days I marked done" to see what is left.</li>
-  </ol>
-</section>
-
-<section class="sec" aria-labelledby="findH">
-  <h2 id="findH">Exams and search</h2>
-  <ul class="exams" id="examList" aria-label="Exam dates. Select one to show only the days it covers."></ul>
-  <div class="tools">
-    <div><label for="q">Search by competency number or word</label><input type="search" id="q" placeholder="For example 58 or femur" autocomplete="off"></div>
-    <div><label for="block">Show</label><select id="block"></select></div>
-    <div class="check"><input type="checkbox" id="hideDone"><label for="hideDone">Hide days I marked done</label></div>
+<section class="cols" aria-labelledby="patH">
+  <h2 id="patH" class="sr">How every week works</h2>
+  <div class="col">
+    <h3 class="ph"><span class="dot" aria-hidden="true">TBL</span> Monday: TBL</h3>
+    <p>Prepare the worksheet and slides. In lecture: iRAT, tRAT, appeals, then the application activity.</p>
+    <p class="how">Lab ends with a lab brain dump.</p>
   </div>
-  <p class="status" id="status" role="status" aria-live="polite"></p>
-  <button type="button" class="btn" id="clear" hidden>Show every day</button>
-</section>
-
-<section class="sec chart" id="chart" tabindex="-1" aria-labelledby="chartH">
-  <h2 id="chartH" class="sr">Class days, week by week</h2>
-  <table>
-    <thead>
-      <tr class="grp"><th class="blank" scope="col"><span class="sr">Day</span></th><th class="lec" colspan="2" scope="colgroup">Lecture</th><th class="lab labcol" colspan="2" scope="colgroup">Lab</th></tr>
-      <tr><th scope="col">Class day</th><th scope="col">Before class (prep)</th><th scope="col">In class</th><th scope="col" class="labcol">Before class (prep)</th><th scope="col">In class</th></tr>
-    </thead>
-    <tbody id="rows"></tbody>
-  </table>
+  <div class="col t">
+    <h3 class="ph"><span class="dot walk" aria-hidden="true">WT</span> Wednesday: Walkthrough</h3>
+    <p>We work through the slides together while you fill in your worksheet.</p>
+    <p class="how">Lecture ends with a lecture brain dump.</p>
+  </div>
+  <div class="col g">
+    <h3 class="ph"><span class="dot exam" aria-hidden="true">Exam</span> Exam days</h3>
+    <p>Midterms, lab practicals and lab quizzes show up on the day they happen.</p>
+    <p class="how">No TBL in lab.</p>
+  </div>
 </section>
 </main>
 
 <footer>
   <p>Dr. Sharilyn Rennie · BIO 004 Human Anatomy · Spring 2027. Dates follow the official Spring 2027 class schedule. Canvas announcements are the final word if a date changes.</p>
-  <p>Your "done" marks are saved only in this browser on this device.</p>
+  <p>This page moves to the current week on its own.</p>
 </footer>
 </div>
 
@@ -206,120 +176,87 @@ footer{margin-top:56px;border-top:1px solid var(--rule);padding-top:16px;font-si
 <script>
 (function(){
   var D = JSON.parse(document.getElementById('data').textContent);
-  var days = D.days, exams = D.exams, STORE = 'bio004-sp27-done', done = {};
-  try { done = JSON.parse(localStorage.getItem(STORE) || '{}') || {}; } catch(e) {}
-  function save(){ try { localStorage.setItem(STORE, JSON.stringify(done)); } catch(e) {} }
+  var days = D.days, exams = D.exams;
   var qs = new URLSearchParams(location.search), q0 = qs.get('today') || '';
   var today = /^\d{4}-\d{2}-\d{2}$/.test(q0) ? q0 : (function(t){ return t.getFullYear()+'-'+String(t.getMonth()+1).padStart(2,'0')+'-'+String(t.getDate()).padStart(2,'0'); })(new Date());
   function gap(a,b){ return Math.round((Date.parse(b+'T12:00:00')-Date.parse(a+'T12:00:00'))/86400000); }
   function esc(s){ return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];}); }
   function link(r){ return '<a href="'+esc(r[0])+'" target="_top">'+esc(r[1])+'</a>'; }
-  var nowIdx = -1; for (var i=0;i<days.length;i++){ if (days[i].kind==='class' && days[i].date >= today){ nowIdx=i; break; } }
-  function letter(d){ return d.date ? (new Date(d.date+'T12:00:00').getDay()===1 ? 'M' : 'W') : ''; }
+  var MON = ['January','February','March','April','May','June','July','August','September','October','November','December'];
+  function md(s){ var d=new Date(s+'T12:00:00'); return MON[d.getMonth()]+' '+d.getDate(); }
+
+  // the week we are on: the week of the next calendar day on the schedule (holidays count)
+  var cur = -1; for (var i=0;i<days.length;i++){ if (days[i].date >= today){ cur=i; break; } }
+  if (cur<0) cur = days.length-1;
+  var nowIdx = -1; for (var j=0;j<days.length;j++){ if (days[j].kind==='class' && days[j].date >= today){ nowIdx=j; break; } }
+  var wkKey = days[cur].week, wk = days.filter(function(d){ return d.week===wkKey && (wkKey!=null || Math.abs(gap(d.date, days[cur].date))<7); });
+
+  function type(d){
+    if (d.kind!=='class') return {c:'off', t:'Off', l:'No class'};
+    if (d.exl) return {c:'exam', t:'Exam', l:'Lecture exam'};
+    if (d.exb==='Final Lecture Exam') return {c:'exam', t:'Exam', l:'Review and final exam'};
+    if (d.mode==='tbl') return {c:'tbl', t:'TBL', l:'TBL '+d.tbl};
+    if (d.mode==='walk') return {c:'walk', t:'WT', l:'Walkthrough'};
+    return {c:'tbl', t:'Lec', l:'Lecture'};
+  }
+  function dayName(d){ return new Date(d.date+'T12:00:00').getDay()===1 ? 'Monday' : 'Wednesday'; }
+  function comps(id, list, label){
+    if (!list.length) return '';
+    return '<button type="button" class="toggle" aria-expanded="false" aria-controls="c-'+id+'">Show '+list.length+' '+label+'</button><ul class="comps" id="c-'+id+'" hidden>'+list.map(function(c){ return '<li><span class="n">#'+c[0]+'</span>'+esc(c[1])+'</li>'; }).join('')+'</ul>';
+  }
+  function card(d){
+    var T = type(d), h = '<article class="day '+T.c+'" aria-labelledby="h-'+d.date+'"><div class="dayhd"><span class="dot '+T.c+'" aria-hidden="true">'+T.t+'</span><h3 id="h-'+d.date+'">'+dayName(d)+', '+md(d.date)+'<span class="ty">'+esc(T.l)+(d.exb && d.exb!=='Final Lecture Exam'?' · Lab practical':'')+'</span></h3></div>';
+    if (d.kind!=='class') return h + '<p>'+esc(d.lecture)+'</p></article>';
+    // lecture
+    h += '<div class="part"><h4>Lecture</h4>';
+    if (d.exl) h += '<p class="exam-cell">'+esc(d.lecture)+'</p><p>Study for '+esc(d.exl)+'.</p>';
+    else if (d.lesson){
+      h += '<span class="lt">'+esc(d.lecture)+' <span class="ch">(Ch. '+esc(d.ch)+')</span></span>';
+      h += '<p class="sl">Before class</p><ul class="b">';
+      if (d.ws) h += '<li>'+link([d.ws[0], 'Worksheet: '+d.ws[1]])+'</li>';
+      d.slides.forEach(function(s){ h += '<li>'+link([s[0], 'Slides: '+s[1]])+'</li>'; });
+      if (d.cv) h += '<li>'+link([d.cv, 'Traditional lecture videos'])+'</li>';
+      h += '</ul><p class="sl">In class</p><ul class="b">';
+      h += d.mode==='tbl' ? '<li>iRAT, tRAT, appeals, then the application activity</li>' : '<li>Walkthrough of the slides with your worksheet</li><li>Brain dump from memory at the end</li>';
+      h += '</ul>' + comps(d.date+'-l', d.lec, 'lecture competencies');
+    } else h += '<p>'+esc(d.lecture)+'</p>';
+    h += '</div>';
+    // lab
+    h += '<div class="part"><h4>Lab</h4>';
+    if (d.exb) h += '<p class="exam-cell">'+esc(d.lab)+'</p>'+(d.exb.indexOf('Practical')===0 ? '<p>Review every structure list since the last practical.</p>' : '');
+    else {
+      h += '<span class="lt">'+esc(d.lab)+'</span>';
+      if (d.quiz) h += '<p class="quiz">Lab quiz '+d.quiz+'</p>';
+      if (d.labres.length) h += '<p class="sl">Before class</p><ul class="b">'+d.labres.map(function(r){ return '<li>'+link(r)+'</li>'; }).join('')+'</ul>';
+      if (d.mode==='tbl' || (!d.lesson && dayName(d)==='Monday')) h += '<p class="sl">End of class</p><ul class="b"><li>Lab brain dump</li></ul>';
+      h += comps(d.date+'-b', d.labc, 'lab competencies');
+    }
+    return h + '</div></article>';
+  }
+
+  document.getElementById('wn').textContent = wkKey==null ? 'Spring break' : 'Week '+wkKey;
+  document.getElementById('wd').textContent = md(wk[0].date)+' to '+md(wk[wk.length-1].date).replace(MON[new Date(wk[0].date+'T12:00:00').getMonth()]+' ', '');
+  document.getElementById('dots').innerHTML = wk.map(function(d){ var T=type(d); return '<li><span class="dot '+T.c+'" aria-hidden="true">'+T.t+'</span>'+dayName(d).slice(0,3)+' '+md(d.date).replace(/^(\w{3})\w*/,'$1')+': '+esc(T.l)+(d.exb && d.exb!=='Final Lecture Exam'?', '+esc(d.exb):'')+(d.quiz?', lab quiz '+d.quiz:'')+'</li>'; }).join('');
+  document.getElementById('days').innerHTML = wk.map(card).join('');
 
   // coming up
   (function(){
     var nd = nowIdx>=0 ? days[nowIdx] : null, ne = exams.filter(function(e){ return e.date >= today; })[0], h='';
     if (nd){
-      var what = nd.exl || nd.exb || (nd.mode==='tbl' ? 'TBL '+nd.tbl+': '+nd.lecture : nd.mode==='walk' ? 'Walkthrough: '+nd.lecture : nd.lecture);
+      var T = type(nd), what = nd.exl || nd.exb || (nd.mode==='tbl' ? 'TBL '+nd.tbl+': '+nd.lecture : nd.mode==='walk' ? 'Walkthrough: '+nd.lecture : nd.lecture);
       var n = gap(today, nd.date);
-      h += '<div class="box"><span class="tile sm" aria-hidden="true">'+letter(nd)+'</span><div><p class="k">Next class'+(n===0?', today':'')+'</p><p class="v">'+esc(nd.long)+'</p><p class="s">'+esc(what)+(nd.lab && !nd.exb ? '<br>Lab: '+esc(nd.lab) : '')+'</p></div></div>';
-    } else h += '<div class="box"><div><p class="k">Next class</p><p class="v">The semester is over</p></div></div>';
-    if (ne){ var m = gap(today, ne.date); h += '<div class="box"><div><p class="k">Next exam</p><p class="v">'+esc(ne.name)+'</p><p class="s">'+esc(ne.nice)+(m===0?', today':', in '+m+(m===1?' day':' days'))+'</p></div></div>'; }
+      h += '<div class="box"><p class="k">Next class'+(n===0?', today':'')+'</p><p class="v">'+esc(nd.long)+'</p><p class="s">'+esc(what)+(nd.lab && !nd.exb ? '<br>Lab: '+esc(nd.lab) : '')+'</p></div>';
+    } else h += '<div class="box"><p class="k">Next class</p><p class="v">The semester is over</p></div>';
+    if (ne){ var m = gap(today, ne.date); h += '<div class="box"><p class="k">Next exam</p><p class="v">'+esc(ne.name)+'</p><p class="s">'+esc(ne.nice)+(m===0?', today':', in '+m+(m===1?' day':' days'))+'</p></div>'; }
     document.getElementById('nextBox').innerHTML = h;
   })();
 
-  // exams and filters
-  var sel = document.getElementById('block'), ex = document.getElementById('examList');
-  sel.innerHTML = '<option value="all">Every week</option>' + exams.map(function(e){ return '<option value="'+esc(e.name)+'">Days on '+esc(e.name)+' ('+esc(e.nice)+')</option>'; }).join('');
-  ex.innerHTML = exams.map(function(e){ return '<li><button type="button" class="btn '+(e.kind==='lecture'?'lec':'prac')+'" aria-pressed="false" data-exam="'+esc(e.name)+'">'+esc(e.name)+' · '+esc(e.nice)+'</button></li>'; }).join('');
-  ex.addEventListener('click', function(e){ var b=e.target.closest('button'); if(!b) return; sel.value = b.getAttribute('aria-pressed')==='true' ? 'all' : b.dataset.exam; apply(); });
-  function covers(name, d){
-    if (name==='all') return true;
-    if (d.exl===name || d.exb===name) return true;
-    var e = exams.filter(function(x){ return x.name===name; })[0];
-    return e.kind==='lecture' ? d.lecExam===name : d.prac===name;
-  }
-  function hit(c,q){ if(!q) return false; if(/^#?\d+$/.test(q)) return String(c[0])===q.replace('#',''); return c[1].toLowerCase().indexOf(q)>=0; }
-  function comps(id, list, q, label){
-    if (!list.length) return '';
-    var open = !!(q && list.some(function(c){ return hit(c,q); }));
-    return '<button type="button" class="toggle" aria-expanded="'+open+'" aria-controls="c-'+id+'">'+(open?'Hide ':'Show ')+list.length+' '+label+'</button><ul class="comps" id="c-'+id+'"'+(open?'':' hidden')+'>'+list.map(function(c){ var t='<span class="n">#'+c[0]+'</span>'+esc(c[1]); return '<li>'+(hit(c,q)?'<mark>'+t+'</mark>':t)+'</li>'; }).join('')+'</ul>';
-  }
-
-  function row(d, i, q){
-    var isNow = i===nowIdx, isDone = !!done[d.date], L = letter(d);
-    var dayc = '<td class="dayc"><div class="dhd">'+(L?'<span class="tile sm" aria-hidden="true">'+L+'</span>':'')+'<div><p class="dt">'+esc(d.nice)+'</p>';
-    var md = d.kind!=='class' ? 'No class' : d.exl ? 'Lecture exam' : d.mode==='tbl' ? 'TBL '+d.tbl+' · Lecture' : d.mode==='walk' ? 'Walkthrough · Lecture' : 'Lecture';
-    dayc += '<p class="md">'+esc(md)+'</p>'+(isNow?'<span class="tag">Next class</span>':'')+(isDone?'<span class="tag">Done</span>':'')+'</div></div>';
-    if (d.kind==='class') dayc += '<button type="button" class="donebtn" data-done="'+d.date+'" aria-pressed="'+isDone+'">'+(isDone?'Done':'Mark done')+'<span class="sr"> for '+esc(d.long)+'</span></button>';
-    dayc += '</td>';
-    if (d.kind!=='class') return '<tr class="off">'+dayc+'<td colspan="4" data-h="">'+esc(d.lecture)+'</td></tr>';
-
-    // lecture
-    var lp='', li='';
-    if (d.exl){ li = '<span class="exam-cell">'+esc(d.lecture)+'</span>'; lp = '<ul class="b"><li>Study for '+esc(d.exl)+'</li></ul>'; }
-    else if (d.lesson){
-      var prep = [];
-      if (d.ws) prep.push(link([d.ws[0], 'Worksheet: '+d.ws[1]]));
-      d.slides.forEach(function(s){ prep.push(link([s[0], 'Slides: '+s[1]])); });
-      if (d.cv) prep.push(link([d.cv, 'Traditional lecture videos']));
-      d.res.filter(function(r){ return /notes$/i.test(r[1]); }).forEach(function(r){ prep.push(link([r[0], r[1]+' (PDF)'])); });
-      lp = '<ul class="b">'+prep.map(function(x){ return '<li>'+x+'</li>'; }).join('')+'</ul>';
-      li = '<span class="lt">'+esc(d.lesson)+' '+esc(d.lecture)+' <span class="ch">(Ch. '+esc(d.ch)+')</span></span>';
-      if (d.mode==='tbl') li += '<ul class="b"><li><span class="chip dk">TBL '+d.tbl+' · Lecture</span></li><li>Application activity</li></ul>';
-      else li += '<ul class="b"><li><span class="chip dk">Walkthrough</span> '+d.slides.map(link).join(', ')+'</li><li>End of class: <span class="chip">Brain dump · Lecture</span></li></ul>';
-      li += '<p class="sl">On '+esc(d.lecExam)+'</p>' + comps(d.date+'-l', d.lec, q, 'lecture competencies');
-    } else li = esc(d.lecture);
-
-    // lab
-    var bp = '', bi = '';
-    if (d.exb){ bi = '<span class="exam-cell">'+esc(d.lab)+'</span>'; bp = d.exb.indexOf('Practical')===0 ? '<ul class="b"><li>Review every structure list since the last practical</li></ul>' : ''; }
-    else {
-      bp = d.labres.length ? '<ul class="b">'+d.labres.map(function(r){ return '<li>'+link([r[0], r[1]])+'</li>'; }).join('')+'</ul>' : '';
-      bi = '<span class="lt">'+esc(d.lab)+'</span><ul class="b">';
-      if (d.quiz) bi += '<li><span class="chip tr">Lab quiz '+d.quiz+'</span></li>';
-      if (d.mode==='tbl' || (!d.lesson && L==='M')) bi += '<li>End of class: <span class="chip">Brain dump · Lab</span></li>';
-      bi += '</ul>';
-      if (d.prac) bi += '<p class="sl">On '+esc(d.prac)+'</p>';
-      bi += comps(d.date+'-b', d.labc, q, 'lab competencies');
-    }
-    return '<tr class="'+(isNow?'now ':'')+(isDone?'done':'')+'" id="d-'+d.date+'">'+dayc+'<td data-h="Lecture, before class">'+lp+'</td><td data-h="Lecture, in class">'+li+'</td><td class="labcol" data-h="Lab, before class">'+bp+'</td><td data-h="Lab, in class">'+bi+'</td></tr>';
-  }
-
-  var tb = document.getElementById('rows');
-  function apply(){
-    var q = document.getElementById('q').value.trim().toLowerCase(), name = sel.value, hide = document.getElementById('hideDone').checked;
-    Array.prototype.forEach.call(ex.querySelectorAll('button'), function(b){ b.setAttribute('aria-pressed', String(b.dataset.exam===name)); });
-    var h = '', wk = null, shown = 0, hits = 0;
-    days.forEach(function(d,i){
-      if (!covers(name,d)) return;
-      if (hide && done[d.date]) return;
-      var all = d.lec.concat(d.labc);
-      if (q && !(all.some(function(c){ return hit(c,q); }) || (d.lecture+' '+d.lab).toLowerCase().indexOf(q)>=0)) return;
-      if (q) hits += all.filter(function(c){ return hit(c,q); }).length;
-      var w = d.week==null ? 'Spring break' : 'Week '+d.week;
-      if (w!==wk){ wk=w; h += '<tr class="wk"><td colspan="5">'+esc(w)+'</td></tr>'; }
-      h += row(d,i,q); shown++;
-    });
-    tb.innerHTML = h || '<tr><td colspan="5">No days match. Try another number or word.</td></tr>';
-    var msg = shown+(shown===1?' class day':' class days')+' shown'+(name!=='all'?' for '+name:'');
-    if (q) msg += '. '+hits+(hits===1?' competency matches':' competencies match')+' "'+q+'"';
-    document.getElementById('status').textContent = msg+'.';
-    document.getElementById('clear').hidden = !(q || name!=='all' || hide);
-  }
-  tb.addEventListener('click', function(e){
-    var t = e.target.closest('.toggle');
-    if (t){ var l=document.getElementById(t.getAttribute('aria-controls')), o=t.getAttribute('aria-expanded')!=='true'; t.setAttribute('aria-expanded',String(o)); l.hidden=!o; t.textContent=t.textContent.replace(o?/^Show/:/^Hide/, o?'Hide':'Show'); return; }
-    var b = e.target.closest('[data-done]');
-    if (b){ var k=b.getAttribute('data-done'); if(done[k]) delete done[k]; else done[k]=1; save(); apply(); var a=tb.querySelector('[data-done="'+k+'"]'); if(a) a.focus(); }
+  document.getElementById('days').addEventListener('click', function(e){
+    var t = e.target.closest('.toggle'); if (!t) return;
+    var l = document.getElementById(t.getAttribute('aria-controls')), o = t.getAttribute('aria-expanded')!=='true';
+    t.setAttribute('aria-expanded', String(o)); l.hidden = !o; t.textContent = t.textContent.replace(o?/^Show/:/^Hide/, o?'Hide':'Show');
   });
-  document.getElementById('q').addEventListener('input', apply);
-  sel.addEventListener('change', apply);
-  document.getElementById('hideDone').addEventListener('change', apply);
-  document.getElementById('clear').addEventListener('click', function(){ document.getElementById('q').value=''; sel.value='all'; document.getElementById('hideDone').checked=false; apply(); document.getElementById('q').focus(); });
-  apply();
-  if (nowIdx>=0){ var g=document.getElementById('goNext'); g.setAttribute('href','#d-'+days[nowIdx].date); g.addEventListener('click',function(e){ var r=document.getElementById('d-'+days[nowIdx].date); if(!r) return; e.preventDefault(); r.scrollIntoView({block:'start'}); var b=r.querySelector('.donebtn'); if(b) b.focus({preventScroll:true}); }); }
+  document.getElementById('goNext').addEventListener('click', function(e){ e.preventDefault(); var w=document.getElementById('week'); w.scrollIntoView({block:'start'}); w.focus({preventScroll:true}); });
 })();
 </script>
 <script>

@@ -95,3 +95,9 @@ Palette note: navy tokens are the dark navy #0B1530 and #060A18 (per Dr. Rennie,
 
 `index.html` restyled after Dr. Rennie's minimalist reference: centered hero, thin navy, terra-dark and gold rules over three pattern columns, no dark bands or filled cards, underlined inputs. Text pairs now used: navy #0B1530 on off-white (17.27:1, AAA), gray #4A5A63 on off-white (about 6.9:1, AA normal, AAA large), terra-dark on off-white (5.38:1, AA) for small uppercase labels, white on navy (18.04:1) for pressed buttons. Gold appears only as rules and underlines, never as text. Reflow at 390px verified, no console errors.
 Buttons: white on dark maroon terra cotta #8B3A2E (7.66:1, AAA), hover #6E2D24 (10.18:1). Pressed state is navy with a gold underline, so state is shown by more than color alone (aria-pressed for screen readers).
+
+## Addendum, Nov 27, 2026: this-week-only course map
+
+- The page now shows only the current week (picked from today's date) and "Coming up". The full-semester chart, search, exam filters and "done" marks were removed, so the page no longer uses localStorage.
+- Day-type circles: TBL (white on navy #0B1530, 17.9:1), Walkthrough "WT" (white on terra-dark #A0522D, 5.6:1), Exam (white on maroon #8B3A2E, 8.0:1), No class (gray #4A5A63 text in a dashed gray ring on off-white, 7.0:1). Circles are aria-hidden; every circle sits next to a written label ("Mon Jan 25: TBL 1"), so meaning never depends on color.
+- Each day is an article with an h3; competency lists use buttons with aria-expanded and aria-controls. Skip link goes to #week. Verified at 390px with no horizontal scroll and no console errors.
