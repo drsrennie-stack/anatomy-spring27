@@ -294,7 +294,7 @@ footer{margin-top:36px;border-top:1px solid var(--line);padding-top:14px;font-si
       if (d.prac) bi += '<p class="sl">On '+esc(d.prac)+'</p>';
       bi += comps(d.date+'-b', d.labc, q, 'lab competencies');
     }
-    return '<tr class="'+(isNow?'now ':'')+(isDone?'done':'')+'" id="d-'+d.date+'">'+dayc+'<td data-h="Lecture, before class">'+lp+'</td><td data-h="Lecture, in class">'+li+'</td><td class="labcol" data-h="Lab, before class">'+bp+'</td><td class="labcol" data-h="Lab, in class">'+bi+'</td></tr>';
+    return '<tr class="'+(isNow?'now ':'')+(isDone?'done':'')+'" id="d-'+d.date+'">'+dayc+'<td data-h="Lecture, before class">'+lp+'</td><td data-h="Lecture, in class">'+li+'</td><td class="labcol" data-h="Lab, before class">'+bp+'</td><td data-h="Lab, in class">'+bi+'</td></tr>';
   }
 
   var tb = document.getElementById('rows');
