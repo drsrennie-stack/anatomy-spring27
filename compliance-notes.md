@@ -71,13 +71,20 @@ Not yet tested with a screen reader. Verified in code and in the browser: landma
 
 Prepared by Claude for Dr. Sharilyn Rennie. Pending her review.
 
-## Addendum, November 27, 2026: L01 walkthrough and map guide
+## Addendum, November 27, 2026: redesign
 
-Files: `walkthroughs/L01-language-of-anatomy.html`, `index.html` (new "How to use this map" section, walkthrough and traditional lecture links).
+`index.html` was rebuilt on the Fall 2026 "Your week, every week" layout in the PRIMARY palette: a navy-deep cover and pattern band, Monday and Wednesday pattern cards, and a lecture and lab chart with "Before class" and "In class" columns. The separate L01 walkthrough page was removed; walkthroughs now link to the existing Fall 2026 HTML slides and worksheets.
 
-- Same PRIMARY palette and contrast pairs as above. Gold is used only for the presenter-notes border.
-- Every Predict box has a labeled textarea (label for/id). Reveal buttons and glossary terms use aria-expanded and aria-controls. Escape closes open definitions. "Reveal all answers" and "Presenter notes" use aria-pressed and announce changes in a polite live region.
-- Headings: one h1, an h2 per step, h3 inside cards. Skip link to the steps. Step list in a nav landmark.
-- Reflow verified at 390px with no horizontal scroll (tables wrap and hyphenate on phones).
-- Print view shows every answer and hides buttons.
-- Not yet tested with a screen reader.
+New contrast pairs:
+
+| Text / background | Ratio | Result |
+|---|---|---|
+| White on navy-deep #142a36 | 14.85:1 | AAA |
+| Brushed gold #B8924A on navy-deep (eyebrows, accent word, 54px heading) | 5.13:1 | AA normal, AAA large |
+| Navy-deep on brushed gold (M and W tiles, brain dump chips) | 5.13:1 | AA normal, AAA large |
+| White on terra-dark #A0522D (Wednesday card, lab header, quiz chip) | 5.62:1 | AA normal, AAA large |
+
+- The chart is a real table with column groups and scoped headers. Under 860px each row becomes a stacked card and every cell shows its column name.
+- Focus ring switches to gold inside dark bands.
+- Reflow verified at 390px with no horizontal scroll. No console errors.
+- Still not tested with a screen reader.
