@@ -1,0 +1,31 @@
+# BIO 004 Human Anatomy, Spring 2027 (Solano, Monday and Wednesday)
+
+Course setup for Spring 2027, built the same way as the BIO 005 Spring 2027 physiology map (`solano-physiology-Sp27`), using the competencies and materials from the new build (`new-build-bio4-solano`). Dates come only from `Spring_2027_Syllabus_Schedule_MW.docx`.
+
+## Files
+
+| File | What it is |
+|---|---|
+| `index.html` | Student course map web page. Week by week, exam filter, competency search, links to notes and drawing sheets, "mark this day done". Iframe ready for Canvas. |
+| `BIO004-Course-Map-Student.pdf` | Same map to hand out or post. |
+| `BIO004-Instructor-Guide.pdf` | Same schedule with materials already built, a Ready checklist, and the placement calls to check. |
+| `bio004-solano-competencies-master.csv` | All 193 competencies (Fall 2026 packet numbers and wording) with Spring lesson, lecture date, lecture exam, lab date, practical. |
+| `bio004-solano-lesson-map.csv` | 29 lessons, L01 to L29, with competencies, dates, exam and materials. |
+| `bio004-solano-spring2027-schedule.csv` | Day by day: lecture, chapter, lab, quiz, exam. |
+| `compliance-notes.md` | Accessibility audit. |
+
+## Exams (from the uploaded schedule)
+
+- Practical I Mon Feb 8, Midterm I Wed Feb 10 (Ch 1, 2, 4, 5, 6)
+- Practical II Wed Mar 3, Midterm II Wed Mar 10 (Ch 9, 10, 11, 18, 19)
+- Practical III Mon Mar 29, Midterm III Mon Apr 12 (Ch 20, 21, 22, 23)
+- Practical IV Wed Apr 28, Midterm IV Mon May 3 (Ch 17, 24, 25)
+- Practical V Mon May 24, Final lecture exam Wed May 26
+
+## Embed in Canvas
+
+```html
+<iframe id="bio004-course-map-sp27" src="https://drsrennie-stack.github.io/anatomy-spring27/" title="BIO 004 Course Map, Spring 2027" style="width:100%;border:0;min-height:900px"></iframe>
+```
+
+The page sends its height with the id `bio004-course-map-sp27`. GitHub Pages must be turned on for this repo (Settings, Pages, deploy from main).

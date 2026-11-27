@@ -1,0 +1,72 @@
+# Compliance notes: BIO 004 Spring 2027 Course Map
+
+## 1. Project, files, date
+
+- Project: BIO 004 Human Anatomy, Solano Community College, Spring 2027 (Monday and Wednesday) course setup
+- Files covered: `index.html` (interactive course map, student facing), `BIO004-Course-Map-Student.pdf`, `BIO004-Instructor-Guide.pdf`, and the three CSV files (data only)
+- Date: November 27, 2026
+
+## 2. WCAG version and level by criterion (index.html)
+
+Target: WCAG 2.2 AA floor, AAA where achievable.
+
+| Criterion | Level reached | How |
+|---|---|---|
+| 1.1.1 Non-text content | A | No images. Icon-free buttons all carry text. |
+| 1.3.1 Info and relationships | A | header, main, section, footer landmarks; one h1; h2 for sections and weeks; h3 for each day; lists for days, tags, competencies, materials; label for/id on every input. |
+| 1.3.2 Meaningful sequence | A | DOM order matches visual order at every width. |
+| 1.4.1 Use of color | A | "Next class", "Done", exam and quiz states all have a text tag, not only a border or fill. |
+| 1.4.3 / 1.4.6 Contrast | AA everywhere, AAA for body text and headings | See section 3. The 12px terra-dark eyebrow and section labels reach AA (5.62:1), not AAA. |
+| 1.4.4 Resize text | AA | Relative layout, no fixed heights. |
+| 1.4.10 Reflow | AA | Single column at 390px with no horizontal scroll (scrollWidth 390 at a 390px viewport). |
+| 1.4.11 Non-text contrast | AA | Inputs and buttons use a 1px navy border (11.49:1). The gold "next class" border (2.9:1) is decorative; the "Next class" text tag carries the meaning. |
+| 1.4.12 Text spacing | AA | No clipped containers. |
+| 2.1.1 Keyboard | A | Every control is a native button, link, input, select or checkbox. |
+| 2.4.1 Bypass blocks | A | Skip link to the week by week schedule is the first focusable element. |
+| 2.4.3 Focus order | A | Skip link, exam buttons, search, filter, checkbox, then day cards in date order. |
+| 2.4.6 Headings and labels | AA | Descriptive headings and labels. |
+| 2.4.7 / 2.4.11 Focus visible, not obscured | AA | 3px terra-dark outline, 3px offset. No sticky elements cover focus. |
+| 2.5.8 Target size | AA | Main controls 44px tall; small buttons 36px; inline links have 4px padding and spacing. |
+| 3.3.2 Labels or instructions | A | Search has a label and example text. |
+| 4.1.2 Name, role, value | A | Exam buttons and done buttons use aria-pressed. Competency toggles use aria-expanded and aria-controls. Done buttons include the date in a visually hidden span. |
+| 4.1.3 Status messages | AA | Filter and search results are announced through a role="status" aria-live region. "Coming up" is aria-live polite. |
+| Motion | AAA (2.3.3) | prefers-reduced-motion turns off card lift and smooth scroll. |
+
+## 3. Color contrast audit
+
+PRIMARY palette only. No sage, no cream.
+
+| Text / background | Ratio | Result |
+|---|---|---|
+| Navy #1E3D4C on white #FFFFFF | 11.49:1 | AAA |
+| Navy #1E3D4C on off-white #FAFAF9 | 11.01:1 | AAA |
+| Navy #1E3D4C on navy-tint #EDF1F3 (done days) | 10.11:1 | AAA |
+| White on navy #1E3D4C (exam tags, pressed buttons) | 11.49:1 | AAA |
+| Terra-dark #A0522D on white (h2, h3 at 19 to 24px semibold, links) | 5.62:1 | AAA for large text, AA for normal text |
+| Terra-dark #A0522D on off-white (eyebrow, 12px) | 5.38:1 | AA |
+| Terra-dark #A0522D on navy-tint (labels on done days) | 4.94:1 | AA |
+| Gray #4A5A63 on white (notes, status text) | 7.16:1 | AAA |
+| Gray #4A5A63 on navy-tint | 6.30:1 | AA (AAA large) |
+| Brushed gold #B8924A | 2.90:1 on white | Used only as a border, never for text |
+| Terra cotta #C2734D | 3.59:1 on white | Used only as the left rule in "How this course runs", never for text |
+
+PDFs: navy text on white (11.49:1) and terra-dark headings (5.62:1).
+
+## 4. Keyboard navigation flow (verified in Chromium with Playwright)
+
+Tab 1 skip link, then the ten exam buttons in date order, the search box, the "Show" filter, the "Hide days I marked done" checkbox, "Show everything again" (only when a filter is on), then inside each day card: competency toggle, study material links, lab toggle, structure list link, "Mark this day done". Enter and Space work on every button. After marking a day done, focus returns to that day's button. No keyboard traps.
+
+## 5. Screen reader testing
+
+Not yet tested with a screen reader. Verified in code and in the browser: landmarks, heading outline (h1, h2, h3), list semantics, aria-pressed and aria-expanded values update on use, and the status region text changes after each search or filter ("7 days shown for Midterm Exam II."). Recommended check before posting: VoiceOver on Safari (Mac or iPhone) and NVDA on Firefox, reading the first two weeks and using the search.
+
+## 6. Known limitations and plan
+
+- Study material links point to the Fall 2026 new build PDFs on GitHub Pages. Those PDFs were not re-audited here. Some may still use the older design system (which includes cream). Plan: re-export them on the PRIMARY palette as each module is revised for Spring.
+- PDFs are generated with WeasyPrint and are not tagged PDFs. For students who use a screen reader, point them to the web page, which carries the same content. Plan: produce tagged PDFs if the college requires them.
+- "Done" marks are stored only in the student's browser (localStorage). If storage is blocked, the page still works but marks are not kept.
+- Fonts load from Google Fonts. If blocked, the page falls back to system fonts with the same layout.
+
+## 7. Reviewer
+
+Prepared by Claude for Dr. Sharilyn Rennie. Pending her review.
