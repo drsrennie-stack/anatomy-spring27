@@ -7,171 +7,158 @@
 <meta name="description" content="BIO 004 Human Anatomy, Spring 2027, Monday and Wednesday: the weekly pattern and every class day, with lecture and lab prep, in-class work, competencies and exams.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Lora:ital,wght@1,400&family=Plus+Jakarta+Sans:wght@500;600;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;700&family=Lora:ital,wght@1,400&family=Plus+Jakarta+Sans:wght@300;500;600;800&display=swap" rel="stylesheet">
 <style>
 :root{
   --navy:#0B1530; --navy-deep:#060A18; --navy-tint:#ECEFF4;
   --gold:#B8924A; --terra:#C2734D; --terra-dark:#A0522D;
-  --white:#FFFFFF; --offwhite:#FAFAF9; --gray:#4A5A63; --line:#D5DCE0;
-  --r:12px; --shadow-rest:0 1px 3px rgba(0,0,0,0.08); --shadow-hover:0 8px 16px rgba(0,0,0,0.10);
-  --t:transform 200ms ease, box-shadow 200ms ease;
+  --white:#FFFFFF; --offwhite:#FAFAF9; --gray:#4A5A63; --rule:#D5D8DE;
   --jak:'Plus Jakarta Sans',system-ui,-apple-system,'Segoe UI',sans-serif;
   color-scheme:light;
 }
 *{box-sizing:border-box}
-body{margin:0;background:var(--offwhite);color:var(--navy);font-family:'DM Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased}
-.skip{position:absolute;left:-9999px;top:8px;background:var(--navy-deep);color:var(--white);padding:10px 16px;border-radius:6px;font-weight:700;z-index:50}
+body{margin:0;background:var(--offwhite);color:var(--navy);font-family:'DM Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+.skip{position:absolute;left:-9999px;top:8px;background:var(--navy);color:var(--white);padding:10px 16px;border-radius:4px;font-weight:700;z-index:50}
 .skip:focus{left:16px}
-:focus-visible{outline:3px solid var(--terra-dark);outline-offset:3px;border-radius:4px}
-.dark :focus-visible{outline-color:var(--gold)}
-a{color:var(--terra-dark);text-underline-offset:2px}
-a:hover{color:var(--navy)}
-.wrap{max-width:1120px;margin:0 auto;padding:24px 16px 56px}
-.eyebrow{font-family:'DM Sans',sans-serif;font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;margin:0 0 10px}
-.dark{background:var(--navy-deep);color:var(--white);border-radius:var(--r);padding:clamp(20px,4vw,34px)}
-.dark .eyebrow{color:var(--gold)}
-.cover{box-shadow:0 10px 26px rgba(6,10,24,.30);margin-bottom:18px}
-.cover h1{font-family:var(--jak);font-weight:800;font-size:clamp(34px,6vw,54px);line-height:1.04;letter-spacing:-.025em;margin:0}
-.cover h1 span{color:var(--gold)}
-.cover .by{margin:12px 0 0;font-size:15px;color:#DCE3E7}
-.cover .how{font-family:'Lora',Georgia,serif;font-style:italic;margin:10px 0 0;max-width:720px;color:#DCE3E7}
-/* pattern */
-.pattern h2{font-family:var(--jak);font-weight:600;font-size:clamp(21px,3vw,26px);margin:0 0 16px;color:var(--white)}
-.days2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-@media (max-width:720px){.days2{grid-template-columns:1fr}}
-.pday{border:1px solid rgba(255,255,255,.28);border-radius:10px;padding:18px}
-.pday.w{background:var(--terra-dark);border-color:var(--terra-dark)}
-.phead{display:flex;gap:14px;align-items:center;margin-bottom:12px}
-.tile{flex:none;width:64px;height:64px;border-radius:10px;background:var(--gold);color:var(--navy-deep);font-family:var(--jak);font-weight:800;font-size:40px;display:grid;place-items:center;line-height:1}
-.tile.sm{width:44px;height:44px;font-size:26px;border-radius:8px}
-.phead h3{font-family:var(--jak);font-weight:600;font-size:20px;margin:0;color:var(--white)}
-.pill{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;border-radius:999px;padding:2px 10px;background:var(--white);color:var(--navy-deep);margin-top:4px}
-.pday ol{margin:0;padding-left:22px;font-size:16px}
-.pday li{margin:6px 0}
-.chip{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;border-radius:999px;padding:3px 10px;background:var(--gold);color:var(--navy-deep);vertical-align:middle}
-.chip.dk{background:var(--navy-deep);color:var(--white)}
-.chip.tr{background:var(--terra-dark);color:var(--white)}
-.chip.ol{background:var(--white);color:var(--navy-deep);border:1px solid var(--navy-deep)}
-.pattern .foot{margin:16px 0 0;font-size:16px;color:#DCE3E7}
-.pattern .foot b{color:var(--white)}
-/* white cards */
-.card{background:var(--white);border-radius:var(--r);box-shadow:var(--shadow-rest);padding:clamp(18px,3vw,24px);margin:18px 0 0}
-.card h2{font-family:var(--jak);font-weight:600;font-size:clamp(20px,2.6vw,23px);color:var(--terra-dark);margin:0 0 12px}
-.next{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-@media (max-width:720px){.next{grid-template-columns:1fr}}
-.next .box{border:1px solid var(--navy);border-radius:10px;padding:14px 16px;display:flex;gap:14px;align-items:flex-start}
-.next .k{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--gray);margin:0 0 2px}
-.next .v{font-family:var(--jak);font-weight:800;font-size:20px;margin:0}
-.next .s{margin:4px 0 0;font-size:15px}
-.tour{margin:0;padding-left:22px}.tour li{margin:0 0 8px}
-/* toolbar */
-.tools{display:grid;grid-template-columns:1.3fr 1fr auto;gap:12px;align-items:end}
-@media (max-width:820px){.tools{grid-template-columns:1fr}}
-label{display:block;font-weight:700;font-size:14px;margin:0 0 4px}
-input[type=search],select{width:100%;font:inherit;color:var(--navy);background:var(--white);border:1px solid var(--navy);border-radius:999px;padding:9px 16px;min-height:44px}
-.check{display:flex;gap:8px;align-items:center;min-height:44px}
-.check input{width:20px;height:20px;accent-color:var(--navy)}
-.check label{margin:0;font-weight:500}
-.status{margin:12px 0 0;font-size:15px;color:var(--gray)}
-.btn{font:inherit;font-weight:700;font-size:15px;color:var(--navy-deep);background:var(--white);border:1px solid var(--navy-deep);border-radius:999px;padding:8px 18px;min-height:44px;cursor:pointer}
-.btn:hover,.btn[aria-pressed="true"]{background:var(--navy-deep);color:var(--white)}
-.exams{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0;padding:0}
-.exams .btn{font-size:14px;min-height:40px;padding:6px 14px}
-.exams .btn.lec[aria-pressed="false"]{border-color:var(--navy-deep)}
-.exams .btn.prac[aria-pressed="false"]{border-color:var(--terra-dark);color:var(--terra-dark)}
-.exams .btn.prac[aria-pressed="true"]{background:var(--terra-dark);border-color:var(--terra-dark);color:var(--white)}
-/* chart */
-.chart{margin-top:18px;background:var(--white);border-radius:var(--r);box-shadow:var(--shadow-rest);overflow:hidden}
-table{width:100%;border-collapse:collapse;font-size:15px}
-thead th{text-align:left;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:10px 12px;color:var(--gray);background:var(--white);border-bottom:1px solid var(--line)}
-thead tr.grp th{color:var(--white);font-size:13px;letter-spacing:.16em;padding:8px 12px;border:0}
-thead tr.grp th.lec{background:var(--navy-deep)}
-thead tr.grp th.lab{background:var(--terra-dark)}
-thead tr.grp th.blank{background:var(--white)}
-th.labcol,td.labcol{border-left:2px solid var(--terra-dark)}
-tbody td{padding:14px 12px;vertical-align:top;border-bottom:1px solid var(--line)}
-tbody tr.wk td{background:var(--navy-tint);font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--navy);padding:8px 12px;border-bottom:1px solid var(--line)}
-tbody tr.off td{color:var(--gray);font-style:italic}
-tbody tr.now td.dayc{box-shadow:inset 4px 0 0 var(--gold)}
-tbody tr.done{background:#F4F5F8}
-.dayc{min-width:150px}
-.dhd{display:flex;gap:10px;align-items:flex-start}
-.dhd .dt{font-family:var(--jak);font-weight:600;font-size:17px;line-height:1.2;margin:0}
-.dhd .md{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--gray);margin:2px 0 0}
-.tag{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;border:1px solid var(--navy);border-radius:4px;padding:0 5px;margin:6px 4px 0 0}
-ul.b{margin:0;padding-left:18px}
-ul.b li{margin:3px 0}
-.lt{font-weight:700;display:block;margin:0 0 6px}
-.ch{font-family:'Lora',Georgia,serif;font-style:italic;font-weight:400}
-.sl{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--terra-dark);margin:10px 0 2px}
-.toggle{font:inherit;font-size:14px;font-weight:700;color:var(--terra-dark);background:none;border:0;padding:6px 0;cursor:pointer;text-decoration:underline;text-underline-offset:2px;min-height:32px;text-align:left}
-.comps{margin:2px 0 0;padding:0;list-style:none;font-size:14px}
-.comps li{padding:2px 0}
-.comps .n{display:inline-block;min-width:3em;font-weight:700}
-.comps mark{background:var(--navy-tint);color:var(--navy);outline:1px solid var(--navy);border-radius:2px}
-.donebtn{font:inherit;font-size:13px;font-weight:700;color:var(--navy);background:var(--white);border:1px solid var(--navy);border-radius:999px;padding:4px 12px;min-height:34px;margin-top:10px;cursor:pointer}
-.donebtn[aria-pressed="true"]{background:var(--navy);color:var(--white)}
-.exam-cell{font-family:var(--jak);font-weight:800;font-size:16px}
-footer{margin-top:36px;border-top:1px solid var(--line);padding-top:14px;font-size:14px;color:var(--gray)}
+:focus-visible{outline:3px solid var(--terra-dark);outline-offset:3px;border-radius:2px}
+a{color:var(--navy);text-decoration-color:var(--terra-dark);text-underline-offset:3px}
+a:hover{color:var(--terra-dark)}
+.wrap{max-width:1080px;margin:0 auto;padding:48px 16px 72px}
 .sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 [hidden]{display:none!important}
-/* phones: each class day becomes a stacked card */
+/* hero */
+.hero{text-align:center;margin:0 auto 56px;max-width:760px}
+.mark{width:84px;height:84px;margin:0 auto 28px;background:var(--navy);border-radius:6px;display:grid;place-items:center}
+.hero h1{font-family:var(--jak);font-weight:300;font-size:clamp(44px,8vw,84px);line-height:1;letter-spacing:-.02em;margin:0 0 14px}
+.hero .tagline{font-size:clamp(18px,2.4vw,24px);font-weight:400;margin:0 0 8px}
+.hero .meta{font-size:15px;color:var(--gray);margin:0}
+.hero hr{width:min(400px,60%);border:0;border-top:3px solid var(--navy);margin:36px auto 0}
+/* three columns */
+.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin:0 0 56px}
+@media (max-width:780px){.cols{grid-template-columns:1fr;gap:32px}}
+.col{border-top:2px solid var(--navy);padding-top:18px}
+.col.t{border-top-color:var(--terra-dark)}
+.col.g{border-top-color:var(--gold)}
+.col h2{font-family:var(--jak);font-weight:500;font-size:21px;margin:0 0 6px}
+.col p{margin:0;color:var(--navy);font-weight:300}
+.col .how{font-size:15px;color:var(--gray);margin-top:10px;font-weight:400}
+/* sections */
+.sec{margin:0 0 56px}
+.sec > h2{font-family:var(--jak);font-weight:500;font-size:24px;margin:0 0 18px;padding-bottom:10px;border-bottom:1px solid var(--rule)}
+.next{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+@media (max-width:780px){.next{grid-template-columns:1fr}}
+.next .box{display:block}
+.next .tile{display:none}
+.next .k{font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--terra-dark);margin:0 0 4px}
+.next .v{font-family:var(--jak);font-weight:300;font-size:28px;line-height:1.15;margin:0}
+.next .s{margin:6px 0 0;font-size:16px;color:var(--gray)}
+.tour{margin:0;padding-left:22px;max-width:760px;font-weight:300}
+.tour li{margin:0 0 8px}
+.tour b{font-weight:600}
+/* tools */
+.exams{display:flex;flex-wrap:wrap;gap:8px 10px;list-style:none;margin:0 0 22px;padding:0}
+.btn{font:inherit;font-size:15px;font-weight:500;color:var(--navy);background:transparent;border:1px solid var(--rule);border-radius:4px;padding:8px 14px;min-height:44px;cursor:pointer}
+.btn:hover{border-color:var(--navy)}
+.btn[aria-pressed="true"]{background:var(--navy);border-color:var(--navy);color:var(--white)}
+.exams .btn{font-size:14px}
+.tools{display:grid;grid-template-columns:1.3fr 1fr auto;gap:24px;align-items:end}
+@media (max-width:820px){.tools{grid-template-columns:1fr;gap:16px}}
+label{display:block;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--gray);margin:0 0 4px}
+input[type=search],select{width:100%;font:inherit;color:var(--navy);background:transparent;border:0;border-bottom:1px solid var(--navy);border-radius:0;padding:8px 2px;min-height:44px}
+.check{display:flex;gap:10px;align-items:center;min-height:44px}
+.check input{width:20px;height:20px;accent-color:var(--navy)}
+.check label{margin:0;font-size:15px;font-weight:400;letter-spacing:0;text-transform:none;color:var(--navy)}
+.status{margin:16px 0 0;font-size:15px;color:var(--gray)}
+#clear{margin-top:10px}
+/* chart */
+.chart{margin:0}
+table{width:100%;border-collapse:collapse;font-size:15px}
+thead th{text-align:left;font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--gray);padding:8px 14px 10px 0;border-bottom:1px solid var(--navy)}
+thead tr.grp th{font-size:13px;color:var(--navy);padding:0 14px 6px 0;border-bottom:0}
+thead tr.grp th.lec{border-top:2px solid var(--navy);padding-top:10px}
+thead tr.grp th.lab{border-top:2px solid var(--terra-dark);padding-top:10px}
+thead tr.grp th.blank{border:0}
+th.labcol,td.labcol{padding-left:18px!important;border-left:1px solid var(--rule)}
+tbody td{padding:18px 14px 18px 0;vertical-align:top;border-bottom:1px solid var(--rule)}
+tbody tr.wk td{font-size:11px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--terra-dark);padding:28px 0 8px;border-bottom:1px solid var(--navy)}
+tbody tr.off td{color:var(--gray);font-weight:300}
+tbody tr.now td.dayc{box-shadow:inset 3px 0 0 var(--gold);padding-left:12px}
+tbody tr.done td{color:var(--gray)}
+.dayc{min-width:140px}
+.dhd{display:block}
+.dhd .tile{display:none}
+.dhd .dt{font-family:var(--jak);font-weight:500;font-size:18px;line-height:1.2;margin:0}
+.dhd .md{font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--gray);margin:4px 0 0}
+.tag{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--terra-dark);margin:6px 8px 0 0}
+ul.b{margin:0;padding:0;list-style:none}
+ul.b li{margin:0 0 6px}
+.lt{font-weight:500;display:block;margin:0 0 6px}
+.ch{color:var(--gray);font-weight:300}
+.sl{font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--gray);margin:10px 0 2px}
+.chip{display:inline;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--navy);border-bottom:2px solid var(--gold);padding:0 0 1px}
+.chip.dk{border-bottom-color:var(--navy)}
+.chip.tr{color:var(--terra-dark);border-bottom-color:var(--terra-dark)}
+.toggle{font:inherit;font-size:14px;font-weight:500;color:var(--navy);background:none;border:0;padding:6px 0;cursor:pointer;text-decoration:underline;text-decoration-color:var(--terra-dark);text-underline-offset:3px;min-height:32px;text-align:left}
+.comps{margin:2px 0 0;padding:0;list-style:none;font-size:14px;font-weight:300}
+.comps li{padding:2px 0}
+.comps .n{display:inline-block;min-width:2.6em;font-weight:700}
+.comps mark{background:var(--navy-tint);color:var(--navy)}
+.donebtn{font:inherit;font-size:13px;font-weight:500;color:var(--navy);background:transparent;border:1px solid var(--rule);border-radius:4px;padding:4px 12px;min-height:36px;margin-top:12px;cursor:pointer}
+.donebtn:hover{border-color:var(--navy)}
+.donebtn[aria-pressed="true"]{background:var(--navy);border-color:var(--navy);color:var(--white)}
+.exam-cell{font-family:var(--jak);font-weight:500;font-size:17px}
+footer{margin-top:56px;border-top:1px solid var(--rule);padding-top:16px;font-size:14px;color:var(--gray);text-align:center}
 @media (max-width:860px){
   thead{display:none}
   table,tbody,tr,td{display:block;width:100%}
-  tbody tr{border-bottom:8px solid var(--offwhite)}
-  tbody td{border-bottom:0;padding:8px 16px}
-  tbody td.dayc{padding-top:16px}
-  tbody td[data-h]::before{content:attr(data-h);display:block;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--gray);margin-bottom:4px}
-  td.labcol{border-left:0;border-top:2px solid var(--terra-dark);margin-top:6px}
-  tbody tr.wk td{padding:8px 16px}
+  tbody td{border-bottom:0;padding:6px 0}
+  tbody td.dayc{padding-top:22px}
+  tbody tr{border-bottom:1px solid var(--rule);padding-bottom:16px}
+  tbody tr.wk{border-bottom:0;padding:0}
+  tbody td[data-h]::before{content:attr(data-h);display:block;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--gray);margin:8px 0 4px}
+  th.labcol,td.labcol{border-left:0;padding-left:0!important}
   tbody td:empty{display:none}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
-@media print{.tools,.skip,#nextCard,.donebtn,.exams{display:none}.comps[hidden]{display:block!important}.chart{box-shadow:none}}
+@media print{.tools,.skip,#nextCard,.donebtn,.exams{display:none}.comps[hidden]{display:block!important}}
 </style>
 </head>
 <body>
 <a class="skip" href="#chart">Skip to the class days</a>
 <div class="wrap">
-<header class="dark cover">
-  <p class="eyebrow">BIO 004 · Human Anatomy · Mon / Wed · Spring 2027</p>
-  <h1>Your <span>week</span>, every week</h1>
-  <p class="how">Every week runs the same way. Learn the pattern once, then use the chart to see what to prepare for each class day.</p>
-  <p class="by">Dr. Sharilyn Rennie</p>
+<header class="hero">
+  <div class="mark" aria-hidden="true"><svg width="40" height="40" viewBox="0 0 40 40" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="8" width="30" height="27" rx="2"/><path d="M5 16h30M13 4v8M27 4v8M12 24l5 5 11-10"/></svg></div>
+  <h1>Course Map</h1>
+  <p class="tagline">Same rhythm every week. Prepare, retrieve, draw it from memory.</p>
+  <p class="meta">BIO 004 Human Anatomy · Spring 2027, Monday and Wednesday · Dr. Sharilyn Rennie</p>
+  <hr>
 </header>
 
 <main id="main">
-<section class="dark pattern" aria-labelledby="patH">
-  <p class="eyebrow">The pattern</p>
-  <h2 id="patH">What happens on each class day</h2>
-  <div class="days2">
-    <div class="pday">
-      <div class="phead"><span class="tile" aria-hidden="true">M</span><div><h3>Monday</h3><span class="pill">TBL · Lecture</span></div></div>
-      <ol>
-        <li>Lecture TBL (iRAT, tRAT, appeals), then the application activity</li>
-        <li>Lab</li>
-        <li>End of class: <span class="chip">Brain dump · Lab</span></li>
-      </ol>
-    </div>
-    <div class="pday w">
-      <div class="phead"><span class="tile" aria-hidden="true">W</span><div><h3>Wednesday</h3><span class="pill">Walkthrough · Lab</span></div></div>
-      <ol>
-        <li>Lecture walkthrough: the slides, with your worksheet open</li>
-        <li>Lab</li>
-        <li>End of class: <span class="chip">Brain dump · Lecture</span></li>
-      </ol>
-    </div>
+<section class="cols" aria-label="The weekly pattern">
+  <div class="col">
+    <h2>Monday: TBL</h2>
+    <p>Prepare the worksheet and slides. In lecture: iRAT, tRAT, appeals, then the application activity.</p>
+    <p class="how">Lab ends with a lab brain dump.</p>
   </div>
-  <p class="foot"><b>Before class = prep</b> (worksheet, slides, traditional lecture videos, lab structure list). <b>In class = retrieval</b> (TBL, walkthrough, brain dump). TBL happens in lecture only, never in lab. Exam days and holidays replace the pattern for that day.</p>
+  <div class="col t">
+    <h2>Wednesday: Walkthrough</h2>
+    <p>We work through the slides together while you fill in your worksheet.</p>
+    <p class="how">Lecture ends with a lecture brain dump.</p>
+  </div>
+  <div class="col g">
+    <h2>Lab: hands on</h2>
+    <p>Models first, then you tag the structures yourself. No TBL in lab.</p>
+    <p class="how">Lab quizzes and five practicals.</p>
+  </div>
 </section>
 
-<section class="card" id="nextCard" aria-labelledby="nextH">
+<section class="sec" id="nextCard" aria-labelledby="nextH">
   <h2 id="nextH">Coming up</h2>
   <div class="next" id="nextBox" aria-live="polite"></div>
 </section>
 
-<section class="card" aria-labelledby="tourH">
+<section class="sec" aria-labelledby="tourH">
   <h2 id="tourH">How to use this map</h2>
   <ol class="tour">
     <li><b>Check "Coming up"</b> for your next class and next exam.</li>
@@ -182,10 +169,10 @@ footer{margin-top:36px;border-top:1px solid var(--line);padding-top:14px;font-si
   </ol>
 </section>
 
-<section class="card" aria-labelledby="findH">
+<section class="sec" aria-labelledby="findH">
   <h2 id="findH">Exams and search</h2>
   <ul class="exams" id="examList" aria-label="Exam dates. Select one to show only the days it covers."></ul>
-  <div class="tools" style="margin-top:16px">
+  <div class="tools">
     <div><label for="q">Search by competency number or word</label><input type="search" id="q" placeholder="For example 58 or femur" autocomplete="off"></div>
     <div><label for="block">Show</label><select id="block"></select></div>
     <div class="check"><input type="checkbox" id="hideDone"><label for="hideDone">Hide days I marked done</label></div>
@@ -194,7 +181,7 @@ footer{margin-top:36px;border-top:1px solid var(--line);padding-top:14px;font-si
   <button type="button" class="btn" id="clear" hidden>Show every day</button>
 </section>
 
-<section class="chart" id="chart" tabindex="-1" aria-labelledby="chartH">
+<section class="sec chart" id="chart" tabindex="-1" aria-labelledby="chartH">
   <h2 id="chartH" class="sr">Class days, week by week</h2>
   <table>
     <thead>

@@ -90,3 +90,7 @@ New contrast pairs:
 - Still not tested with a screen reader.
 
 Palette note: navy tokens are the dark navy #0B1530 and #060A18 (per Dr. Rennie, Nov 27, 2026), replacing #1E3D4C, which read as teal.
+
+## Addendum: minimalist restyle (November 27, 2026)
+
+`index.html` restyled after Dr. Rennie's minimalist reference: centered hero, thin navy, terra-dark and gold rules over three pattern columns, no dark bands or filled cards, underlined inputs. Text pairs now used: navy #0B1530 on off-white (17.27:1, AAA), gray #4A5A63 on off-white (about 6.9:1, AA normal, AAA large), terra-dark on off-white (5.38:1, AA) for small uppercase labels, white on navy (18.04:1) for pressed buttons. Gold appears only as rules and underlines, never as text. Reflow at 390px verified, no console errors.
