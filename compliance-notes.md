@@ -19,7 +19,7 @@ Target: WCAG 2.2 AA floor, AAA where achievable.
 | 1.4.3 / 1.4.6 Contrast | AA everywhere, AAA for body text and headings | See section 3. The 12px terra-dark eyebrow and section labels reach AA (5.62:1), not AAA. |
 | 1.4.4 Resize text | AA | Relative layout, no fixed heights. |
 | 1.4.10 Reflow | AA | Single column at 390px with no horizontal scroll (scrollWidth 390 at a 390px viewport). |
-| 1.4.11 Non-text contrast | AA | Inputs and buttons use a 1px navy border (11.49:1). The gold "next class" border (2.9:1) is decorative; the "Next class" text tag carries the meaning. |
+| 1.4.11 Non-text contrast | AA | Inputs and buttons use a 1px navy border (18.04:1). The gold "next class" border (2.9:1) is decorative; the "Next class" text tag carries the meaning. |
 | 1.4.12 Text spacing | AA | No clipped containers. |
 | 2.1.1 Keyboard | A | Every control is a native button, link, input, select or checkbox. |
 | 2.4.1 Bypass blocks | A | Skip link to the week by week schedule is the first focusable element. |
@@ -38,19 +38,19 @@ PRIMARY palette only. No sage, no cream.
 
 | Text / background | Ratio | Result |
 |---|---|---|
-| Navy #1E3D4C on white #FFFFFF | 11.49:1 | AAA |
-| Navy #1E3D4C on off-white #FAFAF9 | 11.01:1 | AAA |
-| Navy #1E3D4C on navy-tint #EDF1F3 (done days) | 10.11:1 | AAA |
-| White on navy #1E3D4C (exam tags, pressed buttons) | 11.49:1 | AAA |
+| Navy #0B1530 on white #FFFFFF | 18.04:1 | AAA |
+| Navy #0B1530 on off-white #FAFAF9 | 17.27:1 | AAA |
+| Navy #0B1530 on navy-tint #ECEFF4 (done days) | 15.65:1 | AAA |
+| White on navy #0B1530 (exam tags, pressed buttons) | 18.04:1 | AAA |
 | Terra-dark #A0522D on white (h2, h3 at 19 to 24px semibold, links) | 5.62:1 | AAA for large text, AA for normal text |
 | Terra-dark #A0522D on off-white (eyebrow, 12px) | 5.38:1 | AA |
-| Terra-dark #A0522D on navy-tint (labels on done days) | 4.94:1 | AA |
+| Terra-dark #A0522D on navy-tint (labels on done days) | 4.87:1 | AA |
 | Gray #4A5A63 on white (notes, status text) | 7.16:1 | AAA |
-| Gray #4A5A63 on navy-tint | 6.30:1 | AA (AAA large) |
+| Gray #4A5A63 on navy-tint | 6.21:1 | AA (AAA large) |
 | Brushed gold #B8924A | 2.90:1 on white | Used only as a border, never for text |
 | Terra cotta #C2734D | 3.59:1 on white | Used only as the left rule in "How this course runs", never for text |
 
-PDFs: navy text on white (11.49:1) and terra-dark headings (5.62:1).
+PDFs: navy text on white (18.04:1) and terra-dark headings (5.62:1).
 
 ## 4. Keyboard navigation flow (verified in Chromium with Playwright)
 
@@ -79,12 +79,14 @@ New contrast pairs:
 
 | Text / background | Ratio | Result |
 |---|---|---|
-| White on navy-deep #142a36 | 14.85:1 | AAA |
-| Brushed gold #B8924A on navy-deep (eyebrows, accent word, 54px heading) | 5.13:1 | AA normal, AAA large |
-| Navy-deep on brushed gold (M and W tiles, brain dump chips) | 5.13:1 | AA normal, AAA large |
+| White on navy-deep #060A18 | 19.73:1 | AAA |
+| Brushed gold #B8924A on navy-deep (eyebrows, accent word, 54px heading) | 6.81:1 | AA normal, AAA large |
+| Navy-deep on brushed gold (M and W tiles, brain dump chips) | 6.81:1 | AA normal, AAA large |
 | White on terra-dark #A0522D (Wednesday card, lab header, quiz chip) | 5.62:1 | AA normal, AAA large |
 
 - The chart is a real table with column groups and scoped headers. Under 860px each row becomes a stacked card and every cell shows its column name.
 - Focus ring switches to gold inside dark bands.
 - Reflow verified at 390px with no horizontal scroll. No console errors.
 - Still not tested with a screen reader.
+
+Palette note: navy tokens are the dark navy #0B1530 and #060A18 (per Dr. Rennie, Nov 27, 2026), replacing #1E3D4C, which read as teal.
