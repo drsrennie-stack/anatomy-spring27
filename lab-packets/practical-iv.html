@@ -35,14 +35,16 @@ h3.dh{font-family:'Plus Jakarta Sans',sans-serif;font-weight:500;font-size:21px;
 h4.sh{font-family:'Plus Jakarta Sans',sans-serif;font-weight:500;font-size:16px;margin:20px 0 4px;padding-top:8px;border-top:1px solid var(--navy)}
 .intro-line,.chap-sub,.hint-line,.note-inline{font-weight:300;margin:0 0 8px}
 .cols{columns:2 300px;column-gap:32px}
-.tblock{break-inside:avoid;margin:0 0 14px}
+.tblock{break-inside:avoid;margin:0 0 12px;border:1px solid var(--navy);padding:10px 12px}
 .tname{font-weight:600;margin:0 0 2px}
 .tick{display:inline-block;width:9px;height:9px;border:1.2px solid var(--navy);border-radius:2px;margin-right:7px;vertical-align:-1px}
 .idl{font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--gray);margin:4px 0 2px}
-.idlist{margin:0;padding:0 0 0 1.1em}.idlist li{margin:0 0 1px}
-.bnote,.ask{font-size:13.5px;border-left:2px solid var(--gold);padding-left:8px;margin:4px 0 6px}
+.idlist{margin:2px 0 4px;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));column-gap:16px;row-gap:2px}.idlist li{position:relative;padding-left:18px;break-inside:avoid}.idlist li::before{content:'';position:absolute;left:0;top:.32em;width:9px;height:9px;border:1.2px solid var(--navy);border-radius:1px}
+.bnote{font-size:13.5px;border-left:2px solid var(--gold);padding-left:8px;margin:4px 0 6px}.ask{font-size:14px;margin:10px 0 12px}
 .figrid .fi{display:flex;gap:8px;margin:4px 0}.fl{font-size:12px;font-weight:700;color:var(--gray);min-width:64px}.fr{flex:1;border-bottom:1px solid var(--gray);min-height:1.2em}
-.blank{display:inline-block;min-width:80px;border-bottom:1px solid var(--gray)}.blank.long,.blank.full{min-width:200px}
+.blank{display:inline-block;min-width:90px;border-bottom:1px solid var(--gray);height:1.1em}.blank.long{min-width:240px}.blank.full{display:block;width:100%;height:1.7em}
+.how{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px;margin:40px 0 0;padding-top:12px;border-top:1px solid var(--navy)}.how h3{font-family:'Plus Jakarta Sans',sans-serif;font-weight:500;font-size:16px;margin:0 0 4px}.how p{margin:0;font-weight:300}.how .kick{grid-column:1/-1;margin:0}
+.qr{display:flex;gap:16px;align-items:center;border:1px solid var(--navy);padding:12px;margin:0 0 24px}.qr svg{width:92px;height:92px;flex:none}.qr .qrline{stroke:#000}.qr p{margin:0 0 3px}.qr h3{font-family:'Plus Jakarta Sans',sans-serif;font-weight:500;font-size:16px;margin:0 0 3px}.qr .ql{font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--terra)}
 .sub,.slist{margin:0 0 6px;padding-left:1.2em}
 .chartcard{margin:0 0 30px}
 .chartcard h3,.qcard h3{font-family:'Plus Jakarta Sans',sans-serif;font-weight:500;font-size:17px;margin:0 0 6px;padding-top:8px;border-top:2px solid var(--navy)}
@@ -62,8 +64,14 @@ dl.terms{margin:0}dl.terms dt{font-weight:600;margin-top:6px}dl.terms dd{margin:
  @page{size:letter;margin:0.5in 0.5in 0.6in;
   @bottom-left{content:"BIO 004 · Spring 2027 · Practical Exam IV lab packet";font:300 7pt 'DM Sans',sans-serif;color:#4A5A63}
   @bottom-right{content:counter(page) " / " counter(pages);font:300 7pt 'DM Sans',sans-serif;color:#4A5A63}}
+ :root{--navy:#111;--gray:#555;--rule:#BBB;--terra:#444;--gold:#999;--maroon:#111}
  html,body{background:#fff}
- body{font-size:8.8pt;line-height:1.4}
+ body{font-size:8.8pt;line-height:1.4;color:#111}
+ .mark{background:#111}
+ .tblock{padding:5pt 7pt;margin:0 0 6pt;border-width:.6pt}
+ .idlist{display:block;column-count:3;column-gap:10pt}.idlist li{padding-left:11pt;margin:0 0 1.5pt}.idlist li::before{width:6.5pt;height:6.5pt;border-width:.6pt;top:.15em}
+ .ask{font-size:8.8pt;margin:6pt 0 8pt}.blank.full{height:15pt}
+ .how{margin-top:20pt;display:block;column-count:3;column-gap:14pt}.how .kick{column-span:all;margin-bottom:6pt}.how>div{break-inside:avoid}.qr{padding:6pt}.qr svg{width:64pt;height:64pt}
  main{max-width:none;padding:0}
  .skip,.btns,.noprint{display:none}
  .cover{min-height:9.3in}
@@ -72,6 +80,7 @@ dl.terms{margin:0}dl.terms dt{font-weight:600;margin-top:6px}dl.terms dd{margin:
  .part{margin:0;break-before:page}
  h2.ph{font-size:22pt}
  .day{margin:14pt 0 0}
+ .figrid .fi{margin:2pt 0}
  h3.dh{font-size:13pt;break-after:avoid}
  .dmeta,.comps{break-after:avoid}
  h4.sh{font-size:10pt;margin:8pt 0 2pt;break-after:avoid}
@@ -94,8 +103,8 @@ dl.terms{margin:0}dl.terms dt{font-weight:600;margin-top:6px}dl.terms dd{margin:
 <h2 class="kick">The labs on this practical</h2>
 <ol class="labs"><li><span class="d">Wed Mar 31</span><span>Gluteal region, anterior and posterior thigh<span class="c">Competencies 91</span></span></li><li><span class="d">Mon Apr 12</span><span>Leg and cervical region<span class="c">Competencies 92, 127, 130</span></span></li><li><span class="d">Wed Apr 14</span><span>Abdominal wall and abdominal viscera 1<span class="c">Competencies 90, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118</span></span></li><li><span class="d">Mon Apr 19</span><span>Abdominal wall and abdominal viscera 2<span class="c">Competencies 120, 121, 122, 123, 124, 131</span></span></li><li><span class="d">Wed Apr 21</span><span>Abdominal vessels<span class="c">Competencies 106, 126</span></span></li></ol>
 <div class="parts"><div><b>Part A</b><p><strong>Lab structure list.</strong> Every structure you need to find, by lab day. Tick each one as you find it.</p></div><div><b>Part B</b><p><strong>Charts.</strong> Origins, insertions, actions, nerves, and the paths and summaries that tie the structures together.</p></div><div><b>Part C</b><p><strong>Lab exam questions.</strong> The kinds of questions that go with a pinned or pointed structure at a station.</p></div></div>
-<div class="btns"><a class="btn" href="BIO004-Practical-IV-Lab-Packet.pdf" target="_top">Download the printable PDF</a><a class="btn ghost" href="../index.html" target="_top">Back to the course map</a></div>
-</section><section class="part" aria-labelledby="pa"><p class="kick">Part A</p><h2 class="ph" id="pa">Lab structure list</h2><p class="lede">Organized by the day we cover it in lab. On the practical, any structure from any of these labs can be at a station.</p><div class="day"><p class="dmeta">Wed Mar 31 · lab</p><h3 class="dh">Gluteal region, anterior and posterior thigh</h3><p class="comps">Competencies: 91 Gluteal and thigh muscles</p><div class="cols"><h4 class="sh">Muscles, Nerves and Vessels of the Lower Limb</h4><div class="tblock">
+<div class="how"><p class="kick">How to use this packet</p><div><h3>In lab</h3><p>Bring Part A to every lab. Check off a structure only when you can find it on the model, the cadaver, or the slide without looking at a label. Say the name out loud to your team as you point to it.</p></div><div><h3>The charts</h3><p>For every muscle, the lab exam can ask where it starts (origin), where it ends (insertion), what it does (action), and which nerve supplies it. Cover the chart and quiz yourself one column at a time. Trace each flow chart with your finger on the model, then cover it and say the route from memory.</p></div><div><h3>The questions</h3><p>Part C shows the kinds of questions that come with a pinned or pointed structure. Practice them out loud with a partner, with the structure in front of you.</p></div></div><div class="btns"><a class="btn" href="BIO004-Practical-IV-Lab-Packet.pdf" target="_top">Download the printable PDF</a><a class="btn ghost" href="../index.html" target="_top">Back to the course map</a></div>
+</section><section class="part" aria-labelledby="pa"><p class="kick">Part A</p><h2 class="ph" id="pa">Lab structure list</h2><p class="lede">These are the lab structures and concepts to learn for Practical Exam IV. Be prepared to identify structures on models, images, the cadaver, and slides. They are organized by the day we cover them in lab, but any structure from any of these labs can be at a station.</p><div class="day"><p class="dmeta">Wed Mar 31 · lab</p><h3 class="dh">Gluteal region, anterior and posterior thigh</h3><p class="comps">Competencies: 91 Gluteal and thigh muscles</p><div><h4 class="sh">Muscles, Nerves and Vessels of the Lower Limb</h4><div class="tblock">
 <p class="tname"><span aria-hidden="true" class="tick"></span>Anterior, medial and lateral thigh</p>
 <p class="bnote">Give the origin, insertion, and action of each muscle.</p>
 <p class="idl">Structures to identify</p>
@@ -129,7 +138,7 @@ dl.terms{margin:0}dl.terms dt{font-weight:600;margin-top:6px}dl.terms dd{margin:
 <li>Semimembranosus</li>
 <li>Hamstrings</li>
 </ul>
-</div></div></div><div class="day"><p class="dmeta">Mon Apr 12 · lab</p><h3 class="dh">Leg and cervical region</h3><p class="comps">Competencies: 92 Leg muscles; 127 Lower limb vessels and nerves; 130 Thyroid and parathyroid anatomy</p><div class="cols"><h4 class="sh">Muscles, Nerves and Vessels of the Lower Limb</h4><div class="tblock">
+</div></div></div><div class="day"><p class="dmeta">Mon Apr 12 · lab</p><h3 class="dh">Leg and cervical region</h3><p class="comps">Competencies: 92 Leg muscles; 127 Lower limb vessels and nerves; 130 Thyroid and parathyroid anatomy</p><div><h4 class="sh">Muscles, Nerves and Vessels of the Lower Limb</h4><div class="tblock">
 <p class="tname"><span aria-hidden="true" class="tick"></span>The leg</p>
 <p class="bnote">Give the origin, insertion, and action of each muscle.</p>
 <p class="idl">Structures to identify</p>
@@ -200,7 +209,7 @@ dl.terms{margin:0}dl.terms dt{font-weight:600;margin-top:6px}dl.terms dd{margin:
 <li>Follicular cells</li>
 <li>Parafollicular (C) cells</li>
 </ul>
-</div></div></div><div class="day"><p class="dmeta">Wed Apr 14 · lab</p><h3 class="dh">Abdominal wall and abdominal viscera 1</h3><p class="comps">Competencies: 90 Abdominal and pelvic wall muscles; 109 Four-layer gut wall; 110 Enteric nerve plexuses; 111 Peritoneum and folds; 112 Retroperitoneal organs; 113 Mouth, pharynx, esophagus; 114 Major canal sphincters; 115 Stomach regions and features; 116 Small intestine and surface area; 117 Large intestine features; 118 Trace the pathway of food</p><div class="cols"><h4 class="sh">Abdominal Wall and Peritoneal Cavity</h4><div class="tblock"><p class="tname"><span class="tick" aria-hidden="true"></span>Abdominal wall muscles</p><p class="idl">Structures to identify</p><ul class="idlist"><li>Rectus abdominis</li><li>External abdominal oblique</li><li>Internal abdominal oblique</li><li>Transversus abdominis</li></ul></div><div class="tblock"><p class="tname"><span class="tick" aria-hidden="true"></span>Ventral cavity, serous membranes, and omenta</p><p class="idl">Structures to identify</p><ul class="idlist"><li>Abdominal cavity</li><li>Pelvic cavity</li><li>Peritoneal cavity</li><li>Parietal peritoneum</li><li>Visceral peritoneum</li><li>Retroperitoneum</li><li>Greater omentum</li><li>Lesser omentum</li></ul></div><h4 class="sh">The Alimentary Canal</h4><p class="intro-line">One continuous tube from the mouth to the anus. Work the peritoneum first, because the folds are what you have to move aside to reach the organs, and then take the canal region by region.</p><div class="tblock">
+</div></div></div><div class="day"><p class="dmeta">Wed Apr 14 · lab</p><h3 class="dh">Abdominal wall and abdominal viscera 1</h3><p class="comps">Competencies: 90 Abdominal and pelvic wall muscles; 109 Four-layer gut wall; 110 Enteric nerve plexuses; 111 Peritoneum and folds; 112 Retroperitoneal organs; 113 Mouth, pharynx, esophagus; 114 Major canal sphincters; 115 Stomach regions and features; 116 Small intestine and surface area; 117 Large intestine features; 118 Trace the pathway of food</p><div><h4 class="sh">Abdominal Wall and Peritoneal Cavity</h4><div class="tblock"><p class="tname"><span class="tick" aria-hidden="true"></span>Abdominal wall muscles</p><p class="idl">Structures to identify</p><ul class="idlist"><li>Rectus abdominis</li><li>External abdominal oblique</li><li>Internal abdominal oblique</li><li>Transversus abdominis</li></ul><p class="ask">For each muscle, know the origin, insertion, and action.</p></div><div class="tblock"><p class="tname"><span class="tick" aria-hidden="true"></span>Ventral cavity, serous membranes, and omenta</p><p class="idl">Structures to identify</p><ul class="idlist"><li>Abdominal cavity</li><li>Pelvic cavity</li><li>Peritoneal cavity</li><li>Parietal peritoneum</li><li>Visceral peritoneum</li><li>Retroperitoneum</li><li>Greater omentum</li><li>Lesser omentum</li></ul></div><h4 class="sh">The Alimentary Canal</h4><p class="chap-sub">The cadaver, the torso model, and slides</p><p class="intro-line">One continuous tube from the mouth to the anus. Work the peritoneum first, because the folds are what you have to move aside to reach the organs, and then take the canal region by region.</p><div class="tblock">
 <p class="tname"><span aria-hidden="true" class="tick"></span>Body cavities, serous membranes, and the omenta</p>
 <p class="idl">Structures to identify</p>
 <ul class="idlist">
@@ -216,7 +225,7 @@ dl.terms{margin:0}dl.terms dt{font-weight:600;margin-top:6px}dl.terms dd{margin:
 <li>Mesentery</li>
 <li>Mesocolon</li>
 </ul>
-</div><div class="tblock">
+</div><p class="ask">Name the retroperitoneal structures. Memory device: SADPUCKER. <span class="blank full"></span></p><div class="tblock">
 <p class="tname"><span aria-hidden="true" class="tick"></span>The wall of the canal, in section</p>
 <div class="figrid">
 <div class="fi"><span class="fl">Function</span><span class="fr"></span></div>
@@ -324,7 +333,7 @@ dl.terms{margin:0}dl.terms dt{font-weight:600;margin-top:6px}dl.terms dd{margin:
 <li>Small intestine</li>
 <li>Large intestine</li>
 </ul>
-</div></div></div><div class="day"><p class="dmeta">Mon Apr 19 · lab</p><h3 class="dh">Abdominal wall and abdominal viscera 2</h3><p class="comps">Competencies: 120 Teeth and tongue; 121 Salivary glands; 122 Liver gross and lobule anatomy; 123 Gallbladder and bile pathway; 124 Pancreas structure; 131 Adrenal gland zones</p><div class="cols"><h4 class="sh">The Accessory Digestive Organs</h4><p class="intro-line">The organs that sit alongside the tube and empty into it. Two questions on this sheet are hers outright: the fetal remnant behind the ligamentum teres, and the path of bile.</p><div class="tblock">
+</div><p class="ask">Trace a bite of food from the mouth to the anus, naming every region it passes through. <span class="blank full"></span><span class="blank full"></span></p></div></div><div class="day"><p class="dmeta">Mon Apr 19 · lab</p><h3 class="dh">Abdominal wall and abdominal viscera 2</h3><p class="comps">Competencies: 120 Teeth and tongue; 121 Salivary glands; 122 Liver gross and lobule anatomy; 123 Gallbladder and bile pathway; 124 Pancreas structure; 131 Adrenal gland zones</p><div><h4 class="sh">The Accessory Digestive Organs</h4><p class="chap-sub">The cadaver, the torso model, and slides</p><p class="intro-line">The organs that sit alongside the tube and empty into it. Two questions on this sheet are hers outright: the fetal remnant behind the ligamentum teres, and the path of bile.</p><div class="tblock">
 <p class="tname"><span aria-hidden="true" class="tick"></span>The tongue and the salivary glands</p>
 <p class="bnote">Give the location of each of the three large salivary glands and say where its duct opens.</p>
 <p class="idl">Structures to identify</p>
@@ -348,7 +357,7 @@ dl.terms{margin:0}dl.terms dt{font-weight:600;margin-top:6px}dl.terms dd{margin:
 <li>Ligamentum teres (round ligament)</li>
 <li>Lesser omentum</li>
 </ul>
-</div><div class="tblock">
+</div><p class="ask">Ligamentum teres. It is the remnant of which fetal structure? <span class="blank long"></span></p><div class="tblock">
 <p class="tname"><span aria-hidden="true" class="tick"></span>Liver tissue, on the slide and the model</p>
 <div class="figrid">
 <div class="fi"><span class="fl">Function</span><span class="fr"></span></div>
@@ -404,7 +413,7 @@ dl.terms{margin:0}dl.terms dt{font-weight:600;margin-top:6px}dl.terms dd{margin:
 <li>Pancreas</li>
 <li>Liver</li>
 </ul>
-</div><h4 class="sh">The Endocrine System</h4><div class="tblock">
+</div><p class="ask">Trace a drop of bile from the hepatocyte that made it to the duodenum. <span class="blank full"></span></p><h4 class="sh">The Endocrine System</h4><div class="tblock">
 <p class="tname"><span aria-hidden="true" class="tick"></span>The adrenal gland</p>
 <div class="figrid">
 <div class="fi"><span class="fl">Function</span><span class="fr"></span></div>
@@ -430,7 +439,7 @@ dl.terms{margin:0}dl.terms dt{font-weight:600;margin-top:6px}dl.terms dd{margin:
 <li>Pancreatic islets</li>
 <li>Acini</li>
 </ul>
-</div></div></div><div class="day"><p class="dmeta">Wed Apr 21 · lab</p><h3 class="dh">Abdominal vessels</h3><p class="comps">Competencies: 106 Vessel and node structure; 126 Abdominal aorta and portal system</p><div class="cols"><h4 class="sh">Vessels of the Abdomen and Pelvis</h4><p class="intro-line">The master list groups these as arteries then veins, with the hepatic portal system kept separate. Learn the three unpaired branches of the abdominal aorta in order from the top, because their order is what the tag is testing.</p><div class="tblock">
+</div><p class="ask">Which gland sits on the superior pole of each kidney, and what are its two parts made of? <span class="blank long"></span></p></div></div><div class="day"><p class="dmeta">Wed Apr 21 · lab</p><h3 class="dh">Abdominal vessels</h3><p class="comps">Competencies: 106 Vessel and node structure; 126 Abdominal aorta and portal system</p><div><h4 class="sh">Vessels of the Abdomen and Pelvis</h4><p class="chap-sub">Cadaver and torso model</p><p class="intro-line">The master list groups these as arteries then veins, with the hepatic portal system kept separate. Learn the three unpaired branches of the abdominal aorta in order from the top, because their order is what the tag is testing.</p><div class="tblock">
 <p class="tname"><span aria-hidden="true" class="tick"></span>Arteries of the abdomen</p>
 <p class="bnote">Name the three unpaired visceral branches of the abdominal aorta in order from superior to inferior, and say what each one supplies.</p>
 <p class="idl">Structures to identify</p>
@@ -478,7 +487,7 @@ dl.terms{margin:0}dl.terms dt{font-weight:600;margin-top:6px}dl.terms dd{margin:
 <li>Inferior mesenteric vein</li>
 <li>Hepatic veins</li>
 </ul>
-</div><h4 class="sh">The Lymphatic System</h4><p class="intro-line">A one-way drainage network. The master list names the spleen and the three tonsils outright; the vessels, the node, and the organ list come from the lymphatic chapter of this module. Learn the route first and the parts fall onto it.</p><div class="tblock">
+</div><p class="ask">Trace a molecule of glucose absorbed by the small intestine from the intestinal capillary to the right atrium. <span class="blank full"></span><span class="blank full"></span></p><h4 class="sh">The Lymphatic System</h4><p class="chap-sub">Models, cadaver, and slides</p><p class="intro-line">A one-way drainage network. The master list names the spleen and the three tonsils outright; the vessels, the node, and the organ list come from the lymphatic chapter of this module. Learn the route first and the parts fall onto it.</p><div class="tblock">
 <p class="tname"><span aria-hidden="true" class="tick"></span>Lymphatic vessels, from the tissue spaces to the veins</p>
 <p class="bnote">Say which duct drains the upper right quadrant and which drains the rest of the body.</p>
 <p class="idl">Structures to identify</p>
@@ -542,7 +551,16 @@ dl.terms{margin:0}dl.terms dt{font-weight:600;margin-top:6px}dl.terms dd{margin:
 <li>Palatine tonsil</li>
 <li>Lingual tonsil</li>
 </ul>
-</div></div></div></section><section class="part" aria-labelledby="pb"><p class="kick">Part B</p><h2 class="ph" id="pb">Charts</h2><p class="lede">Learn these with the models in front of you. Say the origin, insertion, action, and nerve out loud while you point to each muscle.</p><div class="chartcard">
+</div><p class="ask">Which two lymphatic organs are primary, and what happens in each? <span class="blank long"></span></p><p class="ask">Trace a drop of interstitial fluid from a tissue space back to the bloodstream. <span class="blank full"></span></p></div></div></section><section class="part" aria-labelledby="pb"><p class="kick">Part B</p><h2 class="ph" id="pb">Charts</h2><p class="lede">Muscle charts first, grouped the way you will find the muscles in lab, then the flow charts and reference charts.</p><div class="qr">
+<svg aria-label="QR code linking to the Interactive Muscle Charts I, O, A tool" class="segno" role="img" shape-rendering="crispEdges" viewbox="0 0 41 41" xmlns="http://www.w3.org/2000/svg"><path d="M0 0h41v41h-41z" fill="#fff"></path><path class="qrline" d="M2 2.5h7m1 0h1m3 0h5m2 0h3m4 0h3m1 0h7m-37 1h1m5 0h1m3 0h1m3 0h2m1 0h1m1 0h1m2 0h4m2 0h1m1 0h1m5 0h1m-37 1h1m1 0h3m1 0h1m3 0h1m4 0h3m3 0h2m1 0h1m1 0h2m2 0h1m1 0h3m1 0h1m-37 1h1m1 0h3m1 0h1m1 0h3m1 0h2m1 0h1m2 0h1m1 0h1m4 0h2m1 0h1m1 0h1m1 0h3m1 0h1m-37 1h1m1 0h3m1 0h1m1 0h1m3 0h3m2 0h2m4 0h1m1 0h4m1 0h1m1 0h3m1 0h1m-37 1h1m5 0h1m1 0h3m1 0h1m1 0h4m1 0h1m5 0h2m3 0h1m5 0h1m-37 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-29 1h1m1 0h1m2 0h4m4 0h1m2 0h1m1 0h2m-28 1h1m3 0h1m1 0h3m1 0h4m2 0h1m3 0h1m2 0h1m2 0h1m2 0h5m2 0h1m-37 1h1m2 0h3m2 0h2m1 0h4m3 0h2m1 0h2m1 0h4m1 0h1m2 0h4m-36 1h2m1 0h4m3 0h1m3 0h2m1 0h3m1 0h1m1 0h2m2 0h1m4 0h3m-35 1h1m7 0h1m2 0h1m1 0h1m1 0h9m2 0h1m3 0h1m3 0h2m-36 1h5m1 0h1m4 0h1m4 0h3m1 0h3m1 0h1m2 0h1m1 0h2m3 0h3m-37 1h1m1 0h1m1 0h1m2 0h3m1 0h1m3 0h2m1 0h1m2 0h1m1 0h1m3 0h3m2 0h2m-34 1h1m1 0h1m1 0h1m1 0h2m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m5 0h2m1 0h2m3 0h4m-35 1h3m1 0h2m1 0h1m5 0h1m1 0h1m1 0h2m1 0h1m1 0h1m3 0h2m1 0h1m1 0h2m1 0h1m1 0h1m-37 1h1m2 0h2m1 0h1m3 0h2m3 0h1m2 0h2m2 0h1m1 0h1m4 0h2m2 0h2m1 0h1m-35 1h4m1 0h1m2 0h3m3 0h2m1 0h2m4 0h5m2 0h2m1 0h1m-33 1h2m1 0h4m1 0h1m1 0h2m1 0h1m1 0h1m1 0h3m2 0h1m1 0h1m3 0h1m2 0h1m-33 1h1m5 0h1m2 0h1m1 0h2m2 0h1m3 0h1m2 0h1m1 0h2m2 0h1m2 0h3m-34 1h3m1 0h1m3 0h2m2 0h2m1 0h1m1 0h1m1 0h4m2 0h1m1 0h3m2 0h1m-32 1h2m2 0h1m1 0h1m2 0h1m1 0h5m4 0h1m3 0h3m1 0h2m-33 1h5m1 0h2m2 0h1m1 0h1m2 0h1m2 0h1m1 0h5m2 0h1m1 0h1m1 0h4m-32 1h1m3 0h2m2 0h1m2 0h1m6 0h1m4 0h2m2 0h3m1 0h1m1 0h1m-37 1h3m1 0h8m1 0h1m1 0h2m2 0h2m3 0h1m2 0h1m2 0h2m1 0h2m1 0h1m-37 1h5m4 0h3m1 0h1m4 0h2m2 0h1m1 0h4m4 0h3m-33 1h1m3 0h2m1 0h1m1 0h1m1 0h3m3 0h1m2 0h2m2 0h2m6 0h1m-33 1h3m4 0h1m1 0h13m3 0h2m1 0h1m1 0h1m1 0h1m1 0h1m-37 1h2m2 0h10m3 0h1m2 0h3m4 0h6m1 0h2m-28 1h1m3 0h4m2 0h1m2 0h1m1 0h1m2 0h1m1 0h1m3 0h1m2 0h1m-36 1h7m1 0h1m1 0h2m2 0h2m1 0h1m5 0h1m1 0h2m1 0h1m1 0h1m1 0h1m-33 1h1m5 0h1m2 0h3m1 0h1m1 0h1m1 0h3m2 0h1m5 0h1m3 0h3m-35 1h1m1 0h3m1 0h1m1 0h1m1 0h1m2 0h1m1 0h1m2 0h2m2 0h1m1 0h1m3 0h9m-37 1h1m1 0h3m1 0h1m6 0h1m2 0h2m1 0h3m2 0h3m1 0h1m1 0h2m3 0h1m-36 1h1m1 0h3m1 0h1m3 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m2 0h1m2 0h1m2 0h2m4 0h1m-36 1h1m5 0h1m2 0h6m2 0h2m2 0h1m2 0h1m1 0h2m2 0h1m1 0h1m1 0h2m-36 1h7m1 0h3m1 0h4m1 0h1m1 0h1m1 0h3m3 0h1m1 0h3m2 0h3" stroke="#08101f"></path></svg>
+<div>
+<p class="ql">Scan to drill these charts</p>
+<h3>Interactive Muscle Charts: I, O, A</h3>
+<p>Quiz yourself on the origin, insertion, action, and nerve for each muscle on your phone.</p>
+
+<p><b>In the app, the lower limb muscles are under Hip, Knee, Ankle, and Toes.</b></p><p class="qurl"><a href="https://www.medmasterscollaborative.com/muscle-charts-i-o-a-inn" rel="noopener" target="_blank">medmasterscollaborative.com/muscle-charts-i-o-a-inn</a></p>
+</div>
+</div><div class="chartcard">
 <h3>Muscles of the anterior, medial and lateral thigh</h3>
 <p class="bnote">Anterior compartment: femoral nerve. Medial compartment: obturator nerve. The iliotibial (IT) band is not a muscle; it is a thick band of fascia from the iliac crest to the lateral condyle of the tibia, pulled on by the tensor fasciae latae and gluteus maximus.</p>
 <div class="tablewrap"><table aria-labelledby="ch1" class="chart">

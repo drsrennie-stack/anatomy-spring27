@@ -35,14 +35,16 @@ h3.dh{font-family:'Plus Jakarta Sans',sans-serif;font-weight:500;font-size:21px;
 h4.sh{font-family:'Plus Jakarta Sans',sans-serif;font-weight:500;font-size:16px;margin:20px 0 4px;padding-top:8px;border-top:1px solid var(--navy)}
 .intro-line,.chap-sub,.hint-line,.note-inline{font-weight:300;margin:0 0 8px}
 .cols{columns:2 300px;column-gap:32px}
-.tblock{break-inside:avoid;margin:0 0 14px}
+.tblock{break-inside:avoid;margin:0 0 12px;border:1px solid var(--navy);padding:10px 12px}
 .tname{font-weight:600;margin:0 0 2px}
 .tick{display:inline-block;width:9px;height:9px;border:1.2px solid var(--navy);border-radius:2px;margin-right:7px;vertical-align:-1px}
 .idl{font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--gray);margin:4px 0 2px}
-.idlist{margin:0;padding:0 0 0 1.1em}.idlist li{margin:0 0 1px}
-.bnote,.ask{font-size:13.5px;border-left:2px solid var(--gold);padding-left:8px;margin:4px 0 6px}
+.idlist{margin:2px 0 4px;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));column-gap:16px;row-gap:2px}.idlist li{position:relative;padding-left:18px;break-inside:avoid}.idlist li::before{content:'';position:absolute;left:0;top:.32em;width:9px;height:9px;border:1.2px solid var(--navy);border-radius:1px}
+.bnote{font-size:13.5px;border-left:2px solid var(--gold);padding-left:8px;margin:4px 0 6px}.ask{font-size:14px;margin:10px 0 12px}
 .figrid .fi{display:flex;gap:8px;margin:4px 0}.fl{font-size:12px;font-weight:700;color:var(--gray);min-width:64px}.fr{flex:1;border-bottom:1px solid var(--gray);min-height:1.2em}
-.blank{display:inline-block;min-width:80px;border-bottom:1px solid var(--gray)}.blank.long,.blank.full{min-width:200px}
+.blank{display:inline-block;min-width:90px;border-bottom:1px solid var(--gray);height:1.1em}.blank.long{min-width:240px}.blank.full{display:block;width:100%;height:1.7em}
+.how{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px;margin:40px 0 0;padding-top:12px;border-top:1px solid var(--navy)}.how h3{font-family:'Plus Jakarta Sans',sans-serif;font-weight:500;font-size:16px;margin:0 0 4px}.how p{margin:0;font-weight:300}.how .kick{grid-column:1/-1;margin:0}
+.qr{display:flex;gap:16px;align-items:center;border:1px solid var(--navy);padding:12px;margin:0 0 24px}.qr svg{width:92px;height:92px;flex:none}.qr .qrline{stroke:#000}.qr p{margin:0 0 3px}.qr h3{font-family:'Plus Jakarta Sans',sans-serif;font-weight:500;font-size:16px;margin:0 0 3px}.qr .ql{font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--terra)}
 .sub,.slist{margin:0 0 6px;padding-left:1.2em}
 .chartcard{margin:0 0 30px}
 .chartcard h3,.qcard h3{font-family:'Plus Jakarta Sans',sans-serif;font-weight:500;font-size:17px;margin:0 0 6px;padding-top:8px;border-top:2px solid var(--navy)}
@@ -62,8 +64,14 @@ dl.terms{margin:0}dl.terms dt{font-weight:600;margin-top:6px}dl.terms dd{margin:
  @page{size:letter;margin:0.5in 0.5in 0.6in;
   @bottom-left{content:"BIO 004 · Spring 2027 · Practical Exam III lab packet";font:300 7pt 'DM Sans',sans-serif;color:#4A5A63}
   @bottom-right{content:counter(page) " / " counter(pages);font:300 7pt 'DM Sans',sans-serif;color:#4A5A63}}
+ :root{--navy:#111;--gray:#555;--rule:#BBB;--terra:#444;--gold:#999;--maroon:#111}
  html,body{background:#fff}
- body{font-size:8.8pt;line-height:1.4}
+ body{font-size:8.8pt;line-height:1.4;color:#111}
+ .mark{background:#111}
+ .tblock{padding:5pt 7pt;margin:0 0 6pt;border-width:.6pt}
+ .idlist{display:block;column-count:3;column-gap:10pt}.idlist li{padding-left:11pt;margin:0 0 1.5pt}.idlist li::before{width:6.5pt;height:6.5pt;border-width:.6pt;top:.15em}
+ .ask{font-size:8.8pt;margin:6pt 0 8pt}.blank.full{height:15pt}
+ .how{margin-top:20pt;display:block;column-count:3;column-gap:14pt}.how .kick{column-span:all;margin-bottom:6pt}.how>div{break-inside:avoid}.qr{padding:6pt}.qr svg{width:64pt;height:64pt}
  main{max-width:none;padding:0}
  .skip,.btns,.noprint{display:none}
  .cover{min-height:9.3in}
@@ -72,6 +80,7 @@ dl.terms{margin:0}dl.terms dt{font-weight:600;margin-top:6px}dl.terms dd{margin:
  .part{margin:0;break-before:page}
  h2.ph{font-size:22pt}
  .day{margin:14pt 0 0}
+ .figrid .fi{margin:2pt 0}
  h3.dh{font-size:13pt;break-after:avoid}
  .dmeta,.comps{break-after:avoid}
  h4.sh{font-size:10pt;margin:8pt 0 2pt;break-after:avoid}
@@ -94,8 +103,8 @@ dl.terms{margin:0}dl.terms dt{font-weight:600;margin-top:6px}dl.terms dd{margin:
 <h2 class="kick">The labs on this practical</h2>
 <ol class="labs"><li><span class="d">Mon Mar 8</span><span>Thorax: heart and vessels<span class="c">Competencies 56, 57, 58, 59, 60, 61, 62, 63, 64, 66, 67, 68, 71</span></span></li><li><span class="d">Wed Mar 10</span><span>Respiratory: muscles, vessels, lungs<span class="c">Competencies 97, 98, 99, 100, 101, 102, 103</span></span></li><li><span class="d">Mon Mar 15</span><span>Anterior torso and arm<span class="c">Competencies 72, 74, 75, 77, 85</span></span></li><li><span class="d">Wed Mar 17</span><span>Anterior and posterior forearm<span class="c">Competencies 86</span></span></li><li><span class="d">Mon Mar 22</span><span>Posterior torso and shoulder muscles, vessels of the upper limb<span class="c">Competencies 87, 88, 89</span></span></li></ol>
 <div class="parts"><div><b>Part A</b><p><strong>Lab structure list.</strong> Every structure you need to find, by lab day. Tick each one as you find it.</p></div><div><b>Part B</b><p><strong>Charts.</strong> Origins, insertions, actions, nerves, and the paths and summaries that tie the structures together.</p></div><div><b>Part C</b><p><strong>Lab exam questions.</strong> The kinds of questions that go with a pinned or pointed structure at a station.</p></div></div>
-<div class="btns"><a class="btn" href="BIO004-Practical-III-Lab-Packet.pdf" target="_top">Download the printable PDF</a><a class="btn ghost" href="../index.html" target="_top">Back to the course map</a></div>
-</section><section class="part" aria-labelledby="pa"><p class="kick">Part A</p><h2 class="ph" id="pa">Lab structure list</h2><p class="lede">Organized by the day we cover it in lab. On the practical, any structure from any of these labs can be at a station.</p><div class="day"><p class="dmeta">Mon Mar 8 · lab</p><h3 class="dh">Thorax: heart and vessels</h3><p class="comps">Competencies: 56 Heart wall layers, pericardium, and internal features; 57 Heart chambers and septa; 58 Heart valves and what each separates; 59 Chordae tendineae and papillary muscles; 60 Cardiac muscle tissue and the intercalated disc; 61 Pathway of blood through the heart; 62 Great vessels and aortic arch; 63 Coronary circulation; 64 Conduction system components and pathway; 66 Three tunics of a vessel wall; 67 The five vessel types; 68 Kinds of artery, capillary, and vein; 71 Fetal circulation, shunts, and adult remnants</p><div class="cols"><h4 class="sh">The Heart</h4><p class="intro-line">Work the heart from the outside in: sac, wall, chambers, valves, then the vessels on its surface. Be prepared to trace blood through it in order on any specimen you are given.</p><div class="tblock">
+<div class="how"><p class="kick">How to use this packet</p><div><h3>In lab</h3><p>Bring Part A to every lab. Check off a structure only when you can find it on the model, the cadaver, or the slide without looking at a label. Say the name out loud to your team as you point to it.</p></div><div><h3>The charts</h3><p>For every muscle, the lab exam can ask where it starts (origin), where it ends (insertion), what it does (action), and which nerve supplies it. Cover the chart and quiz yourself one column at a time. Trace each flow chart with your finger on the model, then cover it and say the route from memory.</p></div><div><h3>The questions</h3><p>Part C shows the kinds of questions that come with a pinned or pointed structure. Practice them out loud with a partner, with the structure in front of you.</p></div></div><div class="btns"><a class="btn" href="BIO004-Practical-III-Lab-Packet.pdf" target="_top">Download the printable PDF</a><a class="btn ghost" href="../index.html" target="_top">Back to the course map</a></div>
+</section><section class="part" aria-labelledby="pa"><p class="kick">Part A</p><h2 class="ph" id="pa">Lab structure list</h2><p class="lede">These are the lab structures and concepts to learn for Practical Exam III. Be prepared to identify structures on models, images, the cadaver, and slides. They are organized by the day we cover them in lab, but any structure from any of these labs can be at a station.</p><div class="day"><p class="dmeta">Mon Mar 8 · lab</p><h3 class="dh">Thorax: heart and vessels</h3><p class="comps">Competencies: 56 Heart wall layers, pericardium, and internal features; 57 Heart chambers and septa; 58 Heart valves and what each separates; 59 Chordae tendineae and papillary muscles; 60 Cardiac muscle tissue and the intercalated disc; 61 Pathway of blood through the heart; 62 Great vessels and aortic arch; 63 Coronary circulation; 64 Conduction system components and pathway; 66 Three tunics of a vessel wall; 67 The five vessel types; 68 Kinds of artery, capillary, and vein; 71 Fetal circulation, shunts, and adult remnants</p><div><h4 class="sh">The Heart</h4><p class="chap-sub">Model, cadaver, and slide</p><p class="intro-line">Work the heart from the outside in: sac, wall, chambers, valves, then the vessels on its surface. Be prepared to trace blood through it in order on any specimen you are given.</p><div class="tblock">
 <p class="tname"><span aria-hidden="true" class="tick"></span>Position and coverings</p>
 <p class="idl">Structures to identify</p>
 <ul class="idlist">
@@ -207,7 +216,7 @@ dl.terms{margin:0}dl.terms dt{font-weight:600;margin-top:6px}dl.terms dd{margin:
 <li>Intercalated discs</li>
 <li>Striations</li>
 </ul>
-</div><h4 class="sh">Blood Vessels, Histology</h4><p class="intro-line">Almost every question here is answered from the wall. Identify the tunics first, then use their proportions to name the vessel.</p><div class="tblock">
+</div><p class="ask">Trace a drop of blood from the superior vena cava to the aorta, naming every chamber and valve. <span aria-hidden="true" class="blank"></span><span aria-hidden="true" class="blank"></span></p><h4 class="sh">Blood Vessels, Histology</h4><p class="chap-sub">Slides and wall models</p><p class="intro-line">Almost every question here is answered from the wall. Identify the tunics first, then use their proportions to name the vessel.</p><div class="tblock">
 <p class="tname"><span aria-hidden="true" class="tick"></span>Artery, cross section</p>
 <div class="figrid">
 <div class="fi"><span class="fl">Function</span><span class="fr"></span></div>
@@ -242,7 +251,7 @@ dl.terms{margin:0}dl.terms dt{font-weight:600;margin-top:6px}dl.terms dd{margin:
 <li>Venous valve</li>
 <li>Lumen</li>
 </ul>
-</div><div class="tblock">
+</div><p class="ask">Name the two features you would use first to tell an artery from a vein on a slide. <span aria-hidden="true" class="blank"></span></p><div class="tblock">
 <p class="tname"><span aria-hidden="true" class="tick"></span>Elastic artery</p>
 <p class="bnote">Name two elastic arteries you would expect to see labelled.</p>
 <p class="idl">Structures to identify</p>
@@ -266,7 +275,7 @@ dl.terms{margin:0}dl.terms dt{font-weight:600;margin-top:6px}dl.terms dd{margin:
 <li>Foramen ovale</li>
 <li>Ductus arteriosus</li>
 </ul>
-</div></div></div><div class="day"><p class="dmeta">Wed Mar 10 · lab</p><h3 class="dh">Respiratory: muscles, vessels, lungs</h3><p class="comps">Competencies: 97 Upper and lower tracts, conducting and respiratory zones; 98 Nose, nasal cavity, and pharynx; 99 Larynx; 100 Trachea and bronchial tree; 101 Lungs and pleurae; 102 Respiratory zone and alveolar structure; 103 Thoracic wall and diaphragm</p><div class="cols"><h4 class="sh">The Respiratory System</h4><p class="intro-line">Follow the air. Every structure in this list sits somewhere along one continuous path, and if you can trace the path you can place any structure on it. The thoracic block at the end is the same cadaver dissection the master list asks for, so work the two together.</p><div class="tblock">
+</div></div></div><div class="day"><p class="dmeta">Wed Mar 10 · lab</p><h3 class="dh">Respiratory: muscles, vessels, lungs</h3><p class="comps">Competencies: 97 Upper and lower tracts, conducting and respiratory zones; 98 Nose, nasal cavity, and pharynx; 99 Larynx; 100 Trachea and bronchial tree; 101 Lungs and pleurae; 102 Respiratory zone and alveolar structure; 103 Thoracic wall and diaphragm</p><div><h4 class="sh">The Respiratory System</h4><p class="chap-sub">Models, cadaver, and slides</p><p class="intro-line">Follow the air. Every structure in this list sits somewhere along one continuous path, and if you can trace the path you can place any structure on it. The thoracic block at the end is the same cadaver dissection the master list asks for, so work the two together.</p><div class="tblock">
 <p class="tname"><span aria-hidden="true" class="tick"></span>External nose and nasal cavity</p>
 <p class="idl">Structures to identify</p>
 <ul class="idlist">
@@ -378,7 +387,7 @@ dl.terms{margin:0}dl.terms dt{font-weight:600;margin-top:6px}dl.terms dd{margin:
 <li>External intercostals</li>
 <li>Internal intercostals</li>
 </ul>
-</div><div class="tblock">
+</div><p class="ask">Innervation of the diaphragm. <span class="blank long"></span></p><p class="ask">Name the three structures that pass through the diaphragm and the vertebral level of each.<span class="lvrow"><span class="lv">T8</span><span class="blank"></span></span><span class="lvrow"><span class="lv">T10</span><span class="blank"></span></span><span class="lvrow"><span class="lv">T12</span><span class="blank"></span></span></p><div class="tblock">
 <p class="tname"><span aria-hidden="true" class="tick"></span>Vessels and nerves of the thorax</p>
 <p class="bnote">Give the side and say whether each vessel is an artery or a vein before you name it.</p>
 <p class="idl">Structures to identify</p>
@@ -440,7 +449,7 @@ dl.terms{margin:0}dl.terms dt{font-weight:600;margin-top:6px}dl.terms dd{margin:
 <li>Hilum</li>
 <li>Pleural cavities</li>
 </ul>
-</div><h4 class="sh">Muscles of the Back and Thorax</h4><div class="tblock">
+</div><p class="ask">Trace a breath of air from the nostril to an alveolus, naming every structure it passes. <span class="blank full"></span><span class="blank full"></span></p><h4 class="sh">Muscles of the Back and Thorax</h4><div class="tblock">
 <p class="tname"><span aria-hidden="true" class="tick"></span>Thoracic wall</p>
 <p class="bnote">Be prepared to state the fiber direction of the external and internal intercostals and what each does to the ribs.</p>
 <p class="idl">Structures to identify</p>
@@ -461,7 +470,7 @@ dl.terms{margin:0}dl.terms dt{font-weight:600;margin-top:6px}dl.terms dd{margin:
 <li>Aortic hiatus (T12)</li>
 <li>Phrenic nerve</li>
 </ul>
-</div></div></div><div class="day"><p class="dmeta">Mon Mar 15 · lab</p><h3 class="dh">Anterior torso and arm</h3><p class="comps">Competencies: 72 Connective tissue coverings; 74 Muscle fiber internal structure; 75 Sarcomere bands and filaments; 77 Three muscle tissue types; 85 Chest and anterior arm muscles</p><div class="cols"><h4 class="sh">Muscle Tissue and Microanatomy</h4><p class="intro-line">Three tissues on the slide, then the sarcomere on the model. Fill in function and location for each tissue as you go; those columns are what the practical asks you to reason from.</p><div class="tblock">
+</div></div></div><div class="day"><p class="dmeta">Mon Mar 15 · lab</p><h3 class="dh">Anterior torso and arm</h3><p class="comps">Competencies: 72 Connective tissue coverings; 74 Muscle fiber internal structure; 75 Sarcomere bands and filaments; 77 Three muscle tissue types; 85 Chest and anterior arm muscles</p><div><h4 class="sh">Muscle Tissue and Microanatomy</h4><p class="chap-sub">Slides and the sarcomere model</p><p class="intro-line">Three tissues on the slide, then the sarcomere on the model. Fill in function and location for each tissue as you go; those columns are what the practical asks you to reason from.</p><div class="tblock">
 <p class="tname"><span aria-hidden="true" class="tick"></span>Skeletal muscle, longitudinal section</p>
 <div class="figrid">
 <div class="fi"><span class="fl">Function</span><span class="fr"></span></div>
@@ -558,7 +567,7 @@ dl.terms{margin:0}dl.terms dt{font-weight:600;margin-top:6px}dl.terms dd{margin:
 <li>Thick filament (myosin)</li>
 <li>Thin filament (actin)</li>
 </ul>
-</div><h4 class="sh">Muscles of the Back and Thorax</h4><div class="tblock">
+</div><p class="ask">Which regions of the sarcomere narrow when a muscle shortens? <span aria-hidden="true" class="blank"></span></p><p class="ask">Which region never changes length, and why? <span aria-hidden="true" class="blank"></span></p><h4 class="sh">Muscles of the Back and Thorax</h4><div class="tblock">
 <p class="tname"><span aria-hidden="true" class="tick"></span>Anterior thorax</p>
 <p class="idl">Structures to identify</p>
 <ul class="idlist">
@@ -584,7 +593,7 @@ dl.terms{margin:0}dl.terms dt{font-weight:600;margin-top:6px}dl.terms dd{margin:
 <li>Triceps brachii, medial head</li>
 <li>Anconeus</li>
 </ul>
-</div></div></div><div class="day"><p class="dmeta">Wed Mar 17 · lab</p><h3 class="dh">Anterior and posterior forearm</h3><p class="comps">Competencies: 86 Forearm compartments</p><div class="cols"><h4 class="sh">Muscles of the Upper Extremity</h4><div class="tblock">
+</div></div></div><div class="day"><p class="dmeta">Wed Mar 17 · lab</p><h3 class="dh">Anterior and posterior forearm</h3><p class="comps">Competencies: 86 Forearm compartments</p><div><h4 class="sh">Muscles of the Upper Extremity</h4><div class="tblock">
 <p class="tname"><span aria-hidden="true" class="tick"></span>Forearm, anterior compartment</p>
 <p class="idl">Structures to identify</p>
 <ul class="idlist">
@@ -630,7 +639,7 @@ dl.terms{margin:0}dl.terms dt{font-weight:600;margin-top:6px}dl.terms dd{margin:
 <li>Flexor retinaculum</li>
 <li>Extensor retinaculum</li>
 </ul>
-</div></div></div><div class="day"><p class="dmeta">Mon Mar 22 · lab</p><h3 class="dh">Posterior torso and shoulder muscles, vessels of the upper limb</h3><p class="comps">Competencies: 87 Posterior shoulder and rotator cuff; 88 Upper-extremity arteries and veins; 89 Upper-extremity nerves</p><div class="cols"><h4 class="sh">Muscles of the Back and Thorax</h4><div class="tblock">
+</div><p class="ask">Name the two common origins that most superficial forearm muscles share. <span aria-hidden="true" class="blank"></span></p></div></div><div class="day"><p class="dmeta">Mon Mar 22 · lab</p><h3 class="dh">Posterior torso and shoulder muscles, vessels of the upper limb</h3><p class="comps">Competencies: 87 Posterior shoulder and rotator cuff; 88 Upper-extremity arteries and veins; 89 Upper-extremity nerves</p><div><h4 class="sh">Muscles of the Back and Thorax</h4><div class="tblock">
 <p class="tname"><span aria-hidden="true" class="tick"></span>Superficial back</p>
 <p class="bnote">For each muscle, know its origin, insertion and action.</p>
 <p class="idl">Structures to identify</p>
@@ -663,7 +672,7 @@ dl.terms{margin:0}dl.terms dt{font-weight:600;margin-top:6px}dl.terms dd{margin:
 <li>Teres major</li>
 <li>Coracobrachialis</li>
 </ul>
-</div><h4 class="sh">Arteries and Veins of the Thorax and Upper Limb</h4><p class="intro-line">These are routes. Trace each one continuously with your finger before you try to name segments, and learn the landmark where each name changes.</p><div class="tblock">
+</div><h4 class="sh">Arteries and Veins of the Thorax and Upper Limb</h4><p class="chap-sub">Named vessels, cadaver and model</p><p class="intro-line">These are routes. Trace each one continuously with your finger before you try to name segments, and learn the landmark where each name changes.</p><div class="tblock">
 <p class="tname"><span aria-hidden="true" class="tick"></span>Aortic arch and its branches</p>
 <p class="bnote">Be prepared to explain why the right and left sides are not symmetrical.</p>
 <p class="idl">Structures to identify</p>
@@ -707,7 +716,7 @@ dl.terms{margin:0}dl.terms dt{font-weight:600;margin-top:6px}dl.terms dd{margin:
 <li>Brachiocephalic veins</li>
 <li>Superior vena cava</li>
 </ul>
-</div><h4 class="sh">Nerves of the Upper Limb</h4><p class="intro-line">Learn the five terminal branches first, then the places where each one is most easily injured.</p><div class="tblock">
+</div><p class="ask">Why is there one brachiocephalic artery but two brachiocephalic veins? <span aria-hidden="true" class="blank"></span></p><h4 class="sh">Nerves of the Upper Limb</h4><p class="chap-sub">The brachial plexus</p><p class="intro-line">Learn the five terminal branches first, then the places where each one is most easily injured.</p><div class="tblock">
 <p class="tname"><span aria-hidden="true" class="tick"></span>Terminal branches</p>
 <p class="bnote">For each nerve, name the compartment it supplies and the deficit its injury produces.</p>
 <p class="idl">Structures to identify</p>
@@ -735,7 +744,16 @@ dl.terms{margin:0}dl.terms dt{font-weight:600;margin-top:6px}dl.terms dd{margin:
 <li>Phrenic nerve</li>
 <li>Sympathetic trunk</li>
 </ul>
-</div></div></div></section><section class="part" aria-labelledby="pb"><p class="kick">Part B</p><h2 class="ph" id="pb">Charts</h2><p class="lede">Learn these with the models in front of you. Say the origin, insertion, action, and nerve out loud while you point to each muscle.</p><div class="chartcard">
+</div></div></div></section><section class="part" aria-labelledby="pb"><p class="kick">Part B</p><h2 class="ph" id="pb">Charts</h2><p class="lede">Muscle charts first, grouped the way you will find the muscles in lab, then the flow charts and reference charts.</p><div class="qr">
+<svg aria-label="QR code linking to the Interactive Muscle Charts I, O, A tool" class="segno" role="img" shape-rendering="crispEdges" viewbox="0 0 41 41" xmlns="http://www.w3.org/2000/svg"><path d="M0 0h41v41h-41z" fill="#fff"></path><path class="qrline" d="M2 2.5h7m1 0h1m3 0h5m2 0h3m4 0h3m1 0h7m-37 1h1m5 0h1m3 0h1m3 0h2m1 0h1m1 0h1m2 0h4m2 0h1m1 0h1m5 0h1m-37 1h1m1 0h3m1 0h1m3 0h1m4 0h3m3 0h2m1 0h1m1 0h2m2 0h1m1 0h3m1 0h1m-37 1h1m1 0h3m1 0h1m1 0h3m1 0h2m1 0h1m2 0h1m1 0h1m4 0h2m1 0h1m1 0h1m1 0h3m1 0h1m-37 1h1m1 0h3m1 0h1m1 0h1m3 0h3m2 0h2m4 0h1m1 0h4m1 0h1m1 0h3m1 0h1m-37 1h1m5 0h1m1 0h3m1 0h1m1 0h4m1 0h1m5 0h2m3 0h1m5 0h1m-37 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-29 1h1m1 0h1m2 0h4m4 0h1m2 0h1m1 0h2m-28 1h1m3 0h1m1 0h3m1 0h4m2 0h1m3 0h1m2 0h1m2 0h1m2 0h5m2 0h1m-37 1h1m2 0h3m2 0h2m1 0h4m3 0h2m1 0h2m1 0h4m1 0h1m2 0h4m-36 1h2m1 0h4m3 0h1m3 0h2m1 0h3m1 0h1m1 0h2m2 0h1m4 0h3m-35 1h1m7 0h1m2 0h1m1 0h1m1 0h9m2 0h1m3 0h1m3 0h2m-36 1h5m1 0h1m4 0h1m4 0h3m1 0h3m1 0h1m2 0h1m1 0h2m3 0h3m-37 1h1m1 0h1m1 0h1m2 0h3m1 0h1m3 0h2m1 0h1m2 0h1m1 0h1m3 0h3m2 0h2m-34 1h1m1 0h1m1 0h1m1 0h2m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m5 0h2m1 0h2m3 0h4m-35 1h3m1 0h2m1 0h1m5 0h1m1 0h1m1 0h2m1 0h1m1 0h1m3 0h2m1 0h1m1 0h2m1 0h1m1 0h1m-37 1h1m2 0h2m1 0h1m3 0h2m3 0h1m2 0h2m2 0h1m1 0h1m4 0h2m2 0h2m1 0h1m-35 1h4m1 0h1m2 0h3m3 0h2m1 0h2m4 0h5m2 0h2m1 0h1m-33 1h2m1 0h4m1 0h1m1 0h2m1 0h1m1 0h1m1 0h3m2 0h1m1 0h1m3 0h1m2 0h1m-33 1h1m5 0h1m2 0h1m1 0h2m2 0h1m3 0h1m2 0h1m1 0h2m2 0h1m2 0h3m-34 1h3m1 0h1m3 0h2m2 0h2m1 0h1m1 0h1m1 0h4m2 0h1m1 0h3m2 0h1m-32 1h2m2 0h1m1 0h1m2 0h1m1 0h5m4 0h1m3 0h3m1 0h2m-33 1h5m1 0h2m2 0h1m1 0h1m2 0h1m2 0h1m1 0h5m2 0h1m1 0h1m1 0h4m-32 1h1m3 0h2m2 0h1m2 0h1m6 0h1m4 0h2m2 0h3m1 0h1m1 0h1m-37 1h3m1 0h8m1 0h1m1 0h2m2 0h2m3 0h1m2 0h1m2 0h2m1 0h2m1 0h1m-37 1h5m4 0h3m1 0h1m4 0h2m2 0h1m1 0h4m4 0h3m-33 1h1m3 0h2m1 0h1m1 0h1m1 0h3m3 0h1m2 0h2m2 0h2m6 0h1m-33 1h3m4 0h1m1 0h13m3 0h2m1 0h1m1 0h1m1 0h1m1 0h1m-37 1h2m2 0h10m3 0h1m2 0h3m4 0h6m1 0h2m-28 1h1m3 0h4m2 0h1m2 0h1m1 0h1m2 0h1m1 0h1m3 0h1m2 0h1m-36 1h7m1 0h1m1 0h2m2 0h2m1 0h1m5 0h1m1 0h2m1 0h1m1 0h1m1 0h1m-33 1h1m5 0h1m2 0h3m1 0h1m1 0h1m1 0h3m2 0h1m5 0h1m3 0h3m-35 1h1m1 0h3m1 0h1m1 0h1m1 0h1m2 0h1m1 0h1m2 0h2m2 0h1m1 0h1m3 0h9m-37 1h1m1 0h3m1 0h1m6 0h1m2 0h2m1 0h3m2 0h3m1 0h1m1 0h2m3 0h1m-36 1h1m1 0h3m1 0h1m3 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m2 0h1m2 0h1m2 0h2m4 0h1m-36 1h1m5 0h1m2 0h6m2 0h2m2 0h1m2 0h1m1 0h2m2 0h1m1 0h1m1 0h2m-36 1h7m1 0h3m1 0h4m1 0h1m1 0h1m1 0h3m3 0h1m1 0h3m2 0h3" stroke="#08101f"></path></svg>
+<div>
+<p class="ql">Scan to drill these charts</p>
+<h3>Interactive Muscle Charts: I, O, A</h3>
+<p>Quiz yourself on the origin, insertion, action, and nerve for each muscle on your phone.</p>
+
+<p class="qurl"><a href="https://www.medmasterscollaborative.com/muscle-charts-i-o-a-inn" rel="noopener" target="_blank">medmasterscollaborative.com/muscle-charts-i-o-a-inn</a></p>
+</div>
+</div><div class="chartcard">
 <h3>Superficial muscles of the back</h3>
 <p class="bnote">These move the scapula and the arm. All but the trapezius get their main nerve supply from branches of the brachial plexus (levator scapulae also receives C3 and C4).</p>
 <div class="tablewrap"><table aria-labelledby="mt4" class="chart">

@@ -35,14 +35,16 @@ h3.dh{font-family:'Plus Jakarta Sans',sans-serif;font-weight:500;font-size:21px;
 h4.sh{font-family:'Plus Jakarta Sans',sans-serif;font-weight:500;font-size:16px;margin:20px 0 4px;padding-top:8px;border-top:1px solid var(--navy)}
 .intro-line,.chap-sub,.hint-line,.note-inline{font-weight:300;margin:0 0 8px}
 .cols{columns:2 300px;column-gap:32px}
-.tblock{break-inside:avoid;margin:0 0 14px}
+.tblock{break-inside:avoid;margin:0 0 12px;border:1px solid var(--navy);padding:10px 12px}
 .tname{font-weight:600;margin:0 0 2px}
 .tick{display:inline-block;width:9px;height:9px;border:1.2px solid var(--navy);border-radius:2px;margin-right:7px;vertical-align:-1px}
 .idl{font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--gray);margin:4px 0 2px}
-.idlist{margin:0;padding:0 0 0 1.1em}.idlist li{margin:0 0 1px}
-.bnote,.ask{font-size:13.5px;border-left:2px solid var(--gold);padding-left:8px;margin:4px 0 6px}
+.idlist{margin:2px 0 4px;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));column-gap:16px;row-gap:2px}.idlist li{position:relative;padding-left:18px;break-inside:avoid}.idlist li::before{content:'';position:absolute;left:0;top:.32em;width:9px;height:9px;border:1.2px solid var(--navy);border-radius:1px}
+.bnote{font-size:13.5px;border-left:2px solid var(--gold);padding-left:8px;margin:4px 0 6px}.ask{font-size:14px;margin:10px 0 12px}
 .figrid .fi{display:flex;gap:8px;margin:4px 0}.fl{font-size:12px;font-weight:700;color:var(--gray);min-width:64px}.fr{flex:1;border-bottom:1px solid var(--gray);min-height:1.2em}
-.blank{display:inline-block;min-width:80px;border-bottom:1px solid var(--gray)}.blank.long,.blank.full{min-width:200px}
+.blank{display:inline-block;min-width:90px;border-bottom:1px solid var(--gray);height:1.1em}.blank.long{min-width:240px}.blank.full{display:block;width:100%;height:1.7em}
+.how{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px;margin:40px 0 0;padding-top:12px;border-top:1px solid var(--navy)}.how h3{font-family:'Plus Jakarta Sans',sans-serif;font-weight:500;font-size:16px;margin:0 0 4px}.how p{margin:0;font-weight:300}.how .kick{grid-column:1/-1;margin:0}
+.qr{display:flex;gap:16px;align-items:center;border:1px solid var(--navy);padding:12px;margin:0 0 24px}.qr svg{width:92px;height:92px;flex:none}.qr .qrline{stroke:#000}.qr p{margin:0 0 3px}.qr h3{font-family:'Plus Jakarta Sans',sans-serif;font-weight:500;font-size:16px;margin:0 0 3px}.qr .ql{font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--terra)}
 .sub,.slist{margin:0 0 6px;padding-left:1.2em}
 .chartcard{margin:0 0 30px}
 .chartcard h3,.qcard h3{font-family:'Plus Jakarta Sans',sans-serif;font-weight:500;font-size:17px;margin:0 0 6px;padding-top:8px;border-top:2px solid var(--navy)}
@@ -62,8 +64,14 @@ dl.terms{margin:0}dl.terms dt{font-weight:600;margin-top:6px}dl.terms dd{margin:
  @page{size:letter;margin:0.5in 0.5in 0.6in;
   @bottom-left{content:"BIO 004 · Spring 2027 · Practical Exam I lab packet";font:300 7pt 'DM Sans',sans-serif;color:#4A5A63}
   @bottom-right{content:counter(page) " / " counter(pages);font:300 7pt 'DM Sans',sans-serif;color:#4A5A63}}
+ :root{--navy:#111;--gray:#555;--rule:#BBB;--terra:#444;--gold:#999;--maroon:#111}
  html,body{background:#fff}
- body{font-size:8.8pt;line-height:1.4}
+ body{font-size:8.8pt;line-height:1.4;color:#111}
+ .mark{background:#111}
+ .tblock{padding:5pt 7pt;margin:0 0 6pt;border-width:.6pt}
+ .idlist{display:block;column-count:3;column-gap:10pt}.idlist li{padding-left:11pt;margin:0 0 1.5pt}.idlist li::before{width:6.5pt;height:6.5pt;border-width:.6pt;top:.15em}
+ .ask{font-size:8.8pt;margin:6pt 0 8pt}.blank.full{height:15pt}
+ .how{margin-top:20pt;display:block;column-count:3;column-gap:14pt}.how .kick{column-span:all;margin-bottom:6pt}.how>div{break-inside:avoid}.qr{padding:6pt}.qr svg{width:64pt;height:64pt}
  main{max-width:none;padding:0}
  .skip,.btns,.noprint{display:none}
  .cover{min-height:9.3in}
@@ -72,6 +80,7 @@ dl.terms{margin:0}dl.terms dt{font-weight:600;margin-top:6px}dl.terms dd{margin:
  .part{margin:0;break-before:page}
  h2.ph{font-size:22pt}
  .day{margin:14pt 0 0}
+ .figrid .fi{margin:2pt 0}
  h3.dh{font-size:13pt;break-after:avoid}
  .dmeta,.comps{break-after:avoid}
  h4.sh{font-size:10pt;margin:8pt 0 2pt;break-after:avoid}
@@ -94,8 +103,36 @@ dl.terms{margin:0}dl.terms dt{font-weight:600;margin-top:6px}dl.terms dd{margin:
 <h2 class="kick">The labs on this practical</h2>
 <ol class="labs"><li><span class="d">Wed Jan 20</span><span>Introduction to the course, the language of anatomy and the microscope<span class="c">Competencies 3, 5, 6, 7, 8, 10</span></span></li><li><span class="d">Mon Jan 25</span><span>Histology: epithelium and connective tissue<span class="c">Competencies 16, 17</span></span></li><li><span class="d">Wed Jan 27</span><span>Histology: connective tissue<span class="c">Competencies 18, 26</span></span></li><li><span class="d">Mon Feb 1</span><span>Histology: formed elements, muscle and nervous tissue<span class="c">Competencies 19, 20, 81, 82, 83</span></span></li><li><span class="d">Wed Feb 3</span><span>Histology: integumentary system<span class="c">Competencies 22, 23, 24, 25</span></span></li></ol>
 <div class="parts"><div><b>Part A</b><p><strong>Lab structure list.</strong> Every structure you need to find, by lab day. Tick each one as you find it.</p></div><div><b>Part B</b><p><strong>Charts.</strong> Origins, insertions, actions, nerves, and the paths and summaries that tie the structures together.</p></div><div><b>Part C</b><p><strong>Lab exam questions.</strong> The kinds of questions that go with a pinned or pointed structure at a station.</p></div></div>
-<div class="btns"><a class="btn" href="BIO004-Practical-I-Lab-Packet.pdf" target="_top">Download the printable PDF</a><a class="btn ghost" href="../index.html" target="_top">Back to the course map</a></div>
-</section><section class="part" aria-labelledby="pa"><p class="kick">Part A</p><h2 class="ph" id="pa">Lab structure list</h2><p class="lede">Organized by the day we cover it in lab. On the practical, any structure from any of these labs can be at a station.</p><div class="day"><p class="dmeta">Wed Jan 20 · lab</p><h3 class="dh">Introduction to the course, the language of anatomy and the microscope</h3><p class="comps">Competencies: 3 Anatomical planes and sections; 5 Regional terms; 6 Body cavities; 7 Serous membranes; 8 Mediastinum; 10 Abdominopelvic regions and quadrants</p><div class="cols"><h4 class="sh">Introduction to Anatomy</h4><p class="intro-line">Body landmarks, orientation, planes, cavities, membranes, and the microscope. Everything here is testable on models, images, the cadaver, and slides.</p><h4 class="sh">Body Cavities and Regions</h4><div class="tblock"><p class="tname"><span class="tick" aria-hidden="true"></span>Orientation and direction</p><p class="idl">Structures to identify</p><ul class="idlist"><li>Anterior / posterior</li><li>Medial / lateral</li><li>Cephalad (cranial) / caudal</li><li>Ventral / dorsal</li><li>Proximal / distal</li><li>Superficial</li><li>Deep</li></ul></div><div class="tblock"><p class="tname"><span class="tick" aria-hidden="true"></span>Body planes and sections</p><p class="idl">Structures to identify</p><ul class="idlist"><li>Midline</li><li>Median (midsagittal) plane</li><li>Parasagittal plane</li><li>Coronal (frontal) plane</li><li>Transverse (horizontal / cross-sectional) plane</li><li>Oblique plane</li></ul></div><div class="tblock"><p class="tname"><span class="tick" aria-hidden="true"></span>Body cavities</p><p class="idl">Structures to identify</p><ul class="idlist"><li>Ventral cavity</li><li>Dorsal cavity</li><li>Cranial cavity</li><li>Vertebral cavity</li><li>Thoracic cavity</li><li>Abdominopelvic cavity</li><li>Mediastinum</li></ul></div><div class="tblock"><p class="tname"><span class="tick" aria-hidden="true"></span>Mediastinum</p><p class="idl">Structures to identify</p><ul class="idlist"><li>Mediastinum borders: superior, inferior, ventral, dorsal, lateral</li><li>Mediastinum contents</li></ul></div><div class="tblock"><p class="tname"><span class="tick" aria-hidden="true"></span>Retroperitoneum and abdominopelvic quadrants</p><p class="idl">Structures to identify</p><ul class="idlist"><li>Retroperitoneal structures (memory device: SADPUCKER)</li><li>Right Upper Quadrant (RUQ)</li><li>Left Upper Quadrant (LUQ)</li><li>Right Lower Quadrant (RLQ)</li><li>Left Lower Quadrant (LLQ)</li></ul></div><div class="tblock"><p class="tname"><span class="tick" aria-hidden="true"></span>Serous membranes and cavities</p><p class="idl">Structures to identify</p><ul class="idlist"><li>Pericardium: parietal layer</li><li>Pericardium: visceral layer</li><li>Pericardial cavity</li><li>Pericardial fluid</li><li>Peritoneum: parietal layer</li><li>Peritoneum: visceral layer</li><li>Peritoneal cavity</li><li>Peritoneal fluid</li><li>Pleura: parietal layer</li><li>Pleura: visceral layer</li><li>Pleural cavity</li><li>Pleural fluid</li></ul></div></div></div><div class="day"><p class="dmeta">Mon Jan 25 · lab</p><h3 class="dh">Histology: epithelium and connective tissue</h3><p class="comps">Competencies: 16 Epithelial tissue identification; 17 Cell junctions</p><div class="cols"><h4 class="sh">Epithelial Tissues</h4><p class="intro-line">Identify the tissue on the slide, then write its function and location. Tick each structure as you find it.</p><div class="tblock">
+<div class="how"><p class="kick">How to use this packet</p><div><h3>In lab</h3><p>Bring Part A to every lab. Check off a structure only when you can find it on the model, the cadaver, or the slide without looking at a label. Say the name out loud to your team as you point to it.</p></div><div><h3>The charts</h3><p>Identify every cell by the shape of its nucleus first and its granules second. Cover the chart and quiz yourself one column at a time.</p></div><div><h3>The questions</h3><p>Part C shows the kinds of questions that come with a pinned or pointed structure. Practice them out loud with a partner, with the structure in front of you.</p></div></div><div class="btns"><a class="btn" href="BIO004-Practical-I-Lab-Packet.pdf" target="_top">Download the printable PDF</a><a class="btn ghost" href="../index.html" target="_top">Back to the course map</a></div>
+</section><section class="part" aria-labelledby="pa"><p class="kick">Part A</p><h2 class="ph" id="pa">Lab structure list</h2><p class="lede">These are the lab structures and concepts to learn for Practical Exam I. Be prepared to identify structures on models, images, the cadaver, and slides. They are organized by the day we cover them in lab, but any structure from any of these labs can be at a station.</p><div class="day"><p class="dmeta">Wed Jan 20 · lab</p><h3 class="dh">Introduction to the course, the language of anatomy and the microscope</h3><p class="comps">Competencies: 3 Anatomical planes and sections; 5 Regional terms; 6 Body cavities; 7 Serous membranes; 8 Mediastinum; 10 Abdominopelvic regions and quadrants</p><div><h4 class="sh">Introduction to Anatomy</h4><p class="intro-line">Body landmarks, orientation, planes, cavities, membranes, and the microscope. Everything here is testable on models, images, the cadaver, and slides.</p><ol class="slist">
+<li><span class="term">All anterior and posterior body regional landmarks.</span> Know the term, and be able to point to it on a model and on yourself.
+
+    <h3>Anterior regions</h3>
+
+<h3>Posterior regions</h3>
+
+</li>
+<li><span class="term">Identify those structures in terms of body orientation and direction.</span> Be able to use each in a sentence. The trachea is ventral to the spine. The nose is medial to the cheekbone.
+    
+</li>
+<li><span class="term">Body planes and sections.</span> Midline, median (midsagittal), parasagittal, coronal (frontal), transverse (horizontal or cross-sectional), oblique.</li>
+<li><span class="term">Body cavities.</span> Ventral and dorsal, superior and inferior, cranial, vertebral, thoracic, abdominopelvic, mediastinum.
+    <p class="ask">What is the name of the structure that separates the thoracic cavity from the abdominopelvic cavity? <span class="blank long"></span></p>
+</li>
+<li><span class="term">Mediastinum.</span>
+<ol class="sub">
+<li>Know the structures that form the following borders: superior, inferior, ventral, dorsal, and lateral.<span class="blank full"></span><span class="blank full"></span></li>
+<li>Know the contents of the mediastinum.<span class="blank full"></span><span class="blank full"></span></li>
+</ol>
+</li>
+<li><span class="term">Retroperitoneum.</span> Name the retroperitoneal structures. Memory device: SADPUCKER.<span class="blank full"></span><span class="blank full"></span></li>
+<li><span class="term">Serous membranes and cavities.</span> Pericardial (pericardium): parietal, visceral, cavity, fluid. Peritoneal (peritoneum): parietal, visceral, cavity, fluid. Pleural (pleura): parietal, visceral, cavity, fluid.</li>
+<li><span class="term">Abdominopelvic quadrants and the major structures found within each.</span>
+
+<p class="note-inline">The urinary bladder and the uterus sit at the midline in the hypogastric region and can be described in either lower quadrant.</p>
+</li>
+<li><span class="term">Be able to calculate total magnification, and name the parts of the microscope.</span><span class="blank full"></span></li>
+</ol><h4 class="sh">Body Cavities and Regions</h4><div class="tblock"><p class="tname"><span class="tick" aria-hidden="true"></span>Orientation and direction</p><p class="idl">Structures to identify</p><ul class="idlist"><li>Anterior / posterior</li><li>Medial / lateral</li><li>Cephalad (cranial) / caudal</li><li>Ventral / dorsal</li><li>Proximal / distal</li><li>Superficial</li><li>Deep</li></ul><p class="ask">Use directional terms to describe a relationship. Example: the trachea is ventral to the spine; the nose is medial to the cheekbone.</p></div><div class="tblock"><p class="tname"><span class="tick" aria-hidden="true"></span>Body planes and sections</p><p class="idl">Structures to identify</p><ul class="idlist"><li>Midline</li><li>Median (midsagittal) plane</li><li>Parasagittal plane</li><li>Coronal (frontal) plane</li><li>Transverse (horizontal / cross-sectional) plane</li><li>Oblique plane</li></ul></div><div class="tblock"><p class="tname"><span class="tick" aria-hidden="true"></span>Body cavities</p><p class="idl">Structures to identify</p><ul class="idlist"><li>Ventral cavity</li><li>Dorsal cavity</li><li>Cranial cavity</li><li>Vertebral cavity</li><li>Thoracic cavity</li><li>Abdominopelvic cavity</li><li>Mediastinum</li></ul><p class="ask">What is the name of the structure that separates the thoracic cavity from the abdominopelvic cavity?</p></div><div class="tblock"><p class="tname"><span class="tick" aria-hidden="true"></span>Mediastinum</p><p class="idl">Structures to identify</p><ul class="idlist"><li>Mediastinum borders: superior, inferior, ventral, dorsal, lateral</li><li>Mediastinum contents</li></ul><p class="ask">Know the structures that form the mediastinal borders (superior, inferior, ventral, dorsal, lateral).</p><p class="ask">Know the contents of the mediastinum.</p></div><div class="tblock"><p class="tname"><span class="tick" aria-hidden="true"></span>Retroperitoneum and abdominopelvic quadrants</p><p class="idl">Structures to identify</p><ul class="idlist"><li>Retroperitoneal structures (memory device: SADPUCKER)</li><li>Right Upper Quadrant (RUQ)</li><li>Left Upper Quadrant (LUQ)</li><li>Right Lower Quadrant (RLQ)</li><li>Left Lower Quadrant (LLQ)</li></ul><p class="ask">Name the retroperitoneal structures.</p><p class="ask">Name the major structures found within each abdominopelvic quadrant.</p></div><div class="tblock"><p class="tname"><span class="tick" aria-hidden="true"></span>Serous membranes and cavities</p><p class="idl">Structures to identify</p><ul class="idlist"><li>Pericardium: parietal layer</li><li>Pericardium: visceral layer</li><li>Pericardial cavity</li><li>Pericardial fluid</li><li>Peritoneum: parietal layer</li><li>Peritoneum: visceral layer</li><li>Peritoneal cavity</li><li>Peritoneal fluid</li><li>Pleura: parietal layer</li><li>Pleura: visceral layer</li><li>Pleural cavity</li><li>Pleural fluid</li></ul></div></div></div><div class="day"><p class="dmeta">Mon Jan 25 · lab</p><h3 class="dh">Histology: epithelium and connective tissue</h3><p class="comps">Competencies: 16 Epithelial tissue identification; 17 Cell junctions</p><div><h4 class="sh">Epithelial Tissues</h4><p class="intro-line">Identify the tissue on the slide, then write its function and location. Tick each structure as you find it.</p><div class="tblock">
 <p class="tname">General structures, on every epithelial slide</p>
 <p class="idl">Structures to identify</p>
 <ul class="idlist">
@@ -159,7 +196,7 @@ dl.terms{margin:0}dl.terms dt{font-weight:600;margin-top:6px}dl.terms dd{margin:
 <div class="fi"><span class="fl">Function</span><span class="fr"></span></div>
 <div class="fi"><span class="fl">Location</span><span class="fr"></span></div>
 </div>
-</div></div></div><div class="day"><p class="dmeta">Wed Jan 27 · lab</p><h3 class="dh">Histology: connective tissue</h3><p class="comps">Competencies: 18 Connective tissue identification; 26 Cartilage types and structure</p><div class="cols"><h4 class="sh">Connective Tissues</h4><p class="intro-line">Connective tissue proper first, then cartilage and bone. For Module 1 you need the basic identification. The structures inside cartilage and bone come back in Module 2.</p><div class="tblock">
+</div><p class="ask">Which tissues typically contain cilia? <span class="blank med"></span> Function: <span class="blank med"></span></p><p class="ask">Microvilli? <span class="blank med"></span> Function: <span class="blank med"></span></p><p class="ask">Goblet cells? <span class="blank med"></span> Function: <span class="blank med"></span></p></div></div><div class="day"><p class="dmeta">Wed Jan 27 · lab</p><h3 class="dh">Histology: connective tissue</h3><p class="comps">Competencies: 18 Connective tissue identification; 26 Cartilage types and structure</p><div><h4 class="sh">Connective Tissues</h4><p class="intro-line">Connective tissue proper first, then cartilage and bone. For Module 1 you need the basic identification. The structures inside cartilage and bone come back in Module 2.</p><h3>Connective tissue proper</h3><div class="tblock">
 <p class="tname"><span aria-hidden="true" class="tick"></span>Loose areolar</p>
 <div class="figrid">
 <div class="fi"><span class="fl">Function</span><span class="fr"></span></div>
@@ -226,7 +263,7 @@ dl.terms{margin:0}dl.terms dt{font-weight:600;margin-top:6px}dl.terms dd{margin:
 <ul class="idlist">
 <li>Elastin fibers</li>
 </ul>
-</div><div class="tblock">
+</div><h3>Cartilage and osseous tissue <span class="tag">Basic ID in Module 1</span> <span class="tag alt">Structures in Module 2</span></h3><p class="hint-line">Name the tissue, say what it does and where it is. Tick the structures you can already find, the rest is Module 2 work.</p><div class="tblock">
 <p class="tname"><span aria-hidden="true" class="tick"></span>Hyaline cartilage</p>
 <div class="figrid">
 <div class="fi"><span class="fl">Function</span><span class="fr"></span></div>
@@ -282,7 +319,7 @@ dl.terms{margin:0}dl.terms dt{font-weight:600;margin-top:6px}dl.terms dd{margin:
 <li>Osteocytes</li>
 <li>Canaliculi</li>
 </ul>
-</div></div></div><div class="day"><p class="dmeta">Mon Feb 1 · lab</p><h3 class="dh">Histology: formed elements, muscle and nervous tissue</h3><p class="comps">Competencies: 19 Muscle tissue identification; 20 Nervous tissue identification; 81 Blood composition and plasma; 82 Formed elements and leukocytes; 83 Hematopoiesis</p><div class="cols"><h4 class="sh">Muscle Tissues</h4><p class="intro-line">Basic identification for Module 1. Name the tissue, what it does, where it is, and whether it is voluntary or involuntary. The sarcomere and the connective tissue wrappings come back in Module 3.</p><div class="tblock">
+</div></div></div><div class="day"><p class="dmeta">Mon Feb 1 · lab</p><h3 class="dh">Histology: formed elements, muscle and nervous tissue</h3><p class="comps">Competencies: 19 Muscle tissue identification; 20 Nervous tissue identification; 81 Blood composition and plasma; 82 Formed elements and leukocytes; 83 Hematopoiesis</p><div><h4 class="sh">Muscle Tissues</h4><p class="intro-line">Basic identification for Module 1. Name the tissue, what it does, where it is, and whether it is voluntary or involuntary. The sarcomere and the connective tissue wrappings come back in Module 3.</p><div class="tblock">
 <p class="tname"><span aria-hidden="true" class="tick"></span>Skeletal muscle</p>
 <div class="figrid">
 <div class="fi"><span class="fl">Function</span><span class="fr"></span></div>
@@ -322,7 +359,7 @@ dl.terms{margin:0}dl.terms dt{font-weight:600;margin-top:6px}dl.terms dd{margin:
 <li>Single central nucleus</li>
 <li>No striations</li>
 </ul>
-</div><h4 class="sh">Nerve Tissues</h4><p class="intro-line">Basic identification for Module 1. The detail comes back in Module 5.</p><div class="tblock">
+</div><p class="ask">What two cell junctions are found at intercalated discs, and what does each one do? <span class="blank full"></span><span class="blank full"></span></p><h4 class="sh">Nerve Tissues</h4><p class="intro-line">Basic identification for Module 1. The detail comes back in Module 5.</p><div class="tblock">
 <p class="tname"><span aria-hidden="true" class="tick"></span>Multipolar neuron</p>
 <div class="figrid">
 <div class="fi"><span class="fl">Function</span><span class="fr"></span></div>
@@ -387,7 +424,7 @@ dl.terms{margin:0}dl.terms dt{font-weight:600;margin-top:6px}dl.terms dd{margin:
 <li>Perineurium</li>
 <li>Endoneurium</li>
 </ul>
-</div><h4 class="sh">Blood Vessels and Formed Elements</h4><p class="intro-line">Basic identification for Module 1. The detail comes back in Module 3.</p><div class="tblock">
+</div><h4 class="sh">Blood Vessels and Formed Elements</h4><p class="intro-line">Basic identification for Module 1. The detail comes back in Module 3.</p><h3>Vessel walls</h3><div class="tblock">
 <p class="tname"><span aria-hidden="true" class="tick"></span>Artery</p>
 <div class="figrid">
 <div class="fi"><span class="fl">Function</span><span class="fr"></span></div>
@@ -420,7 +457,7 @@ dl.terms{margin:0}dl.terms dt{font-weight:600;margin-top:6px}dl.terms dd{margin:
 <li>Lumen</li>
 <li>Erythrocytes</li>
 </ul>
-</div><div class="tblock">
+</div><h3>Peripheral blood smear</h3><p class="hint-line">Identify each formed element, then write its function and how you recognized it.</p><div class="tblock">
 <p class="tname"><span aria-hidden="true" class="tick"></span>Neutrophil</p>
 <div class="figrid">
 <div class="fi"><span class="fl">Function</span><span class="fr"></span></div>
@@ -462,7 +499,7 @@ dl.terms{margin:0}dl.terms dt{font-weight:600;margin-top:6px}dl.terms dd{margin:
 <div class="fi"><span class="fl">Function</span><span class="fr"></span></div>
 <div class="fi"><span class="fl">Location</span><span class="fr"></span></div>
 </div>
-</div><h4 class="sh">Blood</h4><p class="intro-line">One slide, and every question comes off the nucleus. Identify each cell by the shape of its nucleus first and the granules second.</p><div class="tblock">
+</div><h4 class="sh">Blood</h4><p class="chap-sub">The smear</p><p class="intro-line">One slide, and every question comes off the nucleus. Identify each cell by the shape of its nucleus first and the granules second.</p><div class="tblock">
 <p class="tname"><span aria-hidden="true" class="tick"></span>Whole blood, in a spun tube</p>
 <p class="idl">Structures to identify</p>
 <ul class="idlist">
@@ -516,7 +553,7 @@ dl.terms{margin:0}dl.terms dt{font-weight:600;margin-top:6px}dl.terms dd{margin:
 <li>Red bone marrow</li>
 <li>Reticulocyte</li>
 </ul>
-</div></div></div><div class="day"><p class="dmeta">Wed Feb 3 · lab</p><h3 class="dh">Histology: integumentary system</h3><p class="comps">Competencies: 22 Skin layers and hypodermis; 23 Epidermal strata and cells; 24 Dermis layers; 25 Accessory structures of the skin</p><div class="cols"><h4 class="sh">Integumentary System</h4><p class="intro-line">Layers in order, deep to superficial, then the structures in the dermis and hypodermis.</p><div class="tblock">
+</div><p class="ask">Order the five leukocytes from most to least numerous. <span aria-hidden="true" class="blank"></span></p></div></div><div class="day"><p class="dmeta">Wed Feb 3 · lab</p><h3 class="dh">Histology: integumentary system</h3><p class="comps">Competencies: 22 Skin layers and hypodermis; 23 Epidermal strata and cells; 24 Dermis layers; 25 Accessory structures of the skin</p><div><h4 class="sh">Integumentary System</h4><p class="intro-line">Layers in order, deep to superficial, then the structures in the dermis and hypodermis.</p><h3>Strata of the epidermis</h3><div class="tblock">
 <p class="tname"><span aria-hidden="true" class="tick"></span>Stratum corneum</p>
 <div class="figrid">
 <div class="fi"><span class="fl">Function</span><span class="fr"></span></div>
@@ -546,7 +583,7 @@ dl.terms{margin:0}dl.terms dt{font-weight:600;margin-top:6px}dl.terms dd{margin:
 <div class="fi"><span class="fl">Function</span><span class="fr"></span></div>
 <div class="fi"><span class="fl">Location</span><span class="fr"></span></div>
 </div>
-</div><div class="tblock">
+</div><h3>Dermis</h3><div class="tblock">
 <p class="tname"><span aria-hidden="true" class="tick"></span>Dermis, on slides and models</p>
 <p class="idl">Structures to identify</p>
 <ul class="idlist">
@@ -568,7 +605,7 @@ dl.terms{margin:0}dl.terms dt{font-weight:600;margin-top:6px}dl.terms dd{margin:
 <li>Free nerve endings</li>
 <li>Capillary loops</li>
 </ul>
-</div><div class="tblock">
+</div><h3>Hypodermis, the subcutaneous tissue</h3><div class="tblock">
 <p class="tname"><span aria-hidden="true" class="tick"></span>Hypodermis</p>
 <p class="idl">Structures to identify</p>
 <ul class="idlist">
@@ -576,7 +613,7 @@ dl.terms{margin:0}dl.terms dt{font-weight:600;margin-top:6px}dl.terms dd{margin:
 <li>Areolar connective tissue</li>
 <li>Lamellated (Pacinian) corpuscle</li>
 </ul>
-</div></div></div></section><section class="part" aria-labelledby="pb"><p class="kick">Part B</p><h2 class="ph" id="pb">Charts</h2><p class="lede">Learn these with the models in front of you. Say the origin, insertion, action, and nerve out loud while you point to each muscle.</p><div class="chartcard">
+</div><p class="ask">Name the three structures found within dermal papillae. <span class="blank full"></span></p><p class="ask">Which epidermal layer is missing in thin skin? <span class="blank long"></span></p></div></div></section><section class="part" aria-labelledby="pb"><p class="kick">Part B</p><h2 class="ph" id="pb">Charts</h2><p class="lede">Identify every cell by the shape of its nucleus first and its granules second. The counts are typical adult ranges; labs vary slightly.</p><div class="chartcard">
 <h3>The formed elements, part 1: what it is</h3>
 <div class="tablewrap"><table aria-labelledby="bc1" class="chart">
 <thead><tr><th scope="col">Cell</th><th scope="col">What it looks like</th><th scope="col">Cell line</th><th scope="col">Granulocyte or agranulocyte</th><th scope="col">How many</th><th scope="col">Main job</th></tr></thead>
