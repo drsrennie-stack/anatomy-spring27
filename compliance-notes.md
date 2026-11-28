@@ -121,3 +121,9 @@ Files: lab-packets/practical-i.html to practical-v.html and BIO004-Practical-I-L
 - PDFs: tagged PDF/UA-1, language en-US, document title shown.
 - Known limitation: tick boxes are decorative (aria-hidden) on the web page, not checkboxes, so progress is not saved. Remediation: make them real checkboxes if she wants tracking.
 - Reviewer: pending, Dr. Sharilyn Rennie.
+
+## Addendum, Nov 28, 2026: print packets in the Fall paper layout
+
+- Lab packets (lab-packets/) and the compact all-practicals structure list print in black and gray only: thin boxed structure groups, a checkbox for each structure, no filled backgrounds. The web pages keep the dark navy and maroon.
+- Units 3 to 5 lecture notes packets (packets/) now use the Fall written notes by competency, with worked questions and a contents page with page numbers. Black and gray ink, DM Sans and light Plus Jakarta Sans.
+- Known limitation: the merged lecture notes packets are not tagged PDFs, because the pages are printed by Chromium and joined. Each written notes page is also online as HTML, which is the accessible version. Remediation: tag the merged PDF if a student needs a screen-reader copy.
