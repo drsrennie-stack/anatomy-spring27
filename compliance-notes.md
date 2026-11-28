@@ -108,3 +108,16 @@ Buttons: white on dark maroon terra cotta #8B3A2E (7.66:1, AAA), hover #6E2D24 (
 - Landmarks: skip link to main, six sections each with an h2, footer columns with h2. External links say "(opens in a new tab)" to screen readers; same-domain links use target="_top".
 - Module pickers are labeled groups; the current module has aria-current and a visible underline, not color alone.
 - Verified at 1200px and 390px (no horizontal scroll, no console errors). Iframe height-sender id bio004-learning-guide-sp27.
+
+## Addendum, Nov 28, 2026: Practical Exam lab packets
+
+Files: lab-packets/practical-i.html to practical-v.html and BIO004-Practical-I-Lab-Packet.pdf to BIO004-Practical-V-Lab-Packet.pdf.
+
+- Semantic landmarks: skip link, main, one h1, h2 per part, h3 per lab day, h4 per structure group. Chart tables keep scope="col" and scope="row" headers and aria-labelledby captions from the Fall packets.
+- Text #0B1530 on #FAFAF9 (about 17:1) and on white; gray #4A5A63 on #FAFAF9 (about 6.8:1); terra-dark #A0522D labels on #FAFAF9 (about 5.6:1, AA; used only for small uppercase labels at 11.5px bold, which is below AAA).
+- Maroon #8B3A2E button with white text (about 7.6:1), hover #6E2D24.
+- Visible focus ring (3px maroon), reduced motion respected, no horizontal scroll at 390px.
+- Iframe height-sender before the closing body tag; internal links use target="_top".
+- PDFs: tagged PDF/UA-1, language en-US, document title shown.
+- Known limitation: tick boxes are decorative (aria-hidden) on the web page, not checkboxes, so progress is not saved. Remediation: make them real checkboxes if she wants tracking.
+- Reviewer: pending, Dr. Sharilyn Rennie.
