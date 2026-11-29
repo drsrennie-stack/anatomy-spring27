@@ -42,9 +42,12 @@ a:hover{color:var(--terra-dark)}
 .glance .v{display:block;font-family:var(--jak);font-weight:300;font-size:clamp(24px,3vw,32px);line-height:1.15}
 .glance .s{display:block;font-size:15px;color:var(--gray);margin-top:4px}
 /* six questions */
-.qs{display:grid;grid-template-columns:repeat(3,1fr);gap:56px 36px;margin:0 0 72px}
-@media (max-width:900px){.qs{grid-template-columns:1fr 1fr}}
-@media (max-width:600px){.qs{grid-template-columns:1fr;gap:48px}}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 260px;gap:56px;align-items:start;margin:0 0 72px}
+@media (max-width:900px){.layout{grid-template-columns:1fr;gap:56px}}
+.qs{display:grid;grid-template-columns:1fr;gap:44px;min-width:0}
+.q{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:8px 36px}
+.q .qhd{grid-column:1}.q .why{grid-column:1;grid-row:2}.q ul.ls{grid-column:2;grid-row:1 / span 3}
+@media (max-width:640px){.q{grid-template-columns:1fr}.q ul.ls{grid-column:1;grid-row:auto}}
 .q{border-top:2px solid var(--navy);padding-top:18px}
 .q.t{border-top-color:var(--terra-dark)}.q.g{border-top-color:var(--gold)}.q.m{border-top-color:var(--maroon)}
 .qhd{display:flex;gap:14px;align-items:flex-start;margin:0 0 8px}
@@ -63,8 +66,8 @@ ul.ls .ar{color:var(--terra-dark)}
 .mods a{display:inline-block;min-width:32px;min-height:32px;line-height:32px;text-align:center;text-decoration:none;font-weight:500}
 .mods a[aria-current]{border-bottom:2px solid var(--maroon);color:var(--maroon)}
 /* footer columns */
-.foot{display:grid;grid-template-columns:repeat(3,1fr);gap:36px;margin:0}
-@media (max-width:780px){.foot{grid-template-columns:1fr}}
+.foot{display:grid;grid-template-columns:1fr;gap:32px;margin:0;position:sticky;top:24px}
+@media (max-width:900px){.foot{position:static}}
 .foot h2{font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--terra-dark);margin:0 0 4px;padding-bottom:8px;border-bottom:1px solid var(--navy)}
 .foot .now{font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--maroon)}
 footer{margin-top:56px;border-top:1px solid var(--rule);padding-top:16px;font-size:14px;color:var(--gray);text-align:center}
@@ -87,9 +90,12 @@ footer{margin-top:56px;border-top:1px solid var(--rule);padding-top:16px;font-si
 <h2 class="sr">Today at a glance</h2>
 <ul class="glance" id="glance" aria-live="polite"></ul>
 
+<div class="layout">
 <div class="qs" id="qs"></div>
+<nav class="foot" id="foot" aria-label="Quick links, modules and more help"></nav>
+</div>
 
-<div class="foot" id="foot"></div>
+
 </main>
 
 <footer>
