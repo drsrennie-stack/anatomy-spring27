@@ -32,16 +32,19 @@ a:hover{color:var(--maroon)}
 .eyebrow{font-family:var(--dm);font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--terra-dark);margin:0 0 18px}
 
 /* motion control */
-.motion-toggle{position:absolute;top:14px;right:16px;z-index:5;font:500 13px/1 var(--dm);color:var(--navy);background:var(--white);border:1px solid var(--navy);border-radius:999px;padding:0 14px;min-height:36px;display:inline-flex;align-items:center;gap:8px;cursor:pointer}
+.motion-toggle{position:absolute;top:14px;right:16px;z-index:5;width:44px;height:44px;padding:0;color:var(--navy);background:var(--white);border:1px solid var(--navy);border-radius:50%;display:grid;place-items:center;cursor:pointer;transition:background 200ms ease,color 200ms ease}
 .motion-toggle:hover{background:var(--navy);color:var(--white)}
-.motion-toggle svg{width:12px;height:12px}
+.motion-toggle svg{width:14px;height:14px}
+.motion-toggle .play{display:none}
+.motion-toggle[aria-pressed="true"] .play{display:block}
+.motion-toggle[aria-pressed="true"] .pause{display:none}
 
 /* ---------- HERO (plays like an opening title) ---------- */
 .hero{position:relative;min-height:min(100vh,940px);display:grid;place-items:center;text-align:center;padding:64px 0 40px}
-.rings{width:min(230px,58vw);height:auto;display:block;margin:0 auto 28px;overflow:visible}
-.rings circle.r{fill:none;stroke-width:3;stroke-linecap:round;transform-origin:150px 150px;transform:rotate(-90deg)}
-.rings .lbl{font:700 10px var(--dm);letter-spacing:.18em;text-transform:uppercase;fill:var(--gray)}
-.rings .core{fill:var(--navy)}
+.rings{width:min(260px,62vw);height:auto;display:block;margin:0 auto 28px;overflow:visible}
+.rings circle.r{transform-origin:150px 150px}
+.rings .lbl{font:700 10.5px var(--dm);letter-spacing:.2em;text-transform:uppercase}
+.rings .core{transform-origin:150px 150px}
 .hero h1{font-family:var(--jak);font-weight:200;font-size:clamp(48px,10vw,124px);line-height:.98;letter-spacing:-.035em;margin:0}
 .hero h1 .w{display:inline-block}
 .hero h1 b{font-weight:700;color:var(--maroon)}
@@ -50,9 +53,13 @@ a:hover{color:var(--maroon)}
 .tagline .k{color:var(--maroon);font-weight:500}
 .tagline .n{color:var(--navy);font-weight:500}
 .byline{font-size:15px;color:var(--gray);margin:0}
-.ctas{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:14px 28px;margin-top:36px}
-.cta{display:inline-flex;align-items:center;gap:12px;font-family:var(--jak);font-size:18px;font-weight:500;color:var(--white);background:var(--maroon);border-radius:999px;padding:14px 30px;min-height:52px;text-decoration:none;box-shadow:0 1px 3px rgba(0,0,0,.08);transition:transform 200ms ease,box-shadow 200ms ease,background 200ms ease}
-.cta:hover{background:var(--maroon-hover);color:var(--white);transform:translateY(-2px);box-shadow:0 8px 16px rgba(0,0,0,.10)}
+.ctas{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:24px 40px;margin-top:40px}
+.cta{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;width:150px;height:150px;border-radius:50%;font-family:var(--jak);font-size:17px;line-height:1.2;font-weight:500;text-align:center;color:var(--white);background:var(--maroon);padding:0 18px;text-decoration:none;box-shadow:0 1px 3px rgba(0,0,0,.08);transition:transform 300ms var(--ease),box-shadow 300ms ease,background 200ms ease}
+.cta::before{content:"";position:absolute;inset:-9px;border-radius:50%;border:1px solid var(--gold);transition:inset 300ms var(--ease)}
+.cta .arr{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;border:1px solid rgba(255,255,255,.7);font-size:18px;transition:transform 300ms var(--ease)}
+.cta:hover .arr{transform:translateX(4px)}
+.cta:hover::before{inset:-14px}
+.cta:hover{background:var(--maroon-hover);color:var(--white);transform:scale(1.04);box-shadow:0 8px 16px rgba(0,0,0,.10)}
 .link{font-family:var(--jak);font-size:18px;font-weight:500;text-decoration:none;color:var(--navy);display:inline-flex;align-items:center;gap:8px;min-height:44px}
 .link span{color:var(--terra-dark);transition:transform 200ms ease}
 .link:hover span{transform:translateX(4px)}
@@ -113,7 +120,7 @@ a:hover{color:var(--maroon)}
 .unit p{margin:0;font-size:15px;font-weight:300}
 .unit .ex{display:block;margin-top:14px;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--terra-dark)}
 .unit .ex2{display:block;font-size:15px;color:var(--gray);margin-top:2px}
-.unit .tag{display:none;margin-top:12px;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--white);background:var(--maroon);border-radius:999px;padding:4px 10px;width:max-content}
+.unit .tag{display:none;margin-top:12px;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--white);background:var(--maroon);border-radius:3px;padding:4px 10px;width:max-content}
 .unit.here .tag{display:block}
 @media (max-width:900px){
   .units{grid-template-columns:1fr;gap:0}
@@ -161,9 +168,11 @@ a:hover{color:var(--maroon)}
 .door a:hover .go span{transform:translateX(4px)}
 
 /* daily affirmation */
-.affirm{max-width:620px;margin:0 auto 28px;padding:14px 22px 6px;border-top:2px solid var(--gold);text-align:center}
+.affirm{max-width:760px;margin:0 auto 36px;padding:0 8px;text-align:center}
+.affirm .qm{display:block;font-family:var(--jak);font-weight:800;font-size:72px;line-height:.6;height:34px;color:var(--terra);margin:0 0 4px}
 .affirm .ak{font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--terra-dark);margin:0 0 8px}
-.affirm blockquote{margin:0;font-family:'Lora',Georgia,serif;font-style:italic;font-size:clamp(18px,2vw,21px);line-height:1.45;color:var(--navy)}
+.affirm blockquote{margin:0;font-family:var(--jak);font-weight:300;font-size:clamp(22px,2.8vw,32px);line-height:1.3;letter-spacing:-.015em;color:var(--navy)}
+.affirm blockquote::after{content:"";display:block;width:56px;height:3px;margin:18px auto 0;background:linear-gradient(90deg,var(--navy) 25%,var(--terra) 25% 50%,var(--gold) 50% 75%,var(--maroon) 75%)}
 .affirm .actl{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:6px 22px;margin-top:12px;font-size:14px;color:var(--gray)}
 .affirm button{font:500 14px var(--dm);color:var(--maroon);background:none;border:0;padding:0 4px;min-height:36px;cursor:pointer;text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:3px}
 .affirm button:hover{color:var(--maroon-hover)}
@@ -178,9 +187,9 @@ footer p{margin:4px 0}
 /* ---------- MOTION (only when motion is allowed and JS is running) ---------- */
 @media (prefers-reduced-motion:no-preference){
   .js .hero .seq{opacity:0;transform:translateY(28px);filter:blur(10px);animation:rise 1.1s var(--ease) forwards;animation-delay:var(--d,0s)}
-  .js .rings circle.r{stroke-dasharray:var(--len);stroke-dashoffset:var(--len);animation:drawc 1.6s var(--ease) forwards;animation-delay:var(--d,0s)}
-  .js .rings .lbl,.js .rings .core{opacity:0;animation:fade .8s ease forwards;animation-delay:var(--d,0s)}
-  .js .rings .spin{animation:spin 80s linear infinite;transform-origin:150px 150px}
+  .js .rings circle.r,.js .rings .core{transform:scale(0);animation:grow 1.2s var(--ease) forwards;animation-delay:var(--d,0s)}
+  .js .rings .core{animation-name:grow,breathe;animation-duration:1.2s,4s;animation-delay:var(--d,0s),2.6s;animation-iteration-count:1,infinite;animation-timing-function:var(--ease),ease-in-out}
+  .js .rings .lbl{opacity:0;animation:fade .8s ease forwards;animation-delay:var(--d,0s)}
   .js .scrollcue{animation:cue 2.4s ease-in-out 3.6s infinite;opacity:0}
   .js .rv{opacity:0;transform:translateY(40px);filter:blur(8px);transition:opacity 1s var(--ease),transform 1.1s var(--ease),filter 1s var(--ease);transition-delay:var(--d,0s)}
   .js .rv.in{opacity:1;transform:none;filter:none}
@@ -196,14 +205,15 @@ footer p{margin:4px 0}
   @media (max-width:900px){.js .tl-line i{transform:scaleY(0)}.js .timeline.in .tl-line i{transform:scaleY(1)}}
 }
 @keyframes rise{to{opacity:1;transform:none;filter:none}}
-@keyframes drawc{to{stroke-dashoffset:0}}
+@keyframes grow{from{transform:scale(0)}to{transform:scale(1)}}
+@keyframes breathe{0%,100%{transform:scale(1)}50%{transform:scale(1.12)}}
 @keyframes fade{to{opacity:1}}
 @keyframes spin{to{transform:rotate(360deg)}}
 @keyframes cue{0%{opacity:0;transform:scaleY(.2);transform-origin:top}40%{opacity:1;transform:scaleY(1)}100%{opacity:0;transform:scaleY(1) translateY(20px)}}
 /* user pressed "Pause motion": freeze loops, finish everything else */
 .paused *,.paused *::before,.paused *::after{animation-play-state:paused!important}
-.paused .hero .seq,.paused .rings .lbl,.paused .rings .core{opacity:1!important;transform:none!important;filter:none!important;animation:none!important}
-.paused .rings circle.r{stroke-dashoffset:0!important;animation:none!important}
+.paused .hero .seq,.paused .rings .lbl{opacity:1!important;transform:none!important;filter:none!important;animation:none!important}
+.paused .rings circle.r,.paused .rings .core{transform:none!important;animation:none!important}
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
   .motion-toggle{display:none}
@@ -218,12 +228,14 @@ footer p{margin:4px 0}
 
 <header class="hero" id="top">
   <button type="button" class="motion-toggle" id="motionBtn" aria-pressed="false">
-    <svg viewBox="0 0 12 12" aria-hidden="true" focusable="false"><rect x="2" y="1" width="3" height="10" fill="currentColor"/><rect x="7" y="1" width="3" height="10" fill="currentColor"/></svg>
-    <span id="motionTxt">Pause motion</span>
+    <svg class="pause" viewBox="0 0 12 12" aria-hidden="true" focusable="false"><rect x="2" y="1" width="3" height="10" fill="currentColor"/><rect x="7" y="1" width="3" height="10" fill="currentColor"/></svg>
+    <svg class="play" viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M3 1.5v9l7.5-4.5z" fill="currentColor"/></svg>
+    <span class="sr" id="motionTxt">Pause motion</span>
   </button>
   <div class="wrap">
     <section class="affirm seq" id="affirm" style="--d:.1s" aria-labelledby="affK" hidden>
       <h2 class="ak" id="affK">Today's reminder</h2>
+      <span class="qm" aria-hidden="true">&ldquo;</span>
       <blockquote id="affText" aria-live="polite"></blockquote>
       <div class="actl">
         <button type="button" id="affNext">Show me another</button>
@@ -231,26 +243,27 @@ footer p{margin:4px 0}
       </div>
     </section>
     <svg class="rings" viewBox="0 0 300 300" role="img" aria-labelledby="ringsT">
-      <title id="ringsT">Four rings, one inside the next: cell, tissue, organ and organ system, the levels of structural organization that build a whole body.</title>
-      <g class="spin">
-        <circle class="r" cx="150" cy="150" r="140" stroke="#0B1530" style="--len:880;--d:.15s"/>
-        <circle class="r" cx="150" cy="150" r="108" stroke="#C2734D" style="--len:679;--d:.45s"/>
-        <circle class="r" cx="150" cy="150" r="76"  stroke="#B8924A" style="--len:478;--d:.75s"/>
-        <circle class="r" cx="150" cy="150" r="44"  stroke="#8B3A2E" style="--len:277;--d:1.05s"/>
+      <title id="ringsT">Four colored rings, one inside the next, around a round nucleus: cell, tissue, organ and organ system, the levels of structural organization that build a whole body.</title>
+      <circle class="r" cx="150" cy="150" r="140" fill="#0B1530" style="--d:.15s"/>
+      <circle class="r" cx="150" cy="150" r="108" fill="#C2734D" style="--d:.4s"/>
+      <circle class="r" cx="150" cy="150" r="76"  fill="#B8924A" style="--d:.65s"/>
+      <circle class="r" cx="150" cy="150" r="44"  fill="#8B3A2E" style="--d:.9s"/>
+      <g class="core" style="--d:1.2s">
+        <circle cx="150" cy="150" r="19" fill="#FFFFFF"/>
+        <circle cx="155" cy="146" r="6" fill="#0B1530"/>
       </g>
-      <rect class="core" x="138" y="138" width="24" height="24" rx="3" style="--d:1.5s"/>
-      <text class="lbl" x="150" y="27"  text-anchor="middle" style="--d:1.7s">System</text>
-      <text class="lbl" x="150" y="59"  text-anchor="middle" style="--d:1.8s">Organ</text>
-      <text class="lbl" x="150" y="91"  text-anchor="middle" style="--d:1.9s">Tissue</text>
-      <text class="lbl" x="150" y="123" text-anchor="middle" style="--d:2.0s">Cell</text>
+      <text class="lbl" x="150" y="28"  text-anchor="middle" fill="#FFFFFF" style="--d:1.5s">System</text>
+      <text class="lbl" x="150" y="60"  text-anchor="middle" fill="#0B1530" style="--d:1.6s">Organ</text>
+      <text class="lbl" x="150" y="92"  text-anchor="middle" fill="#0B1530" style="--d:1.7s">Tissue</text>
+      <text class="lbl" x="150" y="124" text-anchor="middle" fill="#FFFFFF" style="--d:1.8s">Cell</text>
     </svg>
     <p class="eyebrow seq" style="--d:.3s">BIO 004 · Human Anatomy · Spring 2027</p>
     <h1><span class="w seq" style="--d:.55s">The</span> <span class="w seq" style="--d:.7s">human</span> <b class="w seq" style="--d:.85s">body.</b></h1>
     <p class="tagline seq" style="--d:1.35s"><span class="d">See it.</span> <span class="n">Draw it.</span> <span class="k">Know it.</span></p>
-    <p class="byline seq" style="--d:1.6s">Solano Community College · Monday and Wednesday · Dr. Sharilyn Rennie</p>
+    <p class="byline seq" style="--d:1.6s">Solano Community College · Dr. Sharilyn Rennie</p>
     <div class="ctas seq" style="--d:1.9s">
-      <a class="cta" href="course-map.html" target="_top">Open the course map <span aria-hidden="true">&rsaquo;</span></a>
-      <a class="link" href="learning-guide.html" target="_top">Learning Guide <span aria-hidden="true">&rarr;</span></a>
+      <a class="cta" href="learning-guide.html" target="_top"><span>Open the<br>Learning Guide</span><span class="arr" aria-hidden="true">&rarr;</span></a>
+      <a class="link" href="course-map.html" target="_top">This week's course map <span aria-hidden="true">&rarr;</span></a>
     </div>
     <span class="scrollcue" aria-hidden="true"></span>
   </div>
@@ -307,39 +320,6 @@ footer p{margin:4px 0}
     </div>
   </section>
 
-  <!-- Scene 3: the week -->
-  <section class="scene" aria-labelledby="s3" style="padding-top:0">
-    <div class="wrap">
-      <p class="eyebrow rv" style="text-align:center">Your week, every week</p>
-      <h2 class="h2 rv" id="s3">Two days. <b>One rhythm.</b></h2>
-      <div class="week">
-        <article class="day rv rv-scale" style="--c:var(--navy);--d:.1s" aria-labelledby="dM">
-          <div class="tile" aria-hidden="true">M</div>
-          <p class="when">Monday</p>
-          <h3 id="dM">Team-Based Learning</h3>
-          <ol>
-            <li>Before class, work through the worksheet and slides.</li>
-            <li>In lecture: iRAT, tRAT and appeals.</li>
-            <li>Then your team takes on the application activity.</li>
-            <li>Lab ends with a lab brain dump.</li>
-          </ol>
-        </article>
-        <article class="day rv rv-scale" style="--c:var(--maroon);--d:.25s" aria-labelledby="dW">
-          <div class="tile" aria-hidden="true">W</div>
-          <p class="when">Wednesday</p>
-          <h3 id="dW">Walkthrough</h3>
-          <ol>
-            <li>We work through the slides together.</li>
-            <li>You fill in your worksheet as we go.</li>
-            <li>Lecture ends with a lecture brain dump.</li>
-            <li>Exams and lab quizzes show up on the day they happen.</li>
-          </ol>
-        </article>
-      </div>
-      <p class="note rv">No TBL in lab. The <a href="course-map.html" target="_top">course map</a> always shows the week you are in.</p>
-    </div>
-  </section>
-
   <!-- Scene 4: drawing -->
   <section class="scene" aria-labelledby="s4" style="padding-top:0">
     <div class="wrap draw">
@@ -376,8 +356,8 @@ footer p{margin:4px 0}
       <p class="eyebrow rv" style="text-align:center">Start here</p>
       <h2 class="h2 rv" id="s5">Everything you need. <b>Three doors.</b></h2>
       <ul class="doors">
-        <li class="door rv" style="--c:var(--maroon);--d:.1s"><a href="course-map.html" target="_top"><span class="ix" aria-hidden="true">01</span><h3>Course Map</h3><p>This week and what is coming up: each class day, what to prepare, the competencies covered and every exam date.</p><span class="go">See this week <span aria-hidden="true">&rarr;</span></span></a></li>
-        <li class="door rv" style="--c:var(--navy);--d:.2s"><a href="learning-guide.html" target="_top"><span class="ix" aria-hidden="true">02</span><h3>Learning Guide</h3><p>The hub for the whole course: notes, note sheets, walkthrough slides, lab packets, practice games and where to get help.</p><span class="go">Open the guide <span aria-hidden="true">&rarr;</span></span></a></li>
+        <li class="door rv" style="--c:var(--maroon);--d:.1s"><a href="learning-guide.html" target="_top"><span class="ix" aria-hidden="true">01</span><h3>Learning Guide</h3><p>The hub for the whole course: notes, note sheets, walkthrough slides, lab packets, practice games and where to get help.</p><span class="go">Open the guide <span aria-hidden="true">&rarr;</span></span></a></li>
+        <li class="door rv" style="--c:var(--navy);--d:.2s"><a href="course-map.html" target="_top"><span class="ix" aria-hidden="true">02</span><h3>Course Map</h3><p>This week and what is coming up: each class day, what to prepare, the competencies covered and every exam date.</p><span class="go">See this week <span aria-hidden="true">&rarr;</span></span></a></li>
         <li class="door rv" style="--c:var(--terra-dark);--d:.3s"><a href="lab-packets/BIO004-Lab-Structure-List-All-Practicals.pdf" target="_top"><span class="ix" aria-hidden="true">03</span><h3>Lab Structure List</h3><p>Every structure you need to identify, grouped by lab practical, on one printable list you can check off as you study.</p><span class="go">Open the list <span class="sr">(PDF)</span> <span aria-hidden="true">&rarr;</span></span></a></li>
       </ul>
     </div>
