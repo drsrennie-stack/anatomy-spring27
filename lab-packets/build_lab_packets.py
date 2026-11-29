@@ -385,7 +385,7 @@ def build(R):
 <h2 class="kick">The labs on this practical</h2>
 <ol class="labs">%s</ol>
 <div class="parts">%s</div>
-__HOW__<div class="btns"><a class="btn" href="BIO004-Practical-%s-Lab-Packet.pdf" target="_top">Download the printable PDF</a><a class="btn ghost" href="../index.html" target="_top">Back to the course map</a></div>
+__HOW__<div class="btns"><a class="btn" href="BIO004-Practical-%s-Lab-Packet.pdf" target="_top">Download the printable PDF</a><a class="btn ghost" href="../course-map.html" target="_top">Back to the course map</a></div>
 </section>""" % (R, R, PDATE[R], ", ".join(map(str, nums)), lis,
         "".join('<div><b>%s</b><p><strong>%s.</strong> %s</p></div>' % p for p in parts), R)
     how = ['<div class="how"><p class="kick">How to use this packet</p>',

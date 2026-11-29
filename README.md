@@ -6,7 +6,8 @@ Course setup for Spring 2027, built the same way as the BIO 005 Spring 2027 phys
 
 | File | What it is |
 |---|---|
-| `index.html` | Student course map web page. Week by week, exam filter, competency search, links to notes and drawing sheets, "mark this day done". Iframe ready for Canvas. |
+| `index.html` | Course home page (the main address). Cinematic landing page with a daily encouraging reminder students can turn off. Leads to the course map and the Learning Guide. |
+| `course-map.html` | Student course map web page. Week by week, exam filter, competency search, links to notes and drawing sheets, "mark this day done". Iframe ready for Canvas. |
 | `BIO004-Course-Map-Student.pdf` | Same map to hand out or post. |
 | `BIO004-Instructor-Guide.pdf` | Same schedule with materials already built, a Ready checklist, and the placement calls to check. |
 | `bio004-solano-competencies-master.csv` | All 193 competencies (Fall 2026 packet numbers and wording) with Spring lesson, lecture date, lecture exam, lab date, practical. |
@@ -25,7 +26,13 @@ Course setup for Spring 2027, built the same way as the BIO 005 Spring 2027 phys
 ## Embed in Canvas
 
 ```html
-<iframe id="bio004-course-map-sp27" src="https://drsrennie-stack.github.io/anatomy-spring27/" title="BIO 004 Course Map, Spring 2027" style="width:100%;border:0;min-height:900px"></iframe>
+<iframe id="bio004-home-sp27" src="https://drsrennie-stack.github.io/anatomy-spring27/" title="BIO 004 Human Anatomy, Spring 2027" style="width:100%;border:0;min-height:900px"></iframe>
 ```
 
-The page sends its height with the id `bio004-course-map-sp27`. GitHub Pages must be turned on for this repo (Settings, Pages, deploy from main).
+Course map only:
+
+```html
+<iframe id="bio004-course-map-sp27" src="https://drsrennie-stack.github.io/anatomy-spring27/course-map.html" title="BIO 004 Course Map, Spring 2027" style="width:100%;border:0;min-height:900px"></iframe>
+```
+
+Each page sends its height with its own id (`bio004-home-sp27` for home, `bio004-course-map-sp27` for the course map). GitHub Pages must be turned on for this repo (Settings, Pages, deploy from main).
