@@ -1,0 +1,26 @@
+BIO 004 Solano · Module 1 walkthrough decks, Module 5 completion, drawing sheets (Nov 28, 2026)
+
+Copy everything in this zip into the repo root, keeping the img/ folder, then commit and push.
+All files overwrite in place. Nothing needs to be deleted.
+This drop includes the earlier structure-page, Draw button and click-fix changes, so it replaces any earlier zip you have not pushed.
+
+MODULE 1 (new)
+  BIO004-M1-Slides-{Foundations,Cell,Tissues,Integumentary}.html            instructor decks
+  BIO004-M1-Slides-{...}-Student.html                                         student copies
+  BIO004-M1-{...}-Lecture-Note-Sheets.html / -KEY.html                        note sheets, web
+  BIO004-M1-{...}-Lecture-Note-Sheets.pdf / -KEY.pdf / -Lecture-Sheets.pdf    print (student) and answer key
+  BIO004-M1-Lecture-Sheets-ALL.pdf                                            whole module, 30 pages
+  img/m1-*.jpg                                                                cropped photos the decks use
+
+MODULE 5 (new and changed)
+  BIO004-M5-Slides-Autonomic*.html, BIO004-M5-Autonomic-*                    new ANS deck with original schematics
+  BIO004-M5-Slides-Brain*.html, BIO004-M5-Brain-*                             drawing sheets added: CSF flow, Circle of Willis
+  BIO004-M5-Lecture-Sheets-ALL.pdf                                            rebuilt, 58 pages
+  all other M5 decks                                                          structure pages, Draw button, click fix
+  img/m5-*                                                                    new reference crops
+
+SITE
+  session-links.js        Module 1 class days (Aug 17 to Sep 3) and Dec 2/3 now list the walkthrough sheets and student slides
+  lecture-sheets.html     Module 1 section rebuilt with the four packets; Module 5 gains Autonomic; page counts updated
+
+Nothing pushed from here. Local commit bc73062.
