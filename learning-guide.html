@@ -57,21 +57,27 @@ a:hover{color:var(--terra-dark)}
 .why{margin:0 0 14px;font-weight:300;font-size:15.5px}
 ul.ls{list-style:none;margin:0;padding:0}
 ul.ls .c{display:none}
+.key{list-style:none;margin:0 0 28px;padding:0;display:flex;flex-wrap:wrap;gap:8px 20px;font-size:13px;color:var(--gray)}
+.key li{display:flex;align-items:center;gap:7px}
+.key li::before{content:"";width:14px;height:14px;border-radius:50%;background:var(--k)}
 /* round buttons inside the six sections */
 .q ul.ls{display:flex;flex-wrap:wrap;gap:16px 6px;align-content:flex-start}
 .q ul.ls li{border:0;width:84px}
 .q ul.ls a{flex-direction:column;justify-content:flex-start;gap:7px;padding:0;min-height:0;text-align:center}
-.q ul.ls .c{display:grid;place-items:center;position:relative;width:60px;height:60px;border-radius:50%;background:#fff;border:2px solid var(--qc,var(--navy));font-family:var(--jak);font-weight:500;font-size:16px;letter-spacing:.02em;color:var(--navy);transition:background 200ms ease,color 200ms ease,transform 200ms ease}
-.q ul.ls a:hover .c,.q ul.ls a:focus-visible .c{background:var(--navy);border-color:var(--navy);color:#fff;transform:translateY(-2px)}
+.k-vid{--k:#0B1530}.k-rd{--k:#8B3A2E}.k-cls{--k:#A0522D}.k-rec{--k:#7A5B22}.k-lab{--k:#2F4A78}.k-exm{--k:#5B3557}.k-hlp{--k:#374151}
+.q ul.ls li.k-hlp .c{background:#fff;color:#374151;box-shadow:0 0 0 2px #374151}
+.key li.k-hlp::before{background:#fff;box-shadow:inset 0 0 0 2px #374151}
+.q ul.ls .c{display:grid;place-items:center;position:relative;width:60px;height:60px;border-radius:50%;background:var(--k);border:0;box-shadow:0 0 0 3px #fff,0 0 0 4px var(--k);font-family:var(--jak);font-weight:600;font-size:16px;letter-spacing:.02em;color:#fff;transition:background 200ms ease,color 200ms ease,transform 200ms ease}
+.q ul.ls a:hover .c,.q ul.ls a:focus-visible .c{filter:brightness(.82);transform:translateY(-2px)}
 .q ul.ls .tx{font-size:12.5px;line-height:1.3}
 .q ul.ls .tx .new{display:block;margin:2px 0 0;font-size:9.5px}
 .q ul.ls .ar{display:none}
-.q ul.ls .dot{position:absolute;top:1px;right:1px;width:11px;height:11px;border-radius:50%;background:var(--maroon);border:2px solid #fff}
+.q ul.ls .dot{position:absolute;top:1px;right:1px;width:11px;height:11px;border-radius:50%;background:var(--gold);border:2px solid #fff}
 .q.t{--qc:var(--terra-dark)}.q.g{--qc:var(--gold)}.q.m{--qc:var(--maroon)}
 .q ul.ls li.mods{width:100%;border:0;padding:4px 0 0;gap:6px 8px}
-.q ul.ls .mods a{display:inline-grid;place-items:center;justify-content:center;align-items:center;padding:0;line-height:1;width:38px;height:38px;border-radius:50%;border:1.5px solid var(--qc,var(--navy));text-decoration:none;font-size:12.5px;color:var(--navy)}
-.q ul.ls .mods a[aria-current]{background:var(--navy);border-color:var(--navy);color:#fff}
-.q ul.ls .mods a:hover{background:var(--navy);border-color:var(--navy);color:#fff}
+.q ul.ls .mods a{display:inline-grid;place-items:center;justify-content:center;align-items:center;padding:0;line-height:1;width:38px;height:38px;border-radius:50%;border:1.5px solid var(--k);text-decoration:none;font-size:12.5px;color:var(--k);font-weight:600}
+.q ul.ls .mods a[aria-current]{background:var(--k);border-color:var(--k);color:#fff}
+.q ul.ls .mods a:hover{background:var(--k);color:#fff}
 @media (prefers-reduced-motion:reduce){.q ul.ls .c{transition:none}.q ul.ls a:hover .c{transform:none}}
 ul.ls li{border-bottom:1px solid var(--rule)}
 ul.ls a{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 0;min-height:44px;text-decoration:none;font-weight:400}
@@ -107,6 +113,7 @@ footer{margin-top:56px;border-top:1px solid var(--rule);padding-top:16px;font-si
 <h2 class="sr">Today at a glance</h2>
 <ul class="glance" id="glance" aria-live="polite"></ul>
 
+<ul class="key" aria-label="Circle colors by type of resource"><li class="k-vid">Videos</li><li class="k-rd">Notes and packets</li><li class="k-cls">Class pages</li><li class="k-rec">Recall practice</li><li class="k-lab">Lab ID</li><li class="k-exm">Exam prep</li><li class="k-hlp">Help</li></ul>
 <div class="layout">
 <div class="qs" id="qs"></div>
 <nav class="foot" id="foot" aria-label="Quick links, modules and more help"></nav>
@@ -150,13 +157,23 @@ footer{margin-top:56px;border-top:1px solid var(--rule);padding-top:16px;font-si
   function A(href, name, isNew, external){
     var url = /^(https?:|mailto:)/.test(href) ? href : (href.indexOf('SP:')===0 ? href.slice(3) : B + href);
     var tgt = external ? ' target="_blank" rel="noopener"' : (/^mailto:/.test(url) ? '' : ' target="_top"');
-    return '<li><a href="'+url+'"'+tgt+'><span class="c" aria-hidden="true">'+ab(name)+(isNew?'<i class="dot"></i>':'')+'</span><span class="tx">'+name+(isNew?'<span class="new">New</span>':'')+'</span><span class="ar" aria-hidden="true">'+(external?'&#8599;':'&#8594;')+'</span>'+(external?'<span class="sr"> (opens in a new tab)</span>':'')+'</a></li>';
+    return '<li class="k-'+kind(name)+'"><a href="'+url+'"'+tgt+'><span class="c" aria-hidden="true">'+ab(name)+(isNew?'<i class="dot"></i>':'')+'</span><span class="tx">'+name+(isNew?'<span class="new">New</span>':'')+'</span><span class="ar" aria-hidden="true">'+(external?'&#8599;':'&#8594;')+'</span>'+(external?'<span class="sr"> (opens in a new tab)</span>':'')+'</a></li>';
   }
   // two-letter mark for the round buttons, from the first two words of the name
   var AB = {'Rounds':'Ro','Loops':'Lo','Kahoots':'Ka','Pre-work':'PW','Mastery OS':'OS','Mastery Check':'MC','Muscle charts: I, O, A':'IOA','Email Dr. Rennie':'@','Free tutoring':'FT','Virtual Office':'VO','Study With Me':'SW','How to study':'HS','My weak areas':'WA','Practice exam':'PE','Grade calculator':'GC','Competency list':'CL','Competency packet':'CP','Cadaver videos':'CV','Histology help':'HH','Brain dumps':'BD','Recall cards':'RC'};
   function ab(n){ if (AB[n]) return AB[n]; var w = n.replace(/[,:].*$/,'').split(/\s+/).filter(function(x){ return !/^(the|a|of|and|to|it|from)$/i.test(x); }); return ((w[0]||'')[0]+((w[1]||'')[0]||'')).toUpperCase(); }
+  // resource type decides the circle color (key shown above the sections)
+  function kind(n){
+    if (/videos/i.test(n)) return 'vid';
+    if (/^Walkthrough page|^Today/i.test(n)) return 'cls';
+    if (/Recall|Brain dumps|Mastery|Kahoots|games|Draw it/i.test(n)) return 'rec';
+    if (/Structure list|Lab sprints|Tissue chart|Atlas|Loops|Histology|Muscle charts|Rounds/i.test(n)) return 'lab';
+    if (/Competency|Practice exam|Grade|weak areas|How to study/i.test(n)) return 'exm';
+    if (/notes|packet|sheets|Pre-work/i.test(n)) return 'rd';
+    return 'hlp';
+  }
   function M(label, fn, from){
-    var h = '<li class="mods" role="group" aria-label="'+label+', by module"><span class="ml">'+label+'</span>';
+    var h = '<li class="mods k-'+kind(label)+'" role="group" aria-label="'+label+', by module"><span class="ml">'+label+'</span>';
     var cur = arguments[3] || MOD, pre = arguments[4] || 'M', nm = arguments[5] || 'module';
     for (var n=(from||1); n<=5; n++){ var u = fn(n); u = u.indexOf('SP:')===0 ? u.slice(3) : B + u;
       h += '<a href="'+u+'" target="_top"'+(n===cur?' aria-current="true"':'')+'>'+pre+(pre==='P'?['I','II','III','IV','V'][n-1]:n)+'<span class="sr">'+(n===cur?', current '+nm:'')+'</span></a>'; }
