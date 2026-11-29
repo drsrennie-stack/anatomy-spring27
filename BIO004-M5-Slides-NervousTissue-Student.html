@@ -1,0 +1,409 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Student copy &middot; BIO 004 &middot; Nervous Tissue &middot; walkthrough slides</title><link rel="stylesheet" href="fonts-jakarta.css"><style>
+:root{--navy:#060A18;--navy-mid:#16213d;--rust:#8B3A2E;--rust-bright:#A0452F;--gold:#C9A14A;--gold-bright:#DCB45C;--gold-deep:#6E5018;--offwhite:#FAFAF9;--rule:rgba(11,21,48,0.14);--completed-bg:#EAEEF4;--completed-bd:#0B1530}
+*{box-sizing:border-box}html,body{margin:0;padding:0}
+body{font-family:"Plus Jakarta Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,Roboto,Arial,sans-serif;background:var(--offwhite);color:var(--navy);font-size:16px;line-height:1.5}
+button{font-family:inherit}
+:focus-visible{outline:3px solid var(--rust);outline-offset:3px;border-radius:4px}
+.skip{position:absolute;left:-9999px}.skip:focus{left:16px;top:16px;position:fixed;background:var(--navy);color:#fff;padding:10px 14px;border-radius:4px;z-index:80}
+.site-header{display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding:16px max(16px,3vw);background:#fff;border-bottom:1px solid var(--rule)}
+.site-header .id{flex:1;min-width:240px}
+.eyebrow{font-size:11px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--rust);display:block;margin-bottom:2px}
+.site-header h1{font-size:18px;font-weight:800;margin:0}
+.hero-actions{display:flex;gap:10px;flex-wrap:wrap}
+.btn{font-weight:700;font-size:13px;letter-spacing:.04em;border:1px solid var(--navy);background:var(--navy);color:#fff;padding:10px 16px;border-radius:6px;cursor:pointer}
+.btn:hover{background:var(--navy-mid)}.btn.ghost{background:transparent;color:var(--navy)}.btn.ghost:hover{background:var(--completed-bg)}
+.btn[aria-pressed="true"]{background:var(--rust);border-color:var(--rust);color:#fff}
+.deck{max-width:1180px;margin:0 auto;padding:24px max(16px,3vw) 40px}
+.slide{background:#fff;border:1px solid var(--rule);border-radius:12px;box-shadow:0 1px 3px rgba(11,21,48,.06);margin-bottom:22px;overflow:hidden;display:flex;flex-direction:column}
+.slide-header{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:16px;padding:15px 20px;background:var(--offwhite);border-bottom:1px solid var(--rule)}
+.slide-num{font-size:28px;font-weight:800;color:var(--rust);min-width:46px}
+.slide-eyebrow{font-size:10px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--navy);opacity:.6;margin:0 0 3px}
+.slide-title{font-size:clamp(18px,2.2vw,24px);font-weight:800;margin:0}
+.slide-meta{font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--rust);text-align:right}
+.slide-body{padding:18px 22px 10px;display:flex;flex-direction:column}
+.pill{display:inline-block;background:var(--navy);color:#fff;border-radius:999px;padding:2px 10px;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;margin-left:8px;vertical-align:middle}
+/* photo stage */
+.body{position:relative}
+.stage{position:relative;display:grid;grid-template-columns:1fr auto 1fr;gap:14px;align-items:center}
+.col{display:flex;flex-direction:column;justify-content:center;gap:6px;min-width:0}
+.imgwrap{height:560px}
+.col .box{max-width:440px;width:100%}.col:first-child{align-items:flex-end}.col:last-child{align-items:flex-start}
+.col.dense .box{font-size:12px;padding:5px 9px}.col.dense .box b{font-size:13px}
+body.present .col.dense .box{font-size:clamp(11px,.95vw,14px)}body.present .col.dense .box b{font-size:clamp(12px,1.05vw,15px)}
+.imgwrap{position:relative;max-height:100%;justify-self:center}
+.imgwrap img{display:block;height:100%;width:auto;max-width:100%;border:1px solid var(--rule);border-radius:8px;background:#fff}
+.mk{position:absolute;width:28px;height:28px;margin:-14px 0 0 -14px;border-radius:50%;background:rgba(139,58,46,.88);color:#fff;font-weight:800;font-size:13px;display:flex;align-items:center;justify-content:center;border:2px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,.35);opacity:0;transform:scale(.4);transition:opacity .25s,transform .25s}
+.mk.show{opacity:1;transform:scale(1)}
+.mk.lit{background:var(--gold-bright);color:var(--navy)}
+.box{background:#fff;border:1px solid var(--rule);border-left:4px solid var(--rust);border-radius:8px;padding:8px 11px;box-shadow:0 1px 3px rgba(11,21,48,.08);opacity:0;transform:translateY(8px);transition:opacity .25s,transform .25s;font-size:14px;line-height:1.4;cursor:pointer}
+.box.show{opacity:1;transform:none}
+.box.lit{border-left-color:var(--gold);box-shadow:0 8px 16px rgba(11,21,48,.14)}
+.box b{display:block;font-size:15px;font-weight:800;color:var(--navy);margin-bottom:2px}
+.box .n{display:inline-flex;width:22px;height:22px;border-radius:50%;background:var(--rust);color:#fff;font-size:12px;font-weight:800;align-items:center;justify-content:center;margin-right:6px;vertical-align:middle}
+.box .fact{display:block;color:var(--navy);margin:2px 0 0;padding:0;list-style:none}
+.box .fact li{position:relative;padding:2px 0 2px 16px}
+.box .fact .lab{font-weight:800;color:var(--rust)}
+.box .fact li.info{color:#555}.box .fact li.info .lab{color:#555}.box .fact .tag{display:inline-block;font-size:10px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#555;border:1px solid #bbb;border-radius:999px;padding:0 6px;vertical-align:middle}
+.box .fact li::before{content:"";position:absolute;left:2px;top:10px;width:6px;height:6px;border-radius:50%;background:var(--rust)}
+.box .fact.hid{color:transparent;border-bottom:1px dashed #999;user-select:none;height:1.3em;overflow:hidden}
+.box .fact.hid li{display:none}.box .fact.hid::before{content:"click to reveal";color:#777;font-size:12px}
+body.present .box.fold .fact{display:none}body.present .box.fold{opacity:.85}body.present .box.fold b::after{content:"  +";color:var(--rust);font-weight:800}
+body.present .box:not(.show),body.present .card:not(.show),body.present .bone:not(.show),body.present .mk:not(.show){pointer-events:none}
+.mk{cursor:pointer}
+
+/* Draw layer (Present): pen over the slide, or a blank board */
+#ink{position:fixed;inset:0;z-index:60;display:none}#ink.on{display:block}
+#ink canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:crosshair}
+#ink.board canvas{background:#fff}
+#inkbar{position:fixed;z-index:71;top:14px;left:50%;transform:translateX(-50%);display:none;align-items:center;gap:6px;background:rgba(11,21,48,.92);padding:6px 10px;border-radius:999px;box-shadow:0 6px 18px rgba(0,0,0,.25);white-space:nowrap}
+#ink.on+#inkbar{display:flex}
+#inkbar button{font:700 13px "Plus Jakarta Sans",system-ui,sans-serif;color:#fff;background:transparent;border:1px solid rgba(255,255,255,.4);border-radius:999px;height:34px;padding:0 12px;cursor:pointer}
+#inkbar button[aria-pressed="true"]{background:#fff;color:#0B1530}
+#inkbar .sw{width:30px;padding:0;border-radius:50%;border:2px solid rgba(255,255,255,.5)}
+#inkbar .sw[aria-pressed="true"]{border-color:#fff;box-shadow:0 0 0 2px #0B1530,0 0 0 4px #fff}
+#inkbar .sep{width:1px;height:22px;background:rgba(255,255,255,.3);margin:0 4px}
+#inkbar button:focus-visible,.present-bar button:focus-visible{outline:3px solid var(--gold-bright,#DCB45C);outline-offset:2px}
+
+/* Structure page: one structure, full screen */
+#sp{position:fixed;inset:0;z-index:80;background:var(--offwhite);display:none;flex-direction:column;font-family:"Plus Jakarta Sans",system-ui,sans-serif;color:var(--navy)}
+#sp.on{display:flex}
+.sp-head{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:18px;padding:1.6vh 3vw;background:#fff;border-bottom:1px solid var(--rule)}
+.sp-num{font-size:clamp(30px,3.4vw,48px);font-weight:800;color:var(--rust);min-width:50px}
+.sp-head h2{margin:0;font-size:clamp(22px,3vw,40px);font-weight:800;color:var(--navy)}
+.sp-ctl{display:flex;gap:8px}
+.sp-ctl button{font:700 14px "Plus Jakarta Sans",system-ui,sans-serif;border-radius:999px;border:1px solid var(--navy);background:#fff;color:var(--navy);height:40px;padding:0 16px;cursor:pointer}
+.sp-ctl button.close{background:var(--rust);border-color:var(--rust);color:#fff}
+.sp-ctl button:disabled{opacity:.35;cursor:default}
+.sp-ctl button:focus-visible{outline:3px solid var(--gold-bright);outline-offset:2px}
+.sp-body{flex:1;min-height:0;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:2.5vw;padding:2.5vh 3vw;align-items:center}
+.sp-img{position:relative;height:100%;min-height:0;display:flex;align-items:center;justify-content:center}
+.sp-img .wrap{position:relative;width:fit-content;max-width:100%;max-height:100%;line-height:0}
+.sp-img img{display:block;max-height:calc(100vh - 20vh);max-width:100%;width:auto!important;height:auto!important;border:1px solid var(--rule);border-radius:10px;background:#fff}
+.sp-img .mk{opacity:.35;transform:scale(.9)}
+.sp-img .mk.lit{opacity:1;transform:scale(1.35);background:var(--gold-bright);color:var(--navy);box-shadow:0 0 0 4px rgba(220,180,92,.35),0 2px 8px rgba(0,0,0,.35)}
+.sp-facts{background:#fff;border:1px solid var(--rule);border-radius:14px;box-shadow:0 8px 16px rgba(11,21,48,.08);padding:3vh 2.5vw;max-height:100%;overflow:auto}
+.sp-facts .fact{display:block;list-style:none;margin:0;padding:0;color:var(--navy)}
+.sp-facts .fact li{position:relative;padding:.6em 0 .6em 1.2em;font-size:clamp(16px,1.6vw,24px);line-height:1.45;border-bottom:1px solid var(--rule)}
+.sp-facts .fact li:last-child{border-bottom:0}
+.sp-facts .fact li::before{content:"";position:absolute;left:0;top:1.15em;width:8px;height:8px;border-radius:50%;background:var(--rust)}
+.sp-facts .fact .lab{font-weight:800;color:var(--rust)}
+.sp-facts .fact .tag{display:inline-block;font-size:.55em;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#555;border:1px solid #bbb;border-radius:999px;padding:0 8px;vertical-align:middle}
+.sp-facts .writeline{height:1.6em;border-bottom:1px solid #C9CED6;margin:0 0 10px;padding:0}
+.sp-facts .writeline::before{display:none}.sp-facts .fact li.writeline:last-child{border-bottom:1px solid #C9CED6}
+.sp-facts .sp-note{margin:0 0 12px;font-size:clamp(13px,1.1vw,16px);color:#555}
+.sp-foot{padding:1vh 3vw 1.6vh;font-size:clamp(12px,1vw,14px);color:#555}
+@media (max-width:760px){.sp-body{grid-template-columns:1fr;overflow:auto;align-items:start}.sp-img img{max-height:45vh}.sp-head{grid-template-columns:auto 1fr}.sp-ctl{grid-column:1/-1}}
+@media print{#sp{display:none!important}}
+
+.drawslide{display:grid;grid-template-columns:1fr auto;gap:2vw;align-items:start}
+.drawslide .cards{min-width:0}
+.drawref{margin:0;max-width:34vw;justify-self:end}
+.drawref img{display:block;max-width:100%;max-height:60vh;border:1px solid var(--rule);border-radius:8px;background:#fff}
+.drawref figcaption{font-size:12px;color:#555;margin-top:4px}
+@media (max-width:900px){.drawslide{grid-template-columns:1fr}.drawref{max-width:100%;justify-self:start}}
+
+.stage.wide{grid-template-columns:1fr auto 1fr}
+.stage.wide .imgwrap{height:auto;width:min(620px,52vw)}
+.stage.wide .imgwrap img{width:100%;height:auto;max-width:none}
+body.present .stage.wide{grid-template-columns:minmax(0,1fr) minmax(0,56vw) minmax(0,1fr)}
+body.present .stage.wide .imgwrap{height:auto;width:100%;align-self:center}
+body.present .col{justify-content:flex-start}body.present .col::before,body.present .col::after{content:"";margin:auto 0;flex:0 0 0}
+svg.lead{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}
+svg.lead line{stroke:var(--rust);stroke-width:2;opacity:0;transition:opacity .25s}
+svg.lead line.show{opacity:.9}svg.lead line.lit{stroke:var(--gold);stroke-width:3}
+/* bone attachment figures */
+.legend{display:flex;gap:18px;font-size:13px;font-weight:700;margin:0 0 8px}
+.o,.i{display:inline-flex;width:22px;height:22px;border-radius:50%;color:#fff;font-size:12px;font-weight:800;align-items:center;justify-content:center;margin-right:6px;vertical-align:middle}
+.o{background:#8B3A2E}.i{background:#1F4C8C}
+.bones{display:flex;flex-wrap:wrap;gap:14px;align-items:flex-start;justify-content:center}
+.bone{margin:0;background:#fff;border:1px solid var(--rule);border-radius:10px;padding:10px;box-shadow:0 1px 3px rgba(11,21,48,.08);opacity:0;transform:translateY(8px);transition:opacity .25s,transform .25s;cursor:pointer;max-width:100%;display:flex;flex-direction:column;align-items:center}
+.bone.show{opacity:1;transform:none}.bone.lit{border-color:var(--gold);box-shadow:0 8px 16px rgba(11,21,48,.14)}
+.bone img{display:block;height:300px;width:auto;max-width:100%}
+.bone figcaption{font-size:14px;line-height:1.4;margin-top:8px;text-align:left;width:100%}
+.bone figcaption b{display:block;font-size:16px;color:var(--navy);margin-bottom:2px}
+.bone figcaption .oi{display:block}.bone figcaption .nt{display:block;font-size:12px;color:#555}
+.bone figcaption.hid{color:transparent;height:1.3em;overflow:hidden;border-bottom:1px dashed #999}.bone figcaption.hid *{visibility:hidden}.bone figcaption.hid::before{content:"click for origin and insertion";color:#777;font-size:12px}
+body.present .bone img{height:min(46vh,420px)}
+/* flow charts */
+.flowwrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(300px,1fr);gap:16px;align-items:start}
+.flowsvg svg{width:100%;height:auto;max-height:640px;display:block}
+.flowcol{display:flex;flex-direction:column;gap:6px}
+.flowcol .box{font-size:13px}.flowcol .box b{font-size:14px}
+svg .seg{opacity:0;transition:opacity .25s}svg .seg.show{opacity:1}svg .seg.lit path:first-child{stroke:#DCB45C}svg .seg.lit text{fill:#08101F}
+body.present .flowsvg svg{max-height:calc(100vh - 230px)}
+body.present .flowcol{max-height:calc(100vh - 230px);overflow:auto}
+/* fill-in cards */
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(360px,1fr));gap:14px;align-content:start;padding:4px 0 10px}
+.grp{grid-column:1/-1;margin:8px 0 0;opacity:0;transition:opacity .25s}.grp.show{opacity:1}
+.grp{font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--rust)}
+.card{background:#fff;border:1px solid var(--rule);border-left:4px solid var(--rust);border-radius:8px;padding:14px 16px;box-shadow:0 1px 3px rgba(11,21,48,.08);opacity:0;transform:translateY(10px);transition:opacity .25s,transform .25s;font-size:18px;line-height:1.35;cursor:pointer}
+.card.show{opacity:1;transform:none}.card.lit{border-left-color:var(--gold);box-shadow:0 8px 16px rgba(11,21,48,.14)}
+.card .stem{font-weight:800;color:var(--navy)}
+.card .ans{display:block;margin-top:6px;color:var(--rust);font-weight:700;min-height:1.3em}
+.card .ans.hid{color:transparent;border-bottom:2px dashed #bbb}
+.figcap{font-size:12.5px;color:var(--navy);opacity:.78;text-align:center;margin:8px 0 0}
+.figcap strong{color:var(--rust);opacity:1}
+/* title hero */
+.title-page .slide-header{display:none}.title-page .slide-body{padding:0}
+.titlehero{position:relative;min-height:380px;background:var(--navy);display:flex;align-items:flex-end;overflow:hidden}
+.titlehero img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.28}
+.titlehero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,10,24,.15),rgba(6,10,24,.92))}
+.titletext{position:relative;z-index:2;color:#fff;padding:5vw 5vw 4vw;max-width:980px}
+.th-eyebrow{color:var(--gold-bright);font-weight:700;letter-spacing:.24em;text-transform:uppercase;font-size:13px;margin:0 0 10px}
+.th-title{font-size:clamp(28px,4.6vw,56px);font-weight:800;margin:0 0 8px;line-height:1.05}
+.th-title span{color:var(--gold-bright)}
+.th-sub{font-size:clamp(16px,2vw,26px);font-weight:600;opacity:.92;margin:0 0 14px}
+.th-lead{font-size:clamp(14px,1.5vw,19px);opacity:.9;margin:0 0 14px;max-width:60ch}
+.th-list{display:flex;flex-wrap:wrap;gap:8px 22px;font-size:14px;font-weight:600;opacity:.9;margin:0 0 16px}
+.th-by{font-size:13px;font-weight:700;letter-spacing:.12em;opacity:.85;margin:0}
+.foot{margin:8px max(16px,3vw) 30px;font-size:12px;color:var(--navy);opacity:.6;border-top:1px solid var(--rule);padding-top:12px}
+.foot-wrap{max-width:1180px;margin:0 auto}
+/* present mode */
+body.present{overflow:hidden;background:var(--navy)}
+body.present .site-header,body.present .foot,body.present .foot-wrap{display:none}
+body.present .deck{max-width:none;margin:0;padding:0}
+body.present .slide{display:none}
+body.present .slide.is-current{display:flex;flex-direction:column;position:fixed;inset:0;margin:0;border:0;border-radius:0;box-shadow:none;overflow:auto;background:#fff}
+body.present .slide-header{padding:1.6vh 3vw}
+body.present .slide-num{font-size:clamp(30px,3vw,44px)}
+body.present .slide-eyebrow{font-size:clamp(11px,1vw,14px)}
+body.present .slide-title{font-size:clamp(20px,2.4vw,32px)}
+body.present .slide-meta{font-size:clamp(11px,1vw,14px)}
+body.present .slide-body{flex:1;min-height:0;padding:1.6vh 2.5vw 90px}
+body.present .body{flex:1;min-height:0}
+body.present .stage{position:absolute;inset:0;grid-template-rows:100%}
+body.present .col{height:100%;overflow:auto;padding:4px}
+body.present .present-from{display:none}
+body.present .slide-meta{padding-right:180px}
+body.present .col.many .box{font-size:clamp(12px,1vw,15px);padding:6px 10px}body.present .col.many .box b{font-size:clamp(13px,1.1vw,16px)}body.present .col.many .box .fact li{padding:1px 0 1px 14px}
+body.present .imgwrap{height:100%}
+body.present .cards{grid-template-columns:repeat(auto-fill,minmax(380px,1fr))}
+body.present .card{font-size:clamp(16px,1.6vw,22px);padding:12px 18px}
+body.present .box{font-size:clamp(13px,1.15vw,17px)}body.present .box b{font-size:clamp(14px,1.25vw,19px)}
+body.present .col .box{max-width:520px}
+body.present .titlehero{min-height:100vh}
+.present-bar{position:fixed;z-index:70;left:50%;bottom:18px;transform:translateX(-50%);display:none;align-items:center;gap:10px;background:rgba(11,21,48,.92);color:#fff;padding:8px 12px;border-radius:999px;box-shadow:0 6px 18px rgba(0,0,0,.25);white-space:nowrap}
+body.present .present-bar{display:flex}
+.present-bar button{font-weight:700;font-size:16px;border:0;border-radius:999px;background:var(--rust);color:#fff;width:42px;height:42px;cursor:pointer}
+.present-bar button:hover{background:var(--rust-bright)}
+.present-bar .count{font-size:13px;font-weight:700;min-width:62px;text-align:center}
+.present-bar .txt{width:auto;padding:0 14px;font-size:13px;background:transparent;border:1px solid rgba(255,255,255,.4)}
+.present-bar .txt[aria-pressed="true"]{background:var(--gold-deep);border-color:var(--gold)}
+.present-exit-top{display:none;position:fixed;z-index:90;top:14px;right:16px;background:var(--rust);color:#fff;border:0;border-radius:8px;padding:11px 18px;font-weight:800;font-size:15px;cursor:pointer;box-shadow:0 4px 12px rgba(0,0,0,.3)}
+.present-exit-top:hover{background:var(--rust-bright)}
+body.present .present-exit-top{display:block}
+#help{position:fixed;right:16px;bottom:80px;background:#fff;border:1px solid var(--rule);border-radius:10px;padding:12px 16px;box-shadow:0 8px 16px rgba(0,0,0,.15);font-size:13px;display:none;max-width:340px;z-index:95;color:var(--navy)}
+#help.on{display:block}
+@media (max-width:860px){.body{height:auto}.stage{position:static;display:block}.imgwrap{height:auto}.imgwrap img{height:auto;width:100%}.col{height:auto;overflow:visible;margin:8px 0}.col .box{max-width:none}svg.lead{display:none}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+@media print{.present-bar,.present-exit-top,.hero-actions,#help{display:none}.slide{break-inside:avoid}}
+</style><style id="student-copy">
+.fact.blank{display:block;list-style:none;margin:6px 0 0;padding:0}
+.fact.blank .writeline{height:1.25em;border-bottom:1px solid #C9CED6;margin:0 0 6px}
+.ans.blank{display:block;margin-top:6px;min-height:1.3em;border-bottom:1px solid #C9CED6}
+figcaption.blank{display:block;min-height:2.4em;border-bottom:1px solid #C9CED6}
+.student-note{max-width:1100px;margin:10px auto 0;padding:10px 16px;font-size:.9rem;color:#5B6470}
+@media print{html,body{height:auto}body>*{display:none!important}body::before{content:"This deck is for viewing in class and on screen. Take your notes on the note sheet.";display:block;font-family:system-ui,sans-serif;font-size:14pt;padding:1in}}
+</style>
+</head><body>
+<a class="skip" href="#deck">Skip to slides</a>
+<header class="site-header"><div class="id"><span class="eyebrow">BIO 004 Human Anatomy &middot; Module 5 &middot; Walkthrough</span><h1>Nervous Tissue</h1></div><div class="hero-actions"><button class="btn" id="presentBtn" type="button">Present</button></div></header>
+<p class="student-note">Student copy. The structure facts and the fill-in answers are not in this file; they are given in class and on the walkthrough video. Write them on your note sheet.</p><main class="deck" id="deck"><article class="slide title-page" aria-label="Nervous Tissue, Part 1: The Neuron">
+<header class="slide-header"><span class="slide-num">00</span><div><h2 class="slide-title">Nervous Tissue, Part 1: The Neuron</h2></div><span class="slide-meta">Title</span></header>
+<div class="slide-body"><div class="titlehero"><img class="bg" src="img/m5-nervoustissue-hero-1.jpg" alt=""><div class="titletext"><p class="th-eyebrow">BIO 004 Human Anatomy &middot; Module 5</p><h2 class="th-title">Nervous Tissue, Part 1: The Neuron</h2><p class="th-sub">Walkthrough slides, built to match the note sheet</p><p class="th-lead">Competencies 173 to 176: the divisions of the nervous system, the parts of a neuron on the model and the lab slide, the synapse, and how neurons are classified. Fill in as we go.</p><div class="th-list"><span>A. The neuron model</span><span>B. The multipolar neuron slide</span></div><p class="th-by">Dr. Sharilyn Rennie</p></div></div></div>
+</article><article class="slide" aria-label="The neuron model">
+<header class="slide-header"><span class="slide-num">01</span><div><p class="slide-eyebrow">Nervous Tissue, Part 1: The Neuron</p><h2 class="slide-title"><span style="color:var(--rust)">A.</span> The neuron model</h2></div><div class="slide-meta">Competency 174, 178<br><button class="btn ghost present-from" type="button" style="margin-top:6px;padding:5px 10px;font-size:11px">Present from here</button></div></header>
+<div class="slide-body"><div class="body"><div class="stage wide"><div class="col many dense"><div class="box" data-step="2" data-g="p2" data-n="2" tabindex="0"><b><span class="n">2</span>Nucleus of the cell body</b><ul class="fact blank" aria-label="Write the notes for this structure on your note sheet"><li class="writeline"></li><li class="writeline"></li><li class="writeline"></li></ul></div><div class="box" data-step="6" data-g="p6" data-n="6" tabindex="0"><b><span class="n">6</span>Myelin sheath</b><ul class="fact blank" aria-label="Write the notes for this structure on your note sheet"><li class="writeline"></li><li class="writeline"></li><li class="writeline"></li></ul></div><div class="box" data-step="7" data-g="p7" data-n="7" tabindex="0"><b><span class="n">7</span>Node of Ranvier</b><ul class="fact blank" aria-label="Write the notes for this structure on your note sheet"><li class="writeline"></li><li class="writeline"></li><li class="writeline"></li></ul></div><div class="box" data-step="8" data-g="p8" data-n="8" tabindex="0"><b><span class="n">8</span>Nucleus of the Schwann cell</b><ul class="fact blank" aria-label="Write the notes for this structure on your note sheet"><li class="writeline"></li><li class="writeline"></li><li class="writeline"></li></ul></div><div class="box" data-step="9" data-g="p9" data-n="9" tabindex="0"><b><span class="n">9</span>Neurolemma</b><ul class="fact blank" aria-label="Write the notes for this structure on your note sheet"><li class="writeline"></li><li class="writeline"></li><li class="writeline"></li></ul></div><div class="box" data-step="10" data-g="p10" data-n="10" tabindex="0"><b><span class="n">10</span>Endoneurium</b><ul class="fact blank" aria-label="Write the notes for this structure on your note sheet"><li class="writeline"></li><li class="writeline"></li><li class="writeline"></li></ul></div></div><div class="imgwrap"><img src="img/m5-nervoustissue-neuron-model.jpg" alt="Neuron model with eleven numbered structures" loading="lazy"><span class="mk" data-step="1" data-g="p1" data-n="1" style="left:80.2%;top:4.2%">1</span><span class="mk" data-step="2" data-g="p2" data-n="2" style="left:21.6%;top:30.9%">2</span><span class="mk" data-step="3" data-g="p3" data-n="3" style="left:78.2%;top:48.3%">3</span><span class="mk" data-step="4" data-g="p4" data-n="4" style="left:78.2%;top:53.5%">4</span><span class="mk" data-step="5" data-g="p5" data-n="5" style="left:78.3%;top:74.2%">5</span><span class="mk" data-step="6" data-g="p6" data-n="6" style="left:21.3%;top:55.8%">6</span><span class="mk" data-step="7" data-g="p7" data-n="7" style="left:20.9%;top:43.9%">7</span><span class="mk" data-step="8" data-g="p8" data-n="8" style="left:21.7%;top:67.8%">8</span><span class="mk" data-step="9" data-g="p9" data-n="9" style="left:21.9%;top:77.7%">9</span><span class="mk" data-step="10" data-g="p10" data-n="10" style="left:22.4%;top:97.0%">10</span><span class="mk" data-step="11" data-g="p11" data-n="11" style="left:82.2%;top:25.6%">11</span></div><div class="col many"><div class="box" data-step="1" data-g="p1" data-n="1" tabindex="0"><b><span class="n">1</span>Dendrites</b><ul class="fact blank" aria-label="Write the notes for this structure on your note sheet"><li class="writeline"></li><li class="writeline"></li><li class="writeline"></li></ul></div><div class="box" data-step="3" data-g="p3" data-n="3" tabindex="0"><b><span class="n">3</span>Nissl bodies</b><ul class="fact blank" aria-label="Write the notes for this structure on your note sheet"><li class="writeline"></li><li class="writeline"></li><li class="writeline"></li></ul></div><div class="box" data-step="4" data-g="p4" data-n="4" tabindex="0"><b><span class="n">4</span>Axon hillock</b><ul class="fact blank" aria-label="Write the notes for this structure on your note sheet"><li class="writeline"></li><li class="writeline"></li><li class="writeline"></li></ul></div><div class="box" data-step="5" data-g="p5" data-n="5" tabindex="0"><b><span class="n">5</span>Axon</b><ul class="fact blank" aria-label="Write the notes for this structure on your note sheet"><li class="writeline"></li><li class="writeline"></li><li class="writeline"></li></ul></div><div class="box" data-step="11" data-g="p11" data-n="11" tabindex="0"><b><span class="n">11</span>Axon terminals</b><ul class="fact blank" aria-label="Write the notes for this structure on your note sheet"><li class="writeline"></li><li class="writeline"></li><li class="writeline"></li></ul></div></div></div><svg class="lead" aria-hidden="true"></svg></div><p class="figcap"><strong>Neuron model</strong> &middot; 11 structures &middot; in Present, each click drops the next pin; click a box or a pin to open that structure on its own page</p></div>
+</article><article class="slide" aria-label="The neuron model, fill in">
+<header class="slide-header"><span class="slide-num">02</span><div><p class="slide-eyebrow">Nervous Tissue, Part 1: The Neuron</p><h2 class="slide-title"><span style="color:var(--rust)">A.</span> The neuron model <span class="pill">fill in</span></h2></div><div class="slide-meta">Competency 174, 178<br><button class="btn ghost present-from" type="button" style="margin-top:6px;padding:5px 10px;font-size:11px">Present from here</button></div></header>
+<div class="slide-body"><div class="cards"><h2 class="grp" data-step="1" data-g="g1">The signal, in order</h2><div class="card" data-step="1" data-g="g1" tabindex="0"><span class="stem">1.</span><span class="ans blank" aria-label="Write the answer on your note sheet"></span></div><div class="card" data-step="2" tabindex="0"><span class="stem">2.</span><span class="ans blank" aria-label="Write the answer on your note sheet"></span></div><div class="card" data-step="3" tabindex="0"><span class="stem">3.</span><span class="ans blank" aria-label="Write the answer on your note sheet"></span></div><div class="card" data-step="4" tabindex="0"><span class="stem">4.</span><span class="ans blank" aria-label="Write the answer on your note sheet"></span></div><div class="card" data-step="5" tabindex="0"><span class="stem">5.</span><span class="ans blank" aria-label="Write the answer on your note sheet"></span></div></div>
+<p class="figcap"><strong>The signal, in order</strong> &middot; in Present, each click write it on the note sheet</p></div>
+</article><article class="slide" aria-label="The neuron model, fill in">
+<header class="slide-header"><span class="slide-num">03</span><div><p class="slide-eyebrow">Nervous Tissue, Part 1: The Neuron</p><h2 class="slide-title"><span style="color:var(--rust)">A.</span> The neuron model <span class="pill">fill in</span></h2></div><div class="slide-meta">Competency 174, 178<br><button class="btn ghost present-from" type="button" style="margin-top:6px;padding:5px 10px;font-size:11px">Present from here</button></div></header>
+<div class="slide-body"><div class="cards"><div class="card" data-step="1" tabindex="0"><span class="stem">CNS</span><span class="ans blank" aria-label="Write the answer on your note sheet"></span></div><div class="card" data-step="2" tabindex="0"><span class="stem">PNS</span><span class="ans blank" aria-label="Write the answer on your note sheet"></span></div><div class="card" data-step="3" tabindex="0"><span class="stem">Afferent / efferent</span><span class="ans blank" aria-label="Write the answer on your note sheet"></span></div><div class="card" data-step="4" tabindex="0"><span class="stem">Somatic motor runs</span><span class="ans blank" aria-label="Write the answer on your note sheet"></span></div><div class="card" data-step="5" tabindex="0"><span class="stem">Autonomic motor runs</span><span class="ans blank" aria-label="Write the answer on your note sheet"></span></div><div class="card" data-step="6" tabindex="0"><span class="stem">Enteric runs</span><span class="ans blank" aria-label="Write the answer on your note sheet"></span></div></div>
+<p class="figcap"><strong>Divisions of the nervous system</strong> &middot; in Present, each click write it on the note sheet</p></div>
+</article><article class="slide" aria-label="The multipolar neuron slide">
+<header class="slide-header"><span class="slide-num">04</span><div><p class="slide-eyebrow">Nervous Tissue, Part 1: The Neuron</p><h2 class="slide-title"><span style="color:var(--rust)">B.</span> The multipolar neuron slide</h2></div><div class="slide-meta">Competency 174, 176, 177<br><button class="btn ghost present-from" type="button" style="margin-top:6px;padding:5px 10px;font-size:11px">Present from here</button></div></header>
+<div class="slide-body"><div class="body"><div class="stage wide"><div class="col"><div class="box" data-step="1" data-g="p1" data-n="1" tabindex="0"><b><span class="n">1</span>Dendrite</b><ul class="fact blank" aria-label="Write the notes for this structure on your note sheet"><li class="writeline"></li><li class="writeline"></li><li class="writeline"></li></ul></div><div class="box" data-step="2" data-g="p2" data-n="2" tabindex="0"><b><span class="n">2</span>Soma (cell body)</b><ul class="fact blank" aria-label="Write the notes for this structure on your note sheet"><li class="writeline"></li><li class="writeline"></li><li class="writeline"></li></ul></div><div class="box" data-step="6" data-g="p6" data-n="6" tabindex="0"><b><span class="n">6</span>Nuclei of neuroglia</b><ul class="fact blank" aria-label="Write the notes for this structure on your note sheet"><li class="writeline"></li><li class="writeline"></li><li class="writeline"></li></ul></div></div><div class="imgwrap"><img src="img/m5-nervoustissue-multipolar.jpg" alt="Multipolar neuron smear with six numbered structures" loading="lazy"><span class="mk" data-step="1" data-g="p1" data-n="1" style="left:15.4%;top:25.5%">1</span><span class="mk" data-step="2" data-g="p2" data-n="2" style="left:15.4%;top:66.3%">2</span><span class="mk" data-step="3" data-g="p3" data-n="3" style="left:84.6%;top:42.1%">3</span><span class="mk" data-step="4" data-g="p4" data-n="4" style="left:84.6%;top:25.5%">4</span><span class="mk" data-step="5" data-g="p5" data-n="5" style="left:84.6%;top:88.9%">5</span><span class="mk" data-step="6" data-g="p6" data-n="6" style="left:15.4%;top:42.7%">6</span></div><div class="col"><div class="box" data-step="3" data-g="p3" data-n="3" tabindex="0"><b><span class="n">3</span>Nucleus</b><ul class="fact blank" aria-label="Write the notes for this structure on your note sheet"><li class="writeline"></li><li class="writeline"></li><li class="writeline"></li></ul></div><div class="box" data-step="4" data-g="p4" data-n="4" tabindex="0"><b><span class="n">4</span>Cytoplasm</b><ul class="fact blank" aria-label="Write the notes for this structure on your note sheet"><li class="writeline"></li><li class="writeline"></li><li class="writeline"></li></ul></div><div class="box" data-step="5" data-g="p5" data-n="5" tabindex="0"><b><span class="n">5</span>Axon</b><ul class="fact blank" aria-label="Write the notes for this structure on your note sheet"><li class="writeline"></li><li class="writeline"></li><li class="writeline"></li></ul></div></div></div><svg class="lead" aria-hidden="true"></svg></div><p class="figcap"><strong>Multipolar neuron and neuroglia, lab slide</strong> &middot; 6 structures &middot; in Present, each click drops the next pin; click a box or a pin to open that structure on its own page</p></div>
+</article><article class="slide" aria-label="The multipolar neuron slide, fill in">
+<header class="slide-header"><span class="slide-num">05</span><div><p class="slide-eyebrow">Nervous Tissue, Part 1: The Neuron</p><h2 class="slide-title"><span style="color:var(--rust)">B.</span> The multipolar neuron slide <span class="pill">fill in</span></h2></div><div class="slide-meta">Competency 174, 176, 177<br><button class="btn ghost present-from" type="button" style="margin-top:6px;padding:5px 10px;font-size:11px">Present from here</button></div></header>
+<div class="slide-body"><div class="cards"><div class="card" data-step="1" tabindex="0"><span class="stem">Many dendrites, one axon</span><span class="ans blank" aria-label="Write the answer on your note sheet"></span></div><div class="card" data-step="2" tabindex="0"><span class="stem">One dendrite, one axon</span><span class="ans blank" aria-label="Write the answer on your note sheet"></span></div><div class="card" data-step="3" tabindex="0"><span class="stem">One process that splits like a T</span><span class="ans blank" aria-label="Write the answer on your note sheet"></span></div></div>
+<p class="figcap"><strong>Classify by shape</strong> &middot; in Present, each click write it on the note sheet</p></div>
+</article><article class="slide" aria-label="The multipolar neuron slide, fill in">
+<header class="slide-header"><span class="slide-num">06</span><div><p class="slide-eyebrow">Nervous Tissue, Part 1: The Neuron</p><h2 class="slide-title"><span style="color:var(--rust)">B.</span> The multipolar neuron slide <span class="pill">fill in</span></h2></div><div class="slide-meta">Competency 174, 176, 177<br><button class="btn ghost present-from" type="button" style="margin-top:6px;padding:5px 10px;font-size:11px">Present from here</button></div></header>
+<div class="slide-body"><div class="cards"><div class="card" data-step="1" tabindex="0"><span class="stem">Sensory (afferent)</span><span class="ans blank" aria-label="Write the answer on your note sheet"></span></div><div class="card" data-step="2" tabindex="0"><span class="stem">Motor (efferent)</span><span class="ans blank" aria-label="Write the answer on your note sheet"></span></div><div class="card" data-step="3" tabindex="0"><span class="stem">Interneuron</span><span class="ans blank" aria-label="Write the answer on your note sheet"></span></div></div>
+<p class="figcap"><strong>Classify by direction</strong> &middot; in Present, each click write it on the note sheet</p></div>
+</article><article class="slide" aria-label="The multipolar neuron slide, fill in">
+<header class="slide-header"><span class="slide-num">07</span><div><p class="slide-eyebrow">Nervous Tissue, Part 1: The Neuron</p><h2 class="slide-title"><span style="color:var(--rust)">B.</span> The multipolar neuron slide <span class="pill">fill in</span></h2></div><div class="slide-meta">Competency 174, 176, 177<br><button class="btn ghost present-from" type="button" style="margin-top:6px;padding:5px 10px;font-size:11px">Present from here</button></div></header>
+<div class="slide-body"><div class="cards"><div class="card" data-step="1" tabindex="0"><span class="stem">Swelling at the tip of the terminal</span><span class="ans blank" aria-label="Write the answer on your note sheet"></span></div><div class="card" data-step="2" tabindex="0"><span class="stem">Sacs of neurotransmitter</span><span class="ans blank" aria-label="Write the answer on your note sheet"></span></div><div class="card" data-step="3" tabindex="0"><span class="stem">Gap between the cells</span><span class="ans blank" aria-label="Write the answer on your note sheet"></span></div><div class="card" data-step="4" tabindex="0"><span class="stem">Named for the landing site</span><span class="ans blank" aria-label="Write the answer on your note sheet"></span></div></div>
+<p class="figcap"><strong>The synapse</strong> &middot; in Present, each click write it on the note sheet</p></div>
+</article><article class="slide title-page" aria-label="Nervous Tissue, Part 2: Nerve, Cord and Glia">
+<header class="slide-header"><span class="slide-num">00</span><div><h2 class="slide-title">Nervous Tissue, Part 2: Nerve, Cord and Glia</h2></div><span class="slide-meta">Title</span></header>
+<div class="slide-body"><div class="titlehero"><img class="bg" src="img/m5-nervoustissue-hero-2.jpg" alt=""><div class="titletext"><p class="th-eyebrow">BIO 004 Human Anatomy &middot; Module 5</p><h2 class="th-title">Nervous Tissue, Part 2: Nerve, Cord and Glia</h2><p class="th-sub">Walkthrough slides, built to match the note sheet</p><p class="th-lead">Competencies 177 and 178, with the nerve and spinal cord slides from the lab list: the wrappings of a nerve, the cord in cross section, the six glial cells, and PNS versus CNS myelination.</p><div class="th-list"><span>C. Nerve, cross section</span><span>D. Spinal cord, cross section</span></div><p class="th-by">Dr. Sharilyn Rennie</p></div></div></div>
+</article><article class="slide" aria-label="Nerve, cross section">
+<header class="slide-header"><span class="slide-num">08</span><div><p class="slide-eyebrow">Nervous Tissue, Part 2: Nerve, Cord and Glia</p><h2 class="slide-title"><span style="color:var(--rust)">C.</span> Nerve, cross section</h2></div><div class="slide-meta">Competency 178, 179<br><button class="btn ghost present-from" type="button" style="margin-top:6px;padding:5px 10px;font-size:11px">Present from here</button></div></header>
+<div class="slide-body"><div class="body"><div class="stage"><div class="col"><div class="box" data-step="1" data-g="p1" data-n="1" tabindex="0"><b><span class="n">1</span>Fascicle</b><ul class="fact blank" aria-label="Write the notes for this structure on your note sheet"><li class="writeline"></li><li class="writeline"></li><li class="writeline"></li></ul></div><div class="box" data-step="2" data-g="p2" data-n="2" tabindex="0"><b><span class="n">2</span>Perineurium</b><ul class="fact blank" aria-label="Write the notes for this structure on your note sheet"><li class="writeline"></li><li class="writeline"></li><li class="writeline"></li></ul></div><div class="box" data-step="4" data-g="p4" data-n="4" tabindex="0"><b><span class="n">4</span>Adipose tissue in the epineurium</b><ul class="fact blank" aria-label="Write the notes for this structure on your note sheet"><li class="writeline"></li><li class="writeline"></li><li class="writeline"></li></ul></div></div><div class="imgwrap"><img src="img/m5-nervoustissue-nerve-xs.jpg" alt="Peripheral nerve in cross section with four numbered structures" loading="lazy"><span class="mk" data-step="1" data-g="p1" data-n="1" style="left:30.3%;top:45.1%">1</span><span class="mk" data-step="2" data-g="p2" data-n="2" style="left:11.2%;top:48.2%">2</span><span class="mk" data-step="3" data-g="p3" data-n="3" style="left:73.7%;top:22.6%">3</span><span class="mk" data-step="4" data-g="p4" data-n="4" style="left:47.4%;top:81.0%">4</span></div><div class="col"><div class="box" data-step="3" data-g="p3" data-n="3" tabindex="0"><b><span class="n">3</span>Epineurium</b><ul class="fact blank" aria-label="Write the notes for this structure on your note sheet"><li class="writeline"></li><li class="writeline"></li><li class="writeline"></li></ul></div></div></div><svg class="lead" aria-hidden="true"></svg></div><p class="figcap"><strong>Peripheral nerve, cross section</strong> &middot; 4 structures &middot; in Present, each click drops the next pin; click a box or a pin to open that structure on its own page</p></div>
+</article><article class="slide" aria-label="Nerve, cross section, fill in">
+<header class="slide-header"><span class="slide-num">09</span><div><p class="slide-eyebrow">Nervous Tissue, Part 2: Nerve, Cord and Glia</p><h2 class="slide-title"><span style="color:var(--rust)">C.</span> Nerve, cross section <span class="pill">fill in</span></h2></div><div class="slide-meta">Competency 178, 179<br><button class="btn ghost present-from" type="button" style="margin-top:6px;padding:5px 10px;font-size:11px">Present from here</button></div></header>
+<div class="slide-body"><div class="cards"><h2 class="grp" data-step="1" data-g="g1">Nerve wrappings, inside out</h2><div class="card" data-step="1" data-g="g1" tabindex="0"><span class="stem">1.</span><span class="ans blank" aria-label="Write the answer on your note sheet"></span></div><div class="card" data-step="2" tabindex="0"><span class="stem">2.</span><span class="ans blank" aria-label="Write the answer on your note sheet"></span></div><div class="card" data-step="3" tabindex="0"><span class="stem">3.</span><span class="ans blank" aria-label="Write the answer on your note sheet"></span></div></div>
+<p class="figcap"><strong>Nerve wrappings, inside out</strong> &middot; in Present, each click write it on the note sheet</p></div>
+</article><article class="slide" aria-label="Nerve, cross section, fill in">
+<header class="slide-header"><span class="slide-num">10</span><div><p class="slide-eyebrow">Nervous Tissue, Part 2: Nerve, Cord and Glia</p><h2 class="slide-title"><span style="color:var(--rust)">C.</span> Nerve, cross section <span class="pill">fill in</span></h2></div><div class="slide-meta">Competency 178, 179<br><button class="btn ghost present-from" type="button" style="margin-top:6px;padding:5px 10px;font-size:11px">Present from here</button></div></header>
+<div class="slide-body"><div class="cards"><div class="card" data-step="1" tabindex="0"><span class="stem">PNS myelin is made by</span><span class="ans blank" aria-label="Write the answer on your note sheet"></span></div><div class="card" data-step="2" tabindex="0"><span class="stem">CNS myelin is made by</span><span class="ans blank" aria-label="Write the answer on your note sheet"></span></div><div class="card" data-step="3" tabindex="0"><span class="stem">Neurolemma</span><span class="ans blank" aria-label="Write the answer on your note sheet"></span></div><div class="card" data-step="4" tabindex="0"><span class="stem">A cut axon can regrow in the</span><span class="ans blank" aria-label="Write the answer on your note sheet"></span></div><div class="card" data-step="5" tabindex="0"><span class="stem">CNS regrowth is limited because</span><span class="ans blank" aria-label="Write the answer on your note sheet"></span></div></div>
+<p class="figcap"><strong>PNS and CNS myelination</strong> &middot; in Present, each click write it on the note sheet</p></div>
+</article><article class="slide" aria-label="Spinal cord, cross section">
+<header class="slide-header"><span class="slide-num">11</span><div><p class="slide-eyebrow">Nervous Tissue, Part 2: Nerve, Cord and Glia</p><h2 class="slide-title"><span style="color:var(--rust)">D.</span> Spinal cord, cross section</h2></div><div class="slide-meta">Competency 179, 180<br><button class="btn ghost present-from" type="button" style="margin-top:6px;padding:5px 10px;font-size:11px">Present from here</button></div></header>
+<div class="slide-body"><div class="body"><div class="stage wide"><div class="col"><div class="box" data-step="1" data-g="p1" data-n="1" tabindex="0"><b><span class="n">1</span>Dorsal (posterior) horn</b><ul class="fact blank" aria-label="Write the notes for this structure on your note sheet"><li class="writeline"></li><li class="writeline"></li><li class="writeline"></li></ul></div><div class="box" data-step="2" data-g="p2" data-n="2" tabindex="0"><b><span class="n">2</span>Ventral (anterior) horn</b><ul class="fact blank" aria-label="Write the notes for this structure on your note sheet"><li class="writeline"></li><li class="writeline"></li><li class="writeline"></li></ul></div><div class="box" data-step="3" data-g="p3" data-n="3" tabindex="0"><b><span class="n">3</span>Central canal</b><ul class="fact blank" aria-label="Write the notes for this structure on your note sheet"><li class="writeline"></li><li class="writeline"></li><li class="writeline"></li></ul></div></div><div class="imgwrap"><img src="img/m5-nervoustissue-cord-xs.jpg" alt="Spinal cord in cross section with the dorsal root ganglion, five numbered structures" loading="lazy"><span class="mk" data-step="1" data-g="p1" data-n="1" style="left:31.0%;top:46.8%">1</span><span class="mk" data-step="2" data-g="p2" data-n="2" style="left:26.8%;top:74.2%">2</span><span class="mk" data-step="3" data-g="p3" data-n="3" style="left:16.2%;top:61.0%">3</span><span class="mk" data-step="4" data-g="p4" data-n="4" style="left:51.2%;top:41.9%">4</span><span class="mk" data-step="5" data-g="p5" data-n="5" style="left:84.5%;top:54.8%">5</span></div><div class="col"><div class="box" data-step="4" data-g="p4" data-n="4" tabindex="0"><b><span class="n">4</span>White matter</b><ul class="fact blank" aria-label="Write the notes for this structure on your note sheet"><li class="writeline"></li><li class="writeline"></li><li class="writeline"></li></ul></div><div class="box" data-step="5" data-g="p5" data-n="5" tabindex="0"><b><span class="n">5</span>Dorsal root ganglion</b><ul class="fact blank" aria-label="Write the notes for this structure on your note sheet"><li class="writeline"></li><li class="writeline"></li><li class="writeline"></li></ul></div></div></div><svg class="lead" aria-hidden="true"></svg></div><p class="figcap"><strong>Spinal cord and dorsal root ganglion, lab slide</strong> &middot; 5 structures &middot; in Present, each click drops the next pin; click a box or a pin to open that structure on its own page</p></div>
+</article><article class="slide" aria-label="Spinal cord, cross section, fill in">
+<header class="slide-header"><span class="slide-num">12</span><div><p class="slide-eyebrow">Nervous Tissue, Part 2: Nerve, Cord and Glia</p><h2 class="slide-title"><span style="color:var(--rust)">D.</span> Spinal cord, cross section <span class="pill">fill in</span></h2></div><div class="slide-meta">Competency 179, 180<br><button class="btn ghost present-from" type="button" style="margin-top:6px;padding:5px 10px;font-size:11px">Present from here</button></div></header>
+<div class="slide-body"><div class="cards"><div class="card" data-step="1" tabindex="0"><span class="stem">Gray matter is made of</span><span class="ans blank" aria-label="Write the answer on your note sheet"></span></div><div class="card" data-step="2" tabindex="0"><span class="stem">White matter is made of</span><span class="ans blank" aria-label="Write the answer on your note sheet"></span></div><div class="card" data-step="3" tabindex="0"><span class="stem">In the cord</span><span class="ans blank" aria-label="Write the answer on your note sheet"></span></div><div class="card" data-step="4" tabindex="0"><span class="stem">Lateral horn, T1 to L2</span><span class="ans blank" aria-label="Write the answer on your note sheet"></span></div></div>
+<p class="figcap"><strong>Gray and white matter</strong> &middot; in Present, each click write it on the note sheet</p></div>
+</article><article class="slide" aria-label="Spinal cord, cross section, fill in">
+<header class="slide-header"><span class="slide-num">13</span><div><p class="slide-eyebrow">Nervous Tissue, Part 2: Nerve, Cord and Glia</p><h2 class="slide-title"><span style="color:var(--rust)">D.</span> Spinal cord, cross section <span class="pill">fill in</span></h2></div><div class="slide-meta">Competency 179, 180<br><button class="btn ghost present-from" type="button" style="margin-top:6px;padding:5px 10px;font-size:11px">Present from here</button></div></header>
+<div class="slide-body"><div class="cards"><div class="card" data-step="1" tabindex="0"><span class="stem">Cluster of cell bodies: CNS / PNS</span><span class="ans blank" aria-label="Write the answer on your note sheet"></span></div><div class="card" data-step="2" tabindex="0"><span class="stem">Bundle of axons: CNS / PNS</span><span class="ans blank" aria-label="Write the answer on your note sheet"></span></div></div>
+<p class="figcap"><strong>CNS and PNS terms</strong> &middot; in Present, each click write it on the note sheet</p></div>
+</article><article class="slide" aria-label="Spinal cord, cross section, fill in">
+<header class="slide-header"><span class="slide-num">14</span><div><p class="slide-eyebrow">Nervous Tissue, Part 2: Nerve, Cord and Glia</p><h2 class="slide-title"><span style="color:var(--rust)">D.</span> Spinal cord, cross section <span class="pill">fill in</span></h2></div><div class="slide-meta">Competency 179, 180<br><button class="btn ghost present-from" type="button" style="margin-top:6px;padding:5px 10px;font-size:11px">Present from here</button></div></header>
+<div class="slide-body"><div class="cards"><div class="card" data-step="1" tabindex="0"><span class="stem">Astrocytes (CNS)</span><span class="ans blank" aria-label="Write the answer on your note sheet"></span></div><div class="card" data-step="2" tabindex="0"><span class="stem">Oligodendrocytes (CNS)</span><span class="ans blank" aria-label="Write the answer on your note sheet"></span></div><div class="card" data-step="3" tabindex="0"><span class="stem">Microglia (CNS)</span><span class="ans blank" aria-label="Write the answer on your note sheet"></span></div><div class="card" data-step="4" tabindex="0"><span class="stem">Ependymal cells (CNS)</span><span class="ans blank" aria-label="Write the answer on your note sheet"></span></div><div class="card" data-step="5" tabindex="0"><span class="stem">Schwann cells (PNS)</span><span class="ans blank" aria-label="Write the answer on your note sheet"></span></div><div class="card" data-step="6" tabindex="0"><span class="stem">Satellite cells (PNS)</span><span class="ans blank" aria-label="Write the answer on your note sheet"></span></div></div>
+<p class="figcap"><strong>The six glia: sort them and give the job</strong> &middot; in Present, each click write it on the note sheet</p></div>
+</article></main>
+<div id="sp" role="dialog" aria-modal="true" aria-labelledby="spName">
+<div class="sp-head"><span class="sp-num" id="spNum"></span><div><p class="slide-eyebrow" id="spEyebrow" style="display:block"></p><h2 id="spName"></h2></div>
+<div class="sp-ctl"><button type="button" id="spPrev" aria-label="Previous structure">&#8249; Previous</button><button type="button" id="spNext" aria-label="Next structure">Next &#8250;</button><button type="button" id="spClose" class="close">Back to slide</button></div></div>
+<div class="sp-body"><div class="sp-img"><div class="wrap" id="spWrap"><img id="spImg" alt=""></div></div><div class="sp-facts" id="spFacts"></div></div>
+<p class="sp-foot">Left and right arrows move between structures on this slide. Esc goes back to the slide.</p>
+</div>
+<div class="present-bar" role="group" aria-label="Presentation controls"><button type="button" class="prev" aria-label="Back one reveal or slide">&#8249;</button><span class="count" id="presentCount">1 / 16</span><button type="button" class="next" aria-label="Next reveal or slide">&#8250;</button><button type="button" class="txt" id="pAll">Reveal all</button><button type="button" class="txt" id="pReset">Reset</button><button type="button" class="txt" id="pMode" aria-pressed="false">Facts: hidden until click</button><button type="button" class="txt" id="pDraw" aria-pressed="false">Draw</button><button type="button" class="txt" id="pHelp" aria-expanded="false">?</button><button type="button" class="txt exit" aria-label="Exit presentation and return to the lecture page">Back to lecture</button></div>
+<button type="button" id="exitTop" class="present-exit-top" aria-label="Exit presentation and return to the lecture page">&#10005;&nbsp; Back to lecture</button>
+<div id="ink" aria-hidden="true"><canvas id="inkc"></canvas></div>
+<div id="inkbar" role="toolbar" aria-label="Drawing tools">
+<button type="button" class="sw" data-c="#1E3D4C" style="background:#1E3D4C" aria-label="Navy pen" aria-pressed="true"></button>
+<button type="button" class="sw" data-c="#A0522D" style="background:#A0522D" aria-label="Terra cotta pen" aria-pressed="false"></button>
+<button type="button" class="sw" data-c="#B8924A" style="background:#B8924A" aria-label="Gold pen" aria-pressed="false"></button>
+<button type="button" class="sw" data-c="#111111" style="background:#111" aria-label="Black pen" aria-pressed="false"></button>
+<span class="sep"></span>
+<button type="button" id="inkThin" aria-pressed="true" aria-label="Thin line">Thin</button>
+<button type="button" id="inkThick" aria-pressed="false" aria-label="Thick line">Thick</button>
+<button type="button" id="inkErase" aria-pressed="false">Eraser</button>
+<span class="sep"></span>
+<button type="button" id="inkUndo">Undo</button>
+<button type="button" id="inkClear">Clear</button>
+<button type="button" id="inkBoard" aria-pressed="false" aria-label="Switch between drawing over the slide and a blank whiteboard">Blank board</button>
+<span class="sep"></span>
+<button type="button" id="inkClose" aria-label="Close the pen and go back to the slide">Done</button>
+</div>
+<div id="help" role="dialog" aria-label="Keyboard help"><b>In Present</b><br>&rarr; space Enter: next reveal, then next slide<br>&larr; Backspace: undo the last reveal, then back a slide<br>N: skip to the next slide<br>A: reveal everything on this slide<br>R: reset this slide<br>Home / End: first / last slide<br>D: pen on or off (draw over the slide, or switch to a blank board; drawings stay with their slide)<br>Esc: close the pen, then back to the lecture page<br><br>Click any structure box or pin to open that structure on its own page with the photo and the pin; left and right arrows step through the structures from there, Esc comes back. Click a card to reveal its answer and write it on the note sheet</div>
+<div id="sr" aria-live="polite" style="position:absolute;left:-9999px"></div>
+<div class="foot-wrap"><p class="foot">Dr. Sharilyn Rennie &middot; BIO 004 Human Anatomy &middot; Solano Community College &middot; Photos: lab models and slides. Facts come from the Module 5 lecture notes packet.</p></div>
+<script>
+(function(){
+const slides=[...document.querySelectorAll('.slide')];let i=0;let present=false;let instructor=false;
+const count=document.getElementById('presentCount');
+function steps(s){return [...s.querySelectorAll('[data-step]')].sort((a,b)=>+a.dataset.step-+b.dataset.step)}
+function lit(s,el){s.querySelectorAll('.lit').forEach(x=>x.classList.remove('lit'));if(!el)return;el.classList.add('lit');const g=el.dataset.g;if(g)s.querySelectorAll('[data-g="'+g+'"]').forEach(x=>x.classList.add('lit'));
+ const box=el.classList.contains('box')?el:(g?s.querySelector('.box[data-g="'+g+'"]'):null);if(present&&box){s.querySelectorAll('.box').forEach(b=>b.classList.toggle('fold',b!==box&&b.classList.contains('show')&&!b.querySelector('.hid')));requestAnimationFrame(()=>layout(s));}}
+function revealAll(s){steps(s).forEach(x=>x.classList.add('show'));s.querySelectorAll('.hid').forEach(x=>x.classList.remove('hid'));s.querySelectorAll('.fold').forEach(x=>x.classList.remove('fold'));lit(s,null);requestAnimationFrame(()=>layout(s))}
+function resetSlide(s){steps(s).forEach(x=>x.classList.remove('show'));s.querySelectorAll('.fact,.ans').forEach(x=>x.classList.add('hid'));s.querySelectorAll('.fold').forEach(x=>x.classList.remove('fold'));lit(s,null)}
+function layout(s){const w=s.querySelector('.imgwrap');if(!w)return;const img=w.querySelector('img');const svg=s.querySelector('svg.lead');const body=s.querySelector('.body');
+ if(!img.complete||!img.naturalWidth){img.addEventListener('load',()=>layout(s),{once:true});return;}
+ const br=body.getBoundingClientRect(),ir=img.getBoundingClientRect();svg.innerHTML='';
+ s.querySelectorAll('.box').forEach(b=>{const n=b.dataset.n;w.querySelectorAll('.mk[data-n="'+n+'"]').forEach(mk=>{
+  const mr=mk.getBoundingClientRect(),bb=b.getBoundingClientRect();
+  const x1=mr.left+mr.width/2-br.left,y1=mr.top+mr.height/2-br.top;
+  const left=bb.left+bb.width/2<ir.left+ir.width/2;
+  const x2=(left?bb.right:bb.left)-br.left,y2=bb.top+Math.min(bb.height/2,16)-br.top;
+  const l=document.createElementNS('http://www.w3.org/2000/svg','line');l.setAttribute('x1',x1);l.setAttribute('y1',y1);l.setAttribute('x2',x2);l.setAttribute('y2',y2);l.dataset.step=b.dataset.step;l.dataset.g=b.dataset.g;
+  if(b.classList.contains('show'))l.classList.add('show');if(b.classList.contains('lit'))l.classList.add('lit');svg.appendChild(l);});});}
+function layoutAll(){slides.forEach(layout)}
+function show(n){slides[i].classList.remove('is-current');i=Math.max(0,Math.min(slides.length-1,n));slides[i].classList.add('is-current');
+ if(ink.classList.contains('on'))inkDraw(); count.textContent=(i+1)+' / '+slides.length;location.hash='s'+(i+1);requestAnimationFrame(()=>layout(slides[i]));if(instructor)revealAll(slides[i]);}
+function next(){const s=slides[i];const st=steps(s);
+ if(!instructor){const shown=st.filter(x=>x.classList.contains('show')&&(x.classList.contains('box')||x.classList.contains('card')||x.classList.contains('bone')));const last=shown[shown.length-1];const f=last&&last.querySelector('.hid');if(f){f.classList.remove('hid');lit(s,last);return;}}
+ const hidden=st.find(x=>!x.classList.contains('show'));
+ if(hidden){const g=hidden.dataset.g;(g?st.filter(x=>x.dataset.g===g):[hidden]).forEach(x=>x.classList.add('show'));lit(s,hidden);
+   const sr=document.getElementById('sr');const b=hidden.querySelector('b,.stem,img');if(sr&&b)sr.textContent=b.textContent||b.alt;return;}
+ const fact=s.querySelector('.hid');if(fact&&!instructor){fact.classList.remove('hid');lit(s,fact.closest('[data-step]'));return;}
+ if(i<slides.length-1)show(i+1);}
+function prev(){const s=slides[i];const st=steps(s).filter(x=>x.classList.contains('show'));
+ if(st.length){const last=st[st.length-1];const g=last.dataset.g;(g?st.filter(x=>x.dataset.g===g):[last]).forEach(x=>{x.classList.remove('show');x.querySelectorAll('.fact,.ans').forEach(f=>f.classList.add('hid'))});lit(s,null);return;}
+ if(i>0)show(i-1);}
+function enterPresent(fromSlide){present=true;document.body.classList.add('present');slides.forEach(s=>{if(!instructor)resetSlide(s)});show(fromSlide||0);document.getElementById('presentBtn').focus();}
+function exitPresent(){present=false;inkOpen(false);document.body.classList.remove('present');slides[i].classList.remove('is-current');slides.forEach(revealAll);requestAnimationFrame(layoutAll);slides[i].scrollIntoView({block:'start'});}
+document.addEventListener('keydown',ev=>{if(!present)return;if(ev.target.tagName==='BUTTON'&&ev.key===' ')return;
+ if(ev.key==='ArrowRight'||ev.key===' '||ev.key==='PageDown'||ev.key==='Enter'){ev.preventDefault();next()}
+ else if(ev.key==='ArrowLeft'||ev.key==='PageUp'||ev.key==='Backspace'){ev.preventDefault();prev()}
+ else if(ev.key==='Home'){show(0)}else if(ev.key==='End'){show(slides.length-1)}
+ else if(ev.key==='d'||ev.key==='D'){inkOpen(!ink.classList.contains('on'))}else if(ev.key==='a'||ev.key==='A'){revealAll(slides[i])}else if(ev.key==='r'||ev.key==='R'){resetSlide(slides[i])}
+ else if(ev.key==='n'||ev.key==='N'){if(i<slides.length-1)show(i+1)}
+ else if(ev.key==='?'){document.getElementById('help').classList.toggle('on')}
+ else if(ev.key==='Escape'){if(ink.classList.contains('on')){inkOpen(false);return;}exitPresent()}});
+document.getElementById('deck').addEventListener('click',ev=>{
+ const sg=ev.target.closest('svg .seg');if(sg){const g=sg.dataset.g;const bx=sg.closest('.slide').querySelector('.box[data-g="'+g+'"]');if(bx){const f=bx.querySelector('.hid');if(f)f.classList.remove('hid');bx.classList.remove('fold');lit(sg.closest('.slide'),bx);}ev.stopPropagation();return;}
+ const mk=ev.target.closest('.mk');if(mk){const bx=mk.closest('.slide').querySelector('.box[data-n="'+mk.dataset.n+'"]');if(bx)spOpen(bx);ev.stopPropagation();return;}
+ const b=ev.target.closest('.box,.card,.bone');if(b){if(b.classList.contains('box')&&b.closest('.imgwrap, .stage')){spOpen(b);ev.stopPropagation();return;}const f=b.querySelector('.hid');if(f)f.classList.remove('hid');b.classList.remove('fold');lit(b.closest('.slide'),b);ev.stopPropagation();return;}
+ if(ev.target.closest('button,a'))return;if(present)next();});
+document.querySelectorAll('.box,.card,.bone').forEach(b=>b.addEventListener('keydown',ev=>{if(ev.key==='Enter'){b.click();ev.stopPropagation()}}));
+document.getElementById('presentBtn').onclick=()=>enterPresent(0);
+document.querySelectorAll('.present-from').forEach(b=>b.onclick=ev=>{ev.stopPropagation();enterPresent(slides.indexOf(b.closest('.slide')))});
+document.querySelector('.present-bar .prev').onclick=()=>prev();document.querySelector('.present-bar .next').onclick=()=>next();
+document.querySelectorAll('.exit,#exitTop').forEach(b=>b.onclick=exitPresent);
+document.getElementById('pAll').onclick=()=>revealAll(slides[i]);document.getElementById('pReset').onclick=()=>resetSlide(slides[i]);
+document.getElementById('pMode').onclick=function(){instructor=!instructor;this.textContent=instructor?'Facts: shown':'Facts: hidden until click';this.setAttribute('aria-pressed',instructor);if(instructor)revealAll(slides[i])};
+
+/* Draw layer */
+const ink=document.getElementById('ink'),inkc=document.getElementById('inkc'),ictx=inkc.getContext('2d'),inkBtn=document.getElementById('pDraw');
+const strokes={};let cur=null,inkColor='#1E3D4C',inkW=3,erase=false;
+function inkList(){return strokes[i]||(strokes[i]=[])}
+function inkSize(){const d=window.devicePixelRatio||1;inkc.width=innerWidth*d;inkc.height=innerHeight*d;ictx.setTransform(d,0,0,d,0,0);inkDraw();}
+function inkStroke(s){ictx.save();ictx.lineCap='round';ictx.lineJoin='round';ictx.lineWidth=s.w;ictx.strokeStyle=s.c;if(s.e)ictx.globalCompositeOperation='destination-out';ictx.beginPath();s.p.forEach((q,k)=>k?ictx.lineTo(q[0],q[1]):ictx.moveTo(q[0],q[1]));if(s.p.length===1)ictx.lineTo(s.p[0][0]+.1,s.p[0][1]);ictx.stroke();ictx.restore();}
+function inkDraw(){ictx.clearRect(0,0,innerWidth,innerHeight);inkList().forEach(inkStroke);}
+function inkOpen(on){ink.classList.toggle('on',on);ink.setAttribute('aria-hidden',!on);inkBtn.setAttribute('aria-pressed',on);inkBtn.textContent=on?'Pen: on':'Draw';if(on){inkSize();}}
+inkc.addEventListener('pointerdown',ev=>{if(ev.button&&ev.button!==0)return;inkc.setPointerCapture(ev.pointerId);cur={c:inkColor,w:erase?inkW*8:inkW,e:erase,p:[[ev.clientX,ev.clientY]]};inkList().push(cur);inkStroke(cur);});
+inkc.addEventListener('pointermove',ev=>{if(!cur)return;const evs=ev.getCoalescedEvents?ev.getCoalescedEvents():[ev];evs.forEach(e=>cur.p.push([e.clientX,e.clientY]));inkDraw();});
+['pointerup','pointercancel'].forEach(t=>inkc.addEventListener(t,()=>{cur=null;}));
+document.querySelectorAll('#inkbar .sw').forEach(b=>b.onclick=()=>{document.querySelectorAll('#inkbar .sw').forEach(x=>x.setAttribute('aria-pressed','false'));b.setAttribute('aria-pressed','true');inkColor=b.dataset.c;erase=false;document.getElementById('inkErase').setAttribute('aria-pressed','false');});
+document.getElementById('inkThin').onclick=function(){inkW=3;this.setAttribute('aria-pressed','true');document.getElementById('inkThick').setAttribute('aria-pressed','false');};
+document.getElementById('inkThick').onclick=function(){inkW=7;this.setAttribute('aria-pressed','true');document.getElementById('inkThin').setAttribute('aria-pressed','false');};
+document.getElementById('inkErase').onclick=function(){erase=!erase;this.setAttribute('aria-pressed',erase);};
+document.getElementById('inkUndo').onclick=()=>{inkList().pop();inkDraw();};
+document.getElementById('inkClear').onclick=()=>{strokes[i]=[];inkDraw();};
+document.getElementById('inkBoard').onclick=function(){const on=!ink.classList.contains('board');ink.classList.toggle('board',on);this.setAttribute('aria-pressed',on);this.textContent=on?'Show slide':'Blank board';};
+document.getElementById('inkClose').onclick=()=>inkOpen(false);
+inkBtn.onclick=()=>inkOpen(!ink.classList.contains('on'));
+window.addEventListener('resize',()=>{if(ink.classList.contains('on'))inkSize();});
+/* Structure page */
+const sp=document.getElementById('sp');let spBox=null,spFrom=null;
+function spBoxes(s){return [...s.querySelectorAll('.box')].sort((a,b)=>+a.dataset.n-+b.dataset.n)}
+function spOpen(bx){const s=bx.closest('.slide');if(!spFrom)spFrom=bx;spBox=bx;
+ if(!bx.classList.contains('show')){const g=bx.dataset.g;steps(s).filter(x=>x.dataset.g===g).forEach(x=>x.classList.add('show'));}
+ const f=bx.querySelector('.hid');if(f)f.classList.remove('hid');bx.classList.remove('fold');lit(s,bx);
+ const list=spBoxes(s),k=list.indexOf(bx);
+ document.getElementById('spNum').textContent=bx.dataset.n;
+ document.getElementById('spName').textContent=bx.querySelector('b').textContent.replace(/^\s*\d+\s*/,'');
+ const ttl=s.querySelector('.slide-title');const cap=s.querySelector('.figcap strong');
+ document.getElementById('spEyebrow').textContent=(ttl?ttl.textContent.replace(/^[A-Z]\.\s*/,'')+' \u00b7 ':'')+'structure '+(k+1)+' of '+list.length+(cap?' \u00b7 '+cap.textContent:'');
+ const w=document.getElementById('spWrap'),img=document.getElementById('spImg'),src=s.querySelector('.imgwrap img');
+ w.querySelectorAll('.mk').forEach(m=>m.remove());
+ if(src){img.src=src.currentSrc||src.src;img.alt=src.alt;s.querySelectorAll('.imgwrap .mk').forEach(m=>{const c=m.cloneNode(true);c.className='mk show'+(m.dataset.n===bx.dataset.n?' lit':'');c.removeAttribute('data-step');w.appendChild(c);});w.parentElement.style.display='';}
+ else{w.parentElement.style.display='none';}
+ const fx=document.getElementById('spFacts');fx.innerHTML='';const ul=bx.querySelector('.fact');
+ if(ul){if(ul.classList.contains('blank')){const p=document.createElement('p');p.className='sp-note';p.textContent='Write what the notes say for this structure on your note sheet.';fx.appendChild(p);}
+  const c=ul.cloneNode(true);c.classList.remove('hid');fx.appendChild(c);}
+ document.getElementById('spPrev').disabled=k===0;document.getElementById('spNext').disabled=k===list.length-1;
+ sp.classList.add('on');document.getElementById('spClose').focus();}
+function spStep(d){if(!spBox)return;const list=spBoxes(spBox.closest('.slide'));const k=list.indexOf(spBox)+d;if(list[k])spOpen(list[k]);}
+function spClose(){sp.classList.remove('on');const s=spBox&&spBox.closest('.slide');if(s)requestAnimationFrame(()=>layout(s));const back=spFrom;spBox=null;spFrom=null;if(back)back.focus();}
+document.getElementById('spPrev').onclick=()=>spStep(-1);document.getElementById('spNext').onclick=()=>spStep(1);document.getElementById('spClose').onclick=spClose;
+document.addEventListener('keydown',ev=>{if(!sp.classList.contains('on'))return;
+ if(ev.key==='Escape'){spClose()}else if(ev.key==='ArrowRight'||ev.key==='ArrowDown'||ev.key===' '||ev.key==='Enter'){if(ev.target.tagName==='BUTTON'&&(ev.key===' '||ev.key==='Enter'))return;spStep(1)}else if(ev.key==='ArrowLeft'||ev.key==='ArrowUp'||ev.key==='Backspace'){spStep(-1)}else return;
+ ev.preventDefault();ev.stopImmediatePropagation();},true);
+if(/[?&]present=1/.test(location.search)){const m=location.hash.match(/^#s(\d+)$/);enterPresent(m?Math.max(0,+m[1]-1):0);}
+document.getElementById('pHelp').onclick=()=>document.getElementById('help').classList.toggle('on');
+window.addEventListener('resize',()=>present?layout(slides[i]):layoutAll());
+slides.forEach(revealAll);window.addEventListener('load',()=>{layoutAll();setTimeout(layoutAll,500)});
+const m=location.hash.match(/s(\d+)/);if(m){i=Math.min(slides.length-1,Math.max(0,+m[1]-1));slides[i].scrollIntoView();}
+})();
+</script>
+<script>(function(){function send(){parent.postMessage({type:'resize',id:document.body.id||location.pathname,height:document.documentElement.scrollHeight},'*')}new ResizeObserver(send).observe(document.body);addEventListener('load',send);addEventListener('resize',send)})();</script>
+</body></html>
