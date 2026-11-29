@@ -95,7 +95,7 @@ footer{margin-top:56px;border-top:1px solid var(--rule);padding-top:16px;font-si
   <h1>Learning Guide</h1>
   <p class="tagline">Prepare <b>·</b> Recall <b>·</b> Identify <b>·</b> Check <b>·</b> Master</p>
   <p class="meta">BIO 004 Human Anatomy · Spring 2027, Monday and Wednesday · Dr. Sharilyn Rennie</p>
-  <a class="cta" href="index.html" target="_top">Open this week <span aria-hidden="true">&rsaquo;</span></a>
+  <a class="cta" href="course-map.html" target="_top">Open this week <span aria-hidden="true">&rsaquo;</span></a>
   <hr>
 </header>
 
@@ -161,7 +161,7 @@ footer{margin-top:56px;border-top:1px solid var(--rule);padding-top:16px;font-si
 
   // at a glance
   var g = '<li><span class="k">Today</span><span class="v">'+md(today)+'</span><span class="s">'+DAY[new Date(today+'T12:00:00').getDay()]+'</span></li>';
-  g += '<li><span class="k">This week</span><span class="v">'+(before?'Starts Jan 18':after?'Term over':(cur.week==null?'Spring break':'Week '+cur.week))+'</span><span class="s"><a href="index.html" target="_top">Open the course map</a></span></li>';
+  g += '<li><span class="k">This week</span><span class="v">'+(before?'Starts Jan 18':after?'Term over':(cur.week==null?'Spring break':'Week '+cur.week))+'</span><span class="s"><a href="course-map.html" target="_top">Open the course map</a></span></li>';
   g += '<li><span class="k">We are on</span><span class="v">Module '+MOD+'</span><span class="s">Materials below open to Module '+MOD+'</span></li>';
   if (ne){ var dd = gap(today, ne.date); g += '<li><span class="k">Next exam</span><span class="v">'+(dd===0?'Today':dd+(dd===1?' day':' days'))+'</span><span class="s">'+ne.name+', '+md(ne.date)+'</span></li>'; }
   document.getElementById('glance').innerHTML = g;
@@ -207,7 +207,7 @@ footer{margin-top:56px;border-top:1px solid var(--rule);padding-top:16px;font-si
   var mods = ''; for (var n=1;n<=5;n++) mods += '<li><a href="'+B+'course-materials.html#mod-'+n+'" target="_top"><span class="tx">Module '+n+(n===MOD?' <span class="now">Now</span>':'')+'</span><span class="ar" aria-hidden="true">&#8594;</span></a></li>';
   document.getElementById('foot').innerHTML =
     '<section aria-labelledby="f1"><h2 id="f1">Quick links</h2><ul class="ls">'
-      + '<li><a href="index.html" target="_top"><span class="tx">This week (course map)</span><span class="ar" aria-hidden="true">&#8594;</span></a></li>'
+      + '<li><a href="course-map.html" target="_top"><span class="tx">This week (course map)</span><span class="ar" aria-hidden="true">&#8594;</span></a></li>'
       + A('today.html','Today: the one thing to do now') + A('bio004-day-review.html','What I got done today')
       + A('mailto:srennie@solano.edu','Contact Dr. Rennie') + '</ul></section>'
     + '<section aria-labelledby="f2"><h2 id="f2">Modules</h2><ul class="ls">'+mods+'</ul></section>'
