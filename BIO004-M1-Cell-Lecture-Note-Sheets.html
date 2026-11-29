@@ -1,0 +1,107 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>BIO 004 The Cell walkthrough note sheets</title>
+<link rel="stylesheet" href="fonts-jakarta.css"><style>
+@page{size:letter landscape;margin:0.3in}
+*{box-sizing:border-box}
+body{margin:0;font-family:'Plus Jakarta Sans',system-ui,sans-serif;color:#08101F;background:#fff;font-size:9.2pt;line-height:1.28}
+.sheet{width:10.4in;height:7.9in;padding:0;box-sizing:content-box;display:flex;flex-direction:column;page-break-after:always;break-after:page}
+.sheet:last-child{page-break-after:auto}
+.hd{display:flex;justify-content:space-between;align-items:flex-end;border-bottom:1.5px solid #08101F;padding:0 0 3pt;margin:0 0 5pt}
+.hd h1{font-size:15pt;font-weight:800;margin:0;line-height:1.05}
+.hd h1 span{color:#7A2A22}
+.hd .sub{font-size:9pt;color:#414B5C;margin:1pt 0 0}
+.hd .name{font-size:8.5pt;color:#414B5C}
+.hd .name b{display:inline-block;width:2.2in;border-bottom:1px solid #08101F;margin-left:4pt}
+.grid{display:grid;gap:6pt;flex:1;min-height:0}
+.panel{border:1px solid #c9ced8;border-radius:5pt;padding:5pt 6pt;display:flex;flex-direction:column;min-height:0;overflow:hidden}
+.panel h3{font-size:9.6pt;font-weight:800;margin:0 0 3pt}
+.panel h3 .c{font-size:7.5pt;color:#7A2A22;letter-spacing:.08em;text-transform:uppercase;font-weight:700;margin-left:6pt}
+.row{display:flex;gap:6pt;flex:1;min-height:0}
+.ph{margin:0;flex:0 0 auto;display:flex;flex-direction:column}
+.imgwrap{position:relative}
+.imgwrap img{width:100%;height:100%;object-fit:fill;display:block}
+.mk{position:absolute;transform:translate(-50%,-50%);width:10pt;height:10pt;border-radius:50%;background:rgba(122,42,34,.72);color:#fff;font-size:6.4pt;font-weight:800;display:flex;align-items:center;justify-content:center;line-height:1;box-shadow:0 0 0 1pt rgba(255,255,255,.85)}
+figcaption{font-size:7pt;color:#414B5C;text-align:center;margin-top:2pt}
+.side{flex:1 1 0;min-width:0;display:flex;flex-direction:column;gap:4pt;min-height:0}
+.labels{margin:0;padding:0;list-style:none;columns:1}
+.labels li{display:flex;align-items:flex-end;gap:3pt;margin:0 0 2pt;break-inside:avoid}
+.labels .n{flex:0 0 10pt;height:10pt;border-radius:50%;background:#7A2A22;color:#fff;font-size:6.8pt;font-weight:800;display:flex;align-items:center;justify-content:center}
+.labels .ans{flex:1;border-bottom:1px solid #8a8f9a;min-width:0.7in;font-size:7.8pt;color:#7A2A22;font-weight:700;line-height:1.15;padding:0 2pt}
+.bank{font-size:7.2pt;color:#414B5C;border:1px solid #d9dde5;border-radius:4pt;padding:3pt 5pt;background:#FAFAF9}
+.bank h4,.notes h4{margin:0 0 2pt;font-size:7.2pt;letter-spacing:.1em;text-transform:uppercase;color:#7A2A22}
+.notes{border:1px solid #d9dde5;border-radius:4pt;padding:4pt 6pt;background:#fff;min-width:1.9in}
+.two{display:flex;gap:8pt}.two .labels{flex:1}.labels[data-t]::before{content:attr(data-t);display:block;font-size:6.8pt;letter-spacing:.1em;text-transform:uppercase;color:#7A2A22;font-weight:700;margin:0 0 2pt}
+.stem{display:flex;align-items:flex-end;gap:4pt;margin:0 0 3pt;font-size:7.8pt}.stem>span:first-child{flex:0 1 auto}
+.stem .blank{flex:1;border-bottom:1px solid #8a8f9a;min-width:0.8in;color:#7A2A22;font-weight:700;padding:0 2pt;line-height:1.15}
+.line{border-bottom:1px solid #c9ced8;height:11pt;margin:0 0 2pt;font-size:7.6pt;color:#414B5C}
+.wide .imgwrap{flex:1}
+.key-tag{display:inline-block;background:#7A2A22;color:#fff;font-size:7pt;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:2pt 6pt;border-radius:99px;margin-left:8pt;vertical-align:middle}
+.nb{background:#fff;padding-top:4pt}
+.nb h3{background:#fff;display:inline-block;padding-right:6pt}
+@media screen{body{background:#ECEFF4;padding:20px 0}.sheet{background:#fff;margin:0 auto 24px;padding:0.3in;width:11in;height:8.5in;box-shadow:0 8px 16px rgba(8,16,31,.10);border-radius:6px}.panel{cursor:zoom-in}.panel:hover{box-shadow:0 0 0 2px #7A2A22}.panel.zoomed{position:fixed;left:2vw;top:3vh;z-index:50;background:#fff;cursor:zoom-out;box-shadow:0 20px 60px rgba(0,0,0,.35);width:5.1in;height:auto;max-height:none;overflow:visible}body.haszoom::after{content:"";position:fixed;inset:0;background:rgba(6,11,26,.55);z-index:40}}
+.two-up{grid-template-columns:1fr 1fr;grid-template-rows:1fr}
+.pcol{display:flex;flex-direction:column;gap:6pt;min-height:0}
+.pcol>.panel:first-child{flex:0 0 auto;max-height:5.0in}
+.pcol>.nb{flex:1 1 0;min-height:1.2in}
+.structs{flex:1;min-height:0;columns:3;column-gap:8pt;column-fill:auto}
+.sc{break-inside:avoid;border:1px solid #c9ced8;border-radius:4pt;padding:3pt 5pt 2pt;margin:0 0 5pt;background:#fff}
+.sn{display:flex;align-items:flex-end;gap:4pt;margin:0 0 2pt}
+.sn .n{flex:0 0 10pt;height:10pt;border-radius:50%;background:#7A2A22;color:#fff;font-size:6.8pt;font-weight:800;display:flex;align-items:center;justify-content:center}
+.sn .nm{flex:1;border-bottom:1px solid #08101F;font-size:8pt;font-weight:800;color:#7A2A22;min-height:9pt;line-height:1.1}
+.fr{display:flex;align-items:flex-end;gap:3pt;margin:0 0 1.5pt}
+.fl{flex:0 0 auto;font-size:6.6pt;font-weight:700;color:#7A2A22;letter-spacing:.02em}
+.fv{flex:1;border-bottom:1px solid #b9bec8;min-height:15pt;font-size:6.6pt;color:#08101F;line-height:1.1;padding:0 1pt}
+.fv.k{min-height:8pt;font-size:6.4pt}
+.sn .nm{min-height:12pt}.sn .nm.k{min-height:9pt}
+.fr.info .fl,.fr.info .fv{color:#6E7688}.fr.info .fv{border-bottom-style:dotted}
+.o,.i{display:inline-flex;width:9pt;height:9pt;border-radius:50%;color:#fff;font-size:6pt;font-weight:800;align-items:center;justify-content:center;vertical-align:middle;margin-right:2pt}
+.o{background:#7A2A22}.i{background:#1F4C8C}
+.bmgrid{flex:1;min-height:0;display:grid;grid-template-columns:1fr 1fr 1fr;grid-template-rows:1fr 1fr;gap:6pt}
+.bm{border:1px solid #c9ced8;border-radius:5pt;padding:4pt 6pt;display:flex;flex-direction:column;gap:3pt;min-height:0;overflow:hidden}
+.bm img{flex:1 1 0;min-height:0;height:0;width:100%;object-fit:contain;object-position:left center}
+.bmt{flex:1;min-width:1.4in;display:flex;flex-direction:column;gap:3pt}
+.bmt b{font-size:8.5pt}.bmt .fr{align-items:flex-start}.bmt .fv{min-height:24pt}.bmt .fv.k{min-height:0}.bmt .fl{font-size:7pt}.bmt .nt{font-size:6.4pt;color:#6E7688}
+.foot{font-size:6.8pt;color:#6E7688;display:flex;justify-content:space-between;margin-top:4pt}
+
+.drawpage{display:grid;grid-template-columns:1fr 2.7in;gap:8pt;flex:1;min-height:0;overflow:hidden}
+.drawpage.key{grid-template-columns:1fr 2.6in 2.6in}
+.dbox.key{display:flex;flex-direction:column;gap:6pt}
+.dref.big{flex:1;min-height:0;display:flex;flex-direction:column}
+.dref.big img{flex:1;min-height:0;max-height:none;width:100%;object-fit:contain}
+.dbox{border:1px solid #08101F;border-radius:5pt;padding:6pt 8pt;min-height:0}
+.dprompt{margin:0;font-size:9.5pt;font-weight:700}
+.dside{display:flex;flex-direction:column;min-height:0;gap:6pt}
+.dside h3{font-size:9pt;font-weight:800;margin:0 0 3pt}
+.must{margin:0;padding:0 0 0 0;list-style:none;font-size:8.6pt}
+.must li{display:flex;align-items:flex-start;gap:5pt;padding:2.5pt 0;border-bottom:1px solid #e3e6ec}
+.must .ck{flex:0 0 auto;width:9pt;height:9pt;border:1px solid #08101F;border-radius:2pt;margin-top:1pt}
+.dnote{flex:1;border:1px solid #c9ced8;border-radius:5pt;padding:5pt 6pt;min-height:1.2in}
+.dref{margin:0;border:1px solid #c9ced8;border-radius:5pt;padding:4pt;background:#fff}
+.dref img{display:block;width:100%;max-height:2.6in;object-fit:contain}
+.dref figcaption{font-size:7pt;color:#414B5C;margin-top:2pt}
+.keylist{margin:0;padding-left:12pt;font-size:8.2pt}
+.keylist li{padding:1.5pt 0}
+</style></head><body><section class="sheet"><div class="hd"><div><h1>The Cell: Membrane, <span>Cytoplasm and Nucleus</span></h1><p class="sub">Competencies 11 to 15: the three regions of a generalized cell, the plasma membrane, the nucleus, every organelle on the model with its job and the disease that shows what happens when it fails, and the five cell junctions. Fill in as we go, then draw the cell.</p></div><div class="name">Name <b></b></div></div>
+<div class="grid two-up"><div class="pcol"><div class="panel "><h3>A. The cell model<span class="c">Competency 11 to 14</span></h3><div class="row"><figure class="ph" style="width:2.50in"><div class="imgwrap" style="width:2.50in;height:1.39in"><img src="img/m1-cell-model.jpg" alt="Animal cell model with thirteen numbered structures"><span class="mk" style="left:15.3%;top:15.3%">1</span><span class="mk" style="left:19.1%;top:24.0%">2</span><span class="mk" style="left:23.8%;top:32.0%">3</span><span class="mk" style="left:23.5%;top:41.1%">4</span><span class="mk" style="left:9.1%;top:50.3%">5</span><span class="mk" style="left:24.7%;top:59.3%">6</span><span class="mk" style="left:25.0%;top:66.7%">7</span><span class="mk" style="left:17.6%;top:81.5%">8</span><span class="mk" style="left:81.5%;top:24.9%">9</span><span class="mk" style="left:87.4%;top:32.8%">10</span><span class="mk" style="left:84.7%;top:40.7%">11</span><span class="mk" style="left:83.5%;top:65.4%">12</span><span class="mk" style="left:86.5%;top:73.2%">13</span></div><figcaption>Cell model</figcaption></figure><div class="side"><ol class="labels" style="columns:2"><li><span class="n">1</span><span class="ans"></span></li><li><span class="n">2</span><span class="ans"></span></li><li><span class="n">3</span><span class="ans"></span></li><li><span class="n">4</span><span class="ans"></span></li><li><span class="n">5</span><span class="ans"></span></li><li><span class="n">6</span><span class="ans"></span></li><li><span class="n">7</span><span class="ans"></span></li><li><span class="n">8</span><span class="ans"></span></li><li><span class="n">9</span><span class="ans"></span></li><li><span class="n">10</span><span class="ans"></span></li><li><span class="n">11</span><span class="ans"></span></li><li><span class="n">12</span><span class="ans"></span></li><li><span class="n">13</span><span class="ans"></span></li></ol><div class="notes"><h4>The three regions of a generalized cell</h4><div class="stem"><span>Regulating boundary</span><span class="blank"></span></div><div class="stem"><span>Inside the membrane, outside the nucleus</span><span class="blank"></span></div><div class="stem"><span>Holds the DNA</span><span class="blank"></span></div></div><div class="notes"><h4>A secreted protein, start to finish</h4><div class="stem"><span>1.</span><span class="blank"></span></div><div class="stem"><span>2.</span><span class="blank"></span></div><div class="stem"><span>3.</span><span class="blank"></span></div><div class="stem"><span>4.</span><span class="blank"></span></div><div class="stem"><span>5.</span><span class="blank"></span></div></div><div class="notes"><h4>Permeability and the cytoskeleton</h4><div class="stem"><span>Lets some things cross, not others</span><span class="blank"></span></div><div class="stem"><span>Microfilaments</span><span class="blank"></span></div><div class="stem"><span>Intermediate filaments</span><span class="blank"></span></div><div class="stem"><span>Microtubules</span><span class="blank"></span></div></div></div></div></div><div class="panel nb"><h3>Extra notes and drawings</h3></div></div><div class="pcol"><div class="panel "><h3>B. Cell junctions<span class="c">Competency 15</span></h3><div class="row"><div class="side"><div class="notes"><h4>Match the junction to its job, place and protein</h4><div class="stem"><span>Seals the gap between cells so nothing leaks between them; stomach, intestine, bladder, blood-brain barrier</span><span class="blank"></span></div><div class="stem"><span>Adhesion belt tied to microfilaments; resists separation during contraction; intestinal epithelium</span><span class="blank"></span></div><div class="stem"><span>Plaques tied to intermediate filaments; binds cell to cell under tension; outer epidermis, cardiac muscle</span><span class="blank"></span></div><div class="stem"><span>Anchors the cell to the basement membrane; skin, heart</span><span class="blank"></span></div><div class="stem"><span>Channels that pass ions and small molecules cell to cell; heart, neurons, lens, GI tract, uterus</span><span class="blank"></span></div><div class="stem"><span>Half the name, half the job</span><span class="blank"></span></div><div class="stem"><span>Clinical: lose desmosomes in the epidermis</span><span class="blank"></span></div><div class="stem"><span>Clinical: lose hemidesmosomes</span><span class="blank"></span></div></div></div></div></div><div class="panel nb"><h3>Extra notes and drawings</h3></div></div></div>
+<div class="foot"><span>Walkthrough note sheet 1 of 1 &middot; Cell &middot; page 1 of 1</span><span>Dr. Sharilyn Rennie &middot; BIO 004 Human Anatomy &middot; Solano Community College &middot; Photos: lab model</span></div></section><section class="sheet"><div class="hd"><div><h1>The Cell: Membrane, <span>Cytoplasm and Nucleus</span><span class="key-tag" style="background:#08101F;color:#fff">Structure notes</span></h1><p class="sub">A. The cell model · Competency 11 to 14 · one card per numbered structure, same lines as the slide. Write the name, then fill each line as we go.</p></div><div class="name">Name <b></b></div></div>
+<div class="structs"><div class="sc"><div class="sn"><span class="n">1</span><span class="nm"></span></div><div class="fr"><span class="fl">Job</span><span class="fv"></span></div><div class="fr"><span class="fl">Where it is rich</span><span class="fv"></span></div></div><div class="sc"><div class="sn"><span class="n">2</span><span class="nm"></span></div><div class="fr"><span class="fl">Look</span><span class="fv"></span></div><div class="fr"><span class="fl">Job</span><span class="fv"></span></div><div class="fr"><span class="fl">Next stop</span><span class="fv"></span></div></div><div class="sc"><div class="sn"><span class="n">3</span><span class="nm"></span></div><div class="fr"><span class="fl">Job</span><span class="fv"></span></div><div class="fr"><span class="fl">Two processes</span><span class="fv"></span></div><div class="fr"><span class="fl">Clinical</span><span class="fv"></span></div></div><div class="sc"><div class="sn"><span class="n">4</span><span class="nm"></span></div><div class="fr"><span class="fl">Job</span><span class="fv"></span></div><div class="fr"><span class="fl">Look</span><span class="fv"></span></div><div class="fr"><span class="fl">Special</span><span class="fv"></span></div><div class="fr"><span class="fl">Clinical</span><span class="fv"></span></div></div><div class="sc"><div class="sn"><span class="n">5</span><span class="nm"></span></div><div class="fr"><span class="fl">What</span><span class="fv"></span></div><div class="fr"><span class="fl">Job</span><span class="fv"></span></div><div class="fr"><span class="fl">Do not confuse</span><span class="fv"></span></div></div><div class="sc"><div class="sn"><span class="n">6</span><span class="nm"></span></div><div class="fr"><span class="fl">Look</span><span class="fv"></span></div><div class="fr"><span class="fl">Job</span><span class="fv"></span></div><div class="fr"><span class="fl">Next stop</span><span class="fv"></span></div></div><div class="sc"><div class="sn"><span class="n">7</span><span class="nm"></span></div><div class="fr"><span class="fl">What</span><span class="fv"></span></div><div class="fr"><span class="fl">Job</span><span class="fv"></span></div><div class="fr"><span class="fl">Variations</span><span class="fv"></span></div></div><div class="sc"><div class="sn"><span class="n">8</span><span class="nm"></span></div><div class="fr"><span class="fl">What</span><span class="fv"></span></div><div class="fr"><span class="fl">Structure</span><span class="fv"></span></div><div class="fr"><span class="fl">Model</span><span class="fv"></span></div><div class="fr"><span class="fl">Carries</span><span class="fv"></span></div></div><div class="sc"><div class="sn"><span class="n">9</span><span class="nm"></span></div><div class="fr"><span class="fl">Look</span><span class="fv"></span></div><div class="fr"><span class="fl">Job</span><span class="fv"></span></div></div><div class="sc"><div class="sn"><span class="n">10</span><span class="nm"></span></div><div class="fr"><span class="fl">Job</span><span class="fv"></span></div><div class="fr"><span class="fl">In the pathway</span><span class="fv"></span></div></div><div class="sc"><div class="sn"><span class="n">11</span><span class="nm"></span></div><div class="fr"><span class="fl">What</span><span class="fv"></span></div><div class="fr"><span class="fl">Job</span><span class="fv"></span></div><div class="fr"><span class="fl">Rule</span><span class="fv"></span></div></div><div class="sc"><div class="sn"><span class="n">12</span><span class="nm"></span></div><div class="fr"><span class="fl">What</span><span class="fv"></span></div><div class="fr"><span class="fl">Job</span><span class="fv"></span></div></div><div class="sc"><div class="sn"><span class="n">13</span><span class="nm"></span></div><div class="fr"><span class="fl">What</span><span class="fv"></span></div><div class="fr"><span class="fl">Pores</span><span class="fv"></span></div><div class="fr"><span class="fl">Inside</span><span class="fv"></span></div></div></div>
+<div class="foot"><span>Walkthrough note sheet 1 of 1 &middot; Cell &middot; structure notes 1 of 1</span><span>Dr. Sharilyn Rennie &middot; BIO 004 Human Anatomy &middot; Solano Community College</span></div></section><section class="sheet"><div class="hd"><div><h1>The Cell: Membrane, <span>Cytoplasm and Nucleus</span><span class="key-tag" style="background:#08101F;color:#fff">Drawing sheet</span></h1><p class="sub">A. Draw a generalized cell · Competency 11 to 14 · draw it large, label every part in the list, and arrow the direction where the list asks for one.</p></div><div class="name">Name <b></b></div></div>
+<div class="drawpage"><div class="dbox"><p class="dprompt">Draw a cell large enough to fill the box. Put in the nucleus and every organelle below, label each one, and write its one-line job beside the label. Draw the endomembrane path as arrows.</p></div><div class="dside"><h3>Your drawing must show</h3><ol class="must"><li><span class="ck"></span>Plasma membrane drawn as a double line (bilayer)</li><li><span class="ck"></span>Nucleus with nuclear envelope, pores, nucleolus and chromatin</li><li><span class="ck"></span>Rough ER with ribosomes, continuous with the nuclear envelope</li><li><span class="ck"></span>Smooth ER without ribosomes</li><li><span class="ck"></span>Golgi apparatus as a stack of sacs with vesicles</li><li><span class="ck"></span>Mitochondrion with cristae</li><li><span class="ck"></span>Lysosome and peroxisome</li><li><span class="ck"></span>Centrosome with two centrioles</li><li><span class="ck"></span>Arrows: rough ER to Golgi to vesicle to membrane</li><li><span class="ck"></span>One-line job beside every label</li></ol><div class="dnote"><h3>Notes</h3></div></div></div>
+<div class="foot"><span>Walkthrough note sheet 1 of 1 &middot; Cell &middot; drawing sheet</span><span>Dr. Sharilyn Rennie &middot; BIO 004 Human Anatomy &middot; Solano Community College</span></div></section>
+<script>
+(function(){
+  var open=null;
+  function close(){ if(!open) return; open.classList.remove('zoomed'); open.style.zoom=''; document.body.classList.remove('haszoom'); open=null; }
+  document.querySelectorAll('.panel').forEach(function(p){
+    p.setAttribute('tabindex','0'); p.setAttribute('role','button'); p.setAttribute('aria-label','Zoom this box');
+    function toggle(){
+      if(open===p){ close(); return; }
+      close(); open=p; var r=p.getBoundingClientRect();
+      var z=Math.min((window.innerWidth*0.96)/r.width,(window.innerHeight*0.94)/r.height);
+      p.classList.add('zoomed'); p.style.zoom=z; document.body.classList.add('haszoom');
+    }
+    p.addEventListener('click',toggle);
+    p.addEventListener('keydown',function(ev){ if(ev.key==='Enter'||ev.key===' '){ev.preventDefault();toggle();} });
+  });
+  document.addEventListener('keydown',function(ev){ if(ev.key==='Escape') close(); });
+})();
+</script></body></html>
