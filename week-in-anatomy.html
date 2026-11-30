@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A Week in Dr. Rennie's Anatomy Class (video)</title>
+<meta name="description" content="A short video that walks through a week in BIO 004 Human Anatomy with Dr. Sharilyn Rennie at Solano Community College.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;700&family=Plus+Jakarta+Sans:wght@300;500&display=swap" rel="stylesheet">
+<style>
+  :root { --navy:#0B1530; --gray:#4A5A63; --rule:#D5D8DE; --off:#FAFAF9; --maroon:#8B3A2E; --terra:#A0522D; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--off); color: var(--navy); font-family: "DM Sans", system-ui, sans-serif; font-size: 17px; line-height: 1.6; font-style: normal; }
+  .wrap { max-width: 960px; margin: 0 auto; padding: 20px 20px 28px; }
+  .eyebrow { margin: 0 0 6px; font-size: 12px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: var(--terra); }
+  h1 { margin: 0 0 16px; font-family: "Plus Jakarta Sans", system-ui, sans-serif; font-weight: 300; font-size: clamp(26px, 5vw, 40px); line-height: 1.1; letter-spacing: -.02em; word-spacing: .12em; }
+  video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; background: #fff; border: 1px solid var(--rule); border-radius: 6px; }
+  .note { margin: 12px 0 0; color: var(--gray); font-size: 15px; }
+  details { margin-top: 16px; border-top: 1px solid var(--rule); padding-top: 12px; }
+  summary { cursor: pointer; font-weight: 500; color: var(--navy); padding: 6px 0; }
+  details p { margin: 10px 0 0; max-width: 46em; }
+  :focus-visible { outline: 3px solid var(--maroon); outline-offset: 3px; border-radius: 4px; }
+</style>
+</head>
+<body>
+<main class="wrap">
+  <p class="eyebrow">BIO 004 &middot; Human Anatomy &middot; Dr. Sharilyn Rennie</p>
+  <h1>A week in Dr. Rennie's class</h1>
+  <video controls preload="metadata" playsinline poster="week-in-anatomy-poster.jpg" aria-describedby="vnote">
+    <source src="bio004-week-in-anatomy.mp4" type="video/mp4">
+    Your browser cannot play this video. Read the transcript below.
+  </video>
+  <p class="note" id="vnote">About three minutes. Captions are shown on screen. The narration is a computer voice.</p>
+  <details>
+    <summary>Read the transcript</summary>
+    <p>So, you&#x27;ve signed up for BIO 004 Human Anatomy with Dr. Sharilyn Rennie. I want to walk you through what a week is like in Dr. Rennie&#x27;s class.</p>
+    <p>For many students, this is the first class with this much material to learn. So Dr. Rennie&#x27;s goal is not only to teach you anatomy, but to teach you how to master a large amount of difficult information. She gives you many resources and methods, and time to practice them, so you can keep using what works for you.</p>
+    <p>Here is something to know up front. This is a flipped classroom. You learn the material before class, from the lectures and notes, and class time is for practicing it with your team. Studies of flipped classes find that students tend to learn more this way, but the work comes first. If you are hoping to listen to a lecture in class and be done for the day, this course will ask more of you than that.</p>
+    <p>Your week starts before you ever walk into the room. Every topic has a recorded lecture that you can pause and rewatch, along with a full set of notes.</p>
+    <p>Then you pick up a pen. On your note sheets, you draw the anatomy from your notes in one color, and then fix it in a second color while you watch the video. Drawing it is how you come to know it.</p>
+    <p>In class, we find out what stuck. You take a short quiz on your own, and then you take the very same quiz again with your team, talking through every answer. After that, your team puts it to work on problems together.</p>
+    <p>Lab is hands on. You learn each structure on the models first, and then you find it on the cadaver. And you practice the round table way. One person names a structure, everyone points to it, and then you switch.</p>
+    <p>Outside of class, you have a set of study apps, and they are free to use. Lab Loops shows you a structure, you name it, and the answer follows. It&#x27;s perfect for ten spare minutes on your phone.</p>
+    <p>Rounds lets you run that same round table drill on your own. You hear a structure, you find it, you name it, and then you recall it with no hints at all.</p>
+    <p>Your recall cards live in Mastery O S. It brings each card back right when you are about to forget it, and it keeps track of what still needs work.</p>
+    <p>There is also a Digital Atlas for exploring structures, brain dumps where you write everything you know from memory, and practice exams built just like the real ones.</p>
+    <p>And when you put in extra effort, it counts. Scholar Points can raise your final grade by about two and a half percent, for things like hosting a Study With Me session, taking the How to Study Science course, or coming to open lab.</p>
+    <p>It is a lot of work, and you won&#x27;t be doing it alone. Looking forward to seeing you in class!</p>
+  </details>
+</main>
+<script>
+(function () {
+  var FRAME_ID = "bio004-week-in-anatomy-video";
+  function sendHeight() {
+    var h = Math.ceil(Math.max(document.documentElement.scrollHeight, document.body.scrollHeight));
+    if (window.parent && window.parent !== window) {
+      window.parent.postMessage({ type: "iframe-height", id: FRAME_ID, height: h }, "*");
+    }
+  }
+  window.addEventListener("load", sendHeight);
+  window.addEventListener("resize", sendHeight);
+  if ("ResizeObserver" in window) { new ResizeObserver(sendHeight).observe(document.body); }
+  var d = document.querySelector("details"); if (d) d.addEventListener("toggle", sendHeight);
+  sendHeight();
+})();
+</script>
+</body>
+</html>
