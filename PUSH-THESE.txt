@@ -1,26 +1,28 @@
-BIO 004 Solano · Module 1 walkthrough decks, Module 5 completion, drawing sheets (Nov 28, 2026)
+BIO 004 Spring 2027 · Unit 1 notes additions, five skin glands, study guide and key update (Dec 1, 2026)
 
-Copy everything in this zip into the repo root, keeping the img/ folder, then commit and push.
-All files overwrite in place. Nothing needs to be deleted.
-This drop includes the earlier structure-page, Draw button and click-fix changes, so it replaces any earlier zip you have not pushed.
+Copy everything in this zip into the anatomy-spring27 repo root, keeping the folders, then commit and push.
+All files overwrite in place. Nothing on the Fall 2026 site changed. If you have not pushed the
+"unit1-study-guide-and-key" zip yet, push that one first, then this one.
 
-MODULE 1 (new)
-  BIO004-M1-Slides-{Foundations,Cell,Tissues,Integumentary}.html            instructor decks
-  BIO004-M1-Slides-{...}-Student.html                                         student copies
-  BIO004-M1-{...}-Lecture-Note-Sheets.html / -KEY.html                        note sheets, web
-  BIO004-M1-{...}-Lecture-Note-Sheets.pdf / -KEY.pdf / -Lecture-Sheets.pdf    print (student) and answer key
-  BIO004-M1-Lecture-Sheets-ALL.pdf                                            whole module, 30 pages
-  img/m1-*.jpg                                                                cropped photos the decks use
+NEW (Spring copies of your Fall notes pages, with the additions)
+  m1-cavities-notes.html       Mediastinum compartments table, intraperitoneal organs, the peritoneal folds
+                               (mesentery, omenta, mesocolon), kidneys in the lumbar regions
+  m1-tissues-notes.html        New sections: Embryonic Germ Layers, Nervous Tissue, Body Membranes
+  m1-integumentary-notes.html  Papillary and reticular tissue types, lamellated corpuscles, mammary gland
+                               added to the glands table (now five), modified sweat glands, how each gland
+                               releases its product
+  m2-bone-notes.html           Which cartilage has no perichondrium; osteoporosis
+  tools/notes_additions_u1.py  Makes these copies from the Fall pages and adds the new content
 
-MODULE 5 (new and changed)
-  BIO004-M5-Slides-Autonomic*.html, BIO004-M5-Autonomic-*                    new ANS deck with original schematics
-  BIO004-M5-Slides-Brain*.html, BIO004-M5-Brain-*                             drawing sheets added: CSF flow, Circle of Willis
-  BIO004-M5-Lecture-Sheets-ALL.pdf                                            rebuilt, 58 pages
-  all other M5 decks                                                          structure pages, Draw button, click fix
-  img/m5-*                                                                    new reference crops
-
-SITE
-  session-links.js        Module 1 class days (Aug 17 to Sep 3) and Dec 2/3 now list the walkthrough sheets and student slides
-  lecture-sheets.html     Module 1 section rebuilt with the four packets; Module 5 gains Autonomic; page counts updated
-
-Nothing pushed from here. Local commit bc73062.
+CHANGED
+  packets/BIO004-Unit1-Lecture-Notes-Packet.pdf   Rebuilt with the four updated sections (26 pages)
+  m1-tissues-worksheet.html, m1-integumentary-worksheet.html, m2-bone-worksheet.html
+                               "Read the notes first" now opens the Spring notes
+  study-guide-unit-1.html/.pdf Skin glands chart has five glands; prompt 15A and 23B reworded (no travel time);
+                               charts fit a phone screen
+  study-guide-unit-1-answers.html/.pdf   Matches the notes: five glands, no travel time
+  tools/build_study_guide.py, tools/study_guide_key_u1.py, tools/study_guide_plain.py, tools/study-guide.css
+  tools/answer-key-review-flags-unit1.md   Everything flagged is now in your notes; what is still open
+  s27-student.css              Notes pages fit a phone screen
+  compliance-notes.md
+  PUSH-THESE.txt               This file
