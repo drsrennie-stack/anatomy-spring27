@@ -153,8 +153,8 @@ start["items"].append(("WikiPage", "Learning Guide", add_page("Learning Guide", 
 
 body = (eyebrow("BIO 004 · Human Anatomy · Spring 2027") + h2("Syllabus") +
         p("The syllabus explains how the course works: grading, attendance, Team-Based Learning (TBL), exams and the rules for each.") +
-        button(SP + "syllabus.html", "Read the syllabus online") +
-        p(a(SP + "BIO004-Spring2027-Syllabus.pdf", "Download the syllabus (PDF)"), raw=True) + NEW_TAB)
+        button(SP + "syllabus/syllabus.html", "Read the syllabus online") +
+        p(a(SP + "syllabus/BIO004-Spring2027-Syllabus.pdf", "Download the syllabus (PDF)"), raw=True) + NEW_TAB)
 start["items"].append(("WikiPage", "Syllabus", add_page("Syllabus", body, "syllabus")))
 
 body = (eyebrow("BIO 004 · Human Anatomy · Spring 2027") + h2("How each week works") +
