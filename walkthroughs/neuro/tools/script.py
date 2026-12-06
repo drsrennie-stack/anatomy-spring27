@@ -50,19 +50,43 @@ EXTRA_AFTER = {
     ["The mammillary bodies are the two small round bumps just behind the infundibulum, on the underside of the hypothalamus."],
     ["The cerebral peduncles, or crus cerebri, are the thick columns on the front of the midbrain."],
     ["In this cut midbrain, the small hole in the center is the cerebral aqueduct, which connects the third and fourth ventricles."]])],
+ ("NT", 12): [
+   dict(board="cortex", say=[
+    ["Two more histology slides are on your lab list: the cerebral cortex and the cerebellum. Let's draw each one the way it looks under the microscope.", "Start with the cerebral cortex. Draw the surface of the brain across the top, and a wavy line lower down where the gray matter meets the white matter."],
+    ["The top band is the gray matter of the cortex. It is crowded with neuron cell bodies and glial nuclei, so on the slide it looks darker and full of small dots and shapes."],
+    ["Scattered through the gray matter are the pyramidal cells. Look for a cell body shaped like a triangle, with its point aimed up toward the surface of the brain, and a round nucleus inside.", "Pyramidal cells are multipolar neurons."],
+    ["From the point of the triangle, one thick dendrite runs straight up toward the surface. This is the apical dendrite, and it is the easiest way to spot a pyramidal cell.", "Smaller dendrites spread from the corners of the base, and the axon leaves the base and heads down into the white matter."],
+    ["Below the gray matter is the underlying white matter. It has very few nuclei, so it looks paler and more even.", "It is made of myelinated axons, including the axons of the pyramidal cells."]]),
+   dict(board="cerebellum", say=[
+    ["Now the cerebellum. Under low power, each fold, called a folium, has a pale core with darker layers wrapped around it. Here we draw one piece of a folium, from the surface down."],
+    ["The gray matter on the outside is the cerebellar cortex, and it has layers.", "The outer molecular layer is pale, with only a few cells.", "The inner granular layer is packed with tiny granule cells, so it stains very dark. On the slide, find this dark band first."],
+    ["Right on the border between the pale molecular layer and the dark granular layer is a single row of very large cells. These are the Purkinje cells.", "Their cell bodies are shaped like a flask or a pear, and they are some of the largest neurons in the brain."],
+    ["Each Purkinje cell sends a big, branching dendrite tree up into the pale molecular layer, spread out like a fan.", "Its axon goes the other way, down through the granular layer and into the white matter."],
+    ["The pale core under the granular layer is the white matter.", "Together, these white matter branches form the arbor vitae, the tree of life you saw on the midsagittal brain."]]),
+ ],
  ("NV", 7): [dict(img=27, title="Filum terminale and cauda equina", items=["Cauda equina", "Filum terminale"], say=[
     ["Here is a closer look at the bottom of the vertebral canal."],
     ["The cauda equina is the bundle of nerve roots filling the canal."],
     ["The filum terminale is the single thin strand in the middle, running down to anchor the cord to the coccyx."]])],
 }
 
-def words_for(deck, slide, sents):
+FIRST = ["Let's start with {x}", "First, find {x}", "We'll begin with {x}"]
+MIDDLE = ["Next, we will find {x}", "Now look for {x}", "Moving on, find {x}", "Our next structure is {x}", "Now let's locate {x}",
+          "Next up is {x}", "From there, find {x}", "Now we come to {x}", "Let's move on to {x}", "Then look for {x}"]
+LAST = ["Last on this slide is {x}", "Finally, find {x}", "To finish this slide, find {x}"]
+
+def words_for(deck, slide, sents, j=0, n=1):
     if (deck, slide) in KEEP_NUMBERS: return sents
     out = []
     for i, s in enumerate(sents):
         if i == 0:
             m = re.match(r"Number [a-z\-]+ is (.*)", s)
-            if m: s = "Find " + m.group(1)
+            if m:
+                x = m.group(1); seed = slide * 7 + (0 if deck == "NT" else 3 if deck == "BR" else 5)
+                if n == 1: s = "Find " + x
+                elif j == 0: s = FIRST[seed % len(FIRST)].format(x=x)
+                elif j == n - 1: s = LAST[seed % len(LAST)].format(x=x)
+                else: s = MIDDLE[(seed + j) % len(MIDDLE)].format(x=x)
         out.append(s)
     return out
 
@@ -86,9 +110,16 @@ def slide_beats(deck, si):
         lbl = (f"Atlas slide {lab} (photo)" if lab in (36, 37, 38) else f"Atlas slide {lab} (labeled)") if lab else "Structure list (no photo)"
         B.append(dict(id=bid("intro"), frame=("photo", img, title, items, None, ""), say=N.get("intro", []), pause=0.6, slide=lbl))
         for j, k in enumerate(order):
-            B.append(dict(id=bid(f"s{k}"), frame=("photo", img, title, items, j, ""), say=words_for(deck, si, s[k]), pause=0.6, slide=lbl))
+            B.append(dict(id=bid(f"s{k}"), frame=("photo", img, title, items, j, ""), say=words_for(deck, si, s[k], j, len(order)), pause=0.6, slide=lbl))
         if N.get("outro"): B[-1]["say"] = B[-1]["say"] + N["outro"]
         for ex in EXTRA_AFTER.get((deck, si), []):
+            if "board" in ex:
+                import whiteboard
+                ttl = whiteboard.SCENES[ex["board"]][0]
+                for j, sents in enumerate(ex["say"]):
+                    B.append(dict(id=bid(f"{ex['board'][:3]}{j}"), frame=("board", ex["board"], j), say=sents, pause=0.8,
+                                  slide=f"Whiteboard: {ttl}"))
+                continue
             for j, sents in enumerate(ex["say"]):
                 B.append(dict(id=bid(f"x{j}"), frame=("photo", FIX % ex["img"], ex["title"], ex["items"], None if j == 0 else j - 1, ""),
                               say=sents, pause=0.6, slide=f"Atlas slide {ex['img']} (labeled)"))

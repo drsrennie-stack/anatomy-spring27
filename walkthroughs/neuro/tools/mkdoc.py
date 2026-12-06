@@ -9,7 +9,7 @@ for vi,v in enumerate(script.VIDEOS,1):
     for b in B:
         if b["slide"].replace(" (answer)","")!=last:
             fr=b["frame"]; t = fr[2] if fr[0]=="photo" else (fr[1] if fr[0]=="cards" else "Title card")
-            hdr = b["slide"] if b["slide"].startswith(("Fill-in","Title")) else f"{b['slide']}: {t}"
+            hdr = b["slide"] if b["slide"].startswith(("Fill-in","Title","Whiteboard")) else f"{b['slide']}: {t}"
             md.append(""); md.append(f"**{hdr.replace(' (answer)','')}**"); md.append("")
             last=b["slide"].replace(" (answer)","")
             b_slide=last

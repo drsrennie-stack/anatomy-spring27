@@ -139,7 +139,7 @@ BR = {
   "s": {
     5: ["Number five is the central sulcus.", "It runs from the top of the hemisphere down toward the lateral sulcus.", "It separates the frontal lobe from the parietal lobe, and the precentral gyrus in front from the postcentral gyrus behind."],
     6: ["Number six is the precentral gyrus, just in front of the central sulcus.", "This is the primary motor cortex. It sends the commands for voluntary movement to the opposite side of the body, and the body is mapped upside down along it."],
-    7: ["Number seven is the postcentral gyrus, just behind the central sulcus.", "This is the primary somatosensory cortex. It receives touch, pressure, pain, temperature, and position from the opposite side.", "A good way to remember these two: front moves, back feels."],
+    7: ["Number seven is the postcentral gyrus, just behind the central sulcus.", "This is the primary somatosensory cortex. It receives touch, pressure, pain, temperature, and position from the opposite side.", "The groove just behind it is the postcentral sulcus.", "A good way to remember these two: front moves, back feels."],
     8: ["Number eight is the insula.", "This is the fifth lobe. It is hidden deep in the lateral sulcus, under the frontal, parietal, and temporal lobes.", "It holds the primary gustatory, or taste, cortex."]}},
 3: {"intro": ["Match each cortical area to its gyrus or lobe."],
   "s": {
@@ -317,7 +317,7 @@ BR = {
     4: ["Number four is the middle cerebral artery, the largest branch of the internal carotid.", "It runs laterally into the lateral sulcus and supplies most of the lateral surface of the brain.", "It branches off the ring. It is not part of it."],
     5: ["Number five is the posterior communicating artery.", "It joins the internal carotid to the posterior cerebral artery on each side, linking the anterior and posterior circulations."],
     6: ["Number six is the posterior cerebral artery, one of the two end branches of the basilar artery.", "It curves around the midbrain and supplies the occipital lobe, including the visual cortex, and the inferior temporal lobe."],
-    7: ["Number seven is the basilar artery.", "It forms where the two vertebral arteries unite, at the junction of the pons and medulla, and runs up the front of the pons."],
+    7: ["Number seven is the basilar artery.", "It forms where the two vertebral arteries unite, at the junction of the pons and medulla, and runs up the front of the pons.", "Along the way it gives off small pontine arteries that supply the pons."],
     8: ["Number eight is the vertebral artery.", "It comes from the subclavian artery, travels up through the transverse foramina of the cervical vertebrae, and enters the skull through the foramen magnum."],
     9: ["Number nine is the superior cerebellar artery, from the top of the basilar, just below the posterior cerebral artery. It supplies the upper surface of the cerebellum."],
     10: ["Number ten is the anterior inferior cerebellar artery, from the lower basilar artery. It supplies the front part of the underside of the cerebellum."],
@@ -398,7 +398,7 @@ NV = {
     2: (["Which enter the internal acoustic meatus?"], ["Seven and eight."]),
     3: (["Which leave through the jugular foramen?"], ["Nine, ten, and eleven."]),
     4: (["Which leaves through the hypoglossal canal?"], ["Twelve."]),
-    5: (["Which nerves run the lateral rectus and the superior oblique?"], ["Remember L R 6, S O 4. The abducens, six, runs the lateral rectus. The trochlear, four, runs the superior oblique. Cranial nerve three runs the rest."])},
+    5: (["Which nerves run the lateral rectus and the superior oblique?"], ["Remember L R 6, S O 4. The abducens, six, runs the lateral rectus. The trochlear, four, runs the superior oblique. The oculomotor nerve, three, runs the other four: the medial rectus, the superior rectus, the inferior rectus, and the inferior oblique."])},
   "outro": ["That completes the cranial nerves. Practice naming all twelve in order, with their type and their opening."]},
 5: {"say": [
     "Welcome to the spinal cord and spinal nerves walkthrough.",
@@ -441,7 +441,7 @@ NV = {
     1: (["The thin horn pointing backward."], ["The posterior, or dorsal, horn. It holds incoming sensory axons and interneurons."]),
     2: (["The wide, rounded horn pointing forward."], ["The anterior, or ventral, horn. It holds somatic motor cell bodies."]),
     3: (["The small side horn, found only from T 1 to L 2."], ["The lateral horn. It holds sympathetic motor cell bodies."]),
-    4: (["The crossbar of the H."], ["The gray commissure, with the central canal in it."]),
+    4: (["The crossbar of the H."], ["The gray commissure, with the central canal in it. Just in front of it, the anterior white commissure carries axons across the midline."]),
     5: (["The white matter is divided into what?"], ["The posterior, lateral, and anterior columns, made of tracts."]),
     6: (["Is the cord gray outside and white inside?"], ["No. The cord is white outside and gray inside."])}},
 13: {"intro": ["Review the nerve wrappings, from the inside out."],
@@ -457,7 +457,7 @@ NV = {
   "s": {
     1: (["Which branch supplies the deep back muscles and the skin of the back?"], ["The posterior, or dorsal, ramus."]),
     2: (["Which supplies the front and sides of the trunk and all of the limbs, and forms the plexuses?"], ["The anterior, or ventral, ramus."]),
-    3: (["Which links the spinal nerve to the sympathetic trunk?"], ["The rami communicantes, white and gray."]),
+    3: (["Which links the spinal nerve to the sympathetic trunk?"], ["The rami communicantes. The white ramus carries axons from the spinal nerve into the sympathetic trunk, and the gray ramus carries axons back out to the spinal nerve. The swellings along the trunk are the sympathetic chain ganglia."]),
     4: (["Which thoracic anterior rami form no plexus?"], ["T 2 to T 12. They are the intercostal nerves."])}},
 16: {"intro": ["Last, the four plexuses. For each one, give the spinal nerves and the region it supplies."],
   "s": {

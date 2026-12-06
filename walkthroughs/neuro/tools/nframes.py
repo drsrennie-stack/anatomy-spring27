@@ -24,7 +24,9 @@ h1{{font-size:50px;font-weight:800;letter-spacing:-.01em;margin-top:10px;line-he
 .list li.on{{background:{TINT};border-color:{NAVY};font-weight:800}}
 .list li.on::before{{background:{MAROON};border-color:{MAROON};color:#fff}}
 .list.tight li{{font-size:21px;padding:6px 12px;margin-bottom:4px}} .list.tight li::before{{flex-basis:34px;height:34px;font-size:17px}}
-.banner{{position:absolute;left:80px;top:1012px;font-size:22px;font-weight:700;color:{MAROON}}}
+.banner{{position:absolute;right:80px;top:120px;font-size:26px;font-weight:800;color:#fff;background:{MAROON};padding:10px 22px;border-radius:10px}}
+.list li.hide{{color:transparent}} .list li.hide::after{{content:'';position:absolute}}
+.list li .ln{{display:inline-block;width:300px;border-bottom:2px solid #9AA3AF;height:26px}}
 .cards{{position:absolute;left:80px;right:80px;top:200px}}
 .row{{display:grid;grid-template-columns:1fr 1fr;border:1px solid {LINE};border-radius:12px;margin-bottom:12px;background:#fff;font-size:28px;line-height:1.3}}
 .row>div{{padding:16px 24px}} .row .a{{border-left:1px solid {LINE};font-weight:700;color:{MAROON}}}
@@ -55,7 +57,10 @@ def title(deck, video_title, subtitle):
 def photo(deck, img, name, items, hi, banner, diagram=None):
     media = diagram if diagram else (_img(img) if img else "")
     tight = " tight" if len(items) > 9 else ""
-    lis = "".join(f'<li class="{"on" if i == hi else ""}">{E(t)}</li>' for i, t in enumerate(items))
+    if banner:  # blank stage: numbers only, words kept out
+        lis = "".join('<li><span class="ln"></span></li>' for _ in items)
+    else:
+        lis = "".join(f'<li class="{"on" if i == hi else ""}">{E(t)}</li>' for i, t in enumerate(items))
     b = f'<div class="banner">{E(banner)}</div>' if banner else ""
     return f"""<!doctype html><html><head><meta charset="utf-8">{CSS}</head><body>
 <div class="hd"><div class="eb">{EYEBROW}</div><h1>{E(name)}</h1></div>
@@ -64,7 +69,7 @@ def photo(deck, img, name, items, hi, banner, diagram=None):
 def cards(deck, name, grp, rows, j, shown, draw):
     if draw:
         tight = " tight" if len(rows) > 7 else ""
-        lis = "".join(f'<li class="{"on" if i == j else ""}"><b>{i+1}</b>{E(r[0] if isinstance(r, (list, tuple)) else r)}</li>' for i, r in enumerate(rows) if i <= j)
+        lis = "".join(f'<li class="{"on" if i == j else ""}"><b>{i+1}</b>{E((r[1] or r[0]) if isinstance(r, (list, tuple)) else r)}</li>' for i, r in enumerate(rows) if i <= j)
         body = f'<p class="note">Draw it on your drawing sheet. Your drawing must show:</p><ol class="draw{tight}">{lis}</ol>'
     else:
         tight = " tight" if len(rows) > 6 else ""
