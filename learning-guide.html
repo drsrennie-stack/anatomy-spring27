@@ -259,7 +259,7 @@ footer{margin-top:56px;border-top:1px solid var(--rule);padding-top:16px;font-si
     var h = '<div class="mods k-'+t+'" role="group" aria-label="'+label+'"><span class="ml" aria-hidden="true">'+label+'</span>';
     for (var n=1; n<=5; n++){
       var lab = pre==='P' ? ROM[n-1] : n;
-      h += '<a href="'+url(fn(n))+'" target="_top"'+(n===curN?' aria-current="true"':'')+'><span aria-hidden="true">'+pre+lab+'</span><span class="sr">'+nm+' '+lab+(n===curN?', current':'')+'</span></a>';
+      h += '<a href="'+url(fn(n))+'" target="_top"'+(n===curN?' aria-current="true"':'')+'><span aria-hidden="true">'+n+'</span><span class="sr">'+nm+' '+lab+(n===curN?', current':'')+'</span></a>';
     }
     return h + '</div>';
   }
@@ -309,7 +309,7 @@ footer{margin-top:56px;border-top:1px solid var(--rule);padding-top:16px;font-si
         {h:'https://www.medmasterscollaborative.com/muscle-charts-i-o-a-inn', n:'Muscle charts: I, O, A', t:'lab', i:'table', ext:true},
         {h:'https://drsrennie-stack.github.io/Rounds/index.html', n:'Rounds', t:'lab', i:'pulse', isNew:true, ext:true},
         {h:'bio004-bluelink-videos.html', n:'Cadaver videos', t:'vid', i:'cam'} ],
-      M('Lab packet for any practical', 'lab', function(n){ return 'SP:lab-packets/practical-'+ROM[n-1].toLowerCase()+'.html'; }, PRAC, 'P', 'Practical')
+      M('Lab packets, by practical', 'lab', function(n){ return 'SP:lab-packets/practical-'+ROM[n-1].toLowerCase()+'.html'; }, PRAC, 'P', 'Practical')
       + M('Fall structure lists, by module', 'lab', function(n){ return 'module-'+n+'-structure-list.html'; }, MOD, 'M', 'Module'))
   + STEP(4, 'Step 4', 'Prepare for the exam', 'Find your <b>gaps</b> and spend your study time where you <b>need it most</b>.', 'Before each midterm and the final',
       [ {h:'bio004-competency-packet.html', n:'Competency list', t:'exm', i:'list', hint:'Can you explain each one?'},
@@ -328,10 +328,10 @@ footer{margin-top:56px;border-top:1px solid var(--rule);padding-top:16px;font-si
         {h:'SP:packets/BIO004-Unit'+UNIT+'-Note-Sheet-Packet.pdf', n:'Note sheets, Unit '+UNIT, t:'rd', i:'print', isNew:true},
         {h:'SP:lab-packets/BIO004-Practical-'+ROM[PRAC-1]+'-Lab-Packet.pdf', n:'Lab packet, Practical '+ROM[PRAC-1], t:'rd', i:'print', isNew:true},
         {h:'lecture-sheets.html?m='+MOD, n:'Lecture sheets, Module '+MOD, t:'rd', i:'print'} ])
-      + M('Lecture notes', 'rd', function(n){ return 'SP:packets/BIO004-Unit'+n+'-Lecture-Notes-Packet.pdf'; }, UNIT, 'U', 'Lecture notes, Unit')
-      + M('Note sheets', 'rd', function(n){ return 'SP:packets/BIO004-Unit'+n+'-Note-Sheet-Packet.pdf'; }, UNIT, 'U', 'Note sheets, Unit')
-      + M('Lab packets', 'rd', function(n){ return 'SP:lab-packets/BIO004-Practical-'+ROM[n-1]+'-Lab-Packet.pdf'; }, PRAC, 'P', 'Lab packet, Practical')
-      + M('Lecture sheets', 'rd', function(n){ return 'lecture-sheets.html?m='+n; }, MOD, 'M', 'Lecture sheets, Module')
+      + M('Lecture notes, by unit', 'rd', function(n){ return 'SP:packets/BIO004-Unit'+n+'-Lecture-Notes-Packet.pdf'; }, UNIT, 'U', 'Lecture notes, Unit')
+      + M('Note sheets, by unit', 'rd', function(n){ return 'SP:packets/BIO004-Unit'+n+'-Note-Sheet-Packet.pdf'; }, UNIT, 'U', 'Note sheets, Unit')
+      + M('Lab packets, by practical', 'rd', function(n){ return 'SP:lab-packets/BIO004-Practical-'+ROM[n-1]+'-Lab-Packet.pdf'; }, PRAC, 'P', 'Lab packet, Practical')
+      + M('Lecture sheets, by module', 'rd', function(n){ return 'lecture-sheets.html?m='+n; }, MOD, 'M', 'Lecture sheets, Module')
     + '</section>'
     + '<section class="col t" aria-labelledby="c2"><h3 id="c2">Get help</h3><p class="why"><b>Office hours</b> are in your syllabus. Tutoring and study sessions are below.</p>'
       + PICK([
