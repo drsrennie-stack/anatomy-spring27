@@ -8,8 +8,8 @@ NB='https://drsrennie-stack.github.io/new-build-bio4-solano/'
 SP=NB
 # (notes, lab sprints, worksheet, drawing sheet, slides deck, deck label, part blurb)
 RES={
-1:([('m5-nervous-tissue-notes.html','Notes: Nervous Tissue')],[('tissues-lab-sprint.html','Lab sprint: Tissues')],'m5-tissue','BIO004-M5-Slides-NervousTissue-Student.html','Nervous Tissue','Part 2 picks up at the peripheral nerve, the spinal cord in cross section, and the glia.'),
-2:([('m5-nervous-tissue-notes.html','Notes: Nervous Tissue')],[('tissues-lab-sprint.html','Lab sprint: Tissues')],'m5-tissue','BIO004-M5-Slides-NervousTissue-Student.html','Nervous Tissue','Next, the brain walkthroughs.'),
+1:([('m5-nervous-tissue-notes.html','Notes: Nervous Tissue')],[],'m5-tissue','BIO004-M5-Slides-NervousTissue-Student.html','Nervous Tissue','Part 2 picks up at the peripheral nerve, the spinal cord in cross section, and the glia.'),
+2:([('m5-nervous-tissue-notes.html','Notes: Nervous Tissue')],[],'m5-tissue','BIO004-M5-Slides-NervousTissue-Student.html','Nervous Tissue','Next, the brain walkthroughs.'),
 3:([('m5-brain-notes.html','Notes: Brain'),('m5-brainstem-notes.html','Notes: Brainstem')],[('cns-brainstem-lab-sprint.html','Lab sprint: Brain and Brainstem')],'m5-brain','BIO004-M5-Slides-Brain-Student.html','Brain','Part 2 picks up at the meninges, the CSF, and the blood supply.'),
 4:([('m5-meninges-notes.html','Notes: Meninges and CSF')],[('cns-meninges-csf-lab-sprint.html','Lab sprint: Meninges and CSF')],'m5-cord','BIO004-M5-Slides-Brain-Student.html','Brain','Next, the cranial nerves.'),
 5:([('m5-cranial-notes.html','Notes: Cranial Nerves')],[('cranial-nerves-lab-sprint.html','Lab sprint: Cranial Nerves')],'m5-pns','BIO004-M5-Slides-Nerves-Student.html','Nerves','Part 2 picks up at the spinal cord and spinal nerves.'),
