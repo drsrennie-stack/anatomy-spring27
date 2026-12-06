@@ -289,7 +289,7 @@ C.append(dict(
         (("state", "02_40"), [
             "On the head, the cranial region is the skull. Frontal is the forehead, orbital is the eye, nasal is the nose, buccal is the cheek, oral is the mouth, and mental is the chin.",
             "Cervical is the neck. On the trunk, sternal is the breastbone, mammary is the breast, abdominal is below the chest, and umbilical is the navel.",
-            "On the upper limb, acromial is the point of the shoulder and deltoid is the curve of the shoulder. Axillary is the armpit, where the upper limb meets the trunk.",
+            "On the upper limb, acromial is the point of the shoulder and deltoid is the curve of the shoulder. Axillary is the armpit. It sits where the upper limb meets the trunk, and it counts as axial.",
             "Brachial is the upper arm. Antecubital is the front of the elbow. Antebrachial is the forearm. Carpal is the wrist, and digital is the fingers.",
         ]),
         (("state", "05_24"), [
@@ -429,8 +429,9 @@ C.append(dict(
             "Each one has a parietal layer, a visceral layer, a cavity, and a fluid with a matching name.",
         ]),
         (("state", "15_08"), [
-            "When a serous membrane is inflamed, the condition takes the membrane's name. Inflamed peritoneum is peritonitis. Inflamed pleura is pleurisy. Inflamed pericardium is pericarditis.",
-            "Your notes list meningitis here too. Be careful: the meninges are not serous membranes. They are connective tissue coverings of the brain and spinal cord in the dorsal cavity. They are listed here because the naming pattern is the same.",
+            "When a membrane is inflamed, the condition is named for the membrane. Inflamed peritoneum is peritonitis. Inflamed pleura is pleurisy. Inflamed pericardium is pericarditis.",
+            "The same rule works for the meninges, the membranes that cover the brain and spinal cord in the dorsal cavity. Inflamed meninges is meningitis.",
+            "One difference to remember: the meninges are connective tissue membranes, not serous membranes. The naming pattern is what they share.",
         ]),
     ],
     questions=[
