@@ -266,21 +266,21 @@ ul.rows .ar{color:var(--terra-dark)}
   var LP = 'SP:lab-packets/practical-'+ROM[PRAC-1].toLowerCase()+'.html';
 
   document.getElementById('steps').innerHTML =
-    STEP(1, 'Want to', 'Prepare for class?', 'Each class has <b>a paper packet</b> and <b>something to watch</b>. Print the packet first, then fill it in as you watch.',
+    STEP(1, 'Want to', 'Prepare for class?', 'Each class has <b>a packet</b> and <b>something to watch</b>. You get a <b>printed copy</b> of each packet in class. Fill it in as you watch.',
       [ {group:'Lecture', why:'<b>Lecture notes</b> go with the <b>lecture videos</b>.', items:[
-          {h:'SP:packets/BIO004-Unit'+UNIT+'-Lecture-Notes-Packet.pdf', n:'Print: Lecture notes, Unit '+UNIT, t:'rd', i:'print', hint:'First, print this'},
-          {h:'bio004-videos.html', n:'Watch: Lecture videos', t:'vid', i:'play', hint:'Then fill in your notes as you watch'} ]},
+          {h:'SP:packets/BIO004-Unit'+UNIT+'-Lecture-Notes-Packet.pdf', n:'Lecture notes, Unit '+UNIT, t:'rd', i:'doc', hint:'Printed copy given in class'},
+          {h:'bio004-videos.html', n:'Lecture videos', t:'vid', i:'play', hint:'Fill in your notes as you watch'} ]},
         {group:'Walkthrough', why:'<b>Note sheets</b> go with the <b>walkthrough</b>.', items:[
-          {h:'SP:packets/BIO004-Unit'+UNIT+'-Note-Sheet-Packet.pdf', n:'Print: Note sheets, Unit '+UNIT, t:'rd', i:'print', hint:'First, print this and bring it to class'} ]
+          {h:'SP:packets/BIO004-Unit'+UNIT+'-Note-Sheet-Packet.pdf', n:'Note sheets, Unit '+UNIT, t:'rd', i:'doc', hint:'Printed copy given in class. Want color? Print your own.'} ]
           .concat(wday ? [{h:'SP:'+wday.wp, n:'Walkthrough page, '+wd(wday.date)+' '+md(wday.date), t:'cls', i:'cal', hint:'The slides we work through in class', isNew:true}] : [])
-          .concat([{h:'bio004-walkthrough-videos.html', n:'Watch: Walkthrough videos', t:'vid', i:'play', hint:'Missed class? Fill in your note sheets here'}]) } ])
+          .concat([{h:'bio004-walkthrough-videos.html', n:'Walkthrough videos', t:'vid', i:'play', hint:'Missed class? Fill in your note sheets here'}]) } ])
   + STEP(2, 'Want to', 'Practice recall?', 'See what you can remember <b>without looking</b>. Pulling it <b>from memory</b> is what makes it stick.',
       [ {h:'mastery-os-fall-2026.html#s-recall', n:'Recall cards', t:'rec', i:'cards', hint:'Answer first, then flip to check'},
         {h:'mastery-os-fall-2026.html#s-dumps', n:'Brain dumps', t:'rec', i:'pen', hint:'Write all you remember, then check'},
         {h:'games.html', n:'Anatomy games', t:'rec', i:'game', hint:'Recall practice you can play'}
  ])
   + STEP(3, 'Want to practice', 'Lab ID?', '<b>Name the structure</b> before you check the answer.',
-      [ {h:'SP:lab-packets/BIO004-Practical-'+ROM[PRAC-1]+'-Lab-Packet.pdf', n:'Print: Lab packet, Practical '+ROM[PRAC-1], t:'rd', i:'print', hint:'First, print this and bring it to lab', isNew:true},
+      [ {h:'SP:lab-packets/BIO004-Practical-'+ROM[PRAC-1]+'-Lab-Packet.pdf', n:'Lab packet, Practical '+ROM[PRAC-1], t:'rd', i:'doc', hint:'Bring it to lab', isNew:true},
         {h:'SP:lab-packets/BIO004-Lab-Structure-List-All-Practicals.pdf', n:'Structure list', t:'lab', i:'list', hint:'Every structure you need to name'},
         {h:'https://drsrennie-stack.github.io/new-digital-atlas/', n:'Digital Atlas', t:'lab', i:'map', hint:'Labeled images to study from', ext:true},
         {h:'histology-help.html', n:'Histology help', t:'lab', i:'lens', hint:'Tissues under the microscope'},
