@@ -1,0 +1,140 @@
+/* BIO 004 Spring 2027: plain student layer.
+   Loaded last on every student page. It adds the course bar at the top,
+   takes out logos, color bands and big decorative numbers, and squares off
+   every button and tag. Page content is untouched. */
+
+:root{ --s27-navy:#0B1530; --s27-maroon:#8B3A2E; --s27-maroon-dk:#6E2D24; --s27-gray:#44525A; --s27-rule:#D5D8DE; }
+
+/* ---------- course bar ---------- */
+.s27-bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 24px;
+  max-width:1180px;margin:0 auto;padding:14px 20px;border-bottom:1px solid var(--s27-rule);
+  font-family:'DM Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:15px;line-height:1.4;background:transparent}
+.s27-bar a{color:var(--s27-navy);text-decoration:none}
+.s27-bar a:hover{text-decoration:underline;text-decoration-color:var(--s27-maroon);text-underline-offset:3px}
+.s27-bar a:focus-visible{outline:3px solid var(--s27-maroon);outline-offset:3px}
+.s27-course{font-weight:700}
+.s27-links{display:flex;flex-wrap:wrap;gap:4px 22px}
+.s27-links a{display:inline-block;padding:6px 0;min-height:32px}
+@media print{.s27-bar{display:none!important}}
+
+/* ---------- square corners on every button, tag and badge ---------- */
+.s27 button, .s27 .btn, .s27 .hdr-btn, .s27 .cta, .s27 .cards-cta, .s27 .wsbar a, .s27 .wsbar button,
+.s27 .band .meta span, .s27 .walk-pill, .s27 .tabs a, .s27 .cp-tag, .s27 .jump a,
+.s27 .hero-actions a, .s27 .hero-actions button, .s27 .dlrow a, .s27 .note-actions button,
+.s27 .q ul.ls .mods a, .s27 .chip, .s27 .pill, .s27 .badge, .s27 .tag{border-radius:3px!important}
+
+/* ---------- logos and repeated course names come out (the bar names the course) ---------- */
+.s27 .site-logo, .s27 header.brand, .s27 .site-header .id > svg, .s27 .coverpage .mark,
+.s27 .cover > .mark, .s27 .hero > .mark, .s27 .portrait .mark{display:none!important}
+.s27 .site-header:has(.site-logo):not(:has(.hero-actions)){display:none!important}
+
+/* ---------- no trailing periods or two-color words in titles ---------- */
+.s27 h1 .dot, .s27 h2 .dot{display:none!important}
+.s27 h1 .accent, .s27 h1 .ac, .s27 h1 span, .s27 .hero-headline .accent{color:inherit!important}
+
+/* ---------- plain eyebrow lines: small and gray, not spaced-out capitals ---------- */
+.s27 .eyebrow, .s27 .hero-eyebrow, .s27 .slide-eyebrow, .s27 .cp-eyebrow, .s27 .dv-eyebrow, .s27 .kick,
+.s27 .th-eyebrow, .s27 .seg-meta{letter-spacing:0!important;text-transform:none!important;font-size:14px!important;
+  font-weight:500!important;color:var(--s27-gray)!important}
+
+/* ---------- color bands become a plain line of text ---------- */
+.s27 .coverband{background:none!important;color:var(--s27-navy)!important;border-top:1px solid var(--s27-rule)!important;
+  padding:10px 0!important;border-radius:0!important}
+.s27 .coverband *{color:var(--s27-navy)!important;letter-spacing:0!important;text-transform:none!important}
+.s27 .goldrule{display:none!important}
+
+/* ---------- the Digital Atlas tile: a white card, not a dark ad ---------- */
+.s27 .atl-tile{background:#fff!important;color:var(--s27-navy)!important;border-radius:6px!important;
+  box-shadow:0 1px 3px rgba(0,0,0,.08)!important}
+.s27 .atl-tile:hover{box-shadow:0 8px 16px rgba(0,0,0,.10)!important}
+.s27 .atl-tag{color:var(--s27-gray)!important;letter-spacing:0!important;text-transform:none!important;font-size:13px!important;font-weight:500!important}
+.s27 .atl-h{color:var(--s27-navy)!important;font-weight:600!important}
+.s27 .atl-d{color:var(--s27-gray)!important}
+.s27 .atl-ic{background:#fff!important;border:1px solid var(--s27-rule)!important;box-shadow:none!important;border-radius:4px!important}
+.s27 .atl-ic svg{stroke:var(--s27-navy)!important}
+
+/* ---------- one solid button per row; the rest are outlined ---------- */
+.s27 .btn.ghost, .s27 .wsbar a:not(.solid), .s27 .wsbar button{background:#fff!important;color:var(--s27-navy)!important;border:1px solid var(--s27-navy)!important}
+
+/* =========================================================
+   Page families
+   ========================================================= */
+
+/* Walkthrough slide decks (BIO004-M#-Slides-*) */
+.f-deck .site-header .eyebrow{display:none!important}
+.f-deck .title-page .slide-num{display:none!important}
+.f-deck .titlehero{background:#fff!important;color:var(--s27-navy)!important;box-shadow:0 1px 3px rgba(0,0,0,.08)!important;border-radius:6px!important}
+.f-deck .titlehero .bg{opacity:.12!important}
+.f-deck .titlehero::before, .f-deck .titlehero::after{display:none!important}
+.f-deck .titlehero *{color:var(--s27-navy)!important;text-shadow:none!important}
+.f-deck .titlehero .th-eyebrow, .f-deck .titlehero .th-by{color:var(--s27-gray)!important}
+.f-deck .th-list span{border-radius:3px!important;background:#fff!important;border:1px solid var(--s27-rule)!important}
+
+/* Concept video pages */
+.f-cv .site-header h1, .f-deck .site-header h1{font-size:clamp(24px,3vw,30px)!important;font-weight:600!important;letter-spacing:-.01em!important;margin:0!important}
+.f-cv .site-header .eyebrow, .f-cv2 .wrap > .eyebrow:first-child{display:none!important}
+.f-cv .hero-actions .btn{background:#fff!important;color:var(--s27-navy)!important;border:1px solid var(--s27-navy)!important}
+.f-cv a.s27-recall, .f-cv2 a.s27-recall{border-radius:3px!important}
+
+/* Lecture slide pages (slides-*.html) */
+.f-ls .hero-eyebrow{display:block}
+.f-ls .title-slide .slide-num{display:none!important}
+.f-ls .slide-meta{letter-spacing:0!important;text-transform:none!important}
+
+/* Pre-work worksheets */
+.f-ws .band{background:none!important;color:var(--s27-navy)!important;border:0!important}
+.f-ws .band *{color:var(--s27-navy)}
+.f-ws .band .eyebrow{display:none!important}
+.f-ws .band .sub{color:var(--s27-gray)!important}
+.f-ws .band .meta span{background:#fff!important;border:1px solid var(--s27-rule)!important;color:var(--s27-navy)!important}
+.f-ws .wsbar{justify-content:flex-start!important}
+.f-ws .sequence .warnbox{border:0!important;border-top:1px solid var(--s27-rule)!important}
+
+/* Lecture sheets */
+.f-lsheet .band{background:none!important;color:var(--s27-navy)!important}
+.f-lsheet .band *{color:var(--s27-navy)!important}
+.f-lsheet .band .lead{color:var(--s27-gray)!important}
+.f-lsheet .modhd .num{display:none!important}
+.f-lsheet .tabs a[aria-current], .f-lsheet .tabs a.on{border-radius:3px!important}
+
+/* Note sheet packets and structure lists */
+.f-pack .site-header, .f-list .site-header{display:none!important}
+.f-list .cover, .f-list .coverpage{padding-top:8px!important}
+
+@media screen{.s27 .coverpage{min-height:0!important;justify-content:flex-start!important}}
+
+/* Practical lab packets */
+.f-lab .cover > .mark{display:none!important}
+
+/* Respiratory walkthrough videos */
+.f-top .top .site-logo{display:none!important}
+.f-top .walk-pill{background:#fff!important;color:var(--s27-navy)!important;border:1px solid var(--s27-navy)!important}
+
+@media (prefers-reduced-motion:reduce){.s27 *{transition:none!important}}
+
+/* Course map (index.html and course-map.html) */
+.f-map .wrap{padding-top:8px!important}
+.f-map .hero{text-align:left!important;margin:24px 0 40px!important;max-width:none!important}
+.f-map .hero .mark, .f-map .hero hr{display:none!important}
+.f-map .hero h1{font-weight:600!important;font-size:clamp(28px,4vw,36px)!important;letter-spacing:-.01em!important;margin:0 0 6px!important}
+.f-map .hero .tagline{font-size:17px!important;color:var(--s27-gray)!important}
+.f-map .cta{font-size:16px!important;padding:10px 20px!important;margin-top:18px!important;box-shadow:none!important}
+
+/* Learning Guide */
+.f-guide .s27-bar{max-width:1080px}
+
+/* concept video pages that had the old brand bar */
+.f-cv2 main.wrap{padding-top:20px!important}
+
+/* contrast fixes found by the accessibility scan */
+.s27 .slide-header .slide-eyebrow{color:var(--s27-gray)!important;opacity:1!important}
+.f-lsheet .soon{opacity:1!important}
+.f-lsheet .soon p, .f-lsheet .soon .pages, .f-lsheet .soon h3{color:var(--s27-gray)!important}
+.f-lsheet footer, .f-lsheet footer *{color:var(--s27-gray)!important}
+.s27 .figcap strong, .s27 figcaption strong{color:var(--s27-maroon)!important;opacity:1!important}
+.s27 .figcap, .s27 figcaption{opacity:1!important;color:var(--s27-gray)!important}
+.s27 .vrow .vunit{color:#C9D3E0!important}
+
+/* Spring copies of the notes pages */
+.f-notes .site-header{display:none!important}
+@media (max-width:900px){.f-notes .shell{grid-template-columns:minmax(0,1fr)!important}.f-notes main#topic{min-width:0!important}}

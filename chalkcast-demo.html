@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>chalkcast demo: watch a sample, then try it</title>
+<link rel="icon" href="chalkcast-icon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="chalkcast-icon-180.png">
+<meta name="theme-color" content="#060B1A">
+<link rel="manifest" href="chalkcast.webmanifest">
+<meta name="description" content="Watch a sample chalkcast recording, then record your own one-minute demo.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"DM Sans",Arial,sans-serif;color:#1B2336;background:#FFFFFF;font-size:17px;line-height:1.6}
+h1,h2,h3{font-family:"Plus Jakarta Sans",Arial,sans-serif;margin:0;letter-spacing:-0.01em}
+p{margin:0}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+.eyebrow{font-size:12px;font-weight:700;letter-spacing:0.22em;text-transform:uppercase;color:#8B3A2E;margin-bottom:14px}
+.skip{position:absolute;left:-9999px;top:0;background:#FFFFFF;color:#060B1A;padding:12px 16px;z-index:10;font-weight:700}
+.skip:focus{left:12px;top:12px}
+a:focus-visible,button:focus-visible,video:focus-visible{outline:3px solid #C9A14A;outline-offset:3px}
+.hero{background:#060B1A;color:#FFFFFF;padding:56px 0 72px;position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:0;background:radial-gradient(900px 480px at 88% 110%,rgba(139,58,46,0.38),transparent 70%),radial-gradient(700px 400px at 0% 0%,rgba(201,161,74,0.10),transparent 70%);pointer-events:none}
+.hero:after{content:"";position:absolute;inset:0;background:url(chalkcast-drawings.svg) center/cover no-repeat;pointer-events:none;-webkit-mask-image:linear-gradient(to right,transparent 64%,#000 86%);mask-image:linear-gradient(to right,transparent 64%,#000 86%)}
+@media (max-width:860px){.hero:after{-webkit-mask-image:none;mask-image:none;opacity:.22}}
+.hero .wrap{position:relative;z-index:1}
+.cc-word{display:block;height:52px;width:auto;margin:0 0 26px -4px}
+.hero .eyebrow{color:#D9B45A}
+.hero h1{font-size:clamp(30px,4.4vw,52px);line-height:1.1;font-weight:500;color:#FFFFFF;max-width:16em}
+.hero h1 span{color:#C2734D}
+.lede{font-size:19px;color:#DCE0E8;margin-top:18px;max-width:38em}
+.step{display:flex;align-items:baseline;gap:16px;margin:44px 0 16px}
+.num{font-family:"Plus Jakarta Sans",Arial,sans-serif;font-size:44px;font-weight:500;line-height:1;color:#C2734D}
+.step h2{font-size:26px;font-weight:700;color:#FFFFFF}
+video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#000;border-radius:6px;border:1px solid rgba(255,255,255,0.25);box-shadow:0 18px 50px rgba(0,0,0,0.45)}
+.cap{font-size:15px;color:#DCE0E8;margin-top:12px}
+.look{list-style:none;margin:22px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:0;border:1px solid rgba(255,255,255,0.25)}
+.look li{padding:18px 18px 20px;border-right:1px solid rgba(255,255,255,0.25);color:#DCE0E8;font-size:15px}
+.look li:last-child{border-right:0}
+.look strong{display:block;color:#FFFFFF;font-family:"Plus Jakarta Sans",Arial,sans-serif;font-size:17px;margin-bottom:4px}
+.btn{display:inline-block;background:#D9B45A;color:#060B1A;border-radius:4px;padding:18px 34px;font-size:13px;font-weight:700;letter-spacing:0.18em;text-transform:uppercase;line-height:1.2;text-decoration:none;transition:transform 200ms ease,background 200ms ease}
+.btn:hover{background:#E6C675;transform:translateY(-2px)}
+.btn.ghost{background:transparent;color:#FFFFFF;border:1px solid rgba(255,255,255,0.6)}
+.btn.ghost:hover{background:rgba(255,255,255,0.1)}
+.toprow{display:flex;flex-wrap:wrap;gap:14px;margin-top:28px}
+.thanks .hero h1{max-width:14em}
+.btn.red{background:#8B3A2E;color:#FFFFFF}
+.btn.red:hover{background:#6F2C22}
+.try{background:#FFFFFF;padding:72px 0}
+.try .num{color:#8B3A2E}
+.try .step{margin-top:0}
+.try .step h2{color:#060B1A}
+.try p{max-width:40em;color:#3A4256}
+.list{margin:18px 0 28px;padding:0;list-style:none;display:grid;gap:8px}
+.list li{padding-left:28px;position:relative;color:#3A4256}
+.list li:before{content:"";position:absolute;left:0;top:0.72em;width:14px;height:2px;background:#8B3A2E}
+.band{background:#060B1A;color:#FFFFFF;padding:72px 0;text-align:center}
+.band .eyebrow{color:#D9B45A}
+.band h2{font-size:clamp(28px,3.6vw,44px);font-weight:500;line-height:1.12}
+.band h2 span{color:#C2734D}
+.band p{color:#DCE0E8;max-width:36em;margin:18px auto 30px;font-size:18px}
+footer{padding:26px 0 36px;font-size:14px;color:#3A4256}
+@media (max-width:760px){.look{grid-template-columns:1fr 1fr}.look li:nth-child(2){border-right:0}.look li:nth-child(-n+2){border-bottom:1px solid rgba(255,255,255,0.25)}.hero{padding:40px 0 52px}.try,.band{padding:52px 0}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none !important}}
+
+/* site menu, shared by every page */
+.sitenav{position:sticky;top:0;z-index:50;background:#060B1A;border-bottom:1px solid rgba(255,255,255,0.14);font-family:"DM Sans",Arial,sans-serif}
+.sitenav .in{max-width:1160px;margin:0 auto;padding:12px 28px;display:flex;align-items:center;gap:12px 30px;flex-wrap:wrap}
+.sitenav .home{display:block;line-height:0;margin-right:auto;padding:4px 0}
+.sitenav .home svg{height:36px;width:auto;display:block}
+.sitenav ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:4px 26px;align-items:center}
+.sitenav ul a{color:#FFFFFF !important;text-decoration:none !important;font-size:12px;font-weight:700;letter-spacing:0.18em;text-transform:uppercase;padding:10px 0;display:inline-block;border-bottom:2px solid transparent}
+.sitenav ul a:hover,.sitenav ul a[aria-current="page"]{border-bottom-color:#D9B45A}
+.sitenav .buy{background:#D9B45A;color:#060B1A !important;border-radius:4px;padding:13px 22px;font-size:12px;font-weight:700;letter-spacing:0.18em;text-transform:uppercase;text-decoration:none !important;line-height:1.2;transition:background 200ms ease}
+.sitenav .buy:hover{background:#E6C675}
+.sitenav .enter{color:#FFFFFF !important;border:1px solid rgba(255,255,255,0.6);border-radius:4px;padding:12px 20px;font-size:12px;font-weight:700;letter-spacing:0.18em;text-transform:uppercase;text-decoration:none !important;line-height:1.2;transition:background 200ms ease}
+.sitenav .enter:hover{background:rgba(255,255,255,0.1)}
+.sitenav a:focus-visible,.sitefoot a:focus-visible{outline:3px solid #C9A14A;outline-offset:3px}
+.sitefoot{background:#060B1A;color:#DCE0E8;font-family:"DM Sans",Arial,sans-serif;font-size:15px;padding:44px 0 48px;border-top:1px solid rgba(255,255,255,0.14)}
+.sitefoot .in{max-width:1160px;margin:0 auto;padding:0 28px;display:flex;flex-wrap:wrap;gap:24px 60px;justify-content:space-between;align-items:flex-start}
+.sitefoot svg{height:40px;width:auto;display:block;margin:0 0 10px -3px}
+.sitefoot p{margin:0;color:#DCE0E8 !important;max-width:26em}
+.sitefoot ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.sitefoot a{color:#FFFFFF !important;text-decoration:underline;text-underline-offset:3px}
+.sitefoot .copy{max-width:1160px;margin:34px auto 0;padding:22px 28px 0;border-top:1px solid rgba(255,255,255,0.14);font-size:14px;color:#DCE0E8 !important}
+.sitefoot b{display:block;font-size:12px;letter-spacing:0.2em;text-transform:uppercase;color:#D9B45A;margin-bottom:10px}
+@media (max-width:720px){.sitenav .in{padding:10px 20px}.sitenav ul{gap:0 18px;width:100%;order:3}.sitenav ul a{font-size:11px;letter-spacing:0.14em;padding:8px 0}}
+
+.qshot{display:block;width:100%;max-width:760px;height:auto;border-radius:10px;border:1px solid #D5D9E0;box-shadow:0 8px 16px rgba(0,0,0,0.10);margin:22px 0 8px}
+.qgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin:26px 0 0}@media(max-width:820px){.qgrid{grid-template-columns:1fr}}
+.qcard{background:#FFFFFF;color:#1B2336;border-radius:12px;padding:22px 22px 24px;box-shadow:0 1px 3px rgba(0,0,0,0.08);display:flex;flex-direction:column;gap:10px;text-align:left}
+.qcard h3{font-family:"Plus Jakarta Sans",Arial,sans-serif;font-weight:600;font-size:19px;margin:0;color:#060B1A}
+.qtag{font-size:12px;font-weight:700;letter-spacing:0.16em;text-transform:uppercase;color:#8B3A2E;margin:0}
+.qstem{margin:0;font-size:16px;line-height:1.5}.qopts{margin:0;padding-left:20px;list-style:none;font-size:16px}.qopts li{margin:2px 0}.qmore{margin:0;font-size:15px;color:#3A4256}
+.qcard details{font-size:15px}.qcard summary{cursor:pointer;font-weight:600;color:#060B1A;padding:4px 0}.qcard details ul{margin:6px 0 0;padding-left:20px}.qcard .btn{align-self:flex-start;margin-top:auto}
+.qsec{background:#F4F5F7}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<nav class="sitenav" aria-label="chalkcast site"><div class="in"><a class="home" href="index.html" target="_top"><svg class="" viewBox="0 0 7720 2414" role="img" aria-label="chalkcast"><path fill="#FFFFFF" d="M436 754Q488 754 537 769Q586 784 624 810Q661 835 684 868Q707 900 707 934Q707 956 698 976Q689 997 674 1012Q659 1028 640 1038Q621 1047 600 1047Q577 1047 558 1030Q539 1012 518 990Q496 969 470 952Q443 934 406 934Q370 934 341 951Q312 968 292 998Q273 1029 262 1070Q252 1112 252 1161Q252 1301 305 1374Q358 1448 457 1448Q504 1448 538 1433Q571 1418 596 1400Q622 1382 643 1367Q664 1352 686 1352Q698 1352 710 1360Q722 1367 732 1378Q741 1390 748 1404Q754 1418 754 1432Q754 1465 722 1500Q689 1535 638 1564Q587 1592 524 1610Q462 1628 403 1628Q324 1628 258 1598Q192 1567 144 1512Q96 1458 70 1382Q43 1306 43 1214Q43 1114 72 1030Q102 946 154 884Q207 823 279 788Q351 754 436 754ZM751 616Q751 508 891 508Q915 508 933 521Q951 534 954 557Q963 618 970 678Q977 738 984 812Q990 887 996 984Q1003 1082 1011 1217Q1011 1231 1016 1237Q1020 1243 1026 1243Q1035 1243 1044 1225Q1078 1150 1120 1090Q1162 1031 1210 990Q1258 948 1312 926Q1365 905 1421 905Q1495 905 1555 947Q1615 989 1657 1066Q1699 1143 1722 1252Q1745 1362 1745 1497Q1745 1534 1740 1558Q1734 1581 1721 1595Q1708 1609 1685 1614Q1662 1620 1628 1620Q1581 1620 1560 1602Q1540 1584 1540 1546Q1540 1452 1528 1368Q1515 1285 1493 1222Q1471 1159 1442 1122Q1412 1085 1378 1085Q1301 1085 1224 1210Q1148 1335 1065 1587Q1057 1610 1047 1625Q1037 1640 1024 1649Q1010 1658 991 1662Q972 1665 946 1665Q893 1665 870 1645Q848 1625 846 1579Q840 1405 824 1246Q809 1088 792 960Q776 831 764 742Q751 652 751 616ZM2507 705Q2562 705 2613 722Q2664 739 2703 769Q2742 799 2766 841Q2789 883 2789 934Q2789 955 2780 974Q2770 994 2754 1008Q2738 1023 2718 1032Q2697 1040 2675 1040Q2673 1040 2672 1040Q2670 1041 2668 1041Q2666 1042 2664 1042L2668 1122Q2672 1265 2708 1331Q2745 1397 2804 1397Q2825 1397 2842 1393Q2858 1389 2872 1384Q2887 1378 2900 1374Q2913 1370 2926 1370Q2949 1370 2966 1390Q2984 1410 2984 1438Q2984 1466 2962 1494Q2941 1522 2906 1544Q2871 1567 2827 1581Q2783 1595 2738 1595Q2660 1595 2601 1530Q2542 1466 2517 1341Q2511 1321 2501 1321Q2489 1321 2480 1333Q2381 1458 2269 1520Q2157 1583 2048 1583Q1997 1583 1956 1568Q1915 1553 1886 1526Q1858 1498 1842 1458Q1827 1419 1827 1370Q1827 1301 1858 1225Q1888 1149 1940 1075Q1992 1001 2060 934Q2129 867 2204 816Q2280 765 2358 735Q2436 705 2507 705ZM2474 1051Q2492 1017 2507 1002Q2522 986 2550 981Q2572 978 2572 967Q2572 959 2566 950Q2547 924 2526 904Q2505 885 2470 885Q2432 885 2385 907Q2338 929 2290 966Q2241 1002 2194 1048Q2148 1095 2112 1144Q2076 1193 2054 1241Q2032 1289 2032 1327Q2032 1361 2050 1380Q2069 1399 2101 1399Q2183 1399 2280 1312Q2377 1225 2474 1051ZM2962 440Q2962 388 2992 366Q3022 344 3091 344Q3115 344 3133 349Q3151 354 3163 366Q3175 377 3182 396Q3190 416 3195 446Q3208 535 3222 632Q3235 730 3248 826Q3260 923 3271 1014Q3282 1106 3290 1184Q3299 1263 3304 1324Q3308 1384 3308 1419Q3308 1455 3302 1480Q3295 1505 3280 1520Q3264 1535 3240 1542Q3215 1548 3179 1548Q3144 1548 3124 1530Q3103 1512 3103 1475Q3103 1437 3097 1374Q3091 1310 3081 1232Q3071 1154 3058 1066Q3046 978 3032 892Q3019 806 3006 726Q2994 647 2984 586Q2974 524 2968 484Q2962 445 2962 440ZM3527 1559Q3527 1472 3522 1370Q3517 1268 3510 1164Q3502 1059 3494 959Q3485 859 3478 776Q3470 693 3465 633Q3460 573 3460 549Q3460 509 3490 488Q3520 467 3577 467Q3602 467 3620 472Q3637 477 3648 489Q3659 501 3666 520Q3672 540 3675 569Q3679 609 3682 654Q3685 700 3688 758Q3692 816 3696 889Q3700 962 3706 1057Q3706 1071 3711 1077Q3716 1083 3722 1083Q3733 1083 3742 1065Q3827 892 3920 800Q4013 709 4101 709Q4153 709 4183 740Q4213 771 4213 823Q4213 879 4188 926Q4164 974 4128 1016Q4091 1058 4048 1095Q4006 1132 3970 1167Q3933 1202 3908 1236Q3884 1269 3884 1303Q3884 1334 3920 1366Q3957 1399 4026 1430Q4095 1462 4195 1492Q4295 1521 4422 1548Q4442 1553 4450 1564Q4459 1575 4459 1593Q4459 1615 4449 1638Q4439 1662 4424 1682Q4409 1701 4390 1714Q4372 1726 4355 1726Q4321 1726 4274 1717Q4227 1708 4172 1692Q4118 1677 4060 1656Q4002 1636 3948 1612Q3893 1589 3844 1564Q3796 1538 3761 1513Q3750 1507 3744 1503Q3737 1499 3732 1499Q3726 1499 3725 1504Q3724 1508 3724 1522Q3724 1557 3718 1579Q3713 1601 3700 1614Q3687 1626 3664 1631Q3641 1636 3607 1636Q3562 1636 3544 1619Q3527 1602 3527 1559ZM4733 754Q4785 754 4834 769Q4883 784 4920 810Q4958 835 4981 868Q5004 900 5004 934Q5004 956 4995 976Q4986 997 4971 1012Q4956 1028 4937 1038Q4918 1047 4897 1047Q4874 1047 4855 1030Q4836 1012 4814 990Q4793 969 4766 952Q4740 934 4703 934Q4667 934 4638 951Q4609 968 4590 998Q4570 1029 4560 1070Q4549 1112 4549 1161Q4549 1301 4602 1374Q4655 1448 4754 1448Q4801 1448 4834 1433Q4868 1418 4894 1400Q4919 1382 4940 1367Q4961 1352 4983 1352Q4995 1352 5007 1360Q5019 1367 5028 1378Q5038 1390 5044 1404Q5051 1418 5051 1432Q5051 1465 5018 1500Q4986 1535 4935 1564Q4884 1592 4822 1610Q4759 1628 4700 1628Q4621 1628 4555 1598Q4489 1567 4441 1512Q4393 1458 4366 1382Q4340 1306 4340 1214Q4340 1114 4370 1030Q4399 946 4452 884Q4504 823 4576 788Q4648 754 4733 754ZM5704 705Q5759 705 5810 722Q5861 739 5900 769Q5939 799 5962 841Q5986 883 5986 934Q5986 955 5976 974Q5967 994 5951 1008Q5935 1023 5914 1032Q5894 1040 5872 1040Q5870 1040 5868 1040Q5867 1041 5865 1041Q5863 1042 5861 1042L5865 1122Q5869 1265 5906 1331Q5942 1397 6001 1397Q6022 1397 6038 1393Q6055 1389 6070 1384Q6084 1378 6097 1374Q6110 1370 6123 1370Q6146 1370 6164 1390Q6181 1410 6181 1438Q6181 1466 6160 1494Q6138 1522 6103 1544Q6068 1567 6024 1581Q5980 1595 5935 1595Q5857 1595 5798 1530Q5739 1466 5714 1341Q5708 1321 5698 1321Q5686 1321 5677 1333Q5578 1458 5466 1520Q5354 1583 5245 1583Q5194 1583 5153 1568Q5112 1553 5084 1526Q5055 1498 5040 1458Q5024 1419 5024 1370Q5024 1301 5054 1225Q5085 1149 5137 1075Q5189 1001 5258 934Q5326 867 5402 816Q5477 765 5555 735Q5633 705 5704 705ZM5671 1051Q5689 1017 5704 1002Q5719 986 5747 981Q5769 978 5769 967Q5769 959 5763 950Q5744 924 5723 904Q5702 885 5667 885Q5629 885 5582 907Q5535 929 5486 966Q5438 1002 5392 1048Q5345 1095 5309 1144Q5273 1193 5251 1241Q5229 1289 5229 1327Q5229 1361 5248 1380Q5266 1399 5298 1399Q5380 1399 5477 1312Q5574 1225 5671 1051ZM6462 711Q6529 711 6600 728Q6671 746 6730 774Q6789 801 6827 835Q6865 869 6865 901Q6865 917 6851 936Q6837 956 6817 974Q6797 991 6774 1002Q6750 1014 6732 1014Q6708 1014 6678 994Q6649 974 6614 950Q6578 925 6536 905Q6494 885 6445 885Q6413 885 6392 900Q6372 916 6372 944Q6372 969 6396 994Q6420 1020 6460 1047Q6499 1074 6549 1104Q6599 1134 6652 1168Q6704 1202 6754 1242Q6804 1282 6844 1329Q6883 1376 6907 1432Q6931 1487 6931 1552Q6931 1608 6911 1654Q6891 1700 6854 1733Q6817 1766 6766 1784Q6715 1802 6654 1802Q6577 1802 6512 1778Q6447 1755 6400 1714Q6353 1673 6326 1616Q6300 1559 6300 1491Q6300 1403 6332 1363Q6363 1323 6431 1323Q6473 1323 6498 1339Q6523 1355 6523 1378Q6523 1390 6519 1402Q6515 1415 6510 1428Q6506 1442 6502 1457Q6499 1472 6499 1487Q6499 1513 6511 1537Q6523 1561 6544 1580Q6564 1598 6591 1609Q6618 1620 6648 1620Q6728 1620 6728 1554Q6728 1502 6687 1456Q6646 1409 6584 1364Q6522 1320 6450 1275Q6379 1230 6317 1181Q6255 1132 6214 1076Q6173 1021 6173 956Q6173 902 6196 857Q6218 812 6257 780Q6296 747 6348 729Q6401 711 6462 711ZM7060 424Q7060 371 7090 350Q7120 328 7189 328Q7214 328 7232 332Q7249 337 7262 349Q7274 361 7282 380Q7289 400 7294 430Q7306 523 7320 622Q7335 721 7351 821Q7357 866 7398 866Q7409 866 7434 864Q7460 861 7495 858Q7530 854 7570 850Q7611 846 7652 842Q7692 839 7728 836Q7765 834 7793 834Q7815 834 7828 842Q7841 851 7848 864Q7856 878 7858 894Q7861 911 7861 928Q7861 943 7856 959Q7850 975 7840 988Q7831 1000 7817 1008Q7803 1016 7785 1016Q7698 1016 7610 1022Q7521 1027 7433 1036Q7388 1042 7388 1081Q7388 1084 7389 1088Q7390 1093 7390 1096Q7402 1183 7412 1259Q7423 1335 7430 1394Q7438 1454 7442 1494Q7447 1533 7447 1546Q7447 1582 7440 1606Q7433 1631 7417 1646Q7401 1662 7374 1668Q7348 1675 7308 1675Q7270 1675 7252 1657Q7234 1639 7232 1602Q7226 1484 7213 1364Q7200 1245 7183 1126Q7174 1083 7138 1083Q7135 1083 7131 1084Q7127 1085 7124 1085Q7062 1099 7007 1113Q6952 1127 6904 1143Q6877 1152 6856 1156Q6835 1159 6818 1159Q6795 1159 6784 1138Q6773 1118 6773 1087Q6773 1076 6775 1062Q6777 1047 6782 1032Q6788 1018 6798 1006Q6809 993 6827 985Q6869 968 6939 950Q7009 931 7097 915Q7117 910 7128 898Q7140 887 7140 864Q7140 859 7140 854Q7140 848 7138 842Q7122 750 7108 674Q7093 599 7082 545Q7072 491 7066 460Q7060 429 7060 424Z"/></svg></a><ul><li><a href="index.html" target="_top">Home</a></li><li><a href="index.html#how" target="_top">How it works</a></li><li><a href="chalkcast-demo.html" target="_top" aria-current="page">Demo</a></li><li><a href="index.html#price" target="_top">Price</a></li></ul><a class="enter" href="chalkcast-signin.html" target="_top">Member sign in</a><a class="buy" href="index.html#price" target="_top">Free and membership</a></div></nav>
+<main id="main">
+
+<section class="hero" aria-labelledby="h1">
+  <div class="wrap">
+    <p class="eyebrow" id="d-eye">The demo</p>
+    <h1 id="h1">Watch a student <span>teach it</span>. Then try it yourself.</h1>
+    <p class="lede" id="d-lede">This is what a chalkcast assignment looks like from the student's seat. The sample is 40 seconds long.</p>
+    <div class="toprow"><a class="btn" href="teaching-studio.html?demo" target="_blank" rel="noopener">Open the demo</a><a class="btn ghost" href="#sample">Watch a sample first</a></div>
+
+    <div class="step" id="sample"><span class="num" aria-hidden="true">01</span><h2>Watch a sample recording</h2></div>
+    <video controls playsinline preload="metadata" poster="chalkcast-sample-poster.jpg" aria-describedby="vcap">
+      <source src="chalkcast-sample-recording.mp4" type="video/mp4">
+      <track kind="captions" src="chalkcast-sample-recording.vtt" srclang="en" label="English" default>
+    </video>
+    <p class="cap" id="vcap">This sample was generated to show how chalkcast works. The voice is a computer voice, and the student in the camera circle is an illustration standing in for your student.</p>
+    <ul class="look" aria-label="What to look for">
+      <li><strong>The problem</strong>Your question sits at the top of the board.</li>
+      <li><strong>The drawing</strong>It builds while the student explains.</li>
+      <li><strong>The camera</strong>The student is on screen the whole time.</li>
+      <li><strong>The rubric</strong>Students check off each item as they cover it.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="try qsec" aria-labelledby="h2q">
+  <div class="wrap">
+    <div class="step"><span class="num" aria-hidden="true">02</span><h2 id="h2q">See how a question gets to your students</h2></div>
+    <p>In Instructor setup, members choose a question from the question banks. It fills in the problem and a starter rubric, and you can edit both before you make the student link. These four samples come from the human anatomy bank, under the competency "Pathway of blood through the heart."</p>
+    <img class="qshot" src="chalkcast-step-bank.jpg" width="1200" height="660" loading="lazy" alt="The question bank in Instructor setup, with a course, unit, and competency chosen and a list of questions, each with a Use this question button.">
+    <div class="qgrid">
+      <article class="qcard" aria-labelledby="q1h">
+        <p class="qtag">Multiple choice, then teach it</p>
+        <h3 id="q1h">Sample question 1</h3>
+        <p class="qstem">A drop of blood is being pumped out of the right ventricle. Which structure does it pass through next?</p><ul class="qopts"><li>A) The tricuspid valve</li><li>B) The pulmonary valve</li><li>C) The aortic valve</li><li>D) The mitral valve</li></ul><p class="qmore">Choose one answer, then draw and explain why it is correct.</p>
+        <details><summary>Starter rubric students see</summary><ul><li>Says which answer you chose</li><li>Draws a model that supports your choice</li><li>Explains why your answer is correct</li><li>Explains why one other option does not fit</li><li>Uses the correct terms</li></ul></details>
+        <a class="btn red" href="teaching-studio.html?demo&amp;q=1" target="_blank" rel="noopener" aria-label="Record sample question 1 (opens in a new tab)">Record this one</a>
+      </article>
+      <article class="qcard" aria-labelledby="q2h">
+        <p class="qtag">Multiple choice, then teach it</p>
+        <h3 id="q2h">Sample question 2</h3>
+        <p class="qstem">A drop of blood is in the pulmonary trunk. After it goes to the lungs and comes back to the heart, which valve will it cross second?</p><ul class="qopts"><li>A) The mitral valve</li><li>B) The pulmonary valve</li><li>C) The aortic valve</li><li>D) The tricuspid valve</li></ul><p class="qmore">Choose one answer, then draw and explain why it is correct.</p>
+        <details><summary>Starter rubric students see</summary><ul><li>Says which answer you chose</li><li>Draws a model that supports your choice</li><li>Explains why your answer is correct</li><li>Explains why one other option does not fit</li><li>Uses the correct terms</li></ul></details>
+        <a class="btn red" href="teaching-studio.html?demo&amp;q=2" target="_blank" rel="noopener" aria-label="Record sample question 2 (opens in a new tab)">Record this one</a>
+      </article>
+      <article class="qcard" aria-labelledby="q3h">
+        <p class="qtag">Draw to know it</p>
+        <h3 id="q3h">Sample question 3</h3>
+        <p class="qstem">Draw a loop of boxes and arrows: venae cavae, right atrium, tricuspid valve, right ventricle, pulmonary valve, pulmonary trunk, lungs, pulmonary veins, left atrium, mitral valve, left ventricle, aortic valve, aorta, body. Draw a tiny sketch of each valve on its arrow. Divide the loop into the pulmonary circuit and the systemic circuit with two colors.</p>
+        <details><summary>Starter rubric students see</summary><ul><li>Shows every part the problem asks for</li><li>Labels each part with the correct term</li><li>Shows how the parts connect, or the order they go in</li><li>Explains the reason behind each step out loud</li><li>Uses your own words, not notes</li></ul></details>
+        <a class="btn red" href="teaching-studio.html?demo&amp;q=3" target="_blank" rel="noopener" aria-label="Record sample question 3 (opens in a new tab)">Record this one</a>
+      </article>
+      <article class="qcard" aria-labelledby="q4h">
+        <p class="qtag">Draw to know it</p>
+        <h3 id="q4h">Sample question 4</h3>
+        <p class="qstem">Teach it. A classmate missed this topic. Use a drawing to teach them how to trace one drop of blood through the four chambers and four valves of the heart in correct order.</p>
+        <details><summary>Starter rubric students see</summary><ul><li>Shows every part the problem asks for</li><li>Labels each part with the correct term</li><li>Shows how the parts connect, or the order they go in</li><li>Explains the reason behind each step out loud</li><li>Uses your own words, not notes</li></ul></details>
+        <a class="btn red" href="teaching-studio.html?demo&amp;q=4" target="_blank" rel="noopener" aria-label="Record sample question 4 (opens in a new tab)">Record this one</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="try" aria-labelledby="h2b">
+  <div class="wrap">
+    <div class="step"><span class="num" aria-hidden="true">03</span><h2 id="h2b">Now record your own</h2></div>
+    <p>Press Record this one on any sample above, or open the demo with a heart question already loaded. You record for up to one minute, just as a student would.</p>
+    <ul class="list">
+      <li>Use a computer with a camera and a microphone, in Chrome, Edge, or Safari.</li>
+      <li>There is no account to create and nothing to install.</li>
+      <li>Your recording stays on your own device.</li>
+    </ul>
+    <a class="btn red" href="teaching-studio.html?demo" target="_blank" rel="noopener">Open the demo</a>
+  </div>
+</section>
+
+<section class="band" aria-labelledby="h2c">
+  <div class="wrap">
+    <p class="eyebrow">Free to use, more with membership</p>
+    <h2 id="h2c">The recorder is free. Membership is <span>$39</span> a year.</h2>
+    <p>Make student links with your own problems at no cost. Founding members add every question bank and one-attempt assignment defense, and keep the $39 price for as long as they stay enrolled. In exchange, we ask for your feedback to help make chalkcast better.</p>
+    <a class="btn" href="index.html#free" target="_top">Get the free version</a>
+    <a class="btn" data-buy href="index.html#price" target="_top">Get the founders membership</a>
+  </div>
+</section>
+
+</main>
+<footer class="sitefoot"><div class="in">
+<div><svg class="" viewBox="0 0 7720 2414" role="img" aria-label="chalkcast"><path fill="#FFFFFF" d="M436 754Q488 754 537 769Q586 784 624 810Q661 835 684 868Q707 900 707 934Q707 956 698 976Q689 997 674 1012Q659 1028 640 1038Q621 1047 600 1047Q577 1047 558 1030Q539 1012 518 990Q496 969 470 952Q443 934 406 934Q370 934 341 951Q312 968 292 998Q273 1029 262 1070Q252 1112 252 1161Q252 1301 305 1374Q358 1448 457 1448Q504 1448 538 1433Q571 1418 596 1400Q622 1382 643 1367Q664 1352 686 1352Q698 1352 710 1360Q722 1367 732 1378Q741 1390 748 1404Q754 1418 754 1432Q754 1465 722 1500Q689 1535 638 1564Q587 1592 524 1610Q462 1628 403 1628Q324 1628 258 1598Q192 1567 144 1512Q96 1458 70 1382Q43 1306 43 1214Q43 1114 72 1030Q102 946 154 884Q207 823 279 788Q351 754 436 754ZM751 616Q751 508 891 508Q915 508 933 521Q951 534 954 557Q963 618 970 678Q977 738 984 812Q990 887 996 984Q1003 1082 1011 1217Q1011 1231 1016 1237Q1020 1243 1026 1243Q1035 1243 1044 1225Q1078 1150 1120 1090Q1162 1031 1210 990Q1258 948 1312 926Q1365 905 1421 905Q1495 905 1555 947Q1615 989 1657 1066Q1699 1143 1722 1252Q1745 1362 1745 1497Q1745 1534 1740 1558Q1734 1581 1721 1595Q1708 1609 1685 1614Q1662 1620 1628 1620Q1581 1620 1560 1602Q1540 1584 1540 1546Q1540 1452 1528 1368Q1515 1285 1493 1222Q1471 1159 1442 1122Q1412 1085 1378 1085Q1301 1085 1224 1210Q1148 1335 1065 1587Q1057 1610 1047 1625Q1037 1640 1024 1649Q1010 1658 991 1662Q972 1665 946 1665Q893 1665 870 1645Q848 1625 846 1579Q840 1405 824 1246Q809 1088 792 960Q776 831 764 742Q751 652 751 616ZM2507 705Q2562 705 2613 722Q2664 739 2703 769Q2742 799 2766 841Q2789 883 2789 934Q2789 955 2780 974Q2770 994 2754 1008Q2738 1023 2718 1032Q2697 1040 2675 1040Q2673 1040 2672 1040Q2670 1041 2668 1041Q2666 1042 2664 1042L2668 1122Q2672 1265 2708 1331Q2745 1397 2804 1397Q2825 1397 2842 1393Q2858 1389 2872 1384Q2887 1378 2900 1374Q2913 1370 2926 1370Q2949 1370 2966 1390Q2984 1410 2984 1438Q2984 1466 2962 1494Q2941 1522 2906 1544Q2871 1567 2827 1581Q2783 1595 2738 1595Q2660 1595 2601 1530Q2542 1466 2517 1341Q2511 1321 2501 1321Q2489 1321 2480 1333Q2381 1458 2269 1520Q2157 1583 2048 1583Q1997 1583 1956 1568Q1915 1553 1886 1526Q1858 1498 1842 1458Q1827 1419 1827 1370Q1827 1301 1858 1225Q1888 1149 1940 1075Q1992 1001 2060 934Q2129 867 2204 816Q2280 765 2358 735Q2436 705 2507 705ZM2474 1051Q2492 1017 2507 1002Q2522 986 2550 981Q2572 978 2572 967Q2572 959 2566 950Q2547 924 2526 904Q2505 885 2470 885Q2432 885 2385 907Q2338 929 2290 966Q2241 1002 2194 1048Q2148 1095 2112 1144Q2076 1193 2054 1241Q2032 1289 2032 1327Q2032 1361 2050 1380Q2069 1399 2101 1399Q2183 1399 2280 1312Q2377 1225 2474 1051ZM2962 440Q2962 388 2992 366Q3022 344 3091 344Q3115 344 3133 349Q3151 354 3163 366Q3175 377 3182 396Q3190 416 3195 446Q3208 535 3222 632Q3235 730 3248 826Q3260 923 3271 1014Q3282 1106 3290 1184Q3299 1263 3304 1324Q3308 1384 3308 1419Q3308 1455 3302 1480Q3295 1505 3280 1520Q3264 1535 3240 1542Q3215 1548 3179 1548Q3144 1548 3124 1530Q3103 1512 3103 1475Q3103 1437 3097 1374Q3091 1310 3081 1232Q3071 1154 3058 1066Q3046 978 3032 892Q3019 806 3006 726Q2994 647 2984 586Q2974 524 2968 484Q2962 445 2962 440ZM3527 1559Q3527 1472 3522 1370Q3517 1268 3510 1164Q3502 1059 3494 959Q3485 859 3478 776Q3470 693 3465 633Q3460 573 3460 549Q3460 509 3490 488Q3520 467 3577 467Q3602 467 3620 472Q3637 477 3648 489Q3659 501 3666 520Q3672 540 3675 569Q3679 609 3682 654Q3685 700 3688 758Q3692 816 3696 889Q3700 962 3706 1057Q3706 1071 3711 1077Q3716 1083 3722 1083Q3733 1083 3742 1065Q3827 892 3920 800Q4013 709 4101 709Q4153 709 4183 740Q4213 771 4213 823Q4213 879 4188 926Q4164 974 4128 1016Q4091 1058 4048 1095Q4006 1132 3970 1167Q3933 1202 3908 1236Q3884 1269 3884 1303Q3884 1334 3920 1366Q3957 1399 4026 1430Q4095 1462 4195 1492Q4295 1521 4422 1548Q4442 1553 4450 1564Q4459 1575 4459 1593Q4459 1615 4449 1638Q4439 1662 4424 1682Q4409 1701 4390 1714Q4372 1726 4355 1726Q4321 1726 4274 1717Q4227 1708 4172 1692Q4118 1677 4060 1656Q4002 1636 3948 1612Q3893 1589 3844 1564Q3796 1538 3761 1513Q3750 1507 3744 1503Q3737 1499 3732 1499Q3726 1499 3725 1504Q3724 1508 3724 1522Q3724 1557 3718 1579Q3713 1601 3700 1614Q3687 1626 3664 1631Q3641 1636 3607 1636Q3562 1636 3544 1619Q3527 1602 3527 1559ZM4733 754Q4785 754 4834 769Q4883 784 4920 810Q4958 835 4981 868Q5004 900 5004 934Q5004 956 4995 976Q4986 997 4971 1012Q4956 1028 4937 1038Q4918 1047 4897 1047Q4874 1047 4855 1030Q4836 1012 4814 990Q4793 969 4766 952Q4740 934 4703 934Q4667 934 4638 951Q4609 968 4590 998Q4570 1029 4560 1070Q4549 1112 4549 1161Q4549 1301 4602 1374Q4655 1448 4754 1448Q4801 1448 4834 1433Q4868 1418 4894 1400Q4919 1382 4940 1367Q4961 1352 4983 1352Q4995 1352 5007 1360Q5019 1367 5028 1378Q5038 1390 5044 1404Q5051 1418 5051 1432Q5051 1465 5018 1500Q4986 1535 4935 1564Q4884 1592 4822 1610Q4759 1628 4700 1628Q4621 1628 4555 1598Q4489 1567 4441 1512Q4393 1458 4366 1382Q4340 1306 4340 1214Q4340 1114 4370 1030Q4399 946 4452 884Q4504 823 4576 788Q4648 754 4733 754ZM5704 705Q5759 705 5810 722Q5861 739 5900 769Q5939 799 5962 841Q5986 883 5986 934Q5986 955 5976 974Q5967 994 5951 1008Q5935 1023 5914 1032Q5894 1040 5872 1040Q5870 1040 5868 1040Q5867 1041 5865 1041Q5863 1042 5861 1042L5865 1122Q5869 1265 5906 1331Q5942 1397 6001 1397Q6022 1397 6038 1393Q6055 1389 6070 1384Q6084 1378 6097 1374Q6110 1370 6123 1370Q6146 1370 6164 1390Q6181 1410 6181 1438Q6181 1466 6160 1494Q6138 1522 6103 1544Q6068 1567 6024 1581Q5980 1595 5935 1595Q5857 1595 5798 1530Q5739 1466 5714 1341Q5708 1321 5698 1321Q5686 1321 5677 1333Q5578 1458 5466 1520Q5354 1583 5245 1583Q5194 1583 5153 1568Q5112 1553 5084 1526Q5055 1498 5040 1458Q5024 1419 5024 1370Q5024 1301 5054 1225Q5085 1149 5137 1075Q5189 1001 5258 934Q5326 867 5402 816Q5477 765 5555 735Q5633 705 5704 705ZM5671 1051Q5689 1017 5704 1002Q5719 986 5747 981Q5769 978 5769 967Q5769 959 5763 950Q5744 924 5723 904Q5702 885 5667 885Q5629 885 5582 907Q5535 929 5486 966Q5438 1002 5392 1048Q5345 1095 5309 1144Q5273 1193 5251 1241Q5229 1289 5229 1327Q5229 1361 5248 1380Q5266 1399 5298 1399Q5380 1399 5477 1312Q5574 1225 5671 1051ZM6462 711Q6529 711 6600 728Q6671 746 6730 774Q6789 801 6827 835Q6865 869 6865 901Q6865 917 6851 936Q6837 956 6817 974Q6797 991 6774 1002Q6750 1014 6732 1014Q6708 1014 6678 994Q6649 974 6614 950Q6578 925 6536 905Q6494 885 6445 885Q6413 885 6392 900Q6372 916 6372 944Q6372 969 6396 994Q6420 1020 6460 1047Q6499 1074 6549 1104Q6599 1134 6652 1168Q6704 1202 6754 1242Q6804 1282 6844 1329Q6883 1376 6907 1432Q6931 1487 6931 1552Q6931 1608 6911 1654Q6891 1700 6854 1733Q6817 1766 6766 1784Q6715 1802 6654 1802Q6577 1802 6512 1778Q6447 1755 6400 1714Q6353 1673 6326 1616Q6300 1559 6300 1491Q6300 1403 6332 1363Q6363 1323 6431 1323Q6473 1323 6498 1339Q6523 1355 6523 1378Q6523 1390 6519 1402Q6515 1415 6510 1428Q6506 1442 6502 1457Q6499 1472 6499 1487Q6499 1513 6511 1537Q6523 1561 6544 1580Q6564 1598 6591 1609Q6618 1620 6648 1620Q6728 1620 6728 1554Q6728 1502 6687 1456Q6646 1409 6584 1364Q6522 1320 6450 1275Q6379 1230 6317 1181Q6255 1132 6214 1076Q6173 1021 6173 956Q6173 902 6196 857Q6218 812 6257 780Q6296 747 6348 729Q6401 711 6462 711ZM7060 424Q7060 371 7090 350Q7120 328 7189 328Q7214 328 7232 332Q7249 337 7262 349Q7274 361 7282 380Q7289 400 7294 430Q7306 523 7320 622Q7335 721 7351 821Q7357 866 7398 866Q7409 866 7434 864Q7460 861 7495 858Q7530 854 7570 850Q7611 846 7652 842Q7692 839 7728 836Q7765 834 7793 834Q7815 834 7828 842Q7841 851 7848 864Q7856 878 7858 894Q7861 911 7861 928Q7861 943 7856 959Q7850 975 7840 988Q7831 1000 7817 1008Q7803 1016 7785 1016Q7698 1016 7610 1022Q7521 1027 7433 1036Q7388 1042 7388 1081Q7388 1084 7389 1088Q7390 1093 7390 1096Q7402 1183 7412 1259Q7423 1335 7430 1394Q7438 1454 7442 1494Q7447 1533 7447 1546Q7447 1582 7440 1606Q7433 1631 7417 1646Q7401 1662 7374 1668Q7348 1675 7308 1675Q7270 1675 7252 1657Q7234 1639 7232 1602Q7226 1484 7213 1364Q7200 1245 7183 1126Q7174 1083 7138 1083Q7135 1083 7131 1084Q7127 1085 7124 1085Q7062 1099 7007 1113Q6952 1127 6904 1143Q6877 1152 6856 1156Q6835 1159 6818 1159Q6795 1159 6784 1138Q6773 1118 6773 1087Q6773 1076 6775 1062Q6777 1047 6782 1032Q6788 1018 6798 1006Q6809 993 6827 985Q6869 968 6939 950Q7009 931 7097 915Q7117 910 7128 898Q7140 887 7140 864Q7140 859 7140 854Q7140 848 7138 842Q7122 750 7108 674Q7093 599 7082 545Q7072 491 7066 460Q7060 429 7060 424Z"/></svg><p>A whiteboard recording studio for graded teaching assignments, by MedMasters Collaborative, LLC.</p></div>
+<div><b>chalkcast</b><ul><li><a href="index.html" target="_top">Home</a></li><li><a href="chalkcast-demo.html" target="_top">Try the demo</a></li><li><a href="index.html#price" target="_top">Free and membership</a></li></ul></div>
+<div><b>MedMasters Collaborative</b><ul><li><a href="https://www.medmasterscollaborative.com/" target="_blank" rel="noopener">Main site</a></li><li><a href="chalkcast-legal.html" target="_top">chalkcast privacy and terms</a></li><li><a href="https://www.medmasterscollaborative.com/legal-policies" target="_blank" rel="noopener">Legal and policies</a></li><li><a href="mailto:srennie@medmasterscollaborative.com">Email us</a></li></ul></div>
+</div>
+<p class="copy">&copy; 2026 MedMasters Collaborative, LLC. All rights reserved.</p></footer>
+<script src="chalkcast-site.js"></script>
+<script>
+/* When someone arrives from the demo form, greet them with a thank-you. */
+(function(){function thanks(){if(location.hash!=='#thanks')return;document.body.classList.add('thanks');
+document.getElementById('d-eye').textContent='Thank you';
+document.getElementById('h1').innerHTML='You are in. Your demo is <span>ready</span>.';
+document.getElementById('d-lede').textContent='Open the demo to record your own one-minute teach-back, or watch a 40-second sample first.';
+document.title='Thank you. Your chalkcast demo is ready.';}
+thanks();window.addEventListener('hashchange',thanks);})();
+</script>
+
+<script>
+(function(){function send(){try{window.parent.postMessage({id:'chalkcast-demo',type:'height',height:document.documentElement.scrollHeight},'*')}catch(e){}}
+window.addEventListener('load',send);window.addEventListener('resize',send);
+if(window.ResizeObserver){new ResizeObserver(send).observe(document.body)}send()})();
+</script>
+<script src="chalkcast-count.js" data-page="demo"></script>
+</body>
+</html>
