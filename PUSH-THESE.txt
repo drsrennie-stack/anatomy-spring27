@@ -1,28 +1,19 @@
-BIO 004 Spring 2027 · Unit 1 notes additions, five skin glands, study guide and key update (Dec 1, 2026)
+Repo: drsrennie-stack/new-build-bio4-solano
+Drag everything in this folder into the repo root. The folders (cards, tools) land where they belong.
 
-Copy everything in this zip into the anatomy-spring27 repo root, keeping the folders, then commit and push.
-All files overwrite in place. Nothing on the Fall 2026 site changed. If you have not pushed the
-"unit1-study-guide-and-key" zip yet, push that one first, then this one.
+exam-simulator.html
+  The Exam Simulator. New "Practice exams, ready to go" card at the top: Exams 1 to 6 for each module and Cumulative 1 to 6, each in your lecture exam format (20 true or false, 40 confidence multiple choice, a matching set, brain dump choose 1 of 3). The buttons show each student's last score on that device. The custom builder is still below. Brain dump is now 1 of 3 everywhere, multiple choice is half DOK 2 and half DOK 3, and answer keys avoid patterns.
 
-NEW (Spring copies of your Fall notes pages, with the additions)
-  m1-cavities-notes.html       Mediastinum compartments table, intraperitoneal organs, the peritoneal folds
-                               (mesentery, omenta, mesocolon), kidneys in the lumbar regions
-  m1-tissues-notes.html        New sections: Embryonic Germ Layers, Nervous Tissue, Body Membranes
-  m1-integumentary-notes.html  Papillary and reticular tissue types, lamellated corpuscles, mammary gland
-                               added to the glands table (now five), modified sweat glands, how each gland
-                               releases its product
-  m2-bone-notes.html           Which cartilage has no perichondrium; osteoporosis
-  tools/notes_additions_u1.py  Makes these copies from the Fall pages and adds the new content
+exam-bank.js
+  The question bank the simulator loads (replaces the old Modules 1 and 2 bank). Generated, do not hand edit.
 
-CHANGED
-  packets/BIO004-Unit1-Lecture-Notes-Packet.pdf   Rebuilt with the four updated sections (26 pages)
-  m1-tissues-worksheet.html, m1-integumentary-worksheet.html, m2-bone-worksheet.html
-                               "Read the notes first" now opens the Spring notes
-  study-guide-unit-1.html/.pdf Skin glands chart has five glands; prompt 15A and 23B reworded (no travel time);
-                               charts fit a phone screen
-  study-guide-unit-1-answers.html/.pdf   Matches the notes: five glands, no travel time
-  tools/build_study_guide.py, tools/study_guide_key_u1.py, tools/study_guide_plain.py, tools/study-guide.css
-  tools/answer-key-review-flags-unit1.md   Everything flagged is now in your notes; what is still open
-  s27-student.css              Notes pages fit a phone screen
-  compliance-notes.md
-  PUSH-THESE.txt               This file
+cards/exam-bio004/  (17 files)
+  The source questions: 600 true or false, 90 brain dumps, 30 matching sets, 70 extra DOK 3 multiple choice. Edit these, then rebuild.
+
+tools/build_bio004_exam_bank.js
+  Rebuilds exam-bank.js from bio004-card-bank.js plus the cards/exam-bio004 files:  node tools/build_bio004_exam_bank.js
+
+compliance-notes-exam-simulator.md
+  Accessibility notes, with a December 1 addendum for this change.
+
+No Canvas iframe changes needed. The simulator link stays the same.

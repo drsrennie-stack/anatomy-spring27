@@ -1,0 +1,874 @@
+[
+ {
+  "id": "m3-tf-a-001",
+  "type": "tf",
+  "module": "m3",
+  "competency": "a-56",
+  "topic": "Cardiovascular",
+  "dok": 2,
+  "statement": "A rough, criss-crossing pattern of muscular ridges on the inner wall of a ventricle is formed by the **pectinate muscles**.",
+  "term": "pectinate muscles",
+  "isTrue": false,
+  "correct": [
+   "trabeculae carneae",
+   "trabecula carnea",
+   "trabeculae"
+  ],
+  "why": "These irregular ridges in the ventricles are the trabeculae carneae. Pectinate muscles are the parallel, comb-like ridges on the inner walls of the atria and auricles."
+ },
+ {
+  "id": "m3-tf-a-002",
+  "type": "tf",
+  "module": "m3",
+  "competency": "a-56",
+  "topic": "Cardiovascular",
+  "dok": 2,
+  "statement": "Moving outward from the heart muscle, the space just outside the epicardium is the **pericardial cavity**.",
+  "term": "pericardial cavity",
+  "isTrue": true,
+  "correct": [],
+  "why": "The epicardium is the visceral layer of the serous pericardium. Just outside it lies the pericardial cavity, then the parietal serous layer and the fibrous pericardium."
+ },
+ {
+  "id": "m3-tf-a-003",
+  "type": "tf",
+  "module": "m3",
+  "competency": "a-56",
+  "topic": "Cardiovascular",
+  "dok": 3,
+  "statement": "In cardiac tamponade, fluid collects in the pericardial cavity and squeezes the heart because the surrounding **fibrous pericardium** is too tough and inelastic to stretch and make room.",
+  "term": "fibrous pericardium",
+  "isTrue": true,
+  "correct": [],
+  "why": "The fibrous pericardium is dense connective tissue that does not stretch quickly. Fluid trapped inside it presses on the heart, so the chambers cannot fill fully."
+ },
+ {
+  "id": "m3-tf-a-004",
+  "type": "tf",
+  "module": "m3",
+  "competency": "a-56",
+  "topic": "Cardiovascular",
+  "dok": 2,
+  "statement": "The fossa ovalis, a shallow oval depression seen from inside the right atrium, sits in the **interventricular septum**.",
+  "term": "interventricular septum",
+  "isTrue": false,
+  "correct": [
+   "interatrial septum",
+   "interatrial"
+  ],
+  "why": "The fossa ovalis is in the interatrial septum, the wall between the two atria. The interventricular septum is the wall between the two ventricles."
+ },
+ {
+  "id": "m3-tf-a-005",
+  "type": "tf",
+  "module": "m3",
+  "competency": "a-57",
+  "topic": "Cardiovascular",
+  "dok": 3,
+  "statement": "In a cross section through both ventricles, the chamber with the thick wall and round cavity is the **left ventricle**, because it pumps blood through the whole systemic circuit.",
+  "term": "left ventricle",
+  "isTrue": true,
+  "correct": [],
+  "why": "The left ventricle pushes blood to the entire body, so its wall is the thickest. The right ventricle only pumps to the nearby lungs and looks thin-walled and crescent-shaped."
+ },
+ {
+  "id": "m3-tf-a-006",
+  "type": "tf",
+  "module": "m3",
+  "competency": "a-57",
+  "topic": "Cardiovascular",
+  "dok": 2,
+  "statement": "A hole in the interatrial septum lets blood pass abnormally between the two **ventricles**.",
+  "term": "ventricles",
+  "isTrue": false,
+  "correct": [
+   "atria",
+   "atrium"
+  ],
+  "why": "The interatrial septum separates the right and left atria, so a hole there connects the atria. The ventricles are separated by the interventricular septum."
+ },
+ {
+  "id": "m3-tf-a-007",
+  "type": "tf",
+  "module": "m3",
+  "competency": "a-57",
+  "topic": "Cardiovascular",
+  "dok": 2,
+  "statement": "The **left ventricle** forms most of the anterior surface of the heart, lying just behind the sternum and ribs.",
+  "term": "left ventricle",
+  "isTrue": false,
+  "correct": [
+   "right ventricle"
+  ],
+  "why": "The right ventricle forms most of the anterior surface. The left ventricle lies more to the left and back and forms the apex."
+ },
+ {
+  "id": "m3-tf-a-008",
+  "type": "tf",
+  "module": "m3",
+  "competency": "a-57",
+  "topic": "Cardiovascular",
+  "dok": 3,
+  "statement": "If the pulmonary trunk were blocked, the chamber that could not empty normally is the **left ventricle**.",
+  "term": "left ventricle",
+  "isTrue": false,
+  "correct": [
+   "right ventricle"
+  ],
+  "why": "The right ventricle pumps its blood into the pulmonary trunk, so a blockage there keeps it from emptying. The left ventricle empties into the aorta."
+ },
+ {
+  "id": "m3-tf-a-009",
+  "type": "tf",
+  "module": "m3",
+  "competency": "a-58",
+  "topic": "Cardiovascular",
+  "dok": 2,
+  "statement": "The only heart valve with two cusps is the one that prevents backflow into the **right atrium**.",
+  "term": "right atrium",
+  "isTrue": false,
+  "correct": [
+   "left atrium"
+  ],
+  "why": "The mitral (bicuspid) valve, between the left atrium and left ventricle, is the only valve with two cusps, and it keeps blood from flowing back into the left atrium. The valve that prevents backflow into the right atrium is the tricuspid valve, which has three cusps."
+ },
+ {
+  "id": "m3-tf-a-010",
+  "type": "tf",
+  "module": "m3",
+  "competency": "a-58",
+  "topic": "Cardiovascular",
+  "dok": 3,
+  "statement": "If the mitral valve could not close, blood pushed backward by the left ventricle would enter the left atrium and back up toward the **lungs**.",
+  "term": "lungs",
+  "isTrue": true,
+  "correct": [],
+  "why": "The mitral valve separates the left atrium and left ventricle. Blood leaking back into the left atrium backs up into the pulmonary veins, which drain the lungs."
+ },
+ {
+  "id": "m3-tf-a-011",
+  "type": "tf",
+  "module": "m3",
+  "competency": "a-58",
+  "topic": "Cardiovascular",
+  "dok": 2,
+  "statement": "The valve that keeps blood in the pulmonary trunk from falling back into the right ventricle is the **tricuspid valve**.",
+  "term": "tricuspid valve",
+  "isTrue": false,
+  "correct": [
+   "pulmonary valve",
+   "pulmonary semilunar valve",
+   "pulmonic valve"
+  ],
+  "why": "The pulmonary valve guards the exit from the right ventricle into the pulmonary trunk. The tricuspid valve sits between the right atrium and right ventricle and prevents backflow into the right atrium."
+ },
+ {
+  "id": "m3-tf-a-012",
+  "type": "tf",
+  "module": "m3",
+  "competency": "a-58",
+  "topic": "Cardiovascular",
+  "dok": 3,
+  "statement": "In aortic stenosis, the narrowed aortic valve makes the **left ventricle** work harder first.",
+  "term": "left ventricle",
+  "isTrue": true,
+  "correct": [],
+  "why": "The aortic valve is the outflow valve of the left ventricle, so a narrowed valve forces the left ventricle to push harder to get blood into the aorta."
+ },
+ {
+  "id": "m3-tf-a-013",
+  "type": "tf",
+  "module": "m3",
+  "competency": "a-59",
+  "topic": "Cardiovascular",
+  "dok": 2,
+  "statement": "From the ventricle wall to the valve, the chain that holds an AV valve shut runs papillary muscle, then **chordae tendineae**, then valve cusp.",
+  "term": "chordae tendineae",
+  "isTrue": true,
+  "correct": [],
+  "why": "Papillary muscles rise from the ventricle wall, and the chordae tendineae run from their tips to the edges of the AV valve cusps."
+ },
+ {
+  "id": "m3-tf-a-014",
+  "type": "tf",
+  "module": "m3",
+  "competency": "a-59",
+  "topic": "Cardiovascular",
+  "dok": 2,
+  "statement": "Chordae tendineae attach to the cusps of the tricuspid valve and the **aortic valve**.",
+  "term": "aortic valve",
+  "isTrue": false,
+  "correct": [
+   "mitral valve",
+   "mitral",
+   "bicuspid valve",
+   "left atrioventricular valve"
+  ],
+  "why": "Only the two AV valves, the tricuspid and mitral, have chordae tendineae. The aortic valve is a semilunar valve that closes when its pocket-shaped cusps fill with blood."
+ },
+ {
+  "id": "m3-tf-a-015",
+  "type": "tf",
+  "module": "m3",
+  "competency": "a-59",
+  "topic": "Cardiovascular",
+  "dok": 3,
+  "statement": "A heart attack that kills a papillary muscle in the left ventricle puts the **tricuspid valve** at greatest risk of failing.",
+  "term": "tricuspid valve",
+  "isTrue": false,
+  "correct": [
+   "mitral valve",
+   "mitral",
+   "bicuspid valve",
+   "left atrioventricular valve"
+  ],
+  "why": "Papillary muscles in the left ventricle anchor the mitral valve, so losing one lets the mitral cusps swing back into the left atrium. The tricuspid valve is anchored by papillary muscles in the right ventricle."
+ },
+ {
+  "id": "m3-tf-a-016",
+  "type": "tf",
+  "module": "m3",
+  "competency": "a-59",
+  "topic": "Cardiovascular",
+  "dok": 3,
+  "statement": "The semilunar valves need no papillary muscles because their pocket-shaped cusps close by **filling with backflowing blood**.",
+  "term": "filling with backflowing blood",
+  "isTrue": true,
+  "correct": [],
+  "why": "Blood falling back toward a ventricle fills the semilunar cusps and snaps them shut. AV cusps would be pushed back into the atria by a contracting ventricle, so they need chordae and papillary muscles."
+ },
+ {
+  "id": "m3-tf-a-017",
+  "type": "tf",
+  "module": "m3",
+  "competency": "a-60",
+  "topic": "Cardiovascular",
+  "dok": 3,
+  "statement": "If the **gap junctions** between cardiomyocytes stopped working, the contraction signal could no longer pass directly from cell to cell, so the heart would not contract as one unit.",
+  "term": "gap junctions",
+  "isTrue": true,
+  "correct": [],
+  "why": "Gap junctions in the intercalated discs let the signal pass straight from one cardiomyocyte to the next. Without them, the cells would lose their coordinated contraction."
+ },
+ {
+  "id": "m3-tf-a-018",
+  "type": "tf",
+  "module": "m3",
+  "competency": "a-60",
+  "topic": "Cardiovascular",
+  "dok": 2,
+  "statement": "A slide showing short, branching, striated cells with one central nucleus, joined end to end by dark crossing lines, is **skeletal muscle**.",
+  "term": "skeletal muscle",
+  "isTrue": false,
+  "correct": [
+   "cardiac muscle",
+   "cardiac"
+  ],
+  "why": "Short branching cells with one central nucleus and intercalated discs are cardiac muscle. Skeletal muscle fibers are long, unbranched cylinders with many nuclei pressed to the edge."
+ },
+ {
+  "id": "m3-tf-a-019",
+  "type": "tf",
+  "module": "m3",
+  "competency": "a-60",
+  "topic": "Cardiovascular",
+  "dok": 2,
+  "statement": "The intercalated discs that join cardiomyocytes contain desmosomes and **tight junctions**.",
+  "term": "tight junctions",
+  "isTrue": false,
+  "correct": [
+   "gap junctions",
+   "gap junction"
+  ],
+  "why": "Intercalated discs contain desmosomes and gap junctions. Tight junctions seal neighboring cells in epithelia and are not the signal-passing junction of cardiac muscle."
+ },
+ {
+  "id": "m3-tf-a-020",
+  "type": "tf",
+  "module": "m3",
+  "competency": "a-60",
+  "topic": "Cardiovascular",
+  "dok": 3,
+  "statement": "A dark line that crosses a cardiac muscle fiber exactly where one cell meets the next is an **intercalated disc**, not a Z disc.",
+  "term": "intercalated disc",
+  "isTrue": true,
+  "correct": [],
+  "why": "A line at the junction of two separate cells is an intercalated disc. Z discs mark the ends of sarcomeres inside a single cell."
+ },
+ {
+  "id": "m3-tf-a-021",
+  "type": "tf",
+  "module": "m3",
+  "competency": "a-61",
+  "topic": "Cardiovascular",
+  "dok": 2,
+  "statement": "Starting in the left atrium, blood crosses the mitral valve into the left ventricle and then leaves through the **aortic valve**.",
+  "term": "aortic valve",
+  "isTrue": true,
+  "correct": [],
+  "why": "The left side of the heart runs left atrium, mitral valve, left ventricle, then aortic valve into the aorta."
+ },
+ {
+  "id": "m3-tf-a-022",
+  "type": "tf",
+  "module": "m3",
+  "competency": "a-61",
+  "topic": "Cardiovascular",
+  "dok": 3,
+  "statement": "A drop of blood traveling from the inferior vena cava to the lungs crosses the tricuspid valve and then the **aortic valve**.",
+  "term": "aortic valve",
+  "isTrue": false,
+  "correct": [
+   "pulmonary valve",
+   "pulmonary semilunar valve",
+   "pulmonic valve"
+  ],
+  "why": "From the right atrium, blood crosses the tricuspid valve into the right ventricle and leaves through the pulmonary valve toward the lungs. The aortic valve is the exit of the left ventricle."
+ },
+ {
+  "id": "m3-tf-a-023",
+  "type": "tf",
+  "module": "m3",
+  "competency": "a-61",
+  "topic": "Cardiovascular",
+  "dok": 2,
+  "statement": "Blood that has just passed the pulmonary valve enters the **pulmonary veins**.",
+  "term": "pulmonary veins",
+  "isTrue": false,
+  "correct": [
+   "pulmonary trunk"
+  ],
+  "why": "Blood passing the pulmonary valve enters the pulmonary trunk, which splits into the pulmonary arteries. The pulmonary veins bring blood back from the lungs to the left atrium."
+ },
+ {
+  "id": "m3-tf-a-024",
+  "type": "tf",
+  "module": "m3",
+  "competency": "a-61",
+  "topic": "Cardiovascular",
+  "dok": 2,
+  "statement": "Tracing one drop of blood from the venae cavae to the aorta, the chamber it enters right after leaving the lungs is the **left atrium**.",
+  "term": "left atrium",
+  "isTrue": true,
+  "correct": [],
+  "why": "Blood returns from the lungs through the pulmonary veins into the left atrium, then crosses the mitral valve into the left ventricle."
+ },
+ {
+  "id": "m3-tf-a-025",
+  "type": "tf",
+  "module": "m3",
+  "competency": "a-62",
+  "topic": "Cardiovascular",
+  "dok": 3,
+  "statement": "A catheter pushed up the descending aorta and around the aortic arch toward the heart meets the **left subclavian artery** first.",
+  "term": "left subclavian artery",
+  "isTrue": true,
+  "correct": [],
+  "why": "From right to left the arch gives off the brachiocephalic trunk, left common carotid artery and left subclavian artery. Coming up from the descending aorta, the catheter meets them in reverse, so the left subclavian comes first."
+ },
+ {
+  "id": "m3-tf-a-026",
+  "type": "tf",
+  "module": "m3",
+  "competency": "a-62",
+  "topic": "Cardiovascular",
+  "dok": 3,
+  "statement": "A clot blocking the brachiocephalic trunk near its origin would cut much of the arterial supply to the **right upper limb** and the right side of the head and neck.",
+  "term": "right upper limb",
+  "isTrue": true,
+  "correct": [],
+  "why": "The brachiocephalic trunk splits into the right subclavian artery to the right upper limb and the right common carotid artery to the right side of the head and neck."
+ },
+ {
+  "id": "m3-tf-a-027",
+  "type": "tf",
+  "module": "m3",
+  "competency": "a-62",
+  "topic": "Cardiovascular",
+  "dok": 2,
+  "statement": "A clot that breaks loose from a deep vein in the leg is carried into the right atrium by the **superior vena cava**.",
+  "term": "superior vena cava",
+  "isTrue": false,
+  "correct": [
+   "inferior vena cava",
+   "IVC"
+  ],
+  "why": "Blood from the lower body returns through the inferior vena cava. The superior vena cava drains the head, neck and upper limbs."
+ },
+ {
+  "id": "m3-tf-a-028",
+  "type": "tf",
+  "module": "m3",
+  "competency": "a-62",
+  "topic": "Cardiovascular",
+  "dok": 2,
+  "statement": "The left brachiocephalic vein is longer than the right because it must cross the midline to meet the right brachiocephalic vein and form the **inferior vena cava**.",
+  "term": "inferior vena cava",
+  "isTrue": false,
+  "correct": [
+   "superior vena cava",
+   "SVC"
+  ],
+  "why": "The two brachiocephalic veins join to form the superior vena cava. The inferior vena cava drains the body below the diaphragm."
+ },
+ {
+  "id": "m3-tf-a-029",
+  "type": "tf",
+  "module": "m3",
+  "competency": "a-63",
+  "topic": "Cardiovascular",
+  "dok": 2,
+  "statement": "In coronary circulation, blood from the cardiac veins collects in the coronary sinus, which empties into the **left atrium**.",
+  "term": "left atrium",
+  "isTrue": false,
+  "correct": [
+   "right atrium"
+  ],
+  "why": "The coronary sinus empties into the right atrium, the same chamber that receives oxygen-poor blood from the venae cavae. The left atrium receives oxygen-rich blood from the pulmonary veins."
+ },
+ {
+  "id": "m3-tf-a-030",
+  "type": "tf",
+  "module": "m3",
+  "competency": "a-63",
+  "topic": "Cardiovascular",
+  "dok": 3,
+  "statement": "A blockage in the right coronary artery can cause a rhythm problem because in most people this artery supplies the **SA and AV nodes**.",
+  "term": "SA and AV nodes",
+  "isTrue": true,
+  "correct": [],
+  "why": "The right coronary artery runs along the right side of the heart and usually supplies both nodes, so a blockage can disturb the rhythm as well as damage muscle."
+ },
+ {
+  "id": "m3-tf-a-031",
+  "type": "tf",
+  "module": "m3",
+  "competency": "a-63",
+  "topic": "Cardiovascular",
+  "dok": 2,
+  "statement": "The cardiac vein that runs beside the anterior interventricular artery (LAD) is the **middle cardiac vein**.",
+  "term": "middle cardiac vein",
+  "isTrue": false,
+  "correct": [
+   "great cardiac vein"
+  ],
+  "why": "The great cardiac vein runs with the LAD on the front of the heart. The middle cardiac vein runs with the posterior interventricular artery on the back."
+ },
+ {
+  "id": "m3-tf-a-032",
+  "type": "tf",
+  "module": "m3",
+  "competency": "a-63",
+  "topic": "Cardiovascular",
+  "dok": 3,
+  "statement": "A blockage of the anterior interventricular artery (LAD) threatens the anterior septum, much of the left ventricle, and the **apex**.",
+  "term": "apex",
+  "isTrue": true,
+  "correct": [],
+  "why": "The LAD runs down the front of the heart between the ventricles and supplies the anterior septum, the front of the left ventricle and the apex."
+ },
+ {
+  "id": "m3-tf-a-033",
+  "type": "tf",
+  "module": "m3",
+  "competency": "a-64",
+  "topic": "Cardiovascular",
+  "dok": 3,
+  "statement": "After the SA node fires, the signal spreads across the atria and then pauses briefly at the **AV bundle**, giving the atria time to finish emptying into the ventricles.",
+  "term": "AV bundle",
+  "isTrue": false,
+  "correct": [
+   "AV node",
+   "atrioventricular node"
+  ],
+  "why": "The brief delay happens at the AV node in the floor of the right atrium. The AV bundle comes next and carries the signal into the interventricular septum."
+ },
+ {
+  "id": "m3-tf-a-034",
+  "type": "tf",
+  "module": "m3",
+  "competency": "a-64",
+  "topic": "Cardiovascular",
+  "dok": 2,
+  "statement": "The two conduction structures that lie within the interventricular septum are the AV bundle and the **bundle branches**.",
+  "term": "bundle branches",
+  "isTrue": true,
+  "correct": [],
+  "why": "The AV bundle enters the top of the interventricular septum and divides into right and left bundle branches that run down either side of it."
+ },
+ {
+  "id": "m3-tf-a-035",
+  "type": "tf",
+  "module": "m3",
+  "competency": "a-64",
+  "topic": "Cardiovascular",
+  "dok": 2,
+  "statement": "The conduction structure in the right atrial wall near the opening of the superior vena cava, which fires first, is the **AV node**.",
+  "term": "AV node",
+  "isTrue": false,
+  "correct": [
+   "SA node",
+   "sinoatrial node"
+  ],
+  "why": "The SA node sits near the opening of the superior vena cava and sets the pace. The AV node lies in the floor of the right atrium near the interatrial septum."
+ },
+ {
+  "id": "m3-tf-a-036",
+  "type": "tf",
+  "module": "m3",
+  "competency": "a-64",
+  "topic": "Cardiovascular",
+  "dok": 3,
+  "statement": "If the AV bundle were destroyed, the **atria and ventricles** would lose their only electrical connection.",
+  "term": "atria and ventricles",
+  "isTrue": true,
+  "correct": [],
+  "why": "The AV bundle is the only electrical link between the atria and the ventricles, so destroying it would keep atrial signals from reaching the ventricles."
+ },
+ {
+  "id": "m3-tf-a-037",
+  "type": "tf",
+  "module": "m3",
+  "competency": "a-65",
+  "topic": "Cardiovascular",
+  "dok": 3,
+  "statement": "A tumor pressing on the vagus nerve would remove the heart's parasympathetic slowing input but leave the **sympathetic** speeding input in place.",
+  "term": "sympathetic",
+  "isTrue": true,
+  "correct": [],
+  "why": "Parasympathetic fibers reach the cardiac plexus in the vagus nerve. Sympathetic fibers are a separate supply, so they still reach the heart."
+ },
+ {
+  "id": "m3-tf-a-038",
+  "type": "tf",
+  "module": "m3",
+  "competency": "a-65",
+  "topic": "Cardiovascular",
+  "dok": 2,
+  "statement": "The parasympathetic fibers that slow the heart rate reach the cardiac plexus in the **phrenic nerve**.",
+  "term": "phrenic nerve",
+  "isTrue": false,
+  "correct": [
+   "vagus nerve",
+   "vagus",
+   "cranial nerve X"
+  ],
+  "why": "Parasympathetic fibers to the heart travel in the vagus nerve, cranial nerve X. The phrenic nerve also passes through the thorax but supplies the diaphragm."
+ },
+ {
+  "id": "m3-tf-a-039",
+  "type": "tf",
+  "module": "m3",
+  "competency": "a-65",
+  "topic": "Cardiovascular",
+  "dok": 2,
+  "statement": "Both the sympathetic fibers that speed the heart and the vagal fibers that slow it reach the SA and AV nodes through the **cardiac plexus**.",
+  "term": "cardiac plexus",
+  "isTrue": true,
+  "correct": [],
+  "why": "The cardiac plexus is a network of autonomic fibers near the base of the heart. Both autonomic supplies pass through it on their way to the nodes."
+ },
+ {
+  "id": "m3-tf-a-040",
+  "type": "tf",
+  "module": "m3",
+  "competency": "a-65",
+  "topic": "Cardiovascular",
+  "dok": 3,
+  "statement": "During exercise, heart rate climbs because **parasympathetic** nerves make the SA node fire faster.",
+  "term": "parasympathetic",
+  "isTrue": false,
+  "correct": [
+   "sympathetic"
+  ],
+  "why": "Sympathetic nerves speed up the SA node during exercise. Parasympathetic fibers in the vagus nerve slow the heart rate."
+ },
+ {
+  "id": "m3-tf-a-041",
+  "type": "tf",
+  "module": "m3",
+  "competency": "a-66",
+  "topic": "Cardiovascular",
+  "dok": 2,
+  "statement": "The wall of a capillary is made of only one tunic, the **tunica media**.",
+  "term": "tunica media",
+  "isTrue": false,
+  "correct": [
+   "tunica intima",
+   "intima"
+  ],
+  "why": "A capillary wall is only the tunica intima, a single layer of endothelium on a basement membrane. The tunica media is the smooth muscle layer found in arteries and veins."
+ },
+ {
+  "id": "m3-tf-a-042",
+  "type": "tf",
+  "module": "m3",
+  "competency": "a-66",
+  "topic": "Cardiovascular",
+  "dok": 2,
+  "statement": "On an artery slide, the layer that lies between the internal and external elastic laminae is the **tunica media**.",
+  "term": "tunica media",
+  "isTrue": true,
+  "correct": [],
+  "why": "The internal elastic lamina marks the inner edge of the tunica media and the external elastic lamina marks its outer edge, so the smooth muscle layer sits between them."
+ },
+ {
+  "id": "m3-tf-a-043",
+  "type": "tf",
+  "module": "m3",
+  "competency": "a-66",
+  "topic": "Cardiovascular",
+  "dok": 3,
+  "statement": "If you follow a capillary upstream until smooth muscle first appears in the wall, you have reached an **arteriole**.",
+  "term": "arteriole",
+  "isTrue": true,
+  "correct": [],
+  "why": "Capillaries have only a tunica intima. Moving upstream, the arteriole is the first vessel where a tunica media of smooth muscle appears."
+ },
+ {
+  "id": "m3-tf-a-044",
+  "type": "tf",
+  "module": "m3",
+  "competency": "a-66",
+  "topic": "Cardiovascular",
+  "dok": 3,
+  "statement": "The endocardium lining the heart chambers is continuous with the **tunica externa** of the great vessels.",
+  "term": "tunica externa",
+  "isTrue": false,
+  "correct": [
+   "tunica intima",
+   "intima"
+  ],
+  "why": "The endocardium continues into the tunica intima, since both are a lining of endothelium. The tunica externa is the outer collagen layer that anchors a vessel."
+ },
+ {
+  "id": "m3-tf-a-045",
+  "type": "tf",
+  "module": "m3",
+  "competency": "a-67",
+  "topic": "Cardiovascular",
+  "dok": 2,
+  "statement": "The pulmonary veins carry oxygen-rich blood but are still classified as veins because they carry blood **toward the heart**.",
+  "term": "toward the heart",
+  "isTrue": true,
+  "correct": [],
+  "why": "Vessels are named by the direction of flow relative to the heart, not by oxygen content. The pulmonary veins carry blood to the left atrium."
+ },
+ {
+  "id": "m3-tf-a-046",
+  "type": "tf",
+  "module": "m3",
+  "competency": "a-67",
+  "topic": "Cardiovascular",
+  "dok": 2,
+  "statement": "The thickest layer in the wall of a vein is the **tunica media**.",
+  "term": "tunica media",
+  "isTrue": false,
+  "correct": [
+   "tunica externa",
+   "externa",
+   "tunica adventitia"
+  ],
+  "why": "In a vein the tunica externa is the thickest layer. The tunica media is the thickest layer in an artery."
+ },
+ {
+  "id": "m3-tf-a-047",
+  "type": "tf",
+  "module": "m3",
+  "competency": "a-67",
+  "topic": "Cardiovascular",
+  "dok": 3,
+  "statement": "When a tissue needs more blood, the vessels whose smooth muscle relaxes to let more blood into its capillary bed are the **venules**.",
+  "term": "venules",
+  "isTrue": false,
+  "correct": [
+   "arterioles",
+   "arteriole"
+  ],
+  "why": "Arterioles feed capillary beds and act as gatekeepers by narrowing or widening. Venules drain capillary beds and do not control how much blood enters them."
+ },
+ {
+  "id": "m3-tf-a-048",
+  "type": "tf",
+  "module": "m3",
+  "competency": "a-67",
+  "topic": "Cardiovascular",
+  "dok": 3,
+  "statement": "A vessel on a slide that looks collapsed, with a thin wall, a wide lumen, and a thick tunica externa, is most likely a **vein**.",
+  "term": "vein",
+  "isTrue": true,
+  "correct": [],
+  "why": "Veins carry blood at low pressure, so they have thinner walls and wider lumens and often look collapsed. An artery stays round with a thick tunica media."
+ },
+ {
+  "id": "m3-tf-a-049",
+  "type": "tf",
+  "module": "m3",
+  "competency": "a-68",
+  "topic": "Cardiovascular",
+  "dok": 3,
+  "statement": "Capillaries in the kidney, which must filter fluid quickly while keeping blood cells inside the vessel, are **sinusoids**.",
+  "term": "sinusoids",
+  "isTrue": false,
+  "correct": [
+   "fenestrated capillaries",
+   "fenestrated capillary",
+   "fenestrated"
+  ],
+  "why": "The kidney uses fenestrated capillaries, whose small pores allow rapid filtration but hold back blood cells. Sinusoids have large gaps that let whole cells cross, as in the liver and red bone marrow."
+ },
+ {
+  "id": "m3-tf-a-050",
+  "type": "tf",
+  "module": "m3",
+  "competency": "a-68",
+  "topic": "Cardiovascular",
+  "dok": 2,
+  "statement": "The common carotid artery is an **elastic artery**, with a tunica media dominated by elastic fibers.",
+  "term": "elastic artery",
+  "isTrue": true,
+  "correct": [],
+  "why": "Elastic arteries are the largest arteries near the heart, including the aorta, brachiocephalic trunk, subclavian and common carotid arteries. Their elastic media stretches with each beat and recoils between beats."
+ },
+ {
+  "id": "m3-tf-a-051",
+  "type": "tf",
+  "module": "m3",
+  "competency": "a-68",
+  "topic": "Cardiovascular",
+  "dok": 2,
+  "statement": "Venous valves are flaps of the **tunica intima** that project into the lumen of a vein.",
+  "term": "tunica intima",
+  "isTrue": true,
+  "correct": [],
+  "why": "The valves are folds of the endothelial lining, the tunica intima. They are most common in limb veins, where blood travels uphill at low pressure."
+ },
+ {
+  "id": "m3-tf-a-052",
+  "type": "tf",
+  "module": "m3",
+  "competency": "a-69",
+  "topic": "Cardiovascular",
+  "dok": 3,
+  "statement": "A block in one artery of the hand usually does less damage than a block in an artery with no backup route, because the palmar arches form an **anastomosis**.",
+  "term": "anastomosis",
+  "isTrue": true,
+  "correct": [],
+  "why": "An anastomosis is a place where vessels join, so blood can detour around a blocked vessel and still reach the tissue. The palmar arches give the hand this kind of backup route."
+ },
+ {
+  "id": "m3-tf-a-053",
+  "type": "tf",
+  "module": "m3",
+  "competency": "a-69",
+  "topic": "Cardiovascular",
+  "dok": 3,
+  "statement": "A clot from a deep leg vein usually lodges in the lungs rather than the brain because venous blood returns to the **right side of the heart**, which pumps it only to the lungs.",
+  "term": "right side of the heart",
+  "isTrue": true,
+  "correct": [],
+  "why": "The clot rides the inferior vena cava into the right atrium and right ventricle, which send it out the pulmonary trunk. The pulmonary arteries are the first narrow vessels it meets."
+ },
+ {
+  "id": "m3-tf-a-054",
+  "type": "tf",
+  "module": "m3",
+  "competency": "a-69",
+  "topic": "Cardiovascular",
+  "dok": 2,
+  "statement": "In the hepatic portal system, blood passes through the capillaries of the digestive organs and then through the **liver sinusoids** before returning to the heart.",
+  "term": "liver sinusoids",
+  "isTrue": true,
+  "correct": [],
+  "why": "A portal system has two capillary beds in a row. Blood from the digestive organ capillaries travels in the hepatic portal vein to the liver sinusoids, then leaves by the hepatic veins."
+ },
+ {
+  "id": "m3-tf-a-055",
+  "type": "tf",
+  "module": "m3",
+  "competency": "a-70",
+  "topic": "Cardiovascular",
+  "dok": 2,
+  "statement": "Atherosclerotic plaque starts at an injured **tunica intima** and bulges inward, narrowing the lumen.",
+  "term": "tunica intima",
+  "isTrue": true,
+  "correct": [],
+  "why": "Damage to the smooth endothelial lining, the tunica intima, is the starting point for plaque. As the plaque grows it bulges into the channel and reduces blood flow."
+ },
+ {
+  "id": "m3-tf-a-056",
+  "type": "tf",
+  "module": "m3",
+  "competency": "a-70",
+  "topic": "Cardiovascular",
+  "dok": 3,
+  "statement": "Calf pain during walking that eases with rest, caused by narrowed leg arteries, is **chronic venous insufficiency**.",
+  "term": "chronic venous insufficiency",
+  "isTrue": false,
+  "correct": [
+   "peripheral artery disease",
+   "PAD",
+   "peripheral arterial disease"
+  ],
+  "why": "Narrowed limb arteries that cannot meet working muscle's needs is peripheral artery disease. Chronic venous insufficiency is long-term failure of leg vein valves, which causes pooling and swelling."
+ },
+ {
+  "id": "m3-tf-a-057",
+  "type": "tf",
+  "module": "m3",
+  "competency": "a-70",
+  "topic": "Cardiovascular",
+  "dok": 2,
+  "statement": "A weakened spot in the wall of the aorta that balloons outward and can rupture is **atherosclerosis**.",
+  "term": "atherosclerosis",
+  "isTrue": false,
+  "correct": [
+   "aneurysm",
+   "aortic aneurysm"
+  ],
+  "why": "A weakened wall that bulges outward is an aneurysm. Atherosclerosis is plaque that bulges inward and narrows the lumen."
+ },
+ {
+  "id": "m3-tf-a-058",
+  "type": "tf",
+  "module": "m3",
+  "competency": "a-71",
+  "topic": "Cardiovascular",
+  "dok": 2,
+  "statement": "The ductus arteriosus closes after birth and becomes the **ligamentum venosum**.",
+  "term": "ligamentum venosum",
+  "isTrue": false,
+  "correct": [
+   "ligamentum arteriosum"
+  ],
+  "why": "The ductus arteriosus becomes the ligamentum arteriosum between the pulmonary trunk and aortic arch. The ligamentum venosum is the remnant of the ductus venosus on the liver."
+ },
+ {
+  "id": "m3-tf-a-059",
+  "type": "tf",
+  "module": "m3",
+  "competency": "a-71",
+  "topic": "Cardiovascular",
+  "dok": 3,
+  "statement": "Of the three fetal shunts, the one that does not help blood bypass the lungs is the **ductus venosus**, because it lets blood skip the liver instead.",
+  "term": "ductus venosus",
+  "isTrue": true,
+  "correct": [],
+  "why": "The foramen ovale and the ductus arteriosus both send blood around the fetal lungs. The ductus venosus carries blood from the umbilical vein past the liver into the inferior vena cava."
+ },
+ {
+  "id": "m3-tf-a-060",
+  "type": "tf",
+  "module": "m3",
+  "competency": "a-71",
+  "topic": "Cardiovascular",
+  "dok": 3,
+  "statement": "In a cadaver, the round fibrous cord running in the free edge of the falciform ligament to the liver is the remnant of the **ductus venosus**.",
+  "term": "ductus venosus",
+  "isTrue": false,
+  "correct": [
+   "umbilical vein"
+  ],
+  "why": "The ligamentum teres in the falciform ligament is the remnant of the umbilical vein. The ductus venosus becomes the ligamentum venosum on the inferior surface of the liver."
+ }
+]

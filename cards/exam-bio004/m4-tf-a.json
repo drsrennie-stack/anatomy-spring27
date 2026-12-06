@@ -1,0 +1,872 @@
+[
+ {
+  "id": "m4-tf-a-001",
+  "type": "tf",
+  "module": "m4",
+  "competency": "a-97",
+  "topic": "Respiratory",
+  "dok": 2,
+  "statement": "The larynx is the first structure of the **lower respiratory tract**, coming right after the pharynx.",
+  "term": "lower respiratory tract",
+  "isTrue": true,
+  "correct": [],
+  "why": "The upper tract ends with the pharynx, and the lower tract begins at the larynx and continues with the trachea, bronchi, and lungs."
+ },
+ {
+  "id": "m4-tf-a-002",
+  "type": "tf",
+  "module": "m4",
+  "competency": "a-97",
+  "topic": "Respiratory",
+  "dok": 3,
+  "statement": "Inhaled air that has just reached a terminal bronchiole is already in the **respiratory zone**.",
+  "term": "respiratory zone",
+  "isTrue": false,
+  "correct": [
+   "conducting zone"
+  ],
+  "why": "Terminal bronchioles are the last airways of the conducting zone and have no alveoli. The respiratory zone begins with the respiratory bronchioles."
+ },
+ {
+  "id": "m4-tf-a-003",
+  "type": "tf",
+  "module": "m4",
+  "competency": "a-97",
+  "topic": "Respiratory",
+  "dok": 2,
+  "statement": "The respiratory bronchioles, alveolar ducts, and alveoli together make up the **conducting zone**.",
+  "term": "conducting zone",
+  "isTrue": false,
+  "correct": [
+   "respiratory zone"
+  ],
+  "why": "These structures form the respiratory zone, where gas exchange happens. The conducting zone runs from the nose to the terminal bronchioles and only carries air."
+ },
+ {
+  "id": "m4-tf-a-004",
+  "type": "tf",
+  "module": "m4",
+  "competency": "a-97",
+  "topic": "Respiratory",
+  "dok": 2,
+  "statement": "The trachea belongs to both the lower respiratory tract and the **conducting zone**.",
+  "term": "conducting zone",
+  "isTrue": true,
+  "correct": [],
+  "why": "The trachea is below the larynx, so it is in the lower tract, and it only carries air with no alveoli, so it is in the conducting zone."
+ },
+ {
+  "id": "m4-tf-a-005",
+  "type": "tf",
+  "module": "m4",
+  "competency": "a-98",
+  "topic": "Respiratory",
+  "dok": 2,
+  "statement": "Air passing through the choanae moves from the nasal cavity into the **nasopharynx**.",
+  "term": "nasopharynx",
+  "isTrue": true,
+  "correct": [],
+  "why": "The choanae are the paired posterior openings of the nasal cavity, and they open into the nasopharynx behind it."
+ },
+ {
+  "id": "m4-tf-a-006",
+  "type": "tf",
+  "module": "m4",
+  "competency": "a-98",
+  "topic": "Respiratory",
+  "dok": 2,
+  "statement": "The auditory tubes open into the lateral walls of the **oropharynx**.",
+  "term": "oropharynx",
+  "isTrue": false,
+  "correct": [
+   "nasopharynx"
+  ],
+  "why": "The auditory tubes open into the lateral walls of the nasopharynx, behind the nasal cavity. The oropharynx lies lower, behind the oral cavity."
+ },
+ {
+  "id": "m4-tf-a-007",
+  "type": "tf",
+  "module": "m4",
+  "competency": "a-98",
+  "topic": "Respiratory",
+  "dok": 3,
+  "statement": "Because it carries food as well as air, the **oropharynx** is lined with stratified squamous epithelium.",
+  "term": "oropharynx",
+  "isTrue": true,
+  "correct": [],
+  "why": "The oropharynx lies behind the oral cavity, so swallowed food passes through it. Stratified squamous epithelium stands up to that friction, while the air-only nasopharynx keeps a ciliated lining."
+ },
+ {
+  "id": "m4-tf-a-008",
+  "type": "tf",
+  "module": "m4",
+  "competency": "a-98",
+  "topic": "Respiratory",
+  "dok": 3,
+  "statement": "Pus draining into the sphenoethmoidal recess, above the superior nasal concha, points to an infection of the **maxillary sinus**.",
+  "term": "maxillary sinus",
+  "isTrue": false,
+  "correct": [
+   "sphenoidal sinus",
+   "sphenoid sinus",
+   "sphenoidal sinuses"
+  ],
+  "why": "The sphenoethmoidal recess drains the sphenoidal sinus, which sits in the sphenoid bone. The maxillary sinus sits in the maxilla and does not drain into this recess."
+ },
+ {
+  "id": "m4-tf-a-009",
+  "type": "tf",
+  "module": "m4",
+  "competency": "a-99",
+  "topic": "Respiratory",
+  "dok": 3,
+  "statement": "An emergency airway is placed through the ligament that joins the thyroid cartilage to the **arytenoid cartilages** just below it.",
+  "term": "arytenoid cartilages",
+  "isTrue": false,
+  "correct": [
+   "cricoid cartilage",
+   "cricoid"
+  ],
+  "why": "The cricothyroid ligament joins the thyroid cartilage to the cricoid cartilage, the complete ring just below it, and it is the landmark for an emergency airway. The arytenoid cartilages are small paired cartilages at the back of the larynx that move the vocal folds."
+ },
+ {
+  "id": "m4-tf-a-010",
+  "type": "tf",
+  "module": "m4",
+  "competency": "a-99",
+  "topic": "Respiratory",
+  "dok": 3,
+  "statement": "The **epiglottis** is made of elastic cartilage, which lets it bend over the laryngeal inlet with each swallow and spring back.",
+  "term": "epiglottis",
+  "isTrue": true,
+  "correct": [],
+  "why": "The epiglottis is elastic cartilage, unlike the hyaline thyroid and cricoid cartilages. Its elastic fibers let it fold down and recoil over and over."
+ },
+ {
+  "id": "m4-tf-a-011",
+  "type": "tf",
+  "module": "m4",
+  "competency": "a-99",
+  "topic": "Respiratory",
+  "dok": 2,
+  "statement": "The vocal ligaments inside the vocal folds run from the thyroid cartilage back to the **cricoid cartilage**.",
+  "term": "cricoid cartilage",
+  "isTrue": false,
+  "correct": [
+   "arytenoid cartilages",
+   "arytenoid cartilage",
+   "arytenoids"
+  ],
+  "why": "The vocal ligaments run from the thyroid cartilage back to the arytenoid cartilages, which move to open, close, and tighten the folds. The cricoid cartilage is the complete ring at the bottom of the larynx."
+ },
+ {
+  "id": "m4-tf-a-012",
+  "type": "tf",
+  "module": "m4",
+  "competency": "a-99",
+  "topic": "Respiratory",
+  "dok": 2,
+  "statement": "Looking down into the larynx from above with a scope, the first pair of folds you see, before the folds that vibrate to make the voice, are the **vestibular folds**.",
+  "term": "vestibular folds",
+  "isTrue": true,
+  "correct": [],
+  "why": "The vestibular folds (false vocal cords) sit just above the true vocal folds, so a scope from above reaches them first. They do not vibrate. The true vocal folds below them produce sound."
+ },
+ {
+  "id": "m4-tf-a-013",
+  "type": "tf",
+  "module": "m4",
+  "competency": "a-100",
+  "topic": "Respiratory",
+  "dok": 3,
+  "statement": "An inhaled bead most often lodges in the right lung because the **right main bronchus** is wider and more vertical than the left.",
+  "term": "right main bronchus",
+  "isTrue": true,
+  "correct": [],
+  "why": "The right main bronchus is wider and runs more vertically, so objects that pass the carina tend to drop into it and on into the right lung."
+ },
+ {
+  "id": "m4-tf-a-014",
+  "type": "tf",
+  "module": "m4",
+  "competency": "a-100",
+  "topic": "Respiratory",
+  "dok": 2,
+  "statement": "Each **segmental bronchus** supplies one entire lobe of a lung.",
+  "term": "segmental bronchus",
+  "isTrue": false,
+  "correct": [
+   "lobar bronchus",
+   "lobar bronchi",
+   "secondary bronchus",
+   "secondary bronchi"
+  ],
+  "why": "A lobar (secondary) bronchus supplies one lobe. A segmental (tertiary) bronchus supplies a smaller part, one bronchopulmonary segment."
+ },
+ {
+  "id": "m4-tf-a-015",
+  "type": "tf",
+  "module": "m4",
+  "competency": "a-100",
+  "topic": "Respiratory",
+  "dok": 3,
+  "statement": "An inhaled peanut that has just passed the carina will enter a **lobar bronchus** next.",
+  "term": "lobar bronchus",
+  "isTrue": false,
+  "correct": [
+   "main bronchus",
+   "main bronchi",
+   "primary bronchus",
+   "primary bronchi"
+  ],
+  "why": "The trachea forks at the carina into the right and left main (primary) bronchi. The lobar bronchi branch off the main bronchi after that."
+ },
+ {
+  "id": "m4-tf-a-016",
+  "type": "tf",
+  "module": "m4",
+  "competency": "a-100",
+  "topic": "Respiratory",
+  "dok": 3,
+  "statement": "A small conducting airway on a slide with a wall of smooth muscle, no cartilage, and no alveoli is a **bronchiole**.",
+  "term": "bronchiole",
+  "isTrue": true,
+  "correct": [],
+  "why": "Bronchioles are the small conducting airways with smooth muscle walls and no cartilage. Having no alveoli shows it has not yet reached the respiratory zone."
+ },
+ {
+  "id": "m4-tf-a-017",
+  "type": "tf",
+  "module": "m4",
+  "competency": "a-101",
+  "topic": "Respiratory",
+  "dok": 2,
+  "statement": "The **left lung** has three lobes separated by a horizontal fissure and an oblique fissure.",
+  "term": "left lung",
+  "isTrue": false,
+  "correct": [
+   "right lung"
+  ],
+  "why": "The right lung has three lobes with a horizontal and an oblique fissure. The left lung has two lobes, an oblique fissure only, and a cardiac notch."
+ },
+ {
+  "id": "m4-tf-a-018",
+  "type": "tf",
+  "module": "m4",
+  "competency": "a-101",
+  "topic": "Respiratory",
+  "dok": 3,
+  "statement": "A lesion found along the edge of the cardiac notch lies in the **left superior lobe**.",
+  "term": "left superior lobe",
+  "isTrue": true,
+  "correct": [],
+  "why": "The cardiac notch is on the anterior border of the left lung, in its superior lobe, with the lingula just below it."
+ },
+ {
+  "id": "m4-tf-a-019",
+  "type": "tf",
+  "module": "m4",
+  "competency": "a-101",
+  "topic": "Respiratory",
+  "dok": 2,
+  "statement": "Cutting inward through the thoracic wall toward a lung, a surgeon reaches the **visceral pleura** first.",
+  "term": "visceral pleura",
+  "isTrue": false,
+  "correct": [
+   "parietal pleura"
+  ],
+  "why": "The parietal pleura lines the inside of the thoracic wall, so it is reached first. The visceral pleura covers the surface of the lung itself, deeper in."
+ },
+ {
+  "id": "m4-tf-a-020",
+  "type": "tf",
+  "module": "m4",
+  "competency": "a-101",
+  "topic": "Respiratory",
+  "dok": 2,
+  "statement": "The **pleural cavity** lies between the parietal and visceral pleurae and normally holds a thin film of serous fluid, not air.",
+  "term": "pleural cavity",
+  "isTrue": true,
+  "correct": [],
+  "why": "The pleural cavity is the thin, sealed space between the two pleurae. Its film of serous fluid lets the lung glide against the thoracic wall."
+ },
+ {
+  "id": "m4-tf-a-021",
+  "type": "tf",
+  "module": "m4",
+  "competency": "a-102",
+  "topic": "Respiratory",
+  "dok": 2,
+  "statement": "On a slide of an alveolar wall, the rounder cuboidal cells scattered among the thin, flat cells are the **type II alveolar cells**.",
+  "term": "type II alveolar cells",
+  "isTrue": true,
+  "correct": [],
+  "why": "Type II alveolar cells are cuboidal cells scattered among the flat type I cells, and they secrete surfactant. The thin, flat type I cells cover most of the wall where gases cross."
+ },
+ {
+  "id": "m4-tf-a-022",
+  "type": "tf",
+  "module": "m4",
+  "competency": "a-102",
+  "topic": "Respiratory",
+  "dok": 3,
+  "statement": "Gas diffusion across the alveolar wall is most directly impaired when the **type II alveolar cells** are damaged.",
+  "term": "type II alveolar cells",
+  "isTrue": false,
+  "correct": [
+   "type I alveolar cells",
+   "type I alveolar cell",
+   "type I cells"
+  ],
+  "why": "Type I alveolar cells are the thin, flat cells that form most of the alveolar wall where gases cross. Type II cells secrete surfactant."
+ },
+ {
+  "id": "m4-tf-a-023",
+  "type": "tf",
+  "module": "m4",
+  "competency": "a-102",
+  "topic": "Respiratory",
+  "dok": 2,
+  "statement": "Oxygen crossing the respiratory membrane passes the alveolar epithelium, then fused basement membranes, then the **capillary endothelium**.",
+  "term": "capillary endothelium",
+  "isTrue": true,
+  "correct": [],
+  "why": "The respiratory membrane is alveolar epithelium, fused basement membranes, and capillary endothelium, in that order from air to blood."
+ },
+ {
+  "id": "m4-tf-a-024",
+  "type": "tf",
+  "module": "m4",
+  "competency": "a-102",
+  "topic": "Respiratory",
+  "dok": 2,
+  "statement": "Debris that reaches the alveolar surface, past the mucus and cilia of the airways, is engulfed by **type I alveolar cells**.",
+  "term": "type I alveolar cells",
+  "isTrue": false,
+  "correct": [
+   "alveolar macrophages",
+   "alveolar macrophage",
+   "dust cells",
+   "dust cell"
+  ],
+  "why": "Alveolar macrophages (dust cells) patrol the alveolar surface and engulf debris and microbes. Type I alveolar cells are the thin, flat cells of the wall where gases cross."
+ },
+ {
+  "id": "m4-tf-a-025",
+  "type": "tf",
+  "module": "m4",
+  "competency": "a-103",
+  "topic": "Respiratory",
+  "dok": 2,
+  "statement": "The inferior vena cava passes through the diaphragm in the **central tendon** at T8.",
+  "term": "central tendon",
+  "isTrue": true,
+  "correct": [],
+  "why": "The caval opening for the inferior vena cava sits in the central tendon at T8, the highest of the three diaphragm openings."
+ },
+ {
+  "id": "m4-tf-a-026",
+  "type": "tf",
+  "module": "m4",
+  "competency": "a-103",
+  "topic": "Respiratory",
+  "dok": 2,
+  "statement": "The thoracic duct passes through the diaphragm at T12 alongside the **esophagus**.",
+  "term": "esophagus",
+  "isTrue": false,
+  "correct": [
+   "aorta"
+  ],
+  "why": "The thoracic duct passes with the aorta through the aortic hiatus at T12. The esophagus passes through the esophageal hiatus at T10."
+ },
+ {
+  "id": "m4-tf-a-027",
+  "type": "tf",
+  "module": "m4",
+  "competency": "a-103",
+  "topic": "Respiratory",
+  "dok": 3,
+  "statement": "Following the vagus nerves from the thorax into the abdomen, you pass through the diaphragm at the **aortic hiatus**.",
+  "term": "aortic hiatus",
+  "isTrue": false,
+  "correct": [
+   "esophageal hiatus"
+  ],
+  "why": "The vagus nerves travel with the esophagus through the esophageal hiatus at T10. The aortic hiatus at T12 carries the aorta and thoracic duct."
+ },
+ {
+  "id": "m4-tf-a-028",
+  "type": "tf",
+  "module": "m4",
+  "competency": "a-103",
+  "topic": "Respiratory",
+  "dok": 3,
+  "statement": "During a hard cough, the **internal intercostals** and abdominal muscles contract to push air out, while quiet expiration at rest needs no muscle effort.",
+  "term": "internal intercostals",
+  "isTrue": true,
+  "correct": [],
+  "why": "Quiet expiration comes from recoil of the lungs and chest wall. The internal intercostals and abdominal muscles join in only for forced expiration, such as a hard cough."
+ },
+ {
+  "id": "m4-tf-a-029",
+  "type": "tf",
+  "module": "m4",
+  "competency": "a-104",
+  "topic": "Respiratory",
+  "dok": 3,
+  "statement": "During an asthma attack, the narrowing is worst in the **alveoli**, the airways whose walls have smooth muscle but no cartilage to hold them open.",
+  "term": "alveoli",
+  "isTrue": false,
+  "correct": [
+   "bronchioles",
+   "bronchiole"
+  ],
+  "why": "The bronchioles have smooth muscle and no cartilage, so they narrow the most when the muscle tightens in asthma. The alveoli are the air sacs where gas exchange happens, and they are affected in emphysema and pneumonia."
+ },
+ {
+  "id": "m4-tf-a-030",
+  "type": "tf",
+  "module": "m4",
+  "competency": "a-104",
+  "topic": "Respiratory",
+  "dok": 3,
+  "statement": "After a stab wound to the chest wall, air that enters the **pleural cavity** breaks its seal and can let the lung collapse.",
+  "term": "pleural cavity",
+  "isTrue": true,
+  "correct": [],
+  "why": "A pneumothorax is air in the pleural cavity, the space between the parietal and visceral pleurae. Losing that seal lets the lung collapse."
+ },
+ {
+  "id": "m4-tf-a-031",
+  "type": "tf",
+  "module": "m4",
+  "competency": "a-104",
+  "topic": "Respiratory",
+  "dok": 3,
+  "statement": "Emphysema reduces gas exchange because destroyed **alveolar walls** leave fewer, larger air sacs with less total surface area.",
+  "term": "alveolar walls",
+  "isTrue": true,
+  "correct": [],
+  "why": "In emphysema the alveolar walls break down and many small alveoli merge into a few large sacs, which have much less wall surface for exchange."
+ },
+ {
+  "id": "m4-tf-a-032",
+  "type": "tf",
+  "module": "m4",
+  "competency": "a-104",
+  "topic": "Respiratory",
+  "dok": 2,
+  "statement": "The sharp chest pain of pleurisy with each breath comes from inflamed **alveoli** rubbing against the lining of the chest wall.",
+  "term": "alveoli",
+  "isTrue": false,
+  "correct": [
+   "pleurae",
+   "pleura",
+   "pleural membranes",
+   "visceral pleura"
+  ],
+  "why": "Pleurisy is inflammation of the pleurae, so the inflamed visceral pleura on the lung rubs against the parietal pleura lining the chest wall. The alveoli are the air sacs inside the lung, affected in emphysema and pneumonia."
+ },
+ {
+  "id": "m4-tf-a-033",
+  "type": "tf",
+  "module": "m4",
+  "competency": "a-105",
+  "topic": "Lymphatic System",
+  "dok": 3,
+  "statement": "Lymph from an infected cut on the right hand returns to the blood through the **right lymphatic duct**.",
+  "term": "right lymphatic duct",
+  "isTrue": true,
+  "correct": [],
+  "why": "The right lymphatic duct drains the right arm and the right side of the head, neck, and thorax, emptying where the right subclavian and right internal jugular veins meet."
+ },
+ {
+  "id": "m4-tf-a-034",
+  "type": "tf",
+  "module": "m4",
+  "competency": "a-105",
+  "topic": "Lymphatic System",
+  "dok": 3,
+  "statement": "Lymph from the left foot travels through a lumbar trunk and the cisterna chyli into the **right lymphatic duct**.",
+  "term": "right lymphatic duct",
+  "isTrue": false,
+  "correct": [
+   "thoracic duct"
+  ],
+  "why": "The cisterna chyli is the start of the thoracic duct, which drains everything below the diaphragm. The right lymphatic duct drains only the upper right part of the body."
+ },
+ {
+  "id": "m4-tf-a-035",
+  "type": "tf",
+  "module": "m4",
+  "competency": "a-105",
+  "topic": "Lymphatic System",
+  "dok": 2,
+  "statement": "The cisterna chyli receives the two lumbar trunks and the **bronchomediastinal trunk**.",
+  "term": "bronchomediastinal trunk",
+  "isTrue": false,
+  "correct": [
+   "intestinal trunk"
+  ],
+  "why": "The two lumbar trunks and the intestinal trunk empty into the cisterna chyli. The bronchomediastinal trunks drain the thoracic organs and wall."
+ },
+ {
+  "id": "m4-tf-a-036",
+  "type": "tf",
+  "module": "m4",
+  "competency": "a-105",
+  "topic": "Lymphatic System",
+  "dok": 2,
+  "statement": "Lymph leaving the lymphatic capillaries enters the **collecting vessels** next, before it reaches any lymph node.",
+  "term": "collecting vessels",
+  "isTrue": true,
+  "correct": [],
+  "why": "The route is lymphatic capillaries, collecting vessels, lymph nodes, trunks, ducts, and then the subclavian veins."
+ },
+ {
+  "id": "m4-tf-a-037",
+  "type": "tf",
+  "module": "m4",
+  "competency": "a-106",
+  "topic": "Lymphatic System",
+  "dok": 2,
+  "statement": "Lymph enters a lymph node through the **efferent vessels** and leaves at the hilum.",
+  "term": "efferent vessels",
+  "isTrue": false,
+  "correct": [
+   "afferent vessels",
+   "afferent lymphatic vessels",
+   "afferent vessel"
+  ],
+  "why": "Afferent lymphatic vessels bring lymph into the node. Efferent vessels carry it out at the hilum."
+ },
+ {
+  "id": "m4-tf-a-038",
+  "type": "tf",
+  "module": "m4",
+  "competency": "a-106",
+  "topic": "Lymphatic System",
+  "dok": 3,
+  "statement": "A lymph node region deep to the cortex, with macrophage-lined sinuses and cords holding plasma cells, is the **medulla**.",
+  "term": "medulla",
+  "isTrue": true,
+  "correct": [],
+  "why": "The medulla is the inner region of a lymph node, made of medullary cords and sinuses. Macrophages line the sinuses and plasma cells gather there."
+ },
+ {
+  "id": "m4-tf-a-039",
+  "type": "tf",
+  "module": "m4",
+  "competency": "a-106",
+  "topic": "Lymphatic System",
+  "dok": 3,
+  "statement": "Because a lymph node has more afferent vessels than **efferent vessels**, lymph slows inside the node and has time to be filtered.",
+  "term": "efferent vessels",
+  "isTrue": true,
+  "correct": [],
+  "why": "Many afferent vessels bring lymph in and fewer efferent vessels carry it out, so lymph slows down as it passes through the node."
+ },
+ {
+  "id": "m4-tf-a-040",
+  "type": "tf",
+  "module": "m4",
+  "competency": "a-107",
+  "topic": "Lymphatic System",
+  "dok": 2,
+  "statement": "Red bone marrow and the **spleen** are the two primary lymphoid organs.",
+  "term": "spleen",
+  "isTrue": false,
+  "correct": [
+   "thymus"
+  ],
+  "why": "The primary lymphoid organs are red bone marrow and the thymus, where lymphocytes form and mature. The spleen is a secondary lymphoid organ that filters blood."
+ },
+ {
+  "id": "m4-tf-a-041",
+  "type": "tf",
+  "module": "m4",
+  "competency": "a-107",
+  "topic": "Lymphatic System",
+  "dok": 3,
+  "statement": "A baby born without a thymus would lack normally matured **T cells**, because pre-T cells finish developing there.",
+  "term": "T cells",
+  "isTrue": true,
+  "correct": [],
+  "why": "Pre-T cells leave red bone marrow and travel to the thymus to mature. Without a thymus, T cells cannot mature normally."
+ },
+ {
+  "id": "m4-tf-a-042",
+  "type": "tf",
+  "module": "m4",
+  "competency": "a-107",
+  "topic": "Lymphatic System",
+  "dok": 3,
+  "statement": "Swollen tonsils on the posterior wall of the nasopharynx that crowd the openings of the auditory tubes are the **palatine tonsils**.",
+  "term": "palatine tonsils",
+  "isTrue": false,
+  "correct": [
+   "pharyngeal tonsil",
+   "pharyngeal tonsils",
+   "adenoids",
+   "adenoid"
+  ],
+  "why": "The tonsil on the posterior wall of the nasopharynx is the pharyngeal tonsil, called the adenoids when it is enlarged. The palatine tonsils sit in the lateral walls of the oropharynx."
+ },
+ {
+  "id": "m4-tf-a-043",
+  "type": "tf",
+  "module": "m4",
+  "competency": "a-108",
+  "topic": "Lymphatic System",
+  "dok": 3,
+  "statement": "Long-term swelling of an arm after surgery that removed many armpit lymph nodes is **lymphedema**.",
+  "term": "lymphedema",
+  "isTrue": true,
+  "correct": [],
+  "why": "Lymphedema is long-term swelling from blocked, damaged, or missing lymphatic vessels, and it can follow lymph node removal."
+ },
+ {
+  "id": "m4-tf-a-044",
+  "type": "tf",
+  "module": "m4",
+  "competency": "a-108",
+  "topic": "Lymphatic System",
+  "dok": 2,
+  "statement": "Neck lymph nodes that swell while fighting a throat infection are an example of **lymphoma**, the general term for enlarged lymph nodes.",
+  "term": "lymphoma",
+  "isTrue": false,
+  "correct": [
+   "lymphadenopathy"
+  ],
+  "why": "Lymphadenopathy is the general term for enlarged lymph nodes, and nodes often swell as they trap and fight pathogens. Lymphoma is a cancer of the lymphocytes that arises in lymphatic tissue such as the nodes."
+ },
+ {
+  "id": "m4-tf-a-045",
+  "type": "tf",
+  "module": "m4",
+  "competency": "a-108",
+  "topic": "Lymphatic System",
+  "dok": 3,
+  "statement": "The lymphatic organ most at risk of tearing from a hard blow to the lower left ribs, with heavy internal bleeding, is the **spleen**.",
+  "term": "spleen",
+  "isTrue": true,
+  "correct": [],
+  "why": "The spleen sits in the left hypochondriac region under the lower left ribs. It is soft and holds a large volume of blood, so a tear bleeds heavily."
+ },
+ {
+  "id": "m4-tf-a-046",
+  "type": "tf",
+  "module": "m4",
+  "competency": "a-109",
+  "topic": "Alimentary Canal",
+  "dok": 2,
+  "statement": "From the lumen outward, the four layers of the canal wall are the mucosa, submucosa, **muscularis externa**, and serosa.",
+  "term": "muscularis externa",
+  "isTrue": true,
+  "correct": [],
+  "why": "The canal wall is mucosa, submucosa, muscularis externa, and serosa, in that order from the lumen out."
+ },
+ {
+  "id": "m4-tf-a-047",
+  "type": "tf",
+  "module": "m4",
+  "competency": "a-109",
+  "topic": "Alimentary Canal",
+  "dok": 3,
+  "statement": "A biopsy needle that passes through the epithelium, lamina propria, and muscularis mucosae of the stomach reaches the **muscularis externa** next.",
+  "term": "muscularis externa",
+  "isTrue": false,
+  "correct": [
+   "submucosa"
+  ],
+  "why": "Those three parts make up the mucosa, so the next layer out is the submucosa, made of areolar connective tissue. The muscularis externa lies outside the submucosa."
+ },
+ {
+  "id": "m4-tf-a-048",
+  "type": "tf",
+  "module": "m4",
+  "competency": "a-109",
+  "topic": "Alimentary Canal",
+  "dok": 2,
+  "statement": "On the esophagus above the diaphragm, a fibrous adventitia takes the place of the **submucosa**.",
+  "term": "submucosa",
+  "isTrue": false,
+  "correct": [
+   "serosa"
+  ],
+  "why": "The adventitia replaces the serosa, the outermost layer, on the esophagus above the diaphragm. The esophagus still has a submucosa."
+ },
+ {
+  "id": "m4-tf-a-049",
+  "type": "tf",
+  "module": "m4",
+  "competency": "a-110",
+  "topic": "Alimentary Canal",
+  "dok": 2,
+  "statement": "The **myenteric plexus** lies between the inner circular and outer longitudinal layers of the muscularis.",
+  "term": "myenteric plexus",
+  "isTrue": true,
+  "correct": [],
+  "why": "The myenteric (Auerbach) plexus sits between the two smooth muscle layers of the muscularis, as its name (myo means muscle) suggests."
+ },
+ {
+  "id": "m4-tf-a-050",
+  "type": "tf",
+  "module": "m4",
+  "competency": "a-110",
+  "topic": "Alimentary Canal",
+  "dok": 3,
+  "statement": "A colon biopsy that removes only the mucosa and submucosa could contain the **myenteric plexus**.",
+  "term": "myenteric plexus",
+  "isTrue": false,
+  "correct": [
+   "submucosal plexus",
+   "meissner plexus",
+   "submucosal"
+  ],
+  "why": "Only the submucosal (Meissner) plexus lies within those layers. The myenteric plexus sits in the muscularis, which the biopsy did not reach."
+ },
+ {
+  "id": "m4-tf-a-052",
+  "type": "tf",
+  "module": "m4",
+  "competency": "a-111",
+  "topic": "Alimentary Canal",
+  "dok": 2,
+  "statement": "The **lesser omentum** connects the stomach and duodenum to the liver.",
+  "term": "lesser omentum",
+  "isTrue": true,
+  "correct": [],
+  "why": "The lesser omentum runs from the lesser curvature of the stomach and the duodenum up to the liver."
+ },
+ {
+  "id": "m4-tf-a-053",
+  "type": "tf",
+  "module": "m4",
+  "competency": "a-111",
+  "topic": "Alimentary Canal",
+  "dok": 2,
+  "statement": "The fan-shaped fold that binds the jejunum and ileum to the posterior abdominal wall is the **mesocolon**.",
+  "term": "mesocolon",
+  "isTrue": false,
+  "correct": [
+   "mesentery"
+  ],
+  "why": "The mesentery binds the jejunum and ileum. The mesocolon binds the transverse and sigmoid colon to the posterior abdominal wall."
+ },
+ {
+  "id": "m4-tf-a-054",
+  "type": "tf",
+  "module": "m4",
+  "competency": "a-111",
+  "topic": "Alimentary Canal",
+  "dok": 3,
+  "statement": "On the cadaver, the fatty apron you lift first after opening the abdominal wall is the **greater omentum**, hanging from the greater curvature of the stomach.",
+  "term": "greater omentum",
+  "isTrue": true,
+  "correct": [],
+  "why": "The greater omentum is the largest peritoneal fold, a fatty apron that hangs from the greater curvature of the stomach over the intestines."
+ },
+ {
+  "id": "m4-tf-a-055",
+  "type": "tf",
+  "module": "m4",
+  "competency": "a-112",
+  "topic": "Alimentary Canal",
+  "dok": 3,
+  "statement": "On the cadaver, a colon segment on the left side that stays fixed to the posterior wall and cannot be lifted on a fold is the **sigmoid colon**.",
+  "term": "sigmoid colon",
+  "isTrue": false,
+  "correct": [
+   "descending colon"
+  ],
+  "why": "The descending colon is retroperitoneal and fixed on the left side. The sigmoid colon is intraperitoneal and hangs on its own mesocolon, so it can be lifted."
+ },
+ {
+  "id": "m4-tf-a-056",
+  "type": "tf",
+  "module": "m4",
+  "competency": "a-112",
+  "topic": "Alimentary Canal",
+  "dok": 3,
+  "statement": "A surgeon can reach the **pancreas** from behind, through the posterior abdominal wall, without opening the peritoneal cavity.",
+  "term": "pancreas",
+  "isTrue": true,
+  "correct": [],
+  "why": "The pancreas is retroperitoneal. It lies behind the parietal peritoneum against the posterior abdominal wall, so it can be reached from behind without entering the peritoneal cavity."
+ },
+ {
+  "id": "m4-tf-a-057",
+  "type": "tf",
+  "module": "m4",
+  "competency": "a-112",
+  "topic": "Alimentary Canal",
+  "dok": 2,
+  "statement": "Most of the **duodenum**, which curves around the head of the pancreas, is retroperitoneal and fixed to the posterior abdominal wall.",
+  "term": "duodenum",
+  "isTrue": true,
+  "correct": [],
+  "why": "The duodenum, the first and shortest part of the small intestine, is mostly pressed against the posterior abdominal wall behind the peritoneum. The jejunum and ileum are intraperitoneal and hang on the mesentery."
+ },
+ {
+  "id": "m4-tf-a-058",
+  "type": "tf",
+  "module": "m4",
+  "competency": "a-113",
+  "topic": "Alimentary Canal",
+  "dok": 2,
+  "statement": "The **uvula** and soft palate rise during swallowing to close off the nasopharynx.",
+  "term": "uvula",
+  "isTrue": true,
+  "correct": [],
+  "why": "The uvula is the finger-like projection of the soft palate. Both rise during a swallow and seal off the nasopharynx so food does not enter it."
+ },
+ {
+  "id": "m4-tf-a-059",
+  "type": "tf",
+  "module": "m4",
+  "competency": "a-113",
+  "topic": "Alimentary Canal",
+  "dok": 2,
+  "statement": "In the neck and thorax, the esophagus lies **anterior** to the trachea.",
+  "term": "anterior",
+  "isTrue": false,
+  "correct": [
+   "posterior",
+   "behind"
+  ],
+  "why": "The esophagus lies posterior to the trachea, in front of the vertebral column. That is why the trachea's C-shaped rings are open at the back."
+ },
+ {
+  "id": "m4-tf-a-060",
+  "type": "tf",
+  "module": "m4",
+  "competency": "a-113",
+  "topic": "Alimentary Canal",
+  "dok": 3,
+  "statement": "A child born with a gap in the bony front part of the roof of the mouth has a defect in the **soft palate**.",
+  "term": "soft palate",
+  "isTrue": false,
+  "correct": [
+   "hard palate"
+  ],
+  "why": "The bony front part of the roof is the hard palate, formed by the maxillae and palatine bones. The soft palate is the muscular back part that ends in the uvula."
+ },
+ {
+  "id": "m4-tf-a-051",
+  "type": "tf",
+  "module": "m4",
+  "competency": "a-107",
+  "topic": "Lymphatic System",
+  "dok": 2,
+  "statement": "MALT, such as the Peyer patches in the wall of the ileum, is classified as **primary** lymphoid tissue.",
+  "term": "primary",
+  "isTrue": false,
+  "correct": [
+   "secondary",
+   "secondary lymphoid",
+   "secondary lymphatic"
+  ],
+  "why": "MALT is secondary lymphoid tissue: mature lymphocytes gather there to meet invaders entering through the mucosa. The primary lymphoid organs, red bone marrow and the thymus, are where lymphocytes are made and mature."
+ }
+]

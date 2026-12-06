@@ -1,0 +1,954 @@
+[
+ {
+  "id": "m1-bd-01",
+  "type": "bd",
+  "module": "m1",
+  "competency": "a-1",
+  "topic": "Foundations",
+  "dok": 3,
+  "prompt": "A genetic defect produces a faulty keratin protein in the skin. Trace how this one defect shows up at each of the six levels of structural organization, in order from chemical to organismal. At each level, say what that level contains and name the skin example at that level.",
+  "checklist": [
+   {
+    "text": "Chemical level: atoms and molecules, here the faulty keratin protein",
+    "keywords": [
+     "chemical level",
+     "molecul",
+     "atom",
+     "amino acid"
+    ]
+   },
+   {
+    "text": "Cellular level: the smallest living unit, here the keratinocyte that makes keratin",
+    "keywords": [
+     "cellular",
+     "cell level",
+     "keratinocyte"
+    ]
+   },
+   {
+    "text": "Tissue level: a group of similar cells with one job, here stratified squamous epithelium",
+    "keywords": [
+     "tissue",
+     "epithelium",
+     "stratified squamous"
+    ]
+   },
+   {
+    "text": "Organ level: two or more tissue types with a defined job, here the skin",
+    "keywords": [
+     "organ level",
+     "skin is an organ",
+     "skin as an organ",
+     "skin organ",
+     "organ: skin",
+     "organ: the skin",
+     "organ (skin",
+     "organ (the skin",
+     "organ, the skin"
+    ]
+   },
+   {
+    "text": "Organ system level: organs working together, here the integumentary system",
+    "keywords": [
+     "organ system",
+     "integumentary"
+    ]
+   },
+   {
+    "text": "Organismal level: the whole living person",
+    "keywords": [
+     "organismal level",
+     "whole body",
+     "whole person",
+     "entire person",
+     "entire body",
+     "whole organism",
+     "the organism"
+    ]
+   },
+   {
+    "text": "Each level is built from the level below, so the defect carries upward through every level",
+    "keywords": [
+     "built from",
+     "carries up",
+     "level below",
+     "upward",
+     "builds on",
+     "built on",
+     "carried up",
+     "passes up",
+     "moves up",
+     "affects every level"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "m1-bd-02",
+  "type": "bd",
+  "module": "m1",
+  "competency": "a-4",
+  "topic": "Foundations",
+  "dok": 3,
+  "prompt": "Give the correct directional term for each relationship, using anatomical position: the thumb compared with the little finger, the sternum compared with the vertebral column, the wrist compared with the elbow, the skin compared with skeletal muscle, the heart compared with the diaphragm, and an injury on the right hand compared with one on the left knee. Then explain how anatomical position decides the thumb answer and why proximal and distal are used only on the limbs.",
+  "checklist": [
+   {
+    "text": "Thumb is lateral to the little finger",
+    "keywords": [
+     "thumb is lateral",
+     "thumb lateral",
+     "lateral to the little",
+     "thumb: lateral",
+     "thumb, lateral",
+     "thumb (lateral",
+     "thumb is on the lateral",
+     "thumb is more lateral"
+    ]
+   },
+   {
+    "text": "Sternum is anterior (ventral) to the vertebral column",
+    "keywords": [
+     "anterior",
+     "ventral"
+    ]
+   },
+   {
+    "text": "Wrist is distal to the elbow",
+    "keywords": [
+     "wrist is distal",
+     "wrist distal",
+     "distal to the elbow",
+     "wrist: distal",
+     "wrist, distal",
+     "wrist (distal",
+     "wrist is more distal"
+    ]
+   },
+   {
+    "text": "Skin is superficial to skeletal muscle",
+    "keywords": [
+     "superficial"
+    ]
+   },
+   {
+    "text": "Heart is superior to the diaphragm",
+    "keywords": [
+     "superior",
+     "cranial",
+     "cephalad"
+    ]
+   },
+   {
+    "text": "Right hand and left knee injuries are contralateral",
+    "keywords": [
+     "contralateral"
+    ]
+   },
+   {
+    "text": "Palms face forward in anatomical position, so the thumb points away from the midline",
+    "keywords": [
+     "palms forward",
+     "palms face forward",
+     "palms facing forward",
+     "palms anterior",
+     "palms facing anterior",
+     "palms face anterior",
+     "palms turned forward",
+     "thumb points away",
+     "thumbs point away",
+     "away from the midline"
+    ]
+   },
+   {
+    "text": "Proximal and distal are measured from where a limb attaches to the trunk, and the trunk has no such attachment point",
+    "keywords": [
+     "attach",
+     "trunk"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "m1-bd-03",
+  "type": "bd",
+  "module": "m1",
+  "competency": "a-8",
+  "topic": "Body Cavities and Regions",
+  "dok": 3,
+  "prompt": "Map the mediastinum. Name its five boundaries, the plane that splits it into superior and inferior parts (with its landmarks), and its four compartments. Place at least one major structure in each compartment.",
+  "checklist": [
+   {
+    "text": "Superior boundary: thoracic inlet; inferior boundary: diaphragm",
+    "keywords": [
+     "thoracic inlet",
+     "inlet",
+     "diaphragm"
+    ]
+   },
+   {
+    "text": "Anterior boundary: sternum; posterior boundary: vertebral column",
+    "keywords": [
+     "sternum",
+     "vertebral column",
+     "vertebra",
+     "spine"
+    ]
+   },
+   {
+    "text": "Lateral boundaries: the lungs",
+    "keywords": [
+     "lung",
+     "pleura"
+    ]
+   },
+   {
+    "text": "Transverse thoracic plane from the sternal angle to the disc between T4 and T5",
+    "keywords": [
+     "transverse thoracic",
+     "sternal angle",
+     "t4",
+     "t5"
+    ]
+   },
+   {
+    "text": "Superior mediastinum holds the arch of the aorta, trachea, esophagus, brachiocephalic veins and thymus",
+    "keywords": [
+     "superior mediastinum",
+     "aortic arch",
+     "arch of the aorta",
+     "trachea",
+     "thymus",
+     "brachiocephalic"
+    ]
+   },
+   {
+    "text": "Anterior mediastinum: narrow space between the body of the sternum and the pericardium (fat, lymph nodes, part of the thymus in children)",
+    "keywords": [
+     "anterior mediastinum",
+     "lymph node",
+     "fat"
+    ]
+   },
+   {
+    "text": "Middle mediastinum: the pericardium and heart with the ascending aorta and pulmonary trunk",
+    "keywords": [
+     "middle mediastinum",
+     "pericardium",
+     "heart",
+     "pulmonary trunk",
+     "ascending aorta"
+    ]
+   },
+   {
+    "text": "Posterior mediastinum: behind the pericardium, holds the descending thoracic aorta and esophagus",
+    "keywords": [
+     "posterior mediastinum",
+     "descending aorta",
+     "descending thoracic",
+     "esophagus"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "m1-bd-04",
+  "type": "bd",
+  "module": "m1",
+  "competency": "a-9",
+  "topic": "Body Cavities and Regions",
+  "dok": 3,
+  "prompt": "Explain what retroperitoneal means and where those organs sit. Then list every structure in SAD PUCKER. Finish by contrasting retroperitoneal organs with intraperitoneal organs, including what holds intraperitoneal organs in place and one example.",
+  "checklist": [
+   {
+    "text": "Retroperitoneal: behind the peritoneum, pressed against the posterior abdominal wall",
+    "keywords": [
+     "behind the peritoneum",
+     "behind the parietal peritoneum",
+     "posterior to the peritoneum",
+     "posterior abdominal wall",
+     "posterior wall",
+     "outside the peritoneal cavity"
+    ]
+   },
+   {
+    "text": "S: suprarenal (adrenal) glands",
+    "keywords": [
+     "suprarenal",
+     "adrenal"
+    ]
+   },
+   {
+    "text": "A: aorta and inferior vena cava",
+    "keywords": [
+     "aorta",
+     "vena cava",
+     "ivc"
+    ]
+   },
+   {
+    "text": "D: duodenum (second and third segments)",
+    "keywords": [
+     "duodenum",
+     "duodenal"
+    ]
+   },
+   {
+    "text": "P: pancreas, except the tail",
+    "keywords": [
+     "pancreas"
+    ]
+   },
+   {
+    "text": "U: ureters",
+    "keywords": [
+     "ureter"
+    ]
+   },
+   {
+    "text": "C: colon (ascending and descending)",
+    "keywords": [
+     "ascending colon",
+     "descending colon",
+     "ascending and descending"
+    ]
+   },
+   {
+    "text": "K: kidneys",
+    "keywords": [
+     "kidney"
+    ]
+   },
+   {
+    "text": "E and R: esophagus and rectum",
+    "keywords": [
+     "esophagus",
+     "rectum"
+    ]
+   },
+   {
+    "text": "Intraperitoneal organs are wrapped in visceral peritoneum and suspended by peritoneal folds (mesentery, omenta), so they move freely, such as the stomach",
+    "keywords": [
+     "mesentery",
+     "mesenteries",
+     "omentum",
+     "omenta",
+     "peritoneal fold",
+     "suspended",
+     "wrapped in visceral peritoneum",
+     "covered by visceral peritoneum",
+     "stomach",
+     "jejunum",
+     "ileum",
+     "transverse colon",
+     "spleen"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "m1-bd-05",
+  "type": "bd",
+  "module": "m1",
+  "competency": "a-12",
+  "topic": "Cell Anatomy",
+  "dok": 3,
+  "prompt": "Build the plasma membrane on a blank page. Name each component and where it sits, compare integral and peripheral proteins, and then compare microvilli, cilia, and a flagellum by structure and by where you would find each.",
+  "checklist": [
+   {
+    "text": "Phospholipid bilayer with water-loving heads facing out and water-fearing tails facing in",
+    "keywords": [
+     "phospholipid",
+     "bilayer"
+    ]
+   },
+   {
+    "text": "Cholesterol wedged among the phospholipids, adding stability",
+    "keywords": [
+     "cholesterol"
+    ]
+   },
+   {
+    "text": "Integral proteins are embedded in the bilayer and most span it, forming channels, carriers and receptors",
+    "keywords": [
+     "integral",
+     "transmembrane",
+     "channel"
+    ]
+   },
+   {
+    "text": "Peripheral proteins are not embedded and attach loosely to one face or to an integral protein",
+    "keywords": [
+     "peripheral"
+    ]
+   },
+   {
+    "text": "Glycocalyx of glycoproteins and glycolipids on the outer surface for cell identity and adhesion",
+    "keywords": [
+     "glycocalyx",
+     "glycoprotein",
+     "glycolipid"
+    ]
+   },
+   {
+    "text": "Fluid mosaic model: proteins float and drift in a fluid sea of phospholipids",
+    "keywords": [
+     "fluid mosaic"
+    ]
+   },
+   {
+    "text": "Microvilli: short finger-like extensions that add surface area for absorption, as in the small intestine, with no 9 plus 2 core",
+    "keywords": [
+     "microvilli",
+     "microvillus"
+    ]
+   },
+   {
+    "text": "Cilia: short hair-like extensions with a 9 plus 2 microtubule core that sweep mucus across the airway surface",
+    "keywords": [
+     "cilia",
+     "cilium"
+    ]
+   },
+   {
+    "text": "Flagellum: a single long extension that moves the whole cell, the sperm tail",
+    "keywords": [
+     "flagellum",
+     "flagella",
+     "sperm"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "m1-bd-06",
+  "type": "bd",
+  "module": "m1",
+  "competency": "a-13",
+  "topic": "Cell Anatomy",
+  "dok": 3,
+  "prompt": "Describe the nucleus from its outer boundary inward. Name each structure and state its job, explain how the DNA looks in a cell that is not dividing compared with one that is dividing, and explain how ribosomal subunits and messenger RNA get out while the DNA stays in.",
+  "checklist": [
+   {
+    "text": "Nuclear envelope: a double membrane enclosing the nucleus",
+    "keywords": [
+     "nuclear envelope",
+     "double membrane"
+    ]
+   },
+   {
+    "text": "The outer membrane of the envelope is continuous with the rough ER",
+    "keywords": [
+     "rough er",
+     "endoplasmic reticulum",
+     "continuous"
+    ]
+   },
+   {
+    "text": "Nuclear pores: protein-lined channels that control traffic in both directions",
+    "keywords": [
+     "nuclear pore",
+     "pores"
+    ]
+   },
+   {
+    "text": "Nucleoplasm: viscous fluid that supports the chromatin and nucleolus",
+    "keywords": [
+     "nucleoplasm"
+    ]
+   },
+   {
+    "text": "Nucleolus: dense region where ribosomal subunits are assembled",
+    "keywords": [
+     "nucleolus",
+     "nucleoli"
+    ]
+   },
+   {
+    "text": "Chromatin: loose, threadlike DNA wound on proteins in a cell that is not dividing",
+    "keywords": [
+     "chromatin"
+    ]
+   },
+   {
+    "text": "Chromosomes: chromatin coiled tightly into rods, visible only while the cell divides",
+    "keywords": [
+     "chromosome"
+    ]
+   },
+   {
+    "text": "Ribosomal subunits and mRNA leave through the nuclear pores while the DNA stays inside",
+    "keywords": [
+     "through the nuclear pore",
+     "through nuclear pore",
+     "through the pores",
+     "through pores",
+     "via the nuclear pore",
+     "via nuclear pore",
+     "via the pores",
+     "leave through",
+     "exit through"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "m1-bd-07",
+  "type": "bd",
+  "module": "m1",
+  "competency": "a-19",
+  "topic": "Tissues and Histology",
+  "dok": 3,
+  "prompt": "You are handed three unlabeled muscle tissue slides. Explain how you would tell skeletal, cardiac, and smooth muscle apart using striations, cell shape, and the number and position of nuclei. Name where each type is found in the body.",
+  "checklist": [
+   {
+    "text": "Skeletal: long, cylindrical, striated fibers",
+    "keywords": [
+     "cylindrical",
+     "long fiber",
+     "long cylind",
+     "long, cylind"
+    ]
+   },
+   {
+    "text": "Skeletal: many nuclei pressed against the edge of the fiber",
+    "keywords": [
+     "multinucleate",
+     "many nuclei",
+     "several nuclei",
+     "multiple nuclei",
+     "peripheral nuclei",
+     "nuclei at the edge",
+     "nuclei on the edge",
+     "nuclei at the periphery",
+     "nuclei along the edge",
+     "nuclei pushed to the side"
+    ]
+   },
+   {
+    "text": "Skeletal: attached to bone and under voluntary control",
+    "keywords": [
+     "attached to bone",
+     "attach to bone",
+     "attached to the bone",
+     "attached to bones",
+     "attach to bones",
+     "to the skeleton",
+     "is voluntary",
+     "are voluntary",
+     "under voluntary"
+    ]
+   },
+   {
+    "text": "Cardiac: striated cells that branch",
+    "keywords": [
+     "cardiac",
+     "branch"
+    ]
+   },
+   {
+    "text": "Cardiac: usually one central nucleus per cell",
+    "keywords": [
+     "one nucleus",
+     "single nucleus",
+     "one central",
+     "uninucleate"
+    ]
+   },
+   {
+    "text": "Cardiac: cells joined end to end by intercalated discs, found in the heart wall",
+    "keywords": [
+     "intercalated"
+    ]
+   },
+   {
+    "text": "Smooth: spindle-shaped cells with no striations",
+    "keywords": [
+     "spindle",
+     "no striations",
+     "nonstriated",
+     "non-striated",
+     "not striated",
+     "unstriated",
+     "lack striations",
+     "without striations"
+    ]
+   },
+   {
+    "text": "Smooth: a single nucleus in the center of each cell",
+    "keywords": [
+     "central nucleus",
+     "centrally located nucleus",
+     "nucleus in the center",
+     "nucleus in the middle",
+     "single central",
+     "single nucleus",
+     "one nucleus"
+    ]
+   },
+   {
+    "text": "Smooth: walls of hollow organs such as the small intestine",
+    "keywords": [
+     "hollow",
+     "intestine",
+     "stomach",
+     "bladder",
+     "blood vessel",
+     "uterus",
+     "digestive tract",
+     "airway"
+    ]
+   },
+   {
+    "text": "Striations are shared by skeletal and cardiac muscle, so striations alone cannot separate those two",
+    "keywords": [
+     "striations alone",
+     "both striated",
+     "shared",
+     "skeletal and cardiac"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "m1-bd-08",
+  "type": "bd",
+  "module": "m1",
+  "competency": "a-24",
+  "topic": "Integumentary",
+  "dok": 3,
+  "prompt": "Compare the papillary and reticular layers of the dermis: where each sits, how thick each is, the tissue that makes up each, and every structure and sensory receptor each contains. Then explain why the fingertips are so sensitive to light touch.",
+  "checklist": [
+   {
+    "text": "Papillary layer: the thin superficial layer, about one fifth of the dermis",
+    "keywords": [
+     "one fifth",
+     "1/5",
+     "20%",
+     "20 percent",
+     "thin superficial",
+     "thinner"
+    ]
+   },
+   {
+    "text": "Papillary layer is areolar connective tissue",
+    "keywords": [
+     "areolar",
+     "loose connective"
+    ]
+   },
+   {
+    "text": "Dermal papillae push up into the epidermis and raise the epidermal ridges of fingerprints",
+    "keywords": [
+     "dermal papilla",
+     "papillae",
+     "fingerprint",
+     "epidermal ridge"
+    ]
+   },
+   {
+    "text": "Capillary loops in the papillae supply the avascular epidermis",
+    "keywords": [
+     "capillary",
+     "capillaries"
+    ]
+   },
+   {
+    "text": "Meissner (tactile) corpuscles in the papillae for touch",
+    "keywords": [
+     "meissner",
+     "tactile corpuscle"
+    ]
+   },
+   {
+    "text": "Free nerve endings for temperature, light touch and itch",
+    "keywords": [
+     "free nerve"
+    ]
+   },
+   {
+    "text": "Reticular layer: the thick deep layer, about four fifths, made of dense irregular connective tissue",
+    "keywords": [
+     "dense irregular",
+     "four fifths",
+     "4/5",
+     "80%",
+     "80 percent",
+     "thick deep",
+     "thicker"
+    ]
+   },
+   {
+    "text": "Reticular collagen bundles give strength and resist stretching, elastic fibers allow recoil",
+    "keywords": [
+     "collagen",
+     "elastic",
+     "strength",
+     "stretch"
+    ]
+   },
+   {
+    "text": "Reticular layer holds hair follicles, sweat glands, sebaceous glands and larger vessels and nerves",
+    "keywords": [
+     "follicle",
+     "sweat gland",
+     "sebaceous"
+    ]
+   },
+   {
+    "text": "Fingertip ridges increase the contact area between dermis and epidermis, which raises the number of touch corpuscles near the surface",
+    "keywords": [
+     "surface area",
+     "contact area",
+     "more corpuscles",
+     "more receptors",
+     "more meissner",
+     "more tactile",
+     "more touch receptors"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "m1-match-01",
+  "type": "matching",
+  "module": "m1",
+  "competency": "a-20",
+  "topic": "Tissues and Histology",
+  "title": "Nervous tissue part to its feature",
+  "pairs": [
+   {
+    "left": "Dendrites",
+    "right": "Many short branching processes that receive incoming signals"
+   },
+   {
+    "left": "Cell body (soma)",
+    "right": "Holds the nucleus and serves as the neuron's metabolic center"
+   },
+   {
+    "left": "Nucleolus",
+    "right": "Single dark dot inside the neuron's large nucleus"
+   },
+   {
+    "left": "Axon hillock",
+    "right": "Spot on the cell body where the single long process begins"
+   },
+   {
+    "left": "Axon",
+    "right": "The one long process that carries the impulse away from the cell body"
+   },
+   {
+    "left": "Axon terminals",
+    "right": "Fine branches at the far end of the axon"
+   },
+   {
+    "left": "Synaptic bulb",
+    "right": "Swollen tip at the end of each axon terminal"
+   },
+   {
+    "left": "Neuroglia",
+    "right": "Small, numerous support cells that can still divide"
+   },
+   {
+    "left": "Multipolar neuron",
+    "right": "The most common neuron type, with many dendrites and one axon"
+   }
+  ]
+ },
+ {
+  "id": "m1-bd-09",
+  "type": "bd",
+  "module": "m1",
+  "competency": "a-10",
+  "topic": "Body Cavities and Regions",
+  "dok": 3,
+  "prompt": "Draw both abdominopelvic grids from memory. For the four quadrants, name the planes that draw them and at least one organ in each quadrant. For the nine regions, name the four planes that draw them, then name every region in its position with its key structure. Show where appendicitis pain falls on each grid.",
+  "checklist": [
+   {
+    "text": "Quadrants are drawn by the median (midsagittal) plane and a transverse plane through the umbilicus",
+    "keywords": [
+     "median",
+     "midsagittal",
+     "transverse plane",
+     "umbilicus",
+     "transumbilical",
+     "through the navel",
+     "belly button"
+    ]
+   },
+   {
+    "text": "Right upper quadrant: liver and gallbladder",
+    "keywords": [
+     "right upper",
+     "ruq"
+    ]
+   },
+   {
+    "text": "Left upper quadrant: stomach and spleen",
+    "keywords": [
+     "left upper",
+     "luq"
+    ]
+   },
+   {
+    "text": "Right lower quadrant: cecum and appendix, the classic site of appendicitis pain",
+    "keywords": [
+     "right lower",
+     "rlq"
+    ]
+   },
+   {
+    "text": "Left lower quadrant: descending and sigmoid colon",
+    "keywords": [
+     "left lower",
+     "llq"
+    ]
+   },
+   {
+    "text": "Nine regions are drawn by the two midclavicular planes plus the subcostal and transtubercular planes",
+    "keywords": [
+     "midclavicular",
+     "subcostal",
+     "transtubercular"
+    ]
+   },
+   {
+    "text": "Center column top to bottom: epigastric (stomach), umbilical (small intestine), hypogastric or pubic (urinary bladder)",
+    "keywords": [
+     "epigastric",
+     "umbilical",
+     "hypogastric",
+     "pubic"
+    ]
+   },
+   {
+    "text": "Hypochondriac regions: right holds the liver and gallbladder, left holds the spleen",
+    "keywords": [
+     "hypochondriac"
+    ]
+   },
+   {
+    "text": "Lumbar regions: right holds the ascending colon, left holds the descending colon",
+    "keywords": [
+     "lumbar"
+    ]
+   },
+   {
+    "text": "Iliac (inguinal) regions: right holds the cecum and appendix, left holds the sigmoid colon",
+    "keywords": [
+     "iliac",
+     "inguinal"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "m1-bd-10",
+  "type": "bd",
+  "module": "m1",
+  "competency": "a-21",
+  "topic": "Tissues and Histology",
+  "dok": 3,
+  "prompt": "Compare the four body membranes: cutaneous, mucous, serous, and synovial. For each one, give what it is made of, where it is found, and whether its surface is dry or moist. Then explain why the stomach is covered by one type of membrane on its outer surface and lined by a different type on its inner surface.",
+  "checklist": [
+   {
+    "text": "Cutaneous membrane is the skin: keratinized stratified squamous epithelium over dense connective tissue",
+    "keywords": [
+     "keratinized",
+     "epidermis",
+     "dermis",
+     "is the skin"
+    ]
+   },
+   {
+    "text": "Cutaneous membrane is the only dry membrane",
+    "keywords": [
+     "only dry",
+     "dry membrane",
+     "dry surface",
+     "stays dry",
+     "skin is dry",
+     "cutaneous is dry",
+     "cutaneous: dry",
+     "skin: dry"
+    ]
+   },
+   {
+    "text": "Mucous membrane: epithelium over loose connective tissue called the lamina propria",
+    "keywords": [
+     "mucosa",
+     "lamina propria"
+    ]
+   },
+   {
+    "text": "Mucous membranes line tracts that open to the outside: digestive, respiratory, urinary and reproductive",
+    "keywords": [
+     "open to the outside",
+     "opens to the outside",
+     "exterior",
+     "digestive",
+     "respiratory",
+     "urinary"
+    ]
+   },
+   {
+    "text": "Mucous membranes are kept moist, often by mucus",
+    "keywords": [
+     "mucus",
+     "kept moist",
+     "moist from",
+     "moist with"
+    ]
+   },
+   {
+    "text": "Serous membrane: simple squamous epithelium over a thin layer of connective tissue",
+    "keywords": [
+     "simple squamous",
+     "mesothelium"
+    ]
+   },
+   {
+    "text": "Serous membranes line closed ventral cavities with parietal and visceral layers: pleura, pericardium, peritoneum",
+    "keywords": [
+     "closed",
+     "pleura",
+     "pericardium",
+     "peritoneum",
+     "parietal",
+     "visceral"
+    ]
+   },
+   {
+    "text": "Synovial membrane: connective tissue only, with no epithelium",
+    "keywords": [
+     "no epithelium",
+     "connective tissue only",
+     "only connective tissue",
+     "lacks epithelium",
+     "lack epithelium",
+     "without epithelium",
+     "no epithelial"
+    ]
+   },
+   {
+    "text": "Synovial membrane lines joint cavities and secretes synovial fluid",
+    "keywords": [
+     "joint",
+     "synovial fluid"
+    ]
+   },
+   {
+    "text": "Stomach: outer surface faces the closed peritoneal cavity (visceral peritoneum, serous), inner lining is part of the digestive tract that opens to the outside (mucous)",
+    "keywords": [
+     "visceral peritoneum",
+     "serosa",
+     "serous on the outside",
+     "outside is serous",
+     "outer surface is serous",
+     "covered by serous",
+     "covered by visceral",
+     "serous outer"
+    ]
+   }
+  ]
+ }
+]

@@ -1,0 +1,1691 @@
+[
+ {
+  "id": "m4-bd-01",
+  "type": "bd",
+  "module": "m4",
+  "competency": "a-100",
+  "topic": "Respiratory",
+  "dok": 3,
+  "prompt": "Trace a breath of air from the trachea down to the terminal bronchioles. Name each airway in order and say what each one supplies. Describe how cartilage and smooth muscle change along the way, and explain which main bronchus an inhaled object usually enters and why.",
+  "checklist": [
+   {
+    "text": "Trachea, held open by C-shaped rings of hyaline cartilage",
+    "keywords": [
+     "c-shaped",
+     "c shaped",
+     "c-ring",
+     "c ring",
+     "hyaline",
+     "cartilage ring"
+    ]
+   },
+   {
+    "text": "Carina, the internal ridge where the trachea forks",
+    "keywords": [
+     "carina"
+    ]
+   },
+   {
+    "text": "Main (primary) bronchi, one entering each lung",
+    "keywords": [
+     "primary bronch",
+     "right and left main",
+     "left and right main",
+     "two main bronchi",
+     "2 main bronchi",
+     "main bronchi, one",
+     "each lung",
+     "one per lung"
+    ]
+   },
+   {
+    "text": "Lobar (secondary) bronchi, one to each lobe",
+    "keywords": [
+     "lobar",
+     "secondary bronch"
+    ]
+   },
+   {
+    "text": "Segmental (tertiary) bronchi, one to each bronchopulmonary segment",
+    "keywords": [
+     "segmental",
+     "tertiary",
+     "bronchopulmonary"
+    ]
+   },
+   {
+    "text": "Bronchioles, with smooth muscle walls and no cartilage",
+    "keywords": [
+     "no cartilage",
+     "lack cartilage",
+     "lacks cartilage",
+     "without cartilage",
+     "smaller bronchioles",
+     "then bronchioles",
+     "then the bronchioles",
+     "into bronchioles",
+     "into the bronchioles"
+    ]
+   },
+   {
+    "text": "Terminal bronchioles, the last airways of the conducting zone",
+    "keywords": [
+     "conducting zone",
+     "last conducting",
+     "end of the conducting",
+     "last airway",
+     "smallest conducting"
+    ]
+   },
+   {
+    "text": "Moving down the tree, cartilage decreases and smooth muscle increases",
+    "keywords": [
+     "cartilage decrease",
+     "less cartilage",
+     "smooth muscle increase",
+     "more smooth muscle"
+    ]
+   },
+   {
+    "text": "Inhaled objects usually enter the right main bronchus because it is wider and more vertical",
+    "keywords": [
+     "right main",
+     "right bronch",
+     "more vertical",
+     "wider"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "m4-bd-02",
+  "type": "bd",
+  "module": "m4",
+  "competency": "a-101",
+  "topic": "Respiratory",
+  "dok": 3,
+  "prompt": "Compare the right and left lungs: number of lobes, fissures, and any features found on only one side. Explain why the two lungs differ. Then name the pleural layers and the space you pass through moving from the thoracic wall inward to the lung surface, and say what fills that space.",
+  "checklist": [
+   {
+    "text": "Right lung has three lobes: superior, middle, and inferior",
+    "keywords": [
+     "three lobe",
+     "3 lobe",
+     "middle lobe"
+    ]
+   },
+   {
+    "text": "Right lung has a horizontal fissure and an oblique fissure",
+    "keywords": [
+     "horizontal"
+    ]
+   },
+   {
+    "text": "Left lung has two lobes: superior and inferior",
+    "keywords": [
+     "two lobe",
+     "2 lobe"
+    ]
+   },
+   {
+    "text": "Left lung has an oblique fissure only",
+    "keywords": [
+     "oblique only",
+     "only an oblique",
+     "only oblique",
+     "only one fissure",
+     "one fissure",
+     "no horizontal"
+    ]
+   },
+   {
+    "text": "Left lung has a cardiac notch, with the lingula just below it",
+    "keywords": [
+     "cardiac notch",
+     "lingula"
+    ]
+   },
+   {
+    "text": "The left lung is smaller because the heart sits toward the left and takes up room",
+    "keywords": [
+     "heart"
+    ]
+   },
+   {
+    "text": "Parietal pleura lines the inside of the thoracic wall",
+    "keywords": [
+     "parietal"
+    ]
+   },
+   {
+    "text": "Pleural cavity holds a thin film of serous fluid that lets the lung glide",
+    "keywords": [
+     "pleural cavity",
+     "pleural fluid",
+     "serous"
+    ]
+   },
+   {
+    "text": "Visceral pleura covers the outer surface of the lung",
+    "keywords": [
+     "visceral"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "m4-bd-03",
+  "type": "bd",
+  "module": "m4",
+  "competency": "a-102",
+  "topic": "Respiratory",
+  "dok": 3,
+  "prompt": "Starting just past the terminal bronchioles, name the passages that lead to the alveoli. Then describe an alveolus: the cells in its wall and what each one does, what wraps around it, and the layers oxygen crosses to get from alveolar air into the blood.",
+  "checklist": [
+   {
+    "text": "Respiratory bronchioles, the first respiratory zone airways, with a few alveoli budding from their walls",
+    "keywords": [
+     "respiratory bronchiole"
+    ]
+   },
+   {
+    "text": "Alveolar ducts, with walls lined entirely by alveoli",
+    "keywords": [
+     "alveolar duct"
+    ]
+   },
+   {
+    "text": "Alveolar sacs, clusters of alveoli that share a common space",
+    "keywords": [
+     "alveolar sac"
+    ]
+   },
+   {
+    "text": "Type I alveolar cells: thin, flat simple squamous cells forming most of the wall where gases cross",
+    "keywords": [
+     "type i alveolar",
+     "type i cell",
+     "type 1",
+     "squamous"
+    ]
+   },
+   {
+    "text": "Type II alveolar cells: cuboidal cells that secrete surfactant",
+    "keywords": [
+     "type ii",
+     "type 2",
+     "surfactant"
+    ]
+   },
+   {
+    "text": "Surfactant lowers surface tension and helps keep alveoli from collapsing",
+    "keywords": [
+     "collaps",
+     "surface tension"
+    ]
+   },
+   {
+    "text": "Alveolar macrophages (dust cells) engulf debris and microbes",
+    "keywords": [
+     "macrophage",
+     "dust cell"
+    ]
+   },
+   {
+    "text": "A dense net of pulmonary capillaries wraps each alveolus",
+    "keywords": [
+     "capillar"
+    ]
+   },
+   {
+    "text": "Respiratory membrane: alveolar epithelium, fused basement membranes, capillary endothelium",
+    "keywords": [
+     "respiratory membrane",
+     "basement membrane",
+     "endotheli"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "m4-bd-04",
+  "type": "bd",
+  "module": "m4",
+  "competency": "a-104",
+  "topic": "Respiratory",
+  "dok": 3,
+  "prompt": "Respiratory disorders can narrow the airways, damage the alveoli, or affect the pleurae. For asthma, chronic bronchitis, emphysema, pneumonia, and pneumothorax, name the structure each one affects and what goes wrong there. Say which two are grouped as COPD, and explain why asthma narrows the smallest airways but not the trachea.",
+  "checklist": [
+   {
+    "text": "Asthma: the bronchioles become inflamed and narrowed",
+    "keywords": [
+     "bronchiole"
+    ]
+   },
+   {
+    "text": "Bronchioles have smooth muscle and no cartilage, while the trachea is held open by cartilage rings",
+    "keywords": [
+     "cartilage"
+    ]
+   },
+   {
+    "text": "Chronic bronchitis: the lining of the bronchi stays inflamed and makes too much mucus",
+    "keywords": [
+     "mucus",
+     "bronchial",
+     "lining of the bronchi"
+    ]
+   },
+   {
+    "text": "Emphysema: alveolar walls are destroyed and small alveoli merge into fewer large sacs",
+    "keywords": [
+     "destroy",
+     "merge",
+     "alveolar wall"
+    ]
+   },
+   {
+    "text": "Emphysema leaves less surface area for gas exchange",
+    "keywords": [
+     "surface area",
+     "less surface"
+    ]
+   },
+   {
+    "text": "COPD includes emphysema and chronic bronchitis",
+    "keywords": [
+     "emphysema and chronic bronchitis",
+     "chronic bronchitis and emphysema",
+     "bronchitis and emphysema",
+     "emphysema and bronchitis"
+    ]
+   },
+   {
+    "text": "Pneumonia: an infection inflames the alveoli and fills them with fluid",
+    "keywords": [
+     "fluid in the alveoli",
+     "fluid-filled",
+     "filled with fluid",
+     "fill with fluid",
+     "fills with fluid",
+     "fill the alveoli",
+     "fills the alveoli",
+     "alveoli fill",
+     "pus",
+     "infect"
+    ]
+   },
+   {
+    "text": "Pneumothorax: air enters the pleural cavity",
+    "keywords": [
+     "air in the pleural",
+     "air enters the pleural",
+     "air into the pleural",
+     "pleural cavity",
+     "pleural space"
+    ]
+   },
+   {
+    "text": "The pleural seal breaks and the lung can collapse",
+    "keywords": [
+     "collapse",
+     "seal"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "m4-bd-05",
+  "type": "bd",
+  "module": "m4",
+  "competency": "a-105",
+  "topic": "Lymphatic System",
+  "dok": 3,
+  "prompt": "Fluid leaks out of the blood capillaries in the left foot. Say what this fluid is called once it enters the lymphatic system, then trace it back to the blood, naming every vessel, trunk, sac, duct, and vein in order. Then explain how lymph from the right arm returns to the blood by a different route.",
+  "checklist": [
+   {
+    "text": "Lymph is interstitial fluid once it has entered a lymphatic vessel",
+    "keywords": [
+     "interstitial"
+    ]
+   },
+   {
+    "text": "Blind-ended lymphatic capillaries in the tissue spaces",
+    "keywords": [
+     "lymphatic capillar",
+     "blind-ended",
+     "blind ended",
+     "dead-end",
+     "dead end"
+    ]
+   },
+   {
+    "text": "Collecting vessels, with valves that keep flow one way",
+    "keywords": [
+     "collecting"
+    ]
+   },
+   {
+    "text": "Lymph nodes along the collecting vessels filter the lymph",
+    "keywords": [
+     "node"
+    ]
+   },
+   {
+    "text": "Left lumbar trunk",
+    "keywords": [
+     "lumbar"
+    ]
+   },
+   {
+    "text": "Cisterna chyli, the sac at the start of the thoracic duct",
+    "keywords": [
+     "cisterna",
+     "chyli"
+    ]
+   },
+   {
+    "text": "Thoracic duct",
+    "keywords": [
+     "thoracic duct"
+    ]
+   },
+   {
+    "text": "Empties where the left subclavian and left internal jugular veins meet",
+    "keywords": [
+     "subclavian",
+     "jugular"
+    ]
+   },
+   {
+    "text": "Right arm: right subclavian trunk to the right lymphatic duct, at the right subclavian and internal jugular junction",
+    "keywords": [
+     "right lymphatic duct",
+     "right subclavian trunk"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "m4-bd-06",
+  "type": "bd",
+  "module": "m4",
+  "competency": "a-106",
+  "topic": "Lymphatic System",
+  "dok": 3,
+  "prompt": "Describe the structure of a lymphatic capillary and a collecting vessel, including what keeps lymph moving one way. Then describe a lymph node from the outside in, following lymph from the vessels that bring it in to the vessels that carry it out, and naming the regions and cells it passes.",
+  "checklist": [
+   {
+    "text": "Lymphatic capillaries are blind-ended tubes, more permeable than blood capillaries",
+    "keywords": [
+     "blind",
+     "dead-end",
+     "dead end",
+     "permeab"
+    ]
+   },
+   {
+    "text": "Overlapping endothelial cells act as one-way flap valves",
+    "keywords": [
+     "overlap",
+     "flap"
+    ]
+   },
+   {
+    "text": "Anchoring filaments tie the capillary to the surrounding tissue and hold it open",
+    "keywords": [
+     "anchoring"
+    ]
+   },
+   {
+    "text": "Collecting vessels have thinner walls than veins and more valves",
+    "keywords": [
+     "thinner",
+     "thin wall",
+     "more valves",
+     "many valves",
+     "valved collecting"
+    ]
+   },
+   {
+    "text": "Bean-shaped node wrapped in a capsule, with trabeculae dividing it",
+    "keywords": [
+     "capsule",
+     "trabecul"
+    ]
+   },
+   {
+    "text": "Afferent vessels bring lymph in, first into the subcapsular sinus",
+    "keywords": [
+     "afferent",
+     "subcapsular"
+    ]
+   },
+   {
+    "text": "Outer cortex holds B cell follicles, which form germinal centers",
+    "keywords": [
+     "outer cortex",
+     "follicle",
+     "germinal",
+     "b cell"
+    ]
+   },
+   {
+    "text": "Deep cortex holds mostly T cells and dendritic cells",
+    "keywords": [
+     "deep cortex",
+     "t cell"
+    ]
+   },
+   {
+    "text": "Medulla: medullary cords with plasma cells, and sinuses lined by macrophages",
+    "keywords": [
+     "medulla",
+     "plasma cell",
+     "macrophage"
+    ]
+   },
+   {
+    "text": "Fewer efferent vessels leave at the hilum, so lymph slows down for filtering",
+    "keywords": [
+     "efferent",
+     "hilum"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "m4-bd-07",
+  "type": "bd",
+  "module": "m4",
+  "competency": "a-108",
+  "topic": "Lymphatic System",
+  "dok": 3,
+  "prompt": "For edema, lymphedema, lymphadenopathy, lymphoma, splenomegaly, and tonsillitis, name the structure each one affects and what is wrong with it. Then explain, using the location of the spleen, why a patient with an enlarged spleen is told to avoid contact sports.",
+  "checklist": [
+   {
+    "text": "Edema: fluid builds up in the interstitial (tissue) spaces faster than lymphatics can drain it",
+    "keywords": [
+     "interstitial",
+     "tissue space"
+    ]
+   },
+   {
+    "text": "Lymphedema: long-term swelling from blocked, damaged, or removed lymphatic vessels or nodes",
+    "keywords": [
+     "blocked",
+     "removed",
+     "damaged",
+     "lymphatic vessel"
+    ]
+   },
+   {
+    "text": "Lymphadenopathy: enlarged lymph nodes",
+    "keywords": [
+     "enlarged node",
+     "enlarged lymph node",
+     "swollen node",
+     "swollen lymph node"
+    ]
+   },
+   {
+    "text": "Lymphoma: cancer of the lymphocytes in lymphatic tissue, Hodgkin or non-Hodgkin",
+    "keywords": [
+     "lymphocyte",
+     "hodgkin"
+    ]
+   },
+   {
+    "text": "Splenomegaly: an enlarged spleen",
+    "keywords": [
+     "spleen is enlarged",
+     "spleen enlarg",
+     "swollen spleen",
+     "large spleen",
+     "big spleen",
+     "enlargement of the spleen",
+     "spleen gets bigger"
+    ]
+   },
+   {
+    "text": "Tonsillitis: infected, inflamed tonsils, most often the palatine tonsils",
+    "keywords": [
+     "palatine",
+     "inflamed tonsil",
+     "infected tonsil",
+     "tonsils are inflamed",
+     "tonsils inflamed",
+     "tonsils infected",
+     "tonsils are infected"
+    ]
+   },
+   {
+    "text": "The spleen sits under the lower left ribs, and an enlarged one extends past their protection",
+    "keywords": [
+     "ribs",
+     "rib cage",
+     "left rib",
+     "lower rib",
+     "under the rib",
+     "beneath the rib",
+     "below the rib"
+    ]
+   },
+   {
+    "text": "A torn spleen bleeds heavily because it holds a large volume of blood",
+    "keywords": [
+     "bleed",
+     "ruptur",
+     "hemorrhag",
+     "blood loss"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "m4-bd-08",
+  "type": "bd",
+  "module": "m4",
+  "competency": "a-109",
+  "topic": "Alimentary Canal",
+  "dok": 3,
+  "prompt": "A biopsy needle passes from the lumen of the jejunum all the way out through its wall. Name the four tunics it passes through in order, give the dominant tissue of each, and name the parts of the innermost tunic. Then say how the outer layer is different on the esophagus above the diaphragm.",
+  "checklist": [
+   {
+    "text": "Mucosa is the innermost tunic, lining the lumen",
+    "keywords": [
+     "mucosa"
+    ]
+   },
+   {
+    "text": "The mucosa's epithelium is the layer that touches food",
+    "keywords": [
+     "epitheli"
+    ]
+   },
+   {
+    "text": "Lamina propria of areolar connective tissue, where MALT is scattered",
+    "keywords": [
+     "lamina propria"
+    ]
+   },
+   {
+    "text": "Muscularis mucosae, a thin layer of smooth muscle",
+    "keywords": [
+     "muscularis mucosae"
+    ]
+   },
+   {
+    "text": "Submucosa: areolar connective tissue carrying blood and lymphatic vessels and a nerve plexus",
+    "keywords": [
+     "submucosa"
+    ]
+   },
+   {
+    "text": "Muscularis externa, made of smooth muscle",
+    "keywords": [
+     "muscularis externa",
+     "externa"
+    ]
+   },
+   {
+    "text": "Muscularis has an inner circular layer and an outer longitudinal layer",
+    "keywords": [
+     "circular",
+     "longitudinal"
+    ]
+   },
+   {
+    "text": "Serosa is the outermost tunic, the visceral peritoneum",
+    "keywords": [
+     "serosa",
+     "visceral peritoneum"
+    ]
+   },
+   {
+    "text": "On the esophagus above the diaphragm, a fibrous adventitia replaces the serosa",
+    "keywords": [
+     "adventitia"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "m4-bd-09",
+  "type": "bd",
+  "module": "m4",
+  "competency": "a-114",
+  "topic": "Alimentary Canal",
+  "dok": 3,
+  "prompt": "Name every sphincter a camera pill passes from the pharynx to the anus, in order. For each one, state the two regions it separates and whether it is made of smooth or skeletal muscle.",
+  "checklist": [
+   {
+    "text": "Upper esophageal sphincter, between the laryngopharynx and the esophagus",
+    "keywords": [
+     "upper esophageal"
+    ]
+   },
+   {
+    "text": "Lower esophageal (cardiac) sphincter, between the esophagus and the stomach",
+    "keywords": [
+     "lower esophageal",
+     "cardiac sphincter"
+    ]
+   },
+   {
+    "text": "Pyloric sphincter, between the pylorus of the stomach and the duodenum",
+    "keywords": [
+     "pyloric",
+     "pylorus"
+    ]
+   },
+   {
+    "text": "Ileocecal sphincter (valve), between the ileum and the cecum",
+    "keywords": [
+     "ileocecal"
+    ]
+   },
+   {
+    "text": "Internal anal sphincter, around the anal canal",
+    "keywords": [
+     "internal anal"
+    ]
+   },
+   {
+    "text": "External anal sphincter, outside the internal one",
+    "keywords": [
+     "external anal"
+    ]
+   },
+   {
+    "text": "Only the upper esophageal and external anal sphincters are skeletal muscle",
+    "keywords": [
+     "skeletal"
+    ]
+   },
+   {
+    "text": "The lower esophageal, pyloric, ileocecal, and internal anal sphincters are smooth muscle",
+    "keywords": [
+     "smooth"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "m4-bd-10",
+  "type": "bd",
+  "module": "m4",
+  "competency": "a-118",
+  "topic": "Alimentary Canal",
+  "dok": 3,
+  "prompt": "Trace a bite of food from the mouth to the anus. Name every segment of the alimentary canal in order, including the regions of the pharynx it passes, the three regions of the small intestine, the four parts of the colon, and the two bends of the colon.",
+  "checklist": [
+   {
+    "text": "Oral cavity (mouth)",
+    "keywords": [
+     "oral cavity",
+     "oral"
+    ]
+   },
+   {
+    "text": "Oropharynx, then laryngopharynx (food skips the nasopharynx)",
+    "keywords": [
+     "oropharynx",
+     "laryngopharynx"
+    ]
+   },
+   {
+    "text": "Esophagus",
+    "keywords": [
+     "esophag"
+    ]
+   },
+   {
+    "text": "Stomach",
+    "keywords": [
+     "stomach"
+    ]
+   },
+   {
+    "text": "Small intestine: duodenum, then jejunum, then ileum",
+    "keywords": [
+     "duodenum",
+     "jejunum",
+     "ileum"
+    ]
+   },
+   {
+    "text": "Cecum, the first part of the large intestine",
+    "keywords": [
+     "cecum"
+    ]
+   },
+   {
+    "text": "Colon in order: ascending, transverse, descending, sigmoid",
+    "keywords": [
+     "ascending",
+     "transverse",
+     "descending",
+     "sigmoid"
+    ]
+   },
+   {
+    "text": "Hepatic (right colic) flexure, then splenic (left colic) flexure",
+    "keywords": [
+     "hepatic flexure",
+     "splenic flexure",
+     "colic flexure"
+    ]
+   },
+   {
+    "text": "Rectum",
+    "keywords": [
+     "rectum"
+    ]
+   },
+   {
+    "text": "Anal canal, ending at the anus",
+    "keywords": [
+     "anal canal"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "m4-bd-11",
+  "type": "bd",
+  "module": "m4",
+  "competency": "a-121",
+  "topic": "Accessory Organs",
+  "dok": 3,
+  "prompt": "Locate each of the three large pairs of salivary glands and say where the duct of each one opens into the mouth. Then predict what a stone blocking the duct of the submandibular gland would do, and where you would feel the result.",
+  "checklist": [
+   {
+    "text": "Parotid, the largest, lies in front of and below the ear, between the skin and the masseter",
+    "keywords": [
+     "parotid"
+    ]
+   },
+   {
+    "text": "Parotid duct opens beside the upper second molar",
+    "keywords": [
+     "second molar",
+     "upper molar",
+     "2nd molar"
+    ]
+   },
+   {
+    "text": "Parotid duct pierces the buccinator to reach the mouth",
+    "keywords": [
+     "buccinator"
+    ]
+   },
+   {
+    "text": "Submandibular gland lies along the inner side of the mandible in the floor of the mouth",
+    "keywords": [
+     "inner side of the mandible",
+     "inner surface of the mandible",
+     "inside of the mandible",
+     "medial to the mandible",
+     "medial side of the mandible",
+     "under the mandible",
+     "below the mandible",
+     "beneath the mandible",
+     "under the jaw",
+     "below the jaw",
+     "beneath the jaw",
+     "along the mandible",
+     "inside the mandible",
+     "lower jaw"
+    ]
+   },
+   {
+    "text": "Submandibular duct opens on a small bump beside the lingual frenulum",
+    "keywords": [
+     "frenulum"
+    ]
+   },
+   {
+    "text": "Sublingual gland sits beneath the tongue in the floor of the mouth, above the submandibular",
+    "keywords": [
+     "sublingual"
+    ]
+   },
+   {
+    "text": "Sublingual gland drains through many small ducts along the floor of the mouth",
+    "keywords": [
+     "small ducts",
+     "several ducts",
+     "many ducts",
+     "multiple ducts",
+     "numerous ducts"
+    ]
+   },
+   {
+    "text": "A stone in that duct makes the submandibular gland swell, felt along the inner surface of the mandible",
+    "keywords": [
+     "swell",
+     "swollen"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "m4-bd-12",
+  "type": "bd",
+  "module": "m4",
+  "competency": "a-122",
+  "topic": "Accessory Organs",
+  "dok": 3,
+  "prompt": "Describe the gross anatomy of the liver: its four lobes, the ligaments on it, and the gateway on its underside. Then describe a liver lobule, following blood from the corners of the lobule to the center, and say where bile is collected.",
+  "checklist": [
+   {
+    "text": "Right and left lobes, separated on the front by the falciform ligament",
+    "keywords": [
+     "falciform"
+    ]
+   },
+   {
+    "text": "Quadrate and caudate lobes, the smaller lobes seen from below",
+    "keywords": [
+     "quadrate",
+     "caudate"
+    ]
+   },
+   {
+    "text": "Ligamentum teres (round ligament), a remnant of the fetal umbilical vein",
+    "keywords": [
+     "ligamentum teres",
+     "round ligament",
+     "umbilical"
+    ]
+   },
+   {
+    "text": "Porta hepatis, where the hepatic portal vein, hepatic artery, and hepatic ducts pass",
+    "keywords": [
+     "porta hepatis"
+    ]
+   },
+   {
+    "text": "The lobule is a roughly hexagonal unit",
+    "keywords": [
+     "hexagon",
+     "six-sided",
+     "six sided",
+     "6-sided",
+     "6 sided"
+    ]
+   },
+   {
+    "text": "Hepatocytes are arranged in plates (hepatic laminae)",
+    "keywords": [
+     "hepatocyte",
+     "lamina",
+     "plate"
+    ]
+   },
+   {
+    "text": "Portal triad at each corner: bile duct, hepatic artery branch, hepatic portal vein branch",
+    "keywords": [
+     "portal triad",
+     "triad"
+    ]
+   },
+   {
+    "text": "Blood flows through the sinusoids between the hepatocyte plates",
+    "keywords": [
+     "sinusoid"
+    ]
+   },
+   {
+    "text": "Blood drains into the central vein",
+    "keywords": [
+     "central vein"
+    ]
+   },
+   {
+    "text": "Bile canaliculi between the hepatocytes collect bile and carry it toward the bile duct",
+    "keywords": [
+     "canalicul"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "m4-bd-13",
+  "type": "bd",
+  "module": "m4",
+  "competency": "a-123",
+  "topic": "Accessory Organs",
+  "dok": 3,
+  "prompt": "A drop of bile is made in the liver at night, stored in the gallbladder, and released into the small intestine at breakfast. Trace its full route, naming every channel, duct, and opening in order. Name the three regions of the gallbladder and where the gallbladder sits.",
+  "checklist": [
+   {
+    "text": "Hepatocytes make bile, and the bile canaliculi collect it",
+    "keywords": [
+     "canalicul"
+    ]
+   },
+   {
+    "text": "Right and left hepatic ducts carry bile out of the liver",
+    "keywords": [
+     "right hepatic",
+     "left hepatic",
+     "right and left hepatic"
+    ]
+   },
+   {
+    "text": "Common hepatic duct",
+    "keywords": [
+     "common hepatic"
+    ]
+   },
+   {
+    "text": "Cystic duct carries bile into the gallbladder and back out again",
+    "keywords": [
+     "cystic"
+    ]
+   },
+   {
+    "text": "Gallbladder on the posterior surface of the liver stores and concentrates bile",
+    "keywords": [
+     "posterior surface",
+     "underside of the liver",
+     "under the liver",
+     "inferior surface",
+     "concentrat",
+     "stores"
+    ]
+   },
+   {
+    "text": "Gallbladder regions: fundus, body, and neck",
+    "keywords": [
+     "fundus",
+     "neck"
+    ]
+   },
+   {
+    "text": "Common bile duct, formed where the cystic and common hepatic ducts join",
+    "keywords": [
+     "common bile"
+    ]
+   },
+   {
+    "text": "Hepatopancreatic ampulla (ampulla of Vater), where the main pancreatic duct joins",
+    "keywords": [
+     "ampulla",
+     "vater"
+    ]
+   },
+   {
+    "text": "Major duodenal papilla, opening into the duodenum",
+    "keywords": [
+     "papilla"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "m4-bd-14",
+  "type": "bd",
+  "module": "m4",
+  "competency": "a-125",
+  "topic": "Accessory Organs",
+  "dok": 3,
+  "prompt": "Name the accessory organ affected by each disorder and what goes wrong there: gallstones, cholecystitis, hepatitis, cirrhosis, jaundice, pancreatitis, and mumps. Then explain how a single stone at the hepatopancreatic ampulla can block bile and pancreatic juice at the same time.",
+  "checklist": [
+   {
+    "text": "Gallstones: hardened deposits that form in the gallbladder and can block the bile ducts",
+    "keywords": [
+     "gallbladder",
+     "bile duct"
+    ]
+   },
+   {
+    "text": "Cholecystitis: inflamed gallbladder, most often from a stone blocking the cystic duct",
+    "keywords": [
+     "cystic"
+    ]
+   },
+   {
+    "text": "Hepatitis: inflammation of the liver, often from a virus",
+    "keywords": [
+     "inflamed liver",
+     "inflammation of the liver",
+     "liver inflam",
+     "liver is inflamed"
+    ]
+   },
+   {
+    "text": "Cirrhosis: healthy liver tissue replaced by scar tissue",
+    "keywords": [
+     "scar"
+    ]
+   },
+   {
+    "text": "Jaundice: yellow skin and eyes from bilirubin buildup, often from liver or bile duct disease",
+    "keywords": [
+     "bilirubin",
+     "yellow"
+    ]
+   },
+   {
+    "text": "Pancreatitis: inflammation of the pancreas",
+    "keywords": [
+     "inflamed pancreas",
+     "inflammation of the pancreas",
+     "pancreas inflam",
+     "pancreas is inflamed"
+    ]
+   },
+   {
+    "text": "Mumps: viral swelling of the parotid glands, in front of and below the ears",
+    "keywords": [
+     "parotid"
+    ]
+   },
+   {
+    "text": "The common bile duct and main pancreatic duct join at the ampulla and share that final passage",
+    "keywords": [
+     "common bile",
+     "pancreatic duct",
+     "share"
+    ]
+   },
+   {
+    "text": "A stone there blocks both, so bile backs up and pancreatic juice backs up into the pancreas",
+    "keywords": [
+     "blocks both",
+     "block both",
+     "blocking both",
+     "back up",
+     "backs up",
+     "backed up"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "m4-bd-15",
+  "type": "bd",
+  "module": "m4",
+  "competency": "a-129",
+  "topic": "Endocrine",
+  "dok": 3,
+  "prompt": "Describe where the pituitary gland sits and how it hangs from the brain. Compare its anterior and posterior lobes by their other names, their tissue type, and how each is linked to the hypothalamus. Then predict which structure a pituitary tumor would press on first, and explain why it grows in that direction.",
+  "checklist": [
+   {
+    "text": "Sits in the sella turcica of the sphenoid bone",
+    "keywords": [
+     "sella turcica",
+     "sphenoid"
+    ]
+   },
+   {
+    "text": "Hangs below the hypothalamus from a stalk, the infundibulum",
+    "keywords": [
+     "infundibulum",
+     "stalk"
+    ]
+   },
+   {
+    "text": "Anterior lobe is the adenohypophysis",
+    "keywords": [
+     "adenohypophysis"
+    ]
+   },
+   {
+    "text": "Anterior lobe is glandular epithelial tissue",
+    "keywords": [
+     "glandular",
+     "epitheli"
+    ]
+   },
+   {
+    "text": "Anterior lobe is linked by blood vessels, the hypophyseal portal system",
+    "keywords": [
+     "portal"
+    ]
+   },
+   {
+    "text": "Posterior lobe is the neurohypophysis",
+    "keywords": [
+     "neurohypophysis"
+    ]
+   },
+   {
+    "text": "Posterior lobe is nervous tissue, an extension of the hypothalamus",
+    "keywords": [
+     "nervous",
+     "neural"
+    ]
+   },
+   {
+    "text": "Posterior lobe is linked by a tract of nerve fibers running down the infundibulum",
+    "keywords": [
+     "tract",
+     "axon",
+     "nerve fiber"
+    ]
+   },
+   {
+    "text": "The bony sella boxes the gland in, so a tumor grows upward and presses on the optic chiasm",
+    "keywords": [
+     "optic chiasm",
+     "upward"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "m4-bd-16",
+  "type": "bd",
+  "module": "m4",
+  "competency": "a-130",
+  "topic": "Endocrine",
+  "dok": 3,
+  "prompt": "Describe the gross anatomy of the thyroid gland and where the parathyroid glands sit on it. Then compare a thyroid slide with a parathyroid slide: what structures you would see on each and which cells you would name.",
+  "checklist": [
+   {
+    "text": "Thyroid lies in the anterior neck just below the larynx, wrapping the trachea",
+    "keywords": [
+     "anterior neck",
+     "larynx",
+     "trachea"
+    ]
+   },
+   {
+    "text": "Two lateral lobes joined by the isthmus across the front of the trachea",
+    "keywords": [
+     "isthmus"
+    ]
+   },
+   {
+    "text": "Thyroid tissue is made of follicles, hollow spheres",
+    "keywords": [
+     "follicle"
+    ]
+   },
+   {
+    "text": "Colloid, a protein-rich fluid, fills the center of each follicle",
+    "keywords": [
+     "colloid"
+    ]
+   },
+   {
+    "text": "Follicular cells form the wall of each follicle",
+    "keywords": [
+     "follicular cell"
+    ]
+   },
+   {
+    "text": "Parafollicular (C) cells sit between follicles or at the edge of a follicle wall, not touching the colloid",
+    "keywords": [
+     "parafollicular",
+     "c cell"
+    ]
+   },
+   {
+    "text": "Usually four parathyroid glands on the posterior surface of the thyroid lobes, two per lobe",
+    "keywords": [
+     "posterior",
+     "four",
+     "back of"
+    ]
+   },
+   {
+    "text": "Parathyroid slide shows packed cords of cells with capillaries, and no follicles or colloid",
+    "keywords": [
+     "cord",
+     "no follicle",
+     "no colloid"
+    ]
+   },
+   {
+    "text": "Chief cells: small and numerous",
+    "keywords": [
+     "chief"
+    ]
+   },
+   {
+    "text": "Oxyphil cells: larger, fewer, with dark pink cytoplasm",
+    "keywords": [
+     "oxyphil"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "m4-bd-17",
+  "type": "bd",
+  "module": "m4",
+  "competency": "a-131",
+  "topic": "Endocrine",
+  "dok": 3,
+  "prompt": "Locate the adrenal glands. Then describe what you pass on a slide moving from the capsule to the center of the gland: name each zone of the cortex in order with how its cells are arranged, then describe the tissue and cells of the core.",
+  "checklist": [
+   {
+    "text": "Each adrenal (suprarenal) gland caps the superior pole of a kidney",
+    "keywords": [
+     "superior pole",
+     "kidney",
+     "suprarenal"
+    ]
+   },
+   {
+    "text": "The cortex is glandular tissue arranged in three zones",
+    "keywords": [
+     "glandular",
+     "three zones",
+     "3 zones"
+    ]
+   },
+   {
+    "text": "Zona glomerulosa, just under the capsule, with cells in rounded clusters",
+    "keywords": [
+     "glomerulosa"
+    ]
+   },
+   {
+    "text": "Zona fasciculata, the thick middle zone, with cells in straight columns",
+    "keywords": [
+     "fasciculata"
+    ]
+   },
+   {
+    "text": "Zona reticularis, the deepest zone, with cells in a branching network",
+    "keywords": [
+     "reticularis"
+    ]
+   },
+   {
+    "text": "The adrenal medulla is the inner core",
+    "keywords": [
+     "medulla"
+    ]
+   },
+   {
+    "text": "The medulla is modified nervous tissue of the sympathetic nervous system",
+    "keywords": [
+     "sympathetic"
+    ]
+   },
+   {
+    "text": "The medulla is made of chromaffin cells",
+    "keywords": [
+     "chromaffin"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "m4-bd-18",
+  "type": "bd",
+  "module": "m4",
+  "competency": "a-132",
+  "topic": "Endocrine",
+  "dok": 3,
+  "prompt": "Locate the pancreas and explain how its endocrine and exocrine tissues differ in structure and in where their products go. Locate the ovaries, and name the endocrine cells of the testes and where they sit. Then name at least four organs whose main job is not endocrine but that still contain endocrine tissue, and say where in each organ it sits.",
+  "checklist": [
+   {
+    "text": "The pancreas lies behind the stomach",
+    "keywords": [
+     "behind the stomach",
+     "posterior to the stomach",
+     "retroperitoneal"
+    ]
+   },
+   {
+    "text": "Pancreatic islets (islets of Langerhans) are the endocrine tissue, scattered through the gland",
+    "keywords": [
+     "islet",
+     "langerhans"
+    ]
+   },
+   {
+    "text": "Islets are ductless and release hormones into the blood",
+    "keywords": [
+     "blood",
+     "ductless"
+    ]
+   },
+   {
+    "text": "Acini are the exocrine clusters that make digestive enzymes and send them into ducts",
+    "keywords": [
+     "acin",
+     "enzyme"
+    ]
+   },
+   {
+    "text": "Ovaries lie in the female pelvis, one on each side of the uterus",
+    "keywords": [
+     "pelvi",
+     "side of the uterus",
+     "beside the uterus",
+     "lateral to the uterus"
+    ]
+   },
+   {
+    "text": "Testes: interstitial (Leydig) cells between the seminiferous tubules are the endocrine tissue",
+    "keywords": [
+     "interstitial",
+     "leydig"
+    ]
+   },
+   {
+    "text": "Heart: hormone-producing cells in the walls of the atria",
+    "keywords": [
+     "atri"
+    ]
+   },
+   {
+    "text": "Kidneys: endocrine cells in the renal cortex, including the juxtaglomerular cells",
+    "keywords": [
+     "juxtaglomerular",
+     "renal cortex",
+     "kidney"
+    ]
+   },
+   {
+    "text": "Stomach and small intestine: scattered endocrine cells in the lining",
+    "keywords": [
+     "enteroendocrine",
+     "stomach lining",
+     "lining of the stomach",
+     "small intestine",
+     "intestinal lining",
+     "lining of the intestine"
+    ]
+   },
+   {
+    "text": "Others: skin (epidermis, with sunlight), adipose tissue, liver, and the placenta",
+    "keywords": [
+     "skin",
+     "epiderm",
+     "adipo",
+     "placenta"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "m4-match-01",
+  "type": "matching",
+  "module": "m4",
+  "competency": "a-98",
+  "topic": "Respiratory",
+  "title": "Nose and pharynx structure to its description",
+  "pairs": [
+   {
+    "left": "Nares",
+    "right": "External openings of the nose, the first openings air passes through"
+   },
+   {
+    "left": "Nasal vestibule",
+    "right": "Skin-lined entrance just inside the nostrils, with coarse hairs"
+   },
+   {
+    "left": "Nasal septum",
+    "right": "Midline wall of cartilage and bone splitting the cavity into right and left"
+   },
+   {
+    "left": "Nasal conchae",
+    "right": "Scroll-shaped projections on the lateral walls that swirl incoming air"
+   },
+   {
+    "left": "Nasal meatuses",
+    "right": "Groove-like air passages running beneath each concha"
+   },
+   {
+    "left": "Choanae",
+    "right": "Paired posterior openings from the nasal cavity into the throat"
+   },
+   {
+    "left": "Paranasal sinuses",
+    "right": "Air-filled cavities in the frontal, ethmoid, sphenoid, and maxillary bones"
+   },
+   {
+    "left": "Nasopharynx",
+    "right": "Air-only region behind the nasal cavity, above the soft palate"
+   },
+   {
+    "left": "Oropharynx",
+    "right": "Region behind the oral cavity, from the soft palate to the epiglottis"
+   },
+   {
+    "left": "Laryngopharynx",
+    "right": "Region from the epiglottis to the esophagus, where air and food paths divide"
+   }
+  ]
+ },
+ {
+  "id": "m4-match-02",
+  "type": "matching",
+  "module": "m4",
+  "competency": "a-107",
+  "topic": "Lymphatic System",
+  "title": "Lymphoid organ to its location and role",
+  "pairs": [
+   {
+    "left": "Red bone marrow",
+    "right": "Primary organ in spongy bone where lymphocytes form and B cells mature"
+   },
+   {
+    "left": "Thymus",
+    "right": "Primary organ in the mediastinum behind the sternum where T cells mature"
+   },
+   {
+    "left": "Lymph nodes",
+    "right": "Secondary organs spaced along collecting vessels that filter lymph"
+   },
+   {
+    "left": "Spleen",
+    "right": "Secondary organ under the lower left ribs that filters blood"
+   },
+   {
+    "left": "Pharyngeal tonsil (adenoid)",
+    "right": "Single tonsil on the posterior wall of the nasopharynx"
+   },
+   {
+    "left": "Palatine tonsils",
+    "right": "Paired tonsils in the lateral walls of the oropharynx, between the palatal arches"
+   },
+   {
+    "left": "Lingual tonsils",
+    "right": "Tonsils at the base of the tongue"
+   },
+   {
+    "left": "Peyer patches",
+    "right": "Large clusters of lymphatic follicles with no capsule in the wall of the ileum"
+   },
+   {
+    "left": "Appendix",
+    "right": "Worm-like tube on the cecum whose wall is packed with lymphatic follicles"
+   }
+  ]
+ },
+ {
+  "id": "m4-match-03",
+  "type": "matching",
+  "module": "m4",
+  "competency": "a-111",
+  "topic": "Alimentary Canal",
+  "title": "Peritoneum part to what it lines, covers, or connects",
+  "pairs": [
+   {
+    "left": "Parietal peritoneum",
+    "right": "Layer lining the wall of the abdominal cavity"
+   },
+   {
+    "left": "Visceral peritoneum",
+    "right": "Layer covering the organs, forming their serosa"
+   },
+   {
+    "left": "Peritoneal cavity",
+    "right": "Slim, fluid-filled space between the two peritoneal layers"
+   },
+   {
+    "left": "Greater omentum",
+    "right": "Fatty apron hanging from the greater curvature of the stomach over the intestines"
+   },
+   {
+    "left": "Lesser omentum",
+    "right": "Connects the stomach and duodenum to the liver"
+   },
+   {
+    "left": "Falciform ligament",
+    "right": "Attaches the liver to the anterior abdominal wall and diaphragm"
+   },
+   {
+    "left": "Mesentery",
+    "right": "Fan-shaped fold binding the jejunum and ileum to the posterior abdominal wall"
+   },
+   {
+    "left": "Mesocolon",
+    "right": "Binds the transverse and sigmoid colon to the posterior abdominal wall"
+   }
+  ]
+ },
+ {
+  "id": "m4-match-04",
+  "type": "matching",
+  "module": "m4",
+  "competency": "a-119",
+  "topic": "Alimentary Canal",
+  "title": "Canal disorder to the structure it affects",
+  "pairs": [
+   {
+    "left": "GERD",
+    "right": "Stomach contents flow back up through a weak lower esophageal sphincter"
+   },
+   {
+    "left": "Hiatal hernia",
+    "right": "Top of the stomach slides up through the esophageal hiatus of the diaphragm"
+   },
+   {
+    "left": "Peptic ulcer",
+    "right": "Eroded sore in the mucosa of the stomach or duodenum"
+   },
+   {
+    "left": "Appendicitis",
+    "right": "Inflamed vermiform appendix, with pain settling in the lower right abdomen"
+   },
+   {
+    "left": "Diverticulosis",
+    "right": "Small pouches bulging outward through weak spots in the colon wall"
+   },
+   {
+    "left": "Inflammatory bowel disease",
+    "right": "Chronic inflammation of the intestinal wall, as in Crohn disease"
+   },
+   {
+    "left": "Hemorrhoids",
+    "right": "Swollen, dilated veins in the wall of the anal canal and rectum"
+   },
+   {
+    "left": "Colorectal cancer",
+    "right": "Malignant tumor that forms in the lining of the colon or rectum"
+   }
+  ]
+ },
+ {
+  "id": "m4-match-05",
+  "type": "matching",
+  "module": "m4",
+  "competency": "a-120",
+  "topic": "Accessory Organs",
+  "title": "Tooth or tongue structure to its feature",
+  "pairs": [
+   {
+    "left": "Lingual frenulum",
+    "right": "Midline fold of mucous membrane anchoring the tongue to the floor of the mouth"
+   },
+   {
+    "left": "Papillae",
+    "right": "Small projections on the tongue surface that carry taste buds and grip food"
+   },
+   {
+    "left": "Intrinsic tongue muscles",
+    "right": "Lie within the tongue and change its shape"
+   },
+   {
+    "left": "Extrinsic tongue muscles",
+    "right": "Arise outside the tongue and change its position"
+   },
+   {
+    "left": "Incisors",
+    "right": "Front teeth with a flat, chisel-like edge for cutting"
+   },
+   {
+    "left": "Canines",
+    "right": "Pointed teeth for tearing, one in each half of each jaw"
+   },
+   {
+    "left": "Molars",
+    "right": "Back teeth with broad crowns and several cusps for grinding"
+   },
+   {
+    "left": "Enamel",
+    "right": "Hardest material in the body, covering only the crown"
+   },
+   {
+    "left": "Pulp",
+    "right": "Connective tissue with blood vessels and nerves at the center of the tooth"
+   },
+   {
+    "left": "Periodontal ligament",
+    "right": "Dense fibrous tissue anchoring the root to the bone of its socket"
+   }
+  ]
+ },
+ {
+  "id": "m4-match-06",
+  "type": "matching",
+  "module": "m4",
+  "competency": "a-128",
+  "topic": "Endocrine",
+  "title": "Endocrine gland to its location",
+  "pairs": [
+   {
+    "left": "Hypothalamus",
+    "right": "Forms the floor of the third ventricle and directs the pituitary"
+   },
+   {
+    "left": "Pituitary gland",
+    "right": "Sits in the sella turcica of the sphenoid, hanging from a stalk"
+   },
+   {
+    "left": "Pineal gland",
+    "right": "Small cone in the posterior roof of the third ventricle"
+   },
+   {
+    "left": "Thyroid gland",
+    "right": "Wraps the trachea just below the larynx, with two lobes and an isthmus"
+   },
+   {
+    "left": "Parathyroid glands",
+    "right": "Usually four small glands on the posterior surface of the thyroid"
+   },
+   {
+    "left": "Thymus",
+    "right": "In the mediastinum behind the sternum, large in childhood and shrinking after puberty"
+   },
+   {
+    "left": "Adrenal glands",
+    "right": "Cap the superior pole of each kidney"
+   },
+   {
+    "left": "Pancreas",
+    "right": "Soft gland behind the stomach with both exocrine and endocrine tissue"
+   },
+   {
+    "left": "Ovaries",
+    "right": "Paired glands in the female pelvis, one on each side of the uterus"
+   },
+   {
+    "left": "Testes",
+    "right": "Paired male gonads held in the scrotum"
+   }
+  ]
+ }
+]

@@ -1,0 +1,891 @@
+[
+ {
+  "id": "m1-tf-a-001",
+  "type": "tf",
+  "module": "m1",
+  "competency": "a-1",
+  "topic": "Foundations",
+  "dok": 2,
+  "statement": "The stomach, liver, pancreas, and alimentary canal working together form the digestive system, an example of the **organ system** level.",
+  "term": "organ system",
+  "isTrue": true,
+  "correct": [],
+  "why": "Organs that work together toward one broad function form an organ system. The stomach, liver, pancreas, and alimentary canal together make up the digestive system."
+ },
+ {
+  "id": "m1-tf-a-002",
+  "type": "tf",
+  "module": "m1",
+  "competency": "a-1",
+  "topic": "Foundations",
+  "dok": 2,
+  "statement": "Hemoglobin is a protein packed inside each red blood cell. The red blood cell belongs to the cellular level, and the hemoglobin inside it belongs to the **tissue** level.",
+  "term": "tissue",
+  "isTrue": false,
+  "correct": [
+   "chemical",
+   "chemical level",
+   "molecular"
+  ],
+  "why": "Hemoglobin is a protein molecule, so it belongs to the chemical level, one level below the cell that holds it. The tissue level is a group of similar cells working together, which is above the cellular level."
+ },
+ {
+  "id": "m1-tf-a-003",
+  "type": "tf",
+  "module": "m1",
+  "competency": "a-1",
+  "topic": "Foundations",
+  "dok": 3,
+  "statement": "A disease damages keratinocytes. Because each level is built from the one below, the next level affected is stratified squamous epithelium, which is the **tissue** level.",
+  "term": "tissue",
+  "isTrue": true,
+  "correct": [],
+  "why": "Keratinocytes are cells, and the stratified squamous epithelium they build is a tissue. Damage then carries upward to the skin as an organ and the integumentary system."
+ },
+ {
+  "id": "m1-tf-a-004",
+  "type": "tf",
+  "module": "m1",
+  "competency": "a-1",
+  "topic": "Foundations",
+  "dok": 3,
+  "statement": "A student moves from a slide of stratified squamous epithelium to the whole skin, which also contains connective tissue, muscle, and nerves. She has moved from the tissue level to the **organ system** level.",
+  "term": "organ system",
+  "isTrue": false,
+  "correct": [
+   "organ",
+   "organ level"
+  ],
+  "why": "The skin is built from two or more tissue types with a defined job, so it is an organ. An organ system is a group of organs working together, such as the whole integumentary system."
+ },
+ {
+  "id": "m1-tf-a-005",
+  "type": "tf",
+  "module": "m1",
+  "competency": "a-1",
+  "topic": "Foundations",
+  "dok": 2,
+  "statement": "The integumentary, cardiovascular, and nervous systems all work together to keep one whole person alive. That whole person, built from all the organ systems working together, represents the **organismal** level.",
+  "term": "organismal",
+  "isTrue": true,
+  "correct": [],
+  "why": "The organismal level is the whole living person, the highest of the six levels. It sits directly above the organ system level because it is built from all the organ systems working together."
+ },
+ {
+  "id": "m1-tf-a-006",
+  "type": "tf",
+  "module": "m1",
+  "competency": "a-2",
+  "topic": "Foundations",
+  "dok": 2,
+  "statement": "A patient lies on an exam table with the anterior surface of the body facing the ceiling. This patient is in the **prone** position.",
+  "term": "prone",
+  "isTrue": false,
+  "correct": [
+   "supine",
+   "supine position"
+  ],
+  "why": "With the anterior surface facing up, the patient is lying face up on the back, which is supine. Prone means lying face down, with the anterior surface against the table."
+ },
+ {
+  "id": "m1-tf-a-007",
+  "type": "tf",
+  "module": "m1",
+  "competency": "a-2",
+  "topic": "Foundations",
+  "dok": 3,
+  "statement": "A patient lies prone, and a wound on the back of the thigh faces the ceiling. The wound is still described as being on the **posterior** surface of the thigh.",
+  "term": "posterior",
+  "isTrue": true,
+  "correct": [],
+  "why": "Directional terms are always given as if the body were in anatomical position. In that position the back of the thigh faces backward, so the wound is posterior no matter how the patient lies."
+ },
+ {
+  "id": "m1-tf-a-008",
+  "type": "tf",
+  "module": "m1",
+  "competency": "a-2",
+  "topic": "Foundations",
+  "dok": 2,
+  "statement": "When a clinician facing a patient charts a mole on the left cheek, left means the **clinician's** left.",
+  "term": "clinician's",
+  "isTrue": false,
+  "correct": [
+   "patient's",
+   "patient's own",
+   "patient"
+  ],
+  "why": "Anatomical right and left are always the patient's own right and left. When you face a patient, their left side is on your right."
+ },
+ {
+  "id": "m1-tf-a-009",
+  "type": "tf",
+  "module": "m1",
+  "competency": "a-2",
+  "topic": "Foundations",
+  "dok": 3,
+  "statement": "A patient stands with the palms turned toward the thighs so the thumbs point forward. Because directional terms are read from anatomical position, the thumb is still described as **lateral** to the little finger.",
+  "term": "lateral",
+  "isTrue": true,
+  "correct": [],
+  "why": "In anatomical position the palms face forward and the thumb sits on the side away from the midline. How the patient happens to hold the hands does not change the description."
+ },
+ {
+  "id": "m1-tf-a-011",
+  "type": "tf",
+  "module": "m1",
+  "competency": "a-3",
+  "topic": "Foundations",
+  "dok": 2,
+  "statement": "A midsagittal section of the head passes through the middle of the nose and divides the brain into **right and left** halves.",
+  "term": "right and left",
+  "isTrue": true,
+  "correct": [],
+  "why": "The midsagittal plane is a vertical plane exactly on the midline, so it passes through the middle of the nose and separates equal right and left halves. A frontal plane would divide the head into anterior and posterior parts instead."
+ },
+ {
+  "id": "m1-tf-a-012",
+  "type": "tf",
+  "module": "m1",
+  "competency": "a-3",
+  "topic": "Foundations",
+  "dok": 2,
+  "statement": "A vertical cut that produces right and left parts of unequal size lies in the **midsagittal** plane.",
+  "term": "midsagittal",
+  "isTrue": false,
+  "correct": [
+   "parasagittal",
+   "parasagittal plane",
+   "sagittal",
+   "sagittal plane"
+  ],
+  "why": "A parasagittal plane runs parallel to the midline but off to one side, so the left and right parts are unequal. The midsagittal plane lies exactly on the midline and makes equal halves."
+ },
+ {
+  "id": "m1-tf-a-013",
+  "type": "tf",
+  "module": "m1",
+  "competency": "a-3",
+  "topic": "Foundations",
+  "dok": 3,
+  "statement": "To show both lungs side by side along their full height, from their tops down to the diaphragm, in one image, a radiologist should use the **transverse** plane.",
+  "term": "transverse",
+  "isTrue": false,
+  "correct": [
+   "frontal",
+   "coronal",
+   "frontal plane",
+   "coronal plane"
+  ],
+  "why": "A frontal (coronal) plane runs vertically from side to side, so one section shows both lungs along their full height. A transverse slice shows both lungs at only one horizontal level at a time."
+ },
+ {
+  "id": "m1-tf-a-014",
+  "type": "tf",
+  "module": "m1",
+  "competency": "a-3",
+  "topic": "Foundations",
+  "dok": 3,
+  "statement": "A frontal section cut through the head just in front of the ears places the orbital and nasal regions on the **anterior** portion.",
+  "term": "anterior",
+  "isTrue": true,
+  "correct": [],
+  "why": "A frontal section divides the head into anterior and posterior portions. With the cut just in front of the ears, the forehead, eyes, nose, and mouth all fall on the anterior portion."
+ },
+ {
+  "id": "m1-tf-a-015",
+  "type": "tf",
+  "module": "m1",
+  "competency": "a-3",
+  "topic": "Foundations",
+  "dok": 3,
+  "statement": "On a lab model, a cut through the thigh shows the femur as a single round bone ringed by muscle. This cut divides the limb into **anterior and posterior** parts.",
+  "term": "anterior and posterior",
+  "isTrue": false,
+  "correct": [
+   "superior and inferior",
+   "superior and inferior parts",
+   "upper and lower",
+   "proximal and distal"
+  ],
+  "why": "A long bone looks like one round profile only when it is cut straight across its length. That is a transverse cut, which divides the limb into superior and inferior (proximal and distal) parts. Anterior and posterior parts come from a frontal cut."
+ },
+ {
+  "id": "m1-tf-a-016",
+  "type": "tf",
+  "module": "m1",
+  "competency": "a-4",
+  "topic": "Foundations",
+  "dok": 2,
+  "statement": "On the anterior chest, the sternum lies closer to the body surface than the heart does, so the sternum is **superficial** to the heart.",
+  "term": "superficial",
+  "isTrue": true,
+  "correct": [],
+  "why": "Superficial means closer to the body surface, and deep means farther from it. The sternum sits in front of the heart near the surface, so the sternum is superficial to the heart and the heart is deep to the sternum."
+ },
+ {
+  "id": "m1-tf-a-017",
+  "type": "tf",
+  "module": "m1",
+  "competency": "a-4",
+  "topic": "Foundations",
+  "dok": 2,
+  "statement": "A patient with one injury on the right hand and another on the right knee has injuries that are **contralateral** to each other.",
+  "term": "contralateral",
+  "isTrue": false,
+  "correct": [
+   "ipsilateral"
+  ],
+  "why": "Both injuries are on the patient's right side, so they are ipsilateral, meaning on the same side. Contralateral means on opposite sides, such as a right hand and a left knee."
+ },
+ {
+  "id": "m1-tf-a-018",
+  "type": "tf",
+  "module": "m1",
+  "competency": "a-4",
+  "topic": "Foundations",
+  "dok": 3,
+  "statement": "A lesion charted on the anterior, distal, lateral forearm sits on the front of the forearm, near the wrist, on the **thumb** side.",
+  "term": "thumb",
+  "isTrue": true,
+  "correct": [],
+  "why": "Anterior is the front surface, distal is toward the wrist end, and lateral is the thumb side because the thumb points away from the midline in anatomical position."
+ },
+ {
+  "id": "m1-tf-a-019",
+  "type": "tf",
+  "module": "m1",
+  "competency": "a-4",
+  "topic": "Foundations",
+  "dok": 2,
+  "statement": "The trachea runs down the front of the neck in front of the vertebral column, so the trachea is **dorsal** to the spine.",
+  "term": "dorsal",
+  "isTrue": false,
+  "correct": [
+   "ventral",
+   "anterior"
+  ],
+  "why": "The trachea is ventral (anterior) to the spine because it lies in front of it. Dorsal means toward the back, so the spine is dorsal to the trachea."
+ },
+ {
+  "id": "m1-tf-a-020",
+  "type": "tf",
+  "module": "m1",
+  "competency": "a-4",
+  "topic": "Foundations",
+  "dok": 3,
+  "statement": "A structure in the forearm described as both proximal and lateral sits near the **wrist** end of the forearm, on the thumb side.",
+  "term": "wrist",
+  "isTrue": false,
+  "correct": [
+   "elbow",
+   "elbow end"
+  ],
+  "why": "Proximal means closer to where the limb attaches to the trunk, so the structure sits near the elbow end. The wrist end of the forearm is distal."
+ },
+ {
+  "id": "m1-tf-a-021",
+  "type": "tf",
+  "module": "m1",
+  "competency": "a-5",
+  "topic": "Foundations",
+  "dok": 2,
+  "statement": "The olecranal region names the posterior surface of the elbow and is the back partner of the **antecubital** region.",
+  "term": "antecubital",
+  "isTrue": true,
+  "correct": [],
+  "why": "Antecubital names the front of the elbow and olecranal names the back, over the olecranon of the ulna. Together they are a front and back pair for one joint."
+ },
+ {
+  "id": "m1-tf-a-022",
+  "type": "tf",
+  "module": "m1",
+  "competency": "a-5",
+  "topic": "Foundations",
+  "dok": 2,
+  "statement": "Moving proximal to distal down the upper limb, the region between the brachial region and the carpal region is the **acromial** region.",
+  "term": "acromial",
+  "isTrue": false,
+  "correct": [
+   "antebrachial",
+   "antebrachial region"
+  ],
+  "why": "The order from the trunk is acromial, brachial, antebrachial, and carpal, so the forearm (antebrachial region) lies between the arm and the wrist. The acromial region is the point of the shoulder, proximal to the brachial region."
+ },
+ {
+  "id": "m1-tf-a-023",
+  "type": "tf",
+  "module": "m1",
+  "competency": "a-5",
+  "topic": "Foundations",
+  "dok": 3,
+  "statement": "A chart lists injuries in the buccal, olecranal, and lumbar regions. The only injury in the appendicular region is the **lumbar** injury.",
+  "term": "lumbar",
+  "isTrue": false,
+  "correct": [
+   "olecranal",
+   "olecranal injury"
+  ],
+  "why": "Only the olecranal injury, at the back of the elbow, is on a limb, so it is the appendicular one. The lumbar region is the lower back, part of the trunk and therefore axial."
+ },
+ {
+  "id": "m1-tf-a-024",
+  "type": "tf",
+  "module": "m1",
+  "competency": "a-5",
+  "topic": "Foundations",
+  "dok": 3,
+  "statement": "On a lab model, a pin on the back of the leg just below the popliteal region sits in the **sural** region.",
+  "term": "sural",
+  "isTrue": true,
+  "correct": [],
+  "why": "Sural names the calf, the fleshy back of the leg directly below the popliteal hollow behind the knee. The front of the leg at the same level is the crural region."
+ },
+ {
+  "id": "m1-tf-a-025",
+  "type": "tf",
+  "module": "m1",
+  "competency": "a-5",
+  "topic": "Foundations",
+  "dok": 2,
+  "statement": "The carpal region names the wrist and belongs to the **axial** region.",
+  "term": "axial",
+  "isTrue": false,
+  "correct": [
+   "appendicular",
+   "appendicular region"
+  ],
+  "why": "The wrist is part of the upper limb, and the limbs make up the appendicular region. The axial region is the head, neck, and trunk."
+ },
+ {
+  "id": "m1-tf-a-026",
+  "type": "tf",
+  "module": "m1",
+  "competency": "a-6",
+  "topic": "Body Cavities and Regions",
+  "dok": 2,
+  "statement": "The cranial and vertebral cavities are continuous with each other and are both lined by the **meninges**.",
+  "term": "meninges",
+  "isTrue": true,
+  "correct": [],
+  "why": "The cranial and vertebral cavities form the dorsal cavity, one continuous space from the brain down the spinal cord. The meninges line this whole space."
+ },
+ {
+  "id": "m1-tf-a-027",
+  "type": "tf",
+  "module": "m1",
+  "competency": "a-6",
+  "topic": "Body Cavities and Regions",
+  "dok": 3,
+  "statement": "On a lateral-view model, a probe in the thoracic cavity pushed straight down through the diaphragm enters the **pleural** cavity.",
+  "term": "pleural",
+  "isTrue": false,
+  "correct": [
+   "abdominopelvic",
+   "abdominopelvic cavity",
+   "abdominal",
+   "abdominal cavity",
+   "peritoneal cavity",
+   "peritoneal"
+  ],
+  "why": "The diaphragm separates the thoracic cavity above from the abdominopelvic cavity below, so the probe enters the abdominal part of the abdominopelvic cavity. The pleural cavities surround the lungs above the diaphragm."
+ },
+ {
+  "id": "m1-tf-a-028",
+  "type": "tf",
+  "module": "m1",
+  "competency": "a-6",
+  "topic": "Body Cavities and Regions",
+  "dok": 2,
+  "statement": "A knife wound that reaches the stomach has entered a subdivision of the **dorsal** body cavity.",
+  "term": "dorsal",
+  "isTrue": false,
+  "correct": [
+   "ventral",
+   "ventral cavity",
+   "anterior",
+   "abdominopelvic",
+   "abdominopelvic cavity"
+  ],
+  "why": "The stomach lies in the abdominal cavity, part of the abdominopelvic cavity, which belongs to the ventral (anterior) body cavity. The dorsal cavity is only the cranial and vertebral cavities, which hold the brain and spinal cord."
+ },
+ {
+  "id": "m1-tf-a-029",
+  "type": "tf",
+  "module": "m1",
+  "competency": "a-6",
+  "topic": "Body Cavities and Regions",
+  "dok": 3,
+  "statement": "When a stab wound lets air into the right pleural cavity and the right lung collapses, the left lung keeps working because the two pleural cavities are separated by the **mediastinum**.",
+  "term": "mediastinum",
+  "isTrue": true,
+  "correct": [],
+  "why": "Each lung sits in its own pleural cavity, and the mediastinum lies between them. Air in the right pleural cavity does not reach the left one, so the left lung stays expanded."
+ },
+ {
+  "id": "m1-tf-a-030",
+  "type": "tf",
+  "module": "m1",
+  "competency": "a-6",
+  "topic": "Body Cavities and Regions",
+  "dok": 2,
+  "statement": "The urinary bladder, rectum, and uterus lie in the **pelvic** cavity, the lower part of the abdominopelvic cavity.",
+  "term": "pelvic",
+  "isTrue": true,
+  "correct": [],
+  "why": "The pelvic cavity is the lower part of the abdominopelvic cavity, cradled by the bony pelvis. It holds the urinary bladder, the rectum, and the internal reproductive organs."
+ },
+ {
+  "id": "m1-tf-a-031",
+  "type": "tf",
+  "module": "m1",
+  "competency": "a-7",
+  "topic": "Body Cavities and Regions",
+  "dok": 2,
+  "statement": "Moving inward toward the heart, a probe passes the parietal layer of the serous pericardium, then the **pericardial cavity**, then the visceral layer (epicardium).",
+  "term": "pericardial cavity",
+  "isTrue": true,
+  "correct": [],
+  "why": "The pericardial cavity is the thin, fluid-filled space between the parietal and visceral layers of the serous pericardium. The parietal layer is the outer one, and the visceral layer, the epicardium, lies directly on the heart."
+ },
+ {
+  "id": "m1-tf-a-032",
+  "type": "tf",
+  "module": "m1",
+  "competency": "a-7",
+  "topic": "Body Cavities and Regions",
+  "dok": 2,
+  "statement": "The **visceral** pleura lines the inner surface of the thoracic wall.",
+  "term": "visceral",
+  "isTrue": false,
+  "correct": [
+   "parietal",
+   "parietal pleura"
+  ],
+  "why": "The parietal pleura lines the thoracic wall. The visceral pleura covers the surface of each lung."
+ },
+ {
+  "id": "m1-tf-a-033",
+  "type": "tf",
+  "module": "m1",
+  "competency": "a-7",
+  "topic": "Body Cavities and Regions",
+  "dok": 3,
+  "statement": "A patient with chest pain has a scratchy rubbing sound timed with each heartbeat. This points to inflammation of the **pericardium**.",
+  "term": "pericardium",
+  "isTrue": true,
+  "correct": [],
+  "why": "Serous fluid normally lets the two layers of the serous pericardium glide with each heartbeat. When the pericardium is inflamed the layers rub, and the timing with the heartbeat points to pericarditis."
+ },
+ {
+  "id": "m1-tf-a-034",
+  "type": "tf",
+  "module": "m1",
+  "competency": "a-7",
+  "topic": "Body Cavities and Regions",
+  "dok": 2,
+  "statement": "The pleura, pericardium, and peritoneum all share the same epithelium, a simple squamous layer called **endothelium**.",
+  "term": "endothelium",
+  "isTrue": false,
+  "correct": [
+   "mesothelium"
+  ],
+  "why": "The epithelium of a serous membrane is mesothelium, simple squamous epithelium on a layer of loose connective tissue. Endothelium is the simple squamous lining of blood vessels."
+ },
+ {
+  "id": "m1-tf-a-035",
+  "type": "tf",
+  "module": "m1",
+  "competency": "a-7",
+  "topic": "Body Cavities and Regions",
+  "dok": 3,
+  "statement": "A ruptured appendix inflames the whole abdomen rather than one spot because the peritoneal cavity is a **closed** space, so spilled contents have nowhere to drain and spread through it.",
+  "term": "closed",
+  "isTrue": true,
+  "correct": [],
+  "why": "A serous cavity is a closed space. Bowel contents that spill into the peritoneal cavity spread through it and inflame the peritoneum across the abdomen, causing peritonitis."
+ },
+ {
+  "id": "m1-tf-a-036",
+  "type": "tf",
+  "module": "m1",
+  "competency": "a-8",
+  "topic": "Body Cavities and Regions",
+  "dok": 2,
+  "statement": "The posterior boundary of the mediastinum is formed by the **sternum**.",
+  "term": "sternum",
+  "isTrue": false,
+  "correct": [
+   "vertebral column",
+   "spine",
+   "vertebrae"
+  ],
+  "why": "The vertebral column forms the posterior boundary of the mediastinum. The sternum forms the anterior boundary."
+ },
+ {
+  "id": "m1-tf-a-037",
+  "type": "tf",
+  "module": "m1",
+  "competency": "a-8",
+  "topic": "Body Cavities and Regions",
+  "dok": 2,
+  "statement": "The transverse thoracic plane, running from the sternal angle back to the disc between T4 and T5, separates the superior mediastinum from the **inferior** mediastinum.",
+  "term": "inferior",
+  "isTrue": true,
+  "correct": [],
+  "why": "Everything above the transverse thoracic plane is the superior mediastinum and everything below it is the inferior mediastinum. The plane is horizontal, so it divides upper from lower."
+ },
+ {
+  "id": "m1-tf-a-038",
+  "type": "tf",
+  "module": "m1",
+  "competency": "a-8",
+  "topic": "Body Cavities and Regions",
+  "dok": 3,
+  "statement": "A stab wound passes straight back through the body of the sternum, below the sternal angle, and stops just inside the pericardium. It crossed the anterior mediastinum and then entered the **posterior** mediastinum.",
+  "term": "posterior",
+  "isTrue": false,
+  "correct": [
+   "middle",
+   "middle mediastinum"
+  ],
+  "why": "The anterior mediastinum lies between the body of the sternum and the pericardium, and the middle mediastinum is the pericardium and what it holds. The posterior mediastinum lies behind the pericardium, which the wound never reached."
+ },
+ {
+  "id": "m1-tf-a-039",
+  "type": "tf",
+  "module": "m1",
+  "competency": "a-8",
+  "topic": "Body Cavities and Regions",
+  "dok": 3,
+  "statement": "A mass in the posterior mediastinum, behind the heart, could press on the descending thoracic aorta or the **esophagus**.",
+  "term": "esophagus",
+  "isTrue": true,
+  "correct": [],
+  "why": "The descending thoracic aorta and the esophagus both run through the posterior mediastinum, in front of the vertebral column. A mass behind the heart can press on either one."
+ },
+ {
+  "id": "m1-tf-a-040",
+  "type": "tf",
+  "module": "m1",
+  "competency": "a-8",
+  "topic": "Body Cavities and Regions",
+  "dok": 2,
+  "statement": "The arch of the aorta curves through the **middle** mediastinum and gives off branches to the head and upper limbs.",
+  "term": "middle",
+  "isTrue": false,
+  "correct": [
+   "superior",
+   "superior mediastinum"
+  ],
+  "why": "The arch of the aorta lies in the superior mediastinum, above the transverse thoracic plane. The middle mediastinum is the pericardium with the heart and the roots of the great vessels."
+ },
+ {
+  "id": "m1-tf-a-041",
+  "type": "tf",
+  "module": "m1",
+  "competency": "a-9",
+  "topic": "Body Cavities and Regions",
+  "dok": 3,
+  "statement": "A surgeon can reach a kidney tumor from the back without opening the peritoneal cavity because the kidney is **retroperitoneal**.",
+  "term": "retroperitoneal",
+  "isTrue": true,
+  "correct": [],
+  "why": "The kidneys lie behind the peritoneum, against the posterior abdominal wall. A posterior approach reaches them without opening the peritoneal cavity and moving the organs inside it."
+ },
+ {
+  "id": "m1-tf-a-042",
+  "type": "tf",
+  "module": "m1",
+  "competency": "a-9",
+  "topic": "Body Cavities and Regions",
+  "dok": 2,
+  "statement": "The **lesser omentum** hangs like an apron from the stomach and drapes down over the intestines.",
+  "term": "lesser omentum",
+  "isTrue": false,
+  "correct": [
+   "greater omentum"
+  ],
+  "why": "The greater omentum hangs from the greater curvature of the stomach and drapes over the intestines like an apron. The lesser omentum is the shorter fold that connects the stomach to the liver."
+ },
+ {
+  "id": "m1-tf-a-043",
+  "type": "tf",
+  "module": "m1",
+  "competency": "a-9",
+  "topic": "Body Cavities and Regions",
+  "dok": 2,
+  "statement": "The duodenum is mostly retroperitoneal, while the rest of the small intestine hangs freely from the posterior abdominal wall on the **mesentery**.",
+  "term": "mesentery",
+  "isTrue": true,
+  "correct": [],
+  "why": "The duodenum curves behind the peritoneum around the head of the pancreas and is the D in SAD PUCKER. The jejunum and ileum are intraperitoneal and are suspended by the mesentery."
+ },
+ {
+  "id": "m1-tf-a-044",
+  "type": "tf",
+  "module": "m1",
+  "competency": "a-9",
+  "topic": "Body Cavities and Regions",
+  "dok": 3,
+  "statement": "A patient with a leaking abdominal aorta reports flank and back pain rather than spreading abdominal pain because the blood collects in the **peritoneal cavity**.",
+  "term": "peritoneal cavity",
+  "isTrue": false,
+  "correct": [
+   "retroperitoneum",
+   "retroperitoneal space",
+   "retroperitoneal"
+  ],
+  "why": "The abdominal aorta is retroperitoneal (the A in SAD PUCKER), so leaking blood collects in the retroperitoneum near the back and flanks. Blood in the peritoneal cavity would spread through the abdomen."
+ },
+ {
+  "id": "m1-tf-a-045",
+  "type": "tf",
+  "module": "m1",
+  "competency": "a-10",
+  "topic": "Body Cavities and Regions",
+  "dok": 2,
+  "statement": "The nine-region grid is drawn by the two midclavicular planes plus the subcostal and **transtubercular** planes.",
+  "term": "transtubercular",
+  "isTrue": true,
+  "correct": [],
+  "why": "Two vertical midclavicular planes and two horizontal planes, the subcostal and transtubercular, cross like a tic-tac-toe board to make nine regions. The four quadrants need only two planes."
+ },
+ {
+  "id": "m1-tf-a-046",
+  "type": "tf",
+  "module": "m1",
+  "competency": "a-10",
+  "topic": "Body Cavities and Regions",
+  "dok": 2,
+  "statement": "A patient with pain over both the spleen and the stomach has pain in the **right upper** quadrant.",
+  "term": "right upper",
+  "isTrue": false,
+  "correct": [
+   "left upper",
+   "left upper quadrant",
+   "luq"
+  ],
+  "why": "The stomach and spleen both lie in the left upper quadrant, with the spleen tucked under the left ribs. The right upper quadrant holds most of the liver and the gallbladder."
+ },
+ {
+  "id": "m1-tf-a-047",
+  "type": "tf",
+  "module": "m1",
+  "competency": "a-10",
+  "topic": "Body Cavities and Regions",
+  "dok": 3,
+  "statement": "The urinary bladder sits on the midline behind the pubic bones, so it falls in one region of the nine-region grid, the **hypogastric** region, yet can be described in either lower quadrant.",
+  "term": "hypogastric",
+  "isTrue": true,
+  "correct": [],
+  "why": "The bladder is the key structure of the hypogastric (pubic) region, the lower center box. The quadrant line runs through the midline, so the bladder can be placed in either lower quadrant."
+ },
+ {
+  "id": "m1-tf-a-048",
+  "type": "tf",
+  "module": "m1",
+  "competency": "a-10",
+  "topic": "Body Cavities and Regions",
+  "dok": 3,
+  "statement": "On a lab grid, the box directly below the right lumbar region is the **right hypochondriac** region, which holds the appendix.",
+  "term": "right hypochondriac",
+  "isTrue": false,
+  "correct": [
+   "right iliac",
+   "right inguinal",
+   "right iliac region"
+  ],
+  "why": "The right column runs right hypochondriac, right lumbar, then right iliac from top to bottom, so the box below the right lumbar region is the right iliac region with the cecum and appendix. The right hypochondriac region sits above the right lumbar region and holds the liver and gallbladder."
+ },
+ {
+  "id": "m1-tf-a-049",
+  "type": "tf",
+  "module": "m1",
+  "competency": "a-11",
+  "topic": "Cell Anatomy",
+  "dok": 3,
+  "statement": "A cell diagram shows a granular region packed with organelles between the plasma membrane and the nucleus. The best label for this region is **cytosol**.",
+  "term": "cytosol",
+  "isTrue": false,
+  "correct": [
+   "cytoplasm"
+  ],
+  "why": "The cytoplasm is everything between the plasma membrane and the nucleus, the cytosol plus the organelles. Cytosol is only the fluid part, so it is too narrow a label for a region full of organelles."
+ },
+ {
+  "id": "m1-tf-a-050",
+  "type": "tf",
+  "module": "m1",
+  "competency": "a-11",
+  "topic": "Cell Anatomy",
+  "dok": 3,
+  "statement": "Comparing a mature red blood cell with a skeletal muscle fiber, the cell region present in one but missing from the other is the **nucleus**.",
+  "term": "nucleus",
+  "isTrue": true,
+  "correct": [],
+  "why": "Every cell has a plasma membrane and cytoplasm. A mature red blood cell is anucleated, while a skeletal muscle fiber is multinucleated."
+ },
+ {
+  "id": "m1-tf-a-051",
+  "type": "tf",
+  "module": "m1",
+  "competency": "a-11",
+  "topic": "Cell Anatomy",
+  "dok": 2,
+  "statement": "Moving from the outside of a cell inward, the glycocalyx comes just before the **cytoplasm**.",
+  "term": "cytoplasm",
+  "isTrue": false,
+  "correct": [
+   "phospholipid bilayer",
+   "bilayer",
+   "plasma membrane"
+  ],
+  "why": "The glycocalyx is the sugar-rich coat on the outer surface, and the phospholipid bilayer of the plasma membrane lies just inside it. The cytoplasm comes after the bilayer, then the nucleus."
+ },
+ {
+  "id": "m1-tf-a-052",
+  "type": "tf",
+  "module": "m1",
+  "competency": "a-11",
+  "topic": "Cell Anatomy",
+  "dok": 3,
+  "statement": "A liver cell on a slide has two nuclei. This is a normal finding, because the generalized cell is a **model** that combines features of many cells rather than a picture of one real cell.",
+  "term": "model",
+  "isTrue": true,
+  "correct": [],
+  "why": "The generalized cell is a teaching model built from features most body cells share, so real cells can differ from it. Liver cells can normally have more than one nucleus."
+ },
+ {
+  "id": "m1-tf-a-053",
+  "type": "tf",
+  "module": "m1",
+  "competency": "a-12",
+  "topic": "Cell Anatomy",
+  "dok": 3,
+  "statement": "A membrane protein that forms a channel letting ions pass from outside the cell to the inside must be an **integral** protein.",
+  "term": "integral",
+  "isTrue": true,
+  "correct": [],
+  "why": "A channel has to reach from one side of the membrane to the other, and integral proteins are embedded and most span the bilayer. Peripheral proteins sit on only one face, so they cannot open a path through."
+ },
+ {
+  "id": "m1-tf-a-054",
+  "type": "tf",
+  "module": "m1",
+  "competency": "a-12",
+  "topic": "Cell Anatomy",
+  "dok": 2,
+  "statement": "Cilia and flagella share a 9 plus 2 microtubule core, but a **cilium** is the structure that propels the whole cell, as in the sperm tail.",
+  "term": "cilium",
+  "isTrue": false,
+  "correct": [
+   "flagellum",
+   "flagella"
+  ],
+  "why": "A flagellum is long and single and moves the whole cell, and the sperm tail is the only human example. Cilia are short and numerous and sweep substances across the surface of a cell that stays in place."
+ },
+ {
+  "id": "m1-tf-a-055",
+  "type": "tf",
+  "module": "m1",
+  "competency": "a-12",
+  "topic": "Cell Anatomy",
+  "dok": 2,
+  "statement": "Microvilli on the cells lining the small intestine are supported by **microtubules** and do not beat the way cilia do.",
+  "term": "microtubules",
+  "isTrue": false,
+  "correct": [
+   "microfilaments",
+   "microfilament",
+   "actin filaments"
+  ],
+  "why": "Microvilli are supported by microfilaments. Microtubules in a 9 plus 2 arrangement form the core of cilia and flagella, which is what lets them move."
+ },
+ {
+  "id": "m1-tf-a-056",
+  "type": "tf",
+  "module": "m1",
+  "competency": "a-12",
+  "topic": "Cell Anatomy",
+  "dok": 2,
+  "statement": "The glycocalyx, built from the sugar chains of glycoproteins and **glycolipids**, lets cells recognize and adhere to their neighbors.",
+  "term": "glycolipids",
+  "isTrue": true,
+  "correct": [],
+  "why": "The glycocalyx is the fuzzy coat of glycoproteins and glycolipids on the outside of the plasma membrane. Its pattern of sugars works like an identity tag for cell recognition."
+ },
+ {
+  "id": "m1-tf-a-057",
+  "type": "tf",
+  "module": "m1",
+  "competency": "a-13",
+  "topic": "Cell Anatomy",
+  "dok": 3,
+  "statement": "A ribosomal subunit is assembled in the nucleolus and reaches the cytoplasm by passing through a **nuclear pore**.",
+  "term": "nuclear pore",
+  "isTrue": true,
+  "correct": [],
+  "why": "The nucleolus is where ribosomal subunits are assembled. The nuclear envelope is a double membrane, so the subunits leave through the protein-lined nuclear pores."
+ },
+ {
+  "id": "m1-tf-a-058",
+  "type": "tf",
+  "module": "m1",
+  "competency": "a-13",
+  "topic": "Cell Anatomy",
+  "dok": 2,
+  "statement": "In a cell that is not dividing, the DNA is spread through the nucleus as loose, threadlike **chromosomes**.",
+  "term": "chromosomes",
+  "isTrue": false,
+  "correct": [
+   "chromatin"
+  ],
+  "why": "Loose, threadlike DNA wound on proteins in a nondividing cell is chromatin. Chromosomes are the tightly coiled, rod-shaped form seen only when the cell divides."
+ },
+ {
+  "id": "m1-tf-a-059",
+  "type": "tf",
+  "module": "m1",
+  "competency": "a-13",
+  "topic": "Cell Anatomy",
+  "dok": 3,
+  "statement": "An electron micrograph shows ribosome-studded membranes running directly off the nuclear envelope. This shows that the envelope's **inner** membrane is continuous with the rough ER.",
+  "term": "inner",
+  "isTrue": false,
+  "correct": [
+   "outer",
+   "outer membrane"
+  ],
+  "why": "The outer membrane of the nuclear envelope is continuous with the rough ER. The inner membrane faces the nucleoplasm."
+ },
+ {
+  "id": "m1-tf-a-060",
+  "type": "tf",
+  "module": "m1",
+  "competency": "a-13",
+  "topic": "Cell Anatomy",
+  "dok": 3,
+  "statement": "A cell that makes large amounts of protein needs many ribosomes, so its nucleus often shows a large, obvious **nucleolus**.",
+  "term": "nucleolus",
+  "isTrue": true,
+  "correct": [],
+  "why": "The nucleolus is where ribosomal subunits are assembled. A cell that builds a lot of protein needs many ribosomes, so its nucleolus is often large and easy to see."
+ },
+ {
+  "id": "m1-tf-a-010",
+  "type": "tf",
+  "module": "m1",
+  "competency": "a-12",
+  "topic": "Cell Anatomy",
+  "dok": 2,
+  "statement": "The cells lining the trachea sweep mucus up toward the throat by the coordinated beating of their **microvilli**.",
+  "term": "microvilli",
+  "isTrue": false,
+  "correct": [
+   "cilia",
+   "cilium"
+  ],
+  "why": "The lining cells of the trachea carry many motile cilia that beat together and move mucus upward. Microvilli are short, nonmotile extensions that add surface area for absorption, as on the cells of the small intestine."
+ }
+]

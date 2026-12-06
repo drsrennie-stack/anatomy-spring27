@@ -1,0 +1,1612 @@
+[
+ {
+  "id": "m1-mc3-001",
+  "type": "mc",
+  "module": "m1",
+  "competency": "a-1",
+  "topic": "Foundations",
+  "dok": 3,
+  "stem": "A student says a single red blood cell belongs to the tissue level because it is part of blood. Which correction is right?",
+  "options": [
+   "One red blood cell is at the organ system level, as part of the cardiovascular system.",
+   "One red blood cell is at the chemical level, because it has no nucleus.",
+   "One red blood cell is at the cellular level, and blood as a whole is a tissue.",
+   "One red blood cell is at the organ level, because blood reaches every organ."
+  ],
+  "answer": 2,
+  "why": "A single cell, even one without a nucleus, sits at the cellular level. Blood counts as a tissue (a connective tissue) because it is many cells plus an extracellular matrix, plasma.",
+  "rationales": [
+   "The organ system level is a group of organs. A single cell sits several levels below that.",
+   "The chemical level is atoms and molecules. Losing the nucleus does not turn a cell into a molecule.",
+   "Correct. One cell is the cellular level, and blood, made of many cells in plasma, is a tissue.",
+   "An organ is built from two or more tissue types. Reaching every organ does not make a cell an organ."
+  ]
+ },
+ {
+  "id": "m1-mc3-002",
+  "type": "mc",
+  "module": "m1",
+  "competency": "a-2",
+  "topic": "Foundations",
+  "dok": 3,
+  "stem": "A gymnast holds a handstand, so her feet are now closest to the ceiling. Her coach says her feet have become superior to her head. Which description is correct?",
+  "options": [
+   "Her head is now caudal to her feet, because caudal means toward the floor.",
+   "Her feet are now superior to her head, because superior means closest to the ceiling.",
+   "Her head is still superior to her feet, because terms are read from anatomical position.",
+   "Her head and feet have no fixed relationship until she returns to lying supine."
+  ],
+  "answer": 2,
+  "why": "Directional terms are always applied as if the body were in anatomical position, standing upright. Superior means toward the head in that position, so the head stays superior to the feet in any posture.",
+  "rationales": [
+   "Caudal means toward the tail end of the body, not toward the floor. The head is cranial in any posture.",
+   "Superior means toward the head in anatomical position, not toward the ceiling in the current posture.",
+   "Correct. Directional terms do not change with posture, so the head is always superior to the feet.",
+   "Supine is lying face up. The head and feet keep the same relationship in every posture, not just one."
+  ]
+ },
+ {
+  "id": "m1-mc3-003",
+  "type": "mc",
+  "module": "m1",
+  "competency": "a-3",
+  "topic": "Foundations",
+  "dok": 3,
+  "stem": "A single midsagittal section is cut through the trunk. Which set of structures would the cut pass through?",
+  "options": [
+   "The right lung and the right kidney only",
+   "Both lungs, both kidneys, and both ureters",
+   "Both adrenal glands and both ovaries",
+   "The sternum, the trachea, and the vertebral column"
+  ],
+  "answer": 3,
+  "why": "A midsagittal plane runs exactly down the midline, so it passes through structures that sit on the midline. The sternum, trachea, and vertebral column all lie on the midline, while paired organs sit to either side and are missed.",
+  "rationales": [
+   "A vertical cut through right-sided organs is a parasagittal cut, not a midsagittal one.",
+   "Paired organs lie to the right and left of the midline, so a midline cut passes between them.",
+   "The adrenal glands and ovaries are paired and sit lateral to the midline, so a midline cut misses them.",
+   "Correct. All three sit on the midline, where a midsagittal cut runs."
+  ]
+ },
+ {
+  "id": "m1-mc3-004",
+  "type": "mc",
+  "module": "m1",
+  "competency": "a-3",
+  "topic": "Foundations",
+  "dok": 3,
+  "stem": "One cut through the arm shows the humerus as a long bar running from shoulder to elbow. A second cut shows it as a small ring of bone. Which pair of planes made these cuts?",
+  "options": [
+   "A transverse plane for both cuts, made at different levels",
+   "A transverse plane for the bar and a frontal plane for the ring",
+   "A frontal plane for the bar and a transverse plane for the ring",
+   "A midsagittal plane for the bar and a frontal plane for the ring"
+  ],
+  "answer": 2,
+  "why": "A vertical plane such as the frontal plane runs along the length of the arm, so it shows the humerus as a long bar. A transverse plane crosses the arm horizontally and cuts the shaft in cross section, which looks like a ring.",
+  "rationales": [
+   "Every transverse cut crosses the shaft, so none of them could show the humerus as a long bar.",
+   "This reverses them. A transverse cut crosses the shaft, so it cannot show the bone's full length.",
+   "Correct. A frontal cut runs the length of the bone, and a transverse cut crosses it.",
+   "The midsagittal plane runs down the body's midline and never passes through the arm, and a frontal cut would not show a ring."
+  ]
+ },
+ {
+  "id": "m1-mc3-005",
+  "type": "mc",
+  "module": "m1",
+  "competency": "a-4",
+  "topic": "Foundations",
+  "dok": 3,
+  "stem": "A chart notes a wound on the medial, proximal leg, ipsilateral to a fracture of the left fibula. Where is the wound?",
+  "options": [
+   "On the left leg, on the outer side, near the knee",
+   "On the right leg, on the inner side, near the knee",
+   "On the left leg, on the inner side, near the knee",
+   "On the left leg, on the outer side, near the ankle"
+  ],
+  "answer": 2,
+  "why": "Ipsilateral means on the same side, so the wound is on the left leg. Medial means toward the midline, which is the inner side of the leg, and proximal means closer to where the limb attaches, so near the knee end of the leg.",
+  "rationales": [
+   "Near the knee fits proximal, but the outer side is lateral, not medial.",
+   "The right leg would be contralateral to a left fibula fracture, not ipsilateral.",
+   "Correct. Same side as the left fibula, inner side, and the knee end of the leg.",
+   "The outer side is lateral and near the ankle is distal, so two terms are reversed."
+  ]
+ },
+ {
+  "id": "m1-mc3-006",
+  "type": "mc",
+  "module": "m1",
+  "competency": "a-4",
+  "topic": "Foundations",
+  "dok": 3,
+  "stem": "A patient has a cut on the right index finger and swollen lymph nodes in the right axilla. Which pair of terms describes the finger relative to the axilla?",
+  "options": [
+   "Distal and ipsilateral",
+   "Proximal and ipsilateral",
+   "Proximal and contralateral",
+   "Distal and contralateral"
+  ],
+  "answer": 0,
+  "why": "The finger is farther than the armpit from where the limb attaches to the trunk, so it is distal. Both sites are on the right side, so they are ipsilateral.",
+  "rationales": [
+   "Correct. The finger is farther from the trunk, and both sites are on the right.",
+   "Proximal would mean the finger is closer to the trunk than the axilla, which is backward.",
+   "Both terms are reversed. The finger is distal, and the two sites share the right side.",
+   "Contralateral means opposite sides, but both sites are on the patient's right."
+  ]
+ },
+ {
+  "id": "m1-mc3-007",
+  "type": "mc",
+  "module": "m1",
+  "competency": "a-5",
+  "topic": "Foundations",
+  "dok": 3,
+  "stem": "A patient has three wounds, in the sternal, coxal, and popliteal regions. Which statement is correct?",
+  "options": [
+   "All three wounds are appendicular, and the popliteal wound is distal to the coxal wound.",
+   "Only the coxal wound is axial, and the popliteal wound is distal to the coxal wound.",
+   "Only the sternal wound is axial, and the coxal wound is distal to the popliteal wound.",
+   "Only the sternal wound is axial, and the popliteal wound is distal to the coxal wound."
+  ],
+  "answer": 3,
+  "why": "The sternal region is on the trunk, so it is axial. The coxal (hip) and popliteal (back of the knee) regions are on the lower limb, so they are appendicular, and the knee is farther from the trunk than the hip.",
+  "rationales": [
+   "The sternal region is on the trunk, so it belongs to the axial region.",
+   "Coxal names the hip, which is part of the lower limb, so it is appendicular, not axial.",
+   "The hip is closer to the trunk than the knee, so the coxal wound is proximal to the popliteal wound.",
+   "Correct. The breastbone area is axial, and the back of the knee is farther from the trunk than the hip."
+  ]
+ },
+ {
+  "id": "m1-mc3-008",
+  "type": "mc",
+  "module": "m1",
+  "competency": "a-6",
+  "topic": "Body Cavities and Regions",
+  "dok": 3,
+  "stem": "A knife enters the upper abdomen on the right, passes up through the diaphragm, and stops in the space around the right lung. Which cavities did it enter, in order?",
+  "options": [
+   "The pelvic cavity, then the pericardial cavity",
+   "The abdominal cavity, then the pericardial cavity",
+   "The vertebral cavity, then the right pleural cavity",
+   "The abdominal cavity, then the right pleural cavity"
+  ],
+  "answer": 3,
+  "why": "The upper abdomen opens into the abdominal cavity, below the diaphragm. Passing up through the diaphragm enters the thoracic cavity, and the space around a lung is its pleural cavity.",
+  "rationales": [
+   "The pelvic cavity is the lower part of the abdominopelvic cavity, and the pericardial cavity surrounds the heart.",
+   "The first cavity is right, but the pericardial cavity surrounds the heart, not the lung.",
+   "The vertebral cavity is a dorsal cavity that holds the spinal cord, not a space in the upper abdomen.",
+   "Correct. The abdominal cavity lies below the diaphragm, and the pleural cavity surrounds the lung above it."
+  ]
+ },
+ {
+  "id": "m1-mc3-009",
+  "type": "mc",
+  "module": "m1",
+  "competency": "a-6",
+  "topic": "Body Cavities and Regions",
+  "dok": 3,
+  "stem": "An infection of the meninges spreads from around the brain down around the spinal cord, but it does not spread into the thoracic cavity. Which explanation fits?",
+  "options": [
+   "The cranial cavity is part of the ventral cavity, which the diaphragm walls off from the thorax.",
+   "The cranial and vertebral cavities form one continuous dorsal cavity, separate from the ventral cavity.",
+   "The meninges also line the thoracic cavity, but the pleura blocks the infection from spreading.",
+   "The vertebral cavity is part of the thoracic cavity, so the infection has already reached the thorax."
+  ],
+  "answer": 1,
+  "why": "The cranial and vertebral cavities join to form the dorsal body cavity, lined by the meninges, so an infection can travel between them. The thoracic cavity belongs to the separate ventral cavity, with no open connection to the dorsal cavity.",
+  "rationales": [
+   "The cranial cavity belongs to the dorsal cavity, and the diaphragm separates the thoracic and abdominopelvic cavities.",
+   "Correct. The dorsal cavity runs continuously from brain to spinal cord and is separate from the ventral cavity.",
+   "The meninges line only the dorsal cavity. The thoracic cavity is lined by serous membranes such as the pleura.",
+   "The vertebral cavity is a dorsal cavity inside the vertebral column, not part of the thoracic cavity."
+  ]
+ },
+ {
+  "id": "m1-mc3-010",
+  "type": "mc",
+  "module": "m1",
+  "competency": "a-7",
+  "topic": "Body Cavities and Regions",
+  "dok": 3,
+  "stem": "A needle is pushed through the chest wall and into a lung. Which serous membrane layers and space does it pass through, in order?",
+  "options": [
+   "Visceral pleura, pleural cavity, then parietal pleura",
+   "Parietal pericardium, pericardial cavity, then visceral pleura",
+   "Parietal pleura, pleural cavity, then visceral pleura",
+   "Parietal pleura, pericardial cavity, then visceral pericardium"
+  ],
+  "answer": 2,
+  "why": "The parietal pleura lines the inside of the chest wall, so the needle meets it first. It then crosses the thin pleural cavity with its serous fluid and pierces the visceral pleura, which covers the lung surface.",
+  "rationales": [
+   "This order is reversed. The visceral pleura covers the lung, so it is reached last.",
+   "The pericardium surrounds the heart. A needle aimed at a lung meets the pleura, not the pericardium.",
+   "Correct. The wall layer comes first, then the fluid-filled space, then the layer on the lung.",
+   "The pericardial cavity and visceral pericardium surround the heart, not the lung."
+  ]
+ },
+ {
+  "id": "m1-mc3-011",
+  "type": "mc",
+  "module": "m1",
+  "competency": "a-7",
+  "topic": "Body Cavities and Regions",
+  "dok": 3,
+  "stem": "During heart surgery, the surgeon cuts through the parietal pericardium and looks at the outer surface of the heart. Which space was entered, and which layer covers the heart surface?",
+  "options": [
+   "The pericardial cavity, with the visceral pericardium (epicardium) on the heart",
+   "The pleural cavity, with the parietal pleura on the heart",
+   "The pleural cavity, with the visceral pericardium (epicardium) on the heart",
+   "The pericardial cavity, with the visceral pleura on the heart"
+  ],
+  "answer": 0,
+  "why": "The pericardial cavity is the thin space between the parietal and visceral layers of the serous pericardium. Cutting through the parietal layer opens that space, and the layer on the heart surface is the visceral pericardium, also called the epicardium.",
+  "rationales": [
+   "Correct. Cutting the parietal pericardium opens the pericardial cavity, and the visceral layer covers the heart.",
+   "The pleura and its cavity belong to the lungs. Neither pleural layer covers the heart.",
+   "The pleural cavity surrounds a lung. The space just inside the parietal pericardium is the pericardial cavity.",
+   "The pericardial cavity is right, but the pleura belongs to the lungs, not the heart."
+  ]
+ },
+ {
+  "id": "m1-mc3-012",
+  "type": "mc",
+  "module": "m1",
+  "competency": "a-8",
+  "topic": "Body Cavities and Regions",
+  "dok": 3,
+  "stem": "Blood leaves the left ventricle and travels through the ascending aorta, the aortic arch, and the descending thoracic aorta. Which mediastinal compartments does it pass through, in order?",
+  "options": [
+   "Middle, then superior, then posterior",
+   "Middle, then anterior, then posterior",
+   "Anterior, then superior, then middle",
+   "Superior, then middle, then posterior"
+  ],
+  "answer": 0,
+  "why": "The ascending aorta leaves the heart inside the pericardium, which is the middle mediastinum. The arch curves above the sternal angle in the superior mediastinum, and the descending thoracic aorta runs down behind the heart in the posterior mediastinum.",
+  "rationales": [
+   "Correct. The ascending aorta is in the middle compartment, the arch is superior, and the descending aorta is posterior.",
+   "The aorta does not run through the narrow anterior space between the sternum and the pericardium.",
+   "The ascending aorta lies within the pericardium, not the anterior space, and the descending aorta is posterior.",
+   "The ascending aorta starts in the middle mediastinum, so the superior compartment cannot come first."
+  ]
+ },
+ {
+  "id": "m1-mc3-013",
+  "type": "mc",
+  "module": "m1",
+  "competency": "a-8",
+  "topic": "Body Cavities and Regions",
+  "dok": 3,
+  "stem": "A CT shows a mass below the level of the sternal angle. It presses on the heart inside its sac and also on the esophagus behind the sac. Which two compartments does the mass occupy?",
+  "options": [
+   "The anterior and middle mediastinum",
+   "The middle and posterior mediastinum",
+   "The superior and anterior mediastinum",
+   "The superior and posterior mediastinum"
+  ],
+  "answer": 1,
+  "why": "Below the sternal angle is the inferior mediastinum. The heart in its pericardial sac is the middle mediastinum, and the esophagus behind the sac runs through the posterior mediastinum.",
+  "rationales": [
+   "The anterior compartment lies in front of the pericardium, not behind it where the esophagus runs.",
+   "Correct. The pericardium and heart form the middle compartment, and the space behind it, with the esophagus, is posterior.",
+   "The mass is below the sternal angle, so it is not superior, and it lies behind the sac, not in front of it.",
+   "The superior mediastinum lies above the sternal angle, but this mass is below it."
+  ]
+ },
+ {
+  "id": "m1-mc3-014",
+  "type": "mc",
+  "module": "m1",
+  "competency": "a-9",
+  "topic": "Body Cavities and Regions",
+  "dok": 3,
+  "stem": "A surgeon plans to reach several organs from the back without opening the peritoneal cavity. Which list contains only organs that this approach could reach?",
+  "options": [
+   "Kidneys, second part of the duodenum, and head of the pancreas",
+   "Kidneys, the spleen, and the middle of the transverse colon",
+   "Ureters, the tail of the pancreas, and the sigmoid colon",
+   "Adrenal glands, the body of the stomach, and the jejunum"
+  ],
+  "answer": 0,
+  "why": "Retroperitoneal organs lie behind the parietal peritoneum, so they can be reached from the back without entering the peritoneal cavity. The kidneys, the second part of the duodenum, and the head of the pancreas are all part of SAD PUCKER.",
+  "rationales": [
+   "Correct. All three are retroperitoneal and listed in SAD PUCKER.",
+   "The kidneys are retroperitoneal, but the spleen and transverse colon are intraperitoneal.",
+   "The ureters are retroperitoneal, but the tail of the pancreas and the sigmoid colon are intraperitoneal.",
+   "The adrenal glands are retroperitoneal, but the stomach and jejunum hang within the peritoneal cavity."
+  ]
+ },
+ {
+  "id": "m1-mc3-015",
+  "type": "mc",
+  "module": "m1",
+  "competency": "a-9",
+  "topic": "Body Cavities and Regions",
+  "dok": 3,
+  "stem": "During surgery, a surgeon lifts an apron of peritoneum that hangs from the stomach down over the intestines. Beneath it, she finds a fold that attaches the transverse colon to the posterior abdominal wall. Which two folds are these?",
+  "options": [
+   "The lesser omentum and the transverse mesocolon",
+   "The greater omentum and the mesentery of the small intestine",
+   "The greater omentum and the transverse mesocolon",
+   "The lesser omentum and the mesentery of the small intestine"
+  ],
+  "answer": 2,
+  "why": "The greater omentum hangs like an apron from the stomach over the intestines. A mesocolon is a fold of peritoneum that attaches part of the colon to the posterior abdominal wall, so the fold holding the transverse colon is the transverse mesocolon.",
+  "rationales": [
+   "The lesser omentum runs from the stomach to the liver. It does not hang over the intestines.",
+   "The apron is right, but the mesentery holds the small intestine, not the colon.",
+   "Correct. The apron from the stomach is the greater omentum, and the fold holding the colon is a mesocolon.",
+   "The lesser omentum links the stomach and liver, and the mesentery holds the small intestine, so neither fits."
+  ]
+ },
+ {
+  "id": "m1-mc3-016",
+  "type": "mc",
+  "module": "m1",
+  "competency": "a-10",
+  "topic": "Body Cavities and Regions",
+  "dok": 3,
+  "stem": "A surgeon makes a vertical cut on the midline, from just below the xiphoid process to just above the pubic symphysis. Which regions of the nine-region grid does the cut cross from top to bottom, and which organ is the key structure of the last region?",
+  "options": [
+   "Epigastric, umbilical, then hypogastric, and the last region holds the sigmoid colon",
+   "Right hypochondriac, right lumbar, then right iliac, and the last region holds the cecum",
+   "Epigastric, umbilical, then hypogastric, and the last region holds the urinary bladder",
+   "Hypogastric, umbilical, then epigastric, and the last region holds the stomach"
+  ],
+  "answer": 2,
+  "why": "A midline cut stays in the center column of the grid, between the two midclavicular planes, so it crosses the epigastric, umbilical, and hypogastric regions in that order. The key structure of the hypogastric region is the urinary bladder, which sits on the midline just behind the pubic bones.",
+  "rationales": [
+   "The regions are right, but the sigmoid colon is the key structure of the left iliac region, not the hypogastric region.",
+   "These regions form the right column of the grid, lateral to the right midclavicular plane, so a midline cut misses them.",
+   "Correct. The center column runs epigastric, umbilical, hypogastric, and the urinary bladder is the key structure of the hypogastric region.",
+   "This lists the center column from bottom to top. Going from top to bottom, the cut ends in the hypogastric region, not over the stomach."
+  ]
+ },
+ {
+  "id": "m1-mc3-017",
+  "type": "mc",
+  "module": "m1",
+  "competency": "a-10",
+  "topic": "Body Cavities and Regions",
+  "dok": 3,
+  "stem": "An organ is the key structure of the left lumbar region and continues down into the left iliac region, where it becomes the next segment of the colon. Which organ is it, and what does it become?",
+  "options": [
+   "The sigmoid colon, which becomes the descending colon",
+   "The transverse colon, which becomes the descending colon",
+   "The ascending colon, which becomes the transverse colon",
+   "The descending colon, which becomes the sigmoid colon"
+  ],
+  "answer": 3,
+  "why": "The descending colon runs down the left flank as the key structure of the left lumbar region. Below that, in the left iliac region, the colon continues as the S-shaped sigmoid colon.",
+  "rationales": [
+   "This reverses the order. The sigmoid colon comes after the descending colon and lies lower.",
+   "The transverse colon crosses the upper abdomen and does not run down the left flank.",
+   "The ascending colon runs up the right side, in the right lumbar region.",
+   "Correct. The descending colon is in the left lumbar region, and the sigmoid colon is in the left iliac region."
+  ]
+ },
+ {
+  "id": "m1-mc3-018",
+  "type": "mc",
+  "module": "m1",
+  "competency": "a-11",
+  "topic": "Cell Anatomy",
+  "dok": 3,
+  "stem": "A toxin damages everything in the cytoplasm but leaves the plasma membrane and the nucleus untouched. Which list names only structures that would be damaged?",
+  "options": [
+   "Mitochondria, ribosomes, and cytosol",
+   "Golgi apparatus, cholesterol, and nucleoplasm",
+   "Ribosomes, chromatin, and glycocalyx",
+   "Mitochondria, nucleolus, and cytosol"
+  ],
+  "answer": 0,
+  "why": "The cytoplasm is the cytosol plus the organelles, everything between the plasma membrane and the nucleus. Mitochondria and ribosomes are organelles found there, and the cytosol is its fluid.",
+  "rationales": [
+   "Correct. All three sit in the cytoplasm, between the membrane and the nucleus.",
+   "The Golgi apparatus is in the cytoplasm, but cholesterol is in the plasma membrane and nucleoplasm is in the nucleus.",
+   "Chromatin is in the nucleus, and the glycocalyx is on the outer surface of the plasma membrane.",
+   "The nucleolus lies inside the nucleus, so it would be spared."
+  ]
+ },
+ {
+  "id": "m1-mc3-019",
+  "type": "mc",
+  "module": "m1",
+  "competency": "a-12",
+  "topic": "Cell Anatomy",
+  "dok": 3,
+  "stem": "An enzyme strips the sugar coat from the outer surface of a cell. Which molecules are affected, and which job would the cell have trouble with?",
+  "options": [
+   "Glycoproteins and glycolipids, so it has trouble recognizing and sticking to neighbors",
+   "Cholesterol wedged in the bilayer, so it can no longer moderate its fluidity",
+   "Integral proteins that span the bilayer, so it can no longer form ion channels",
+   "Peripheral proteins on the inner face, so it can no longer anchor its cytoskeleton"
+  ],
+  "answer": 0,
+  "why": "The sugar coat is the glycocalyx, built of glycoproteins and glycolipids on the outer surface of the membrane. It gives the cell its identity, so neighboring cells can recognize it and adhere to it.",
+  "rationales": [
+   "Correct. The glycocalyx is made of glycoproteins and glycolipids and handles cell recognition and adhesion.",
+   "Cholesterol sits inside the bilayer among the phospholipids, not in the outer sugar coat.",
+   "Integral proteins span the bilayer. They are not the sugar coat on the outer surface.",
+   "Peripheral proteins on the inner face are inside the cell, out of reach of an enzyme on the outside."
+  ]
+ },
+ {
+  "id": "m1-mc3-020",
+  "type": "mc",
+  "module": "m1",
+  "competency": "a-12",
+  "topic": "Cell Anatomy",
+  "dok": 3,
+  "stem": "A man's sperm cannot swim, and he also has repeated airway infections because mucus is not cleared. Which shared structure is most likely defective?",
+  "options": [
+   "The 9 plus 0 microtubule core of the centrioles",
+   "The 9 plus 2 microtubule core of cilia and flagella",
+   "The glycocalyx on the surface of sperm and airway cells",
+   "The actin core of the microvilli on airway cells"
+  ],
+  "answer": 1,
+  "why": "The sperm flagellum and the airway cilia share the same internal core of microtubules in a 9 plus 2 pattern. A defect in that shared core can disable both the sperm tail and the airway cilia.",
+  "rationales": [
+   "Centrioles have a 9 plus 0 pattern and organize the spindle. They do not move the cell or the mucus.",
+   "Correct. Cilia and flagella share the 9 plus 2 core, so one defect can disable both.",
+   "The glycocalyx handles cell recognition. It does not move sperm or mucus.",
+   "Microvilli add surface area and do not move mucus or sperm. Their core is actin, not microtubules."
+  ]
+ },
+ {
+  "id": "m1-mc3-021",
+  "type": "mc",
+  "module": "m1",
+  "competency": "a-13",
+  "topic": "Cell Anatomy",
+  "dok": 3,
+  "stem": "A cell's nucleus has an unusually large, prominent nucleolus. What does this most likely tell you about the cell?",
+  "options": [
+   "It is dividing, so its chromatin has coiled into visible chromosomes.",
+   "It is assembling many ribosomal subunits to support heavy protein production.",
+   "It has lost its nuclear envelope, so the nucleoplasm has spread out.",
+   "It has stopped making messenger RNA, so its nuclear pores have closed."
+  ],
+  "answer": 1,
+  "why": "The nucleolus is where ribosomal subunits are assembled. A large nucleolus points to a cell building many ribosomes, which fits a cell that makes a lot of protein.",
+  "rationales": [
+   "Chromosomes appear during division, and they are separate structures from the nucleolus.",
+   "Correct. More ribosome assembly means a larger nucleolus and more capacity to build protein.",
+   "The nuclear envelope encloses the nucleus. A large nucleolus says nothing about losing it.",
+   "Nuclear pores carry traffic in both directions. Closing them would not enlarge the nucleolus."
+  ]
+ },
+ {
+  "id": "m1-mc3-022",
+  "type": "mc",
+  "module": "m1",
+  "competency": "a-14",
+  "topic": "Cell Anatomy",
+  "dok": 3,
+  "stem": "Lysosomal enzymes are proteins made on the rough ER, but they must end up inside lysosomes rather than leave the cell. Which path do they follow?",
+  "options": [
+   "Rough ER, transport vesicle, Golgi apparatus, then exocytosis at the membrane",
+   "Free ribosome, smooth ER, Golgi apparatus, then exocytosis at the membrane",
+   "Rough ER, transport vesicle, Golgi apparatus, then a vesicle that stays in the cell",
+   "Nucleolus, nuclear pore, rough ER, then straight into a waiting lysosome"
+  ],
+  "answer": 2,
+  "why": "Proteins made on rough ER travel in a transport vesicle to the Golgi apparatus, which modifies, sorts, and packages them. Lysosomal enzymes are packed into vesicles that stay inside the cell as lysosomes instead of being sent out by exocytosis.",
+  "rationales": [
+   "This is the secretory path for exported proteins. Lysosomal enzymes stay inside the cell.",
+   "Free ribosomes make proteins used in the cytosol, and smooth ER has no ribosomes, so this route is wrong.",
+   "Correct. The Golgi apparatus sorts the enzymes into vesicles that become lysosomes.",
+   "The nucleolus assembles ribosomal subunits, not enzymes, and this route skips the Golgi apparatus."
+  ]
+ },
+ {
+  "id": "m1-mc3-023",
+  "type": "mc",
+  "module": "m1",
+  "competency": "a-14",
+  "topic": "Cell Anatomy",
+  "dok": 3,
+  "stem": "A drug breaks down every microtubule in a cell. Which set of structures would be disrupted?",
+  "options": [
+   "Microvilli, ribosomes, and the nucleolus",
+   "Cilia, centrioles, and the tracks that vesicles travel along",
+   "Intermediate filaments, the glycocalyx, and lysosomes",
+   "Cristae, Golgi cisternae, and nuclear pores"
+  ],
+  "answer": 1,
+  "why": "Microtubules are hollow tubes of tubulin that form the core of cilia, flagella, and centrioles. They also serve as the tracks that vesicles follow on the secretory route.",
+  "rationales": [
+   "Microvilli are supported by actin, and ribosomes and the nucleolus are not built from microtubules.",
+   "Correct. Cilia and centrioles are built on microtubules, and vesicles travel along microtubule tracks.",
+   "Intermediate filaments are a separate cytoskeletal fiber, and the glycocalyx and lysosomes are not microtubules.",
+   "Cristae, cisternae, and nuclear pores are membrane structures, not microtubules."
+  ]
+ },
+ {
+  "id": "m1-mc3-024",
+  "type": "mc",
+  "module": "m1",
+  "competency": "a-15",
+  "topic": "Tissues and Histology",
+  "dok": 3,
+  "stem": "A student claims that all epithelium develops from ectoderm, since the epidermis does. Which example disproves the claim?",
+  "options": [
+   "The epidermis of the palm, which develops from mesoderm",
+   "The melanocytes of the epidermis, which develop from mesoderm",
+   "The hair follicles of the scalp, which develop from endoderm",
+   "The epithelial lining of the airways, which develops from endoderm"
+  ],
+  "answer": 3,
+  "why": "The lining epithelium of the respiratory and digestive tracts develops from endoderm. Epithelium can therefore come from more than one germ layer, so the claim fails.",
+  "rationales": [
+   "The epidermis of the palm comes from ectoderm, like all epidermis.",
+   "Melanocytes come from ectoderm, so they fit the claim rather than disprove it.",
+   "Hair follicles grow down from the epidermis, which comes from ectoderm.",
+   "Correct. The airway lining is epithelium from endoderm, so not all epithelium is ectodermal."
+  ]
+ },
+ {
+  "id": "m1-mc3-025",
+  "type": "mc",
+  "module": "m1",
+  "competency": "a-16",
+  "topic": "Tissues and Histology",
+  "dok": 3,
+  "stem": "A carcinoma is called invasive once its cells break through the basement membrane. Why does crossing this layer matter?",
+  "options": [
+   "Epithelium has no blood vessels, but the connective tissue below it does.",
+   "The basement membrane holds the nerves that the tumor can now reach.",
+   "Epithelial cells cannot divide until they leave the basement membrane.",
+   "The basement membrane is the free apical surface that faces the lumen."
+  ],
+  "answer": 0,
+  "why": "Epithelium is avascular and rests on the basement membrane, which anchors it to the connective tissue beneath. That connective tissue holds blood vessels, so cells that cross the basement membrane can reach vessels.",
+  "rationales": [
+   "Correct. Below the basement membrane is vascular connective tissue, so tumor cells gain access to blood vessels.",
+   "The basement membrane is an anchoring layer, not where the nerves run.",
+   "Epithelial cells divide often while still on the basement membrane, which is why carcinomas are common.",
+   "The basement membrane is at the basal surface. The apical surface is the one that faces the lumen."
+  ]
+ },
+ {
+  "id": "m1-mc3-026",
+  "type": "mc",
+  "module": "m1",
+  "competency": "a-16",
+  "topic": "Tissues and Histology",
+  "dok": 3,
+  "stem": "An unknown epithelium is one layer of tall cells. Goblet cells are scattered among them, the nuclei line up in one row near the base, and there are no cilia. Where did it most likely come from?",
+  "options": [
+   "The lining of the trachea",
+   "The lining of the small intestine",
+   "The lining of a kidney tubule",
+   "The lining of the esophagus"
+  ],
+  "answer": 1,
+  "why": "One layer of tall cells with nuclei in a single row is simple columnar epithelium, and goblet cells are common in it. This tissue lines the intestine.",
+  "rationales": [
+   "The trachea is lined by pseudostratified epithelium, with nuclei at several heights and cilia on the surface.",
+   "Correct. Simple columnar epithelium with goblet cells lines the intestine.",
+   "Kidney tubules are lined by simple cuboidal cells, which are not tall and lack goblet cells.",
+   "The esophagus is lined by stratified squamous epithelium with many layers."
+  ]
+ },
+ {
+  "id": "m1-mc3-027",
+  "type": "mc",
+  "module": "m1",
+  "competency": "a-17",
+  "topic": "Tissues and Histology",
+  "dok": 3,
+  "stem": "In one blistering disease, antibodies destroy the cadherins of the desmosomes in the epidermis. Which separation would you expect?",
+  "options": [
+   "Tight junctions open, but the cells stay firmly attached.",
+   "Keratinocytes pull apart from one another within the epidermis.",
+   "The whole epidermis lifts off the basement membrane in one sheet.",
+   "Gap junction channels close, but the cells stay firmly attached."
+  ],
+  "answer": 1,
+  "why": "Desmosomes use cadherins linked to intermediate filaments to bind neighboring cells together. When they fail, the cells of the epidermis lose their grip on each other and separate inside the epidermis.",
+  "rationales": [
+   "Tight junctions use claudins and occludins to seal cells. Losing desmosomes would not leave cells firmly attached.",
+   "Correct. Desmosomes join cell to cell, so losing them splits the epidermis between cells.",
+   "Lifting off the basement membrane happens when hemidesmosomes fail, not desmosomes.",
+   "Gap junctions are built of connexins and do not depend on desmosome cadherins."
+  ]
+ },
+ {
+  "id": "m1-mc3-028",
+  "type": "mc",
+  "module": "m1",
+  "competency": "a-17",
+  "topic": "Tissues and Histology",
+  "dok": 3,
+  "stem": "Moving from the apical surface down along the side of an intestinal epithelial cell to its base, which order of junctions would you meet?",
+  "options": [
+   "Tight junction, adherens junction, desmosome, then hemidesmosome",
+   "Tight junction, desmosome, hemidesmosome, then adherens junction",
+   "Hemidesmosome, desmosome, adherens junction, then tight junction",
+   "Adherens junction, tight junction, desmosome, then hemidesmosome"
+  ],
+  "answer": 0,
+  "why": "Tight junctions seal the cells nearest the apical surface, and the adherens junction belt lies just deep to them. Desmosomes are spot welds farther down the lateral surface, and hemidesmosomes sit on the basal surface, anchoring the cell to the basement membrane.",
+  "rationales": [
+   "Correct. Tight, then adherens, then desmosome along the side, then hemidesmosome at the base.",
+   "Hemidesmosomes are on the basal surface, so no lateral junction lies below them.",
+   "This is the order from base to apex, the reverse of the path in the question.",
+   "The adherens junction lies just deep to the tight junction, not above it."
+  ]
+ },
+ {
+  "id": "m1-mc3-029",
+  "type": "mc",
+  "module": "m1",
+  "competency": "a-18",
+  "topic": "Tissues and Histology",
+  "dok": 3,
+  "stem": "A ligament must resist pulling in one direction, while the fibrous joint capsule around it is pulled in many directions. Which tissue fits each?",
+  "options": [
+   "Dense regular for the ligament, elastic tissue for the capsule",
+   "Dense irregular for the ligament, dense regular for the capsule",
+   "Areolar tissue for the ligament, dense irregular for the capsule",
+   "Dense regular for the ligament, dense irregular for the capsule"
+  ],
+  "answer": 3,
+  "why": "Dense regular connective tissue has collagen fibers running parallel, so it is strong along one line, which suits a ligament. Dense irregular tissue has collagen bundles running in all directions, which suits a capsule pulled from many directions.",
+  "rationales": [
+   "The ligament is right, but the fibrous layer of a capsule is dense irregular, not elastic tissue.",
+   "This is reversed. Parallel fibers belong in the ligament, and the capsule needs irregular fibers.",
+   "Areolar tissue is loose, with scattered fibers, and is far too weak to hold bones together.",
+   "Correct. Parallel collagen suits pulling in one direction, and collagen running every way suits the capsule."
+  ]
+ },
+ {
+  "id": "m1-mc3-030",
+  "type": "mc",
+  "module": "m1",
+  "competency": "a-18",
+  "topic": "Tissues and Histology",
+  "dok": 3,
+  "stem": "In a healing cut in the dermis, new collagen is being laid down. Which cell is doing this work, and what does it become once the repair is finished?",
+  "options": [
+   "A fibrocyte, which matures into a fibroblast that divides and secretes",
+   "A macrophage, which matures into a fibroblast that secretes collagen",
+   "A mast cell, which matures into a fibrocyte that maintains the matrix",
+   "A fibroblast, which matures into a fibrocyte that maintains the matrix"
+  ],
+  "answer": 3,
+  "why": "Fibroblasts build the fibers and ground substance of connective tissue proper, so they lay down the new collagen. Blast cells divide and secrete matrix, and once the work is done they mature into cyte cells, here fibrocytes, that maintain it.",
+  "rationales": [
+   "This reverses the order. Blasts are the active builders, and cytes are the mature form.",
+   "Macrophages develop from monocytes and engulf debris. They do not turn into fibroblasts.",
+   "Mast cells release histamine. They do not build collagen or become fibrocytes.",
+   "Correct. Fibroblasts build collagen, then mature into fibrocytes that maintain the matrix."
+  ]
+ },
+ {
+  "id": "m1-mc3-031",
+  "type": "mc",
+  "module": "m1",
+  "competency": "a-19",
+  "topic": "Tissues and Histology",
+  "dok": 3,
+  "stem": "Three unlabeled muscle slides show (1) long fibers with many nuclei at the edges, (2) branching striated cells with one central nucleus, and (3) spindle-shaped unstriated cells with one central nucleus. Which match to the biceps, the heart wall, and the uterine wall is correct?",
+  "options": [
+   "Biceps is slide 1, heart wall is slide 3, uterine wall is slide 2",
+   "Biceps is slide 2, heart wall is slide 1, uterine wall is slide 3",
+   "Biceps is slide 1, heart wall is slide 2, uterine wall is slide 3",
+   "Biceps is slide 3, heart wall is slide 2, uterine wall is slide 1"
+  ],
+  "answer": 2,
+  "why": "The biceps is skeletal muscle, with long multinucleate fibers. The heart wall is cardiac muscle, striated and branching with one central nucleus, and the uterine wall is smooth muscle, spindle-shaped with no striations.",
+  "rationales": [
+   "The heart is striated, so it cannot be slide 3, which has no striations.",
+   "Branching striated cells with one nucleus are cardiac, so slide 2 belongs to the heart, not the biceps.",
+   "Correct. Skeletal, cardiac, and smooth muscle match slides 1, 2, and 3.",
+   "The biceps is striated and multinucleate, so it cannot be slide 3, which has neither feature."
+  ]
+ },
+ {
+  "id": "m1-mc3-032",
+  "type": "mc",
+  "module": "m1",
+  "competency": "a-20",
+  "topic": "Tissues and Histology",
+  "dok": 3,
+  "stem": "A signal travels through a multipolar neuron from where it is received to where it is passed to the next cell. Which order of neuron parts does it follow?",
+  "options": [
+   "Dendrites, axon hillock, cell body, synaptic bulb, axon",
+   "Cell body, dendrites, axon, axon hillock, synaptic bulb",
+   "Axon, axon hillock, cell body, dendrites, synaptic bulb",
+   "Dendrites, cell body, axon hillock, axon, synaptic bulb"
+  ],
+  "answer": 3,
+  "why": "Dendrites receive incoming signals and carry them to the cell body. The axon leaves the cell body at the axon hillock and carries the impulse away to the swollen synaptic bulbs at its terminals.",
+  "rationales": [
+   "The axon hillock is where the axon leaves the cell body, so it comes after the cell body.",
+   "Dendrites receive signals before the cell body does, and the hillock comes before the axon.",
+   "The axon carries signals away from the cell body, so it cannot come first.",
+   "Correct. In through the dendrites and cell body, then out the hillock and axon to the bulb."
+  ]
+ },
+ {
+  "id": "m1-mc3-033",
+  "type": "mc",
+  "module": "m1",
+  "competency": "a-21",
+  "topic": "Tissues and Histology",
+  "dok": 3,
+  "stem": "A needle is pushed from the outside of the knee into the joint cavity. Which two body membranes does it pass, in order?",
+  "options": [
+   "Mucous membrane, then synovial membrane",
+   "Cutaneous membrane, then synovial membrane",
+   "Cutaneous membrane, then serous membrane",
+   "Serous membrane, then synovial membrane"
+  ],
+  "answer": 1,
+  "why": "The skin over the knee is the cutaneous membrane. The cavity of a freely movable joint is lined by the synovial membrane, so that is the last membrane before the cavity.",
+  "rationales": [
+   "Mucous membranes line tracts that open to the outside, not the surface of the knee.",
+   "Correct. Skin is the cutaneous membrane, and joint cavities are lined by synovial membrane.",
+   "Serous membranes line closed ventral body cavities, not joint cavities.",
+   "The outer surface is skin, a cutaneous membrane. Serous membranes do not cover the knee."
+  ]
+ },
+ {
+  "id": "m1-mc3-034",
+  "type": "mc",
+  "module": "m1",
+  "competency": "a-22",
+  "topic": "Integumentary",
+  "dok": 3,
+  "stem": "A burn destroys the epidermis and the full thickness of the dermis but spares everything deeper. Which tissue now forms the floor of the wound?",
+  "options": [
+   "Adipose tissue of the hypodermis",
+   "Dense irregular tissue of the dermis",
+   "Areolar tissue of the papillary layer",
+   "Stratified squamous tissue of the epidermis"
+  ],
+  "answer": 0,
+  "why": "Beneath the dermis lies the hypodermis, which is made mostly of adipose tissue. Once the epidermis and the full dermis are gone, the hypodermis is the exposed layer.",
+  "rationales": [
+   "Correct. The hypodermis lies under the dermis and is mostly adipose tissue.",
+   "Dense irregular tissue forms the deep dermis, which this burn destroyed.",
+   "The papillary layer is the superficial dermis, destroyed along with the rest of the dermis.",
+   "The epidermis is the most superficial layer, and it was destroyed first."
+  ]
+ },
+ {
+  "id": "m1-mc3-035",
+  "type": "mc",
+  "module": "m1",
+  "competency": "a-23",
+  "topic": "Integumentary",
+  "dok": 3,
+  "stem": "A scrape removes the stratum corneum, stratum granulosum, and stratum spinosum but spares the stratum basale. Which cells remain in place in the wound?",
+  "options": [
+   "Dead keratinized cells, tactile cells, and dendritic cells",
+   "Dividing keratinocytes, dendritic cells, and melanocytes",
+   "Tactile cells, dendritic cells, and lamellated corpuscles",
+   "Dividing keratinocytes, melanocytes, and tactile cells"
+  ],
+  "answer": 3,
+  "why": "The stratum basale holds the dividing keratinocytes along with melanocytes and tactile cells. Dendritic cells live mainly in the stratum spinosum, so most of them were removed with that layer.",
+  "rationales": [
+   "Dead keratinized cells form the stratum corneum, which was scraped away.",
+   "Dendritic cells sit mainly in the stratum spinosum, which the scrape removed.",
+   "Dendritic cells were lost with the spinosum, and lamellated corpuscles lie deep, in the hypodermis.",
+   "Correct. All three cell types sit in the stratum basale."
+  ]
+ },
+ {
+  "id": "m1-mc3-036",
+  "type": "mc",
+  "module": "m1",
+  "competency": "a-23",
+  "topic": "Integumentary",
+  "dok": 3,
+  "stem": "A splinter enters the palm and stops in the thin, clear layer just deep to the surface layer. Which stratum holds its tip, and which stratum lies directly beneath it?",
+  "options": [
+   "Stratum granulosum, with the stratum lucidum beneath it",
+   "Stratum spinosum, with the stratum basale beneath it",
+   "Stratum lucidum, with the stratum granulosum beneath it",
+   "Stratum lucidum, with the stratum spinosum beneath it"
+  ],
+  "answer": 2,
+  "why": "In thick skin, the clear layer just under the stratum corneum is the stratum lucidum. Deep to it is the stratum granulosum, then the stratum spinosum and stratum basale.",
+  "rationales": [
+   "This reverses them. The lucidum is superficial to the granulosum.",
+   "The stratum spinosum is not a clear layer, and it does not sit just under the surface layer.",
+   "Correct. The clear layer is the lucidum, and the granulosum lies just beneath it.",
+   "The stratum spinosum is two layers down, with the granulosum between it and the lucidum."
+  ]
+ },
+ {
+  "id": "m1-mc3-037",
+  "type": "mc",
+  "module": "m1",
+  "competency": "a-24",
+  "topic": "Integumentary",
+  "dok": 3,
+  "stem": "A light brush across a fingertip and firm, deep pressure on the palm are each sensed by a different corpuscle. Which pairing gives each receptor and where it sits?",
+  "options": [
+   "Meissner corpuscles in the reticular layer, and lamellated corpuscles in the dermal papillae",
+   "Lamellated corpuscles in the dermal papillae, and Meissner corpuscles deep in the hypodermis",
+   "Tactile cells in the stratum corneum, and Meissner corpuscles deep in the hypodermis",
+   "Meissner corpuscles in the dermal papillae, and lamellated corpuscles deep in the hypodermis"
+  ],
+  "answer": 3,
+  "why": "Meissner corpuscles sit in the dermal papillae of the papillary layer, just under the epidermis, where they pick up light touch. Lamellated corpuscles are large, onion-like endings that sit deep, in the hypodermis, and respond to pressure.",
+  "rationales": [
+   "Meissner corpuscles are in the papillary layer, not the reticular layer, and lamellated corpuscles are deep.",
+   "This swaps them. The large, onion-like lamellated corpuscles sit deep, not in the papillae.",
+   "Tactile cells sit in the stratum basale, not the corneum, and Meissner corpuscles are superficial.",
+   "Correct. Meissner corpuscles are superficial in the papillae, and lamellated corpuscles are deep."
+  ]
+ },
+ {
+  "id": "m1-mc3-038",
+  "type": "mc",
+  "module": "m1",
+  "competency": "a-24",
+  "topic": "Integumentary",
+  "dok": 3,
+  "stem": "The surface of the epidermis is shed and replaced constantly, yet a person's fingerprints stay the same for life. What explains this?",
+  "options": [
+   "The ridge pattern is set by the sweat glands of the reticular layer.",
+   "The ridge pattern is set by the dermal papillae, which are not shed.",
+   "The ridge pattern is set by the stratum corneum, which is never shed.",
+   "The ridge pattern is set by the hypodermis pressing up on the dermis."
+  ],
+  "answer": 1,
+  "why": "Fingerprint ridges are raised by the dermal papillae of the papillary layer pushing up into the epidermis. The dermis is not shed, so each new layer of epidermis forms over the same pattern.",
+  "rationales": [
+   "Sweat glands open along the ridges but do not shape them. The dermal papillae do.",
+   "Correct. The pattern is held in the papillary layer of the dermis, which stays in place.",
+   "The stratum corneum is the layer that is shed the most, so it cannot hold a lifelong pattern.",
+   "The hypodermis lies beneath the dermis and does not shape the epidermal ridges."
+  ]
+ },
+ {
+  "id": "m1-mc3-039",
+  "type": "mc",
+  "module": "m1",
+  "competency": "a-25",
+  "topic": "Integumentary",
+  "dok": 3,
+  "stem": "A crush injury destroys the nail matrix of one finger, but the rest of the nail unit is intact. What would you expect?",
+  "options": [
+   "The nail will not regrow normally, since the matrix makes the new nail cells.",
+   "Only the lunula is lost, and the nail body regrows as usual.",
+   "The nail will regrow from the hyponychium beneath its free edge.",
+   "The nail will regrow from the eponychium, which holds the dividing cells."
+  ],
+  "answer": 0,
+  "why": "The nail matrix, hidden under the skin fold at the proximal end of the nail, holds the dividing cells that produce new nail. Without it, there is no source of new nail cells.",
+  "rationales": [
+   "Correct. The matrix is the growth region, so losing it stops normal nail growth.",
+   "The lunula is the white crescent over the matrix. Losing the matrix affects the whole nail, not only the crescent.",
+   "The hyponychium is the skin under the free edge. It does not produce nail.",
+   "The eponychium is the cuticle, a skin fold over the proximal end of the nail, not its growth region."
+  ]
+ },
+ {
+  "id": "m1-mc3-040",
+  "type": "mc",
+  "module": "m1",
+  "competency": "a-25",
+  "topic": "Integumentary",
+  "dok": 3,
+  "stem": "During an exam, sweat beads on a student's palms, while body odor comes from the axillae. Which glands are responsible, and where does each duct open?",
+  "options": [
+   "Sebaceous glands opening onto the palm surface; apocrine glands opening into axillary hair follicles",
+   "Eccrine glands opening onto the palm surface; apocrine glands opening into axillary hair follicles",
+   "Eccrine glands opening into palm hair follicles; sebaceous glands opening onto the axillary surface",
+   "Apocrine glands opening onto the palm surface; eccrine glands opening into axillary hair follicles"
+  ],
+  "answer": 1,
+  "why": "The palms have many eccrine sweat glands, whose ducts open directly onto the skin surface. Axillary sweat comes from apocrine glands, whose ducts empty into hair follicles, and bacteria breaking down that secretion produce the odor.",
+  "rationales": [
+   "Sebaceous glands secrete oily sebum into hair follicles. They do not produce sweat on the palm.",
+   "Correct. Eccrine ducts open on the surface, and apocrine ducts open into hair follicles.",
+   "The palm is thick skin with no hair follicles, and sebaceous glands secrete oil, not sweat.",
+   "This swaps them. The palm glands are eccrine, and the axillary glands that empty into follicles are apocrine."
+  ]
+ },
+ {
+  "id": "m2-mc3-001",
+  "type": "mc",
+  "module": "m2",
+  "competency": "a-26",
+  "topic": "Bone Histology",
+  "dok": 3,
+  "stem": "Three cartilage slides show (1) chondrocytes in lacunae within a glassy matrix with no visible fibers, (2) chondrocytes surrounded by dark, branching fibers, and (3) chondrocytes in rows between thick bundles of collagen. Which sites match slides 1, 2, and 3, in that order?",
+  "options": [
+   "A tracheal ring, the pubic symphysis, and the epiglottis",
+   "The pubic symphysis, the epiglottis, and a tracheal ring",
+   "The epiglottis, a tracheal ring, and the pubic symphysis",
+   "A tracheal ring, the epiglottis, and the pubic symphysis"
+  ],
+  "answer": 3,
+  "why": "A glassy matrix with no visible fibers is hyaline cartilage, found in the tracheal rings. Dark branching fibers mark elastic cartilage, as in the epiglottis, and rows of chondrocytes between thick collagen bundles mark fibrocartilage, as in the pubic symphysis.",
+  "rationales": [
+   "The pubic symphysis has thick collagen bundles, so it is slide 3, and the epiglottis is slide 2.",
+   "The pubic symphysis is fibrocartilage, not the glassy hyaline cartilage of slide 1.",
+   "The epiglottis is elastic cartilage, so it matches the branching fibers of slide 2, not slide 1.",
+   "Correct. Hyaline in the trachea, elastic in the epiglottis, and fibrocartilage in the pubic symphysis."
+  ]
+ },
+ {
+  "id": "m2-mc3-002",
+  "type": "mc",
+  "module": "m2",
+  "competency": "a-27",
+  "topic": "Bone Histology",
+  "dok": 3,
+  "stem": "A slide of growing hyaline cartilage shows pairs of chondrocytes sharing single lacunae deep in the matrix, and flattened cells lining the inner perichondrium. Which growth mode does each feature show?",
+  "options": [
+   "The deep pairs show interstitial growth, and the perichondrium cells show appositional growth.",
+   "Both features show appositional growth, adding new cartilage at the outer surface.",
+   "Both features show interstitial growth, expanding the cartilage from within.",
+   "The deep pairs show appositional growth, and the perichondrium cells show interstitial growth."
+  ],
+  "answer": 0,
+  "why": "Interstitial growth comes from chondrocytes dividing inside the matrix, which leaves pairs of daughter cells in one lacuna. Appositional growth begins in the perichondrium, where cells lay down new cartilage at the outer surface.",
+  "rationales": [
+   "Correct. Dividing cells inside the matrix mean interstitial growth, and the perichondrium drives appositional growth.",
+   "Chondrocytes dividing deep in the matrix expand it from within, which is interstitial, not appositional.",
+   "Cells of the perichondrium add cartilage at the surface, which is appositional, not interstitial.",
+   "This reverses them. Appositional growth starts at the perichondrium, and interstitial growth happens deep inside."
+  ]
+ },
+ {
+  "id": "m2-mc3-003",
+  "type": "mc",
+  "module": "m2",
+  "competency": "a-28",
+  "topic": "Bone Histology",
+  "dok": 3,
+  "stem": "The phalanges of the fingers are small bones, yet they are classified as long bones. Why?",
+  "options": [
+   "Each sits in a limb, and every limb bone is a long bone.",
+   "Each forms within a tendon, the way the patella does.",
+   "Each has a spongy core between two thin compact plates.",
+   "Each has a shaft with two ends and is longer than it is wide."
+  ],
+  "answer": 3,
+  "why": "Shape class depends on shape, not size. A phalanx is longer than it is wide, with a shaft and two ends, so it is a long bone even though it is small.",
+  "rationales": [
+   "Location does not decide shape class. The carpals sit in a limb and are short bones.",
+   "Bones that form within a tendon are sesamoid bones, such as the patella.",
+   "Thin compact plates around a spongy core describe a flat bone, such as a skull bone.",
+   "Correct. Long bones are defined by being longer than wide with a shaft, not by their size."
+  ]
+ },
+ {
+  "id": "m2-mc3-004",
+  "type": "mc",
+  "module": "m2",
+  "competency": "a-29",
+  "topic": "Bone Histology",
+  "dok": 3,
+  "stem": "A clinician wants to collect blood-forming red marrow from an adult long bone. Which region should the needle reach?",
+  "options": [
+   "The medullary cavity of the diaphysis",
+   "The epiphyseal line at the metaphysis",
+   "The spongy bone of an epiphysis",
+   "The compact bone of the diaphysis wall"
+  ],
+  "answer": 2,
+  "why": "In an adult long bone, red marrow fills the spaces between the trabeculae of spongy bone in the epiphyses. The medullary cavity of the shaft holds yellow, fatty marrow instead.",
+  "rationales": [
+   "In an adult, the medullary cavity of the shaft holds yellow marrow, which is mostly fat.",
+   "The epiphyseal line is a thin line of bone left from the growth plate, not a marrow space.",
+   "Correct. Adult red marrow sits in the spongy bone of the epiphyses.",
+   "Compact bone is solid matrix built of osteons, with no marrow spaces."
+  ]
+ },
+ {
+  "id": "m2-mc3-005",
+  "type": "mc",
+  "module": "m2",
+  "competency": "a-30",
+  "topic": "Bone Histology",
+  "dok": 3,
+  "stem": "Trace a nutrient from a blood vessel in the periosteum to an osteocyte deep inside an osteon. Which path is correct?",
+  "options": [
+   "Perforating canal, lamellae, central canal, then the canaliculi",
+   "Central canal, perforating canal, lacuna, then the canaliculi",
+   "Perforating canal, central canal, canaliculi, then the lacuna",
+   "Canaliculi, perforating canal, central canal, then the lacuna"
+  ],
+  "answer": 2,
+  "why": "Perforating canals run crosswise from the periosteum into the bone and link to the central canals of osteons. From a central canal, tiny canaliculi carry materials out to the lacunae where osteocytes sit.",
+  "rationales": [
+   "Lamellae are rings of solid matrix, not channels, and the path has to end at the osteocyte's lacuna.",
+   "The perforating canal links the surface to the central canal, so it has to come first.",
+   "Correct. In through a perforating canal, along a central canal, out the canaliculi to the lacuna.",
+   "Canaliculi link lacunae to the central canal. They do not carry vessels in from the periosteum."
+  ]
+ },
+ {
+  "id": "m2-mc3-006",
+  "type": "mc",
+  "module": "m2",
+  "competency": "a-31",
+  "topic": "Bone Histology",
+  "dok": 3,
+  "stem": "A trabecula on a slide shows one very large cell with many nuclei sitting in a shallow pit, and a row of cuboidal cells lining fresh matrix nearby. A student says both cell types come from osteogenic cells. Which correction is right?",
+  "options": [
+   "Both are osteocytes, which form when osteoblasts are walled in by the matrix they secrete.",
+   "The large cell is an osteoblast from osteogenic cells, and the row is osteoclasts from a blood-cell line.",
+   "The large cell is an osteoclast from osteogenic cells, and the row is osteoblasts from a blood-cell line.",
+   "The large cell is an osteoclast from a blood-cell line, and the row is osteoblasts from osteogenic cells."
+  ],
+  "answer": 3,
+  "why": "The large cell with many nuclei in a pit is an osteoclast, which breaks down bone and comes from a blood-cell line. The cuboidal cells laying down new matrix are osteoblasts, made when osteogenic cells divide, so only the osteoblasts fit the student's claim.",
+  "rationales": [
+   "Osteocytes sit inside lacunae within the matrix, not on its surface, so neither cell here is an osteocyte.",
+   "This swaps the cells. The large cell with many nuclei is the osteoclast, and the row building matrix is osteoblasts.",
+   "The cells are named correctly, but their origins are swapped. Osteoclasts come from a blood-cell line, and osteoblasts come from osteogenic cells.",
+   "Correct. The osteoclast comes from a blood-cell line, and the osteoblasts come from osteogenic cells."
+  ]
+ },
+ {
+  "id": "m2-mc3-007",
+  "type": "mc",
+  "module": "m2",
+  "competency": "a-32",
+  "topic": "Bone Histology",
+  "dok": 3,
+  "stem": "A genetic condition stops chondrocytes in the zone of proliferation from dividing normally. Which bones would be most affected?",
+  "options": [
+   "The flat bones of the skull roof, while the long bones of the limbs form normally",
+   "Only the growth in width of long bones, beneath the periosteum",
+   "The long bones of the limbs, while the flat bones of the skull roof form normally",
+   "Every bone equally, because all bones form from a cartilage model"
+  ],
+  "answer": 2,
+  "why": "The zone of proliferation is part of the growth plate, where long bones lengthen by endochondral ossification. The flat bones of the skull roof form by intramembranous ossification, with no cartilage model or growth plate, so they are spared.",
+  "rationales": [
+   "This reverses them. The flat skull bones form without cartilage, so a cartilage defect spares them.",
+   "Growth in width is appositional growth under the periosteum and does not use the growth plate.",
+   "Correct. Long bones lengthen at the growth plate, while flat skull bones form within a membrane.",
+   "Not every bone forms from cartilage. The flat bones of the skull form by intramembranous ossification."
+  ]
+ },
+ {
+  "id": "m2-mc3-008",
+  "type": "mc",
+  "module": "m2",
+  "competency": "a-33",
+  "topic": "Axial Skeleton, Skull",
+  "dok": 3,
+  "stem": "A boxer breaks the bony nasal septum along its whole height. Which two bones form that bony partition, from top to bottom, and is each a cranial or a facial bone?",
+  "options": [
+   "The perpendicular plate of the ethmoid (cranial), then the vomer (facial)",
+   "The perpendicular plate of the ethmoid (facial), then the vomer (cranial)",
+   "The crista galli of the ethmoid (cranial), then the inferior nasal conchae (facial)",
+   "The paired nasal bones (facial), then the palatine bones (facial)"
+  ],
+  "answer": 0,
+  "why": "The upper part of the bony septum is the perpendicular plate of the ethmoid, and the lower part is the vomer. The ethmoid is one of the eight cranial bones even though it forms part of the nasal cavity, while the vomer is one of the fourteen facial bones.",
+  "rationales": [
+   "Correct. The perpendicular plate of the ethmoid sits above the vomer, and the ethmoid is cranial while the vomer is facial.",
+   "The bones are in the right order, but the classes are swapped. The ethmoid is a cranial bone and the vomer is a facial bone.",
+   "The crista galli projects up into the cranial cavity, and the inferior nasal conchae curl from the side walls of the nasal cavity. Neither forms the septum.",
+   "The nasal bones form the bridge of the nose, and the palatine bones help form the back of the hard palate. Neither forms the septum."
+  ]
+ },
+ {
+  "id": "m2-mc3-009",
+  "type": "mc",
+  "module": "m2",
+  "competency": "a-34",
+  "topic": "Axial Skeleton, Skull",
+  "dok": 3,
+  "stem": "The temporalis muscle attaches to the front process of the mandibular ramus, and the jaw joint forms at the back process. A fracture of the back process would most directly involve which joint and which temporal bone marking?",
+  "options": [
+   "The temporomandibular joint, where the coronoid process fits the mandibular fossa",
+   "The temporomandibular joint, where the condylar process fits the mastoid process",
+   "The atlanto-occipital joint, where the condylar process meets the occipital condyle",
+   "The temporomandibular joint, where the condylar process fits the mandibular fossa"
+  ],
+  "answer": 3,
+  "why": "The ramus has two processes. The front coronoid process anchors the temporalis, and the back condylar process has a head that fits into the mandibular fossa of the temporal bone at the temporomandibular joint.",
+  "rationales": [
+   "The coronoid process is the front process where the temporalis attaches, not the joint process.",
+   "The mastoid process is the bump behind the ear, a muscle attachment, not the jaw socket.",
+   "The atlanto-occipital joint is between the skull and the atlas, not the jaw.",
+   "Correct. The condylar process is the back process, and its head sits in the mandibular fossa."
+  ]
+ },
+ {
+  "id": "m2-mc3-010",
+  "type": "mc",
+  "module": "m2",
+  "competency": "a-35",
+  "topic": "Axial Skeleton, Skull",
+  "dok": 3,
+  "stem": "A clinician runs a finger along the sagittal suture of a newborn from front to back. Which fontanelle is at each end, and which suture meets the sagittal suture there?",
+  "options": [
+   "Sphenoidal fontanelle at the coronal suture; mastoid fontanelle at the lambdoid suture",
+   "Anterior fontanelle at the coronal suture; posterior fontanelle at the lambdoid suture",
+   "Anterior fontanelle at the squamous suture; posterior fontanelle at the lambdoid suture",
+   "Anterior fontanelle at the lambdoid suture; posterior fontanelle at the coronal suture"
+  ],
+  "answer": 1,
+  "why": "The anterior fontanelle lies where the frontal bone meets the two parietal bones, at the meeting point of the coronal and sagittal sutures. The posterior fontanelle lies where the parietal bones meet the occipital bone, at the meeting point of the sagittal and lambdoid sutures.",
+  "rationales": [
+   "The sphenoidal and mastoid fontanelles are on the sides of the skull, not on the midline.",
+   "Correct. The front end meets the coronal suture at the anterior fontanelle, and the back end meets the lambdoid suture at the posterior fontanelle.",
+   "The squamous suture is on the side of the skull and does not meet the sagittal suture.",
+   "This swaps them. The coronal suture is at the front and the lambdoid suture is at the back."
+  ]
+ },
+ {
+  "id": "m2-mc3-011",
+  "type": "mc",
+  "module": "m2",
+  "competency": "a-36",
+  "topic": "Axial Skeleton, Skull",
+  "dok": 3,
+  "stem": "A blow to the eye fractures the floor of the orbit, and orbital fat drops downward through the break. Into which space does it fall, and which bone forms most of that floor?",
+  "options": [
+   "The ethmoidal sinuses, with the ethmoid forming most of the floor",
+   "The maxillary sinus, with the maxilla forming most of the floor",
+   "The sphenoidal sinus, with the sphenoid forming most of the floor",
+   "The frontal sinus, with the frontal bone forming most of the floor"
+  ],
+  "answer": 1,
+  "why": "The orbital floor is formed mostly by the maxilla, and the maxillary sinus lies directly beneath it inside the maxilla. A break in the floor opens into that sinus.",
+  "rationales": [
+   "The ethmoid forms part of the medial wall, and its air cells lie medial to the orbit.",
+   "Correct. The maxilla forms most of the orbital floor, with the maxillary sinus right below it.",
+   "The sphenoid forms the back of the orbit, and its sinus lies behind the nasal cavity, not below the orbit.",
+   "The frontal bone forms the roof of the orbit, and the frontal sinus lies above the orbit, not below."
+  ]
+ },
+ {
+  "id": "m2-mc3-012",
+  "type": "mc",
+  "module": "m2",
+  "competency": "a-37",
+  "topic": "Axial Skeleton, Skull",
+  "dok": 3,
+  "stem": "A dentist injects anesthetic near the mandibular foramen to numb the lower teeth, and the patient's lower lip and chin also go numb. Which explanation fits?",
+  "options": [
+   "The nerve that enters the mandibular foramen sends a branch out the mental foramen.",
+   "The anesthetic spreads up through the foramen ovale into the cranial cavity.",
+   "The nerve that leaves the infraorbital foramen also supplies the lip and chin.",
+   "The nerve that enters the mental foramen sends a branch out the mandibular foramen."
+  ],
+  "answer": 0,
+  "why": "The nerve to the lower teeth enters the mandible at the mandibular foramen on the inner surface of the ramus and runs forward inside the bone. A branch leaves through the mental foramen to supply the chin and lower lip, so numbing the nerve upstream numbs both.",
+  "rationales": [
+   "Correct. The same nerve runs from the mandibular foramen to the mental foramen.",
+   "The foramen ovale is in the sphenoid. The numb chin is explained by the nerve's path through the mandible.",
+   "The infraorbital foramen is in the maxilla and serves the face below the eye, not the chin.",
+   "This reverses the path. The nerve enters at the mandibular foramen, and its branch exits at the mental foramen."
+  ]
+ },
+ {
+  "id": "m2-mc3-013",
+  "type": "mc",
+  "module": "m2",
+  "competency": "a-38",
+  "topic": "Axial Skeleton, Spine",
+  "dok": 3,
+  "stem": "An X-ray report notes a fracture of the 20th vertebra, counting down from the skull. Which vertebra is it, and how many vertebrae of its region lie below it?",
+  "options": [
+   "T12, with five lumbar vertebrae below it",
+   "L1, with four more lumbar vertebrae below it",
+   "L3, with two more lumbar vertebrae below it",
+   "L1, with five more lumbar vertebrae below it"
+  ],
+  "answer": 1,
+  "why": "There are 7 cervical and 12 thoracic vertebrae, which makes 19. The 20th is therefore L1, and since the lumbar region has five vertebrae, four more (L2 to L5) lie below it.",
+  "rationales": [
+   "T12 is the 19th vertebra, one above the fracture.",
+   "Correct. Seven cervical plus twelve thoracic is 19, so the 20th is L1, with L2 to L5 below it.",
+   "L3 would be the 22nd vertebra, not the 20th.",
+   "L1 is right, but the lumbar region has five vertebrae in all, so only four lie below L1."
+  ]
+ },
+ {
+  "id": "m2-mc3-014",
+  "type": "mc",
+  "module": "m2",
+  "competency": "a-39",
+  "topic": "Axial Skeleton, Spine",
+  "dok": 3,
+  "stem": "To relieve pressure on the spinal cord, a surgeon removes the laminae and spinous process of one vertebra. Which space does this open?",
+  "options": [
+   "The anulus fibrosus, exposing the nucleus pulposus",
+   "The transverse foramen, freeing the vertebral artery",
+   "The intervertebral foramen, freeing the spinal nerve",
+   "The vertebral foramen, by removing its posterior wall"
+  ],
+  "answer": 3,
+  "why": "The laminae and spinous process form the back of the vertebral arch, which encloses the vertebral foramen together with the body. Removing them opens the back of the vertebral foramen, where the spinal cord runs.",
+  "rationales": [
+   "The anulus fibrosus is the outer ring of a disc, which lies in front of the cord, not behind it.",
+   "Transverse foramina are in the transverse processes of cervical vertebrae, not behind the cord.",
+   "Intervertebral foramina are side openings between neighboring vertebrae, where spinal nerves exit.",
+   "Correct. The laminae and spinous process form the back wall of the vertebral foramen."
+  ]
+ },
+ {
+  "id": "m2-mc3-015",
+  "type": "mc",
+  "module": "m2",
+  "competency": "a-40",
+  "topic": "Axial Skeleton, Spine",
+  "dok": 3,
+  "stem": "Which feature would tell you that a loose cervical vertebra is C7 rather than C4?",
+  "options": [
+   "A long spinous process that can be felt at the base of the neck",
+   "Small, smooth facets on its body for the ribs",
+   "A hole in each of its transverse processes",
+   "A vertebral body, which the atlas does not have"
+  ],
+  "answer": 0,
+  "why": "C7 is the vertebra prominens, named for its long spinous process that you can feel at the base of the neck. Transverse foramina and a vertebral body are shared by C4 and C7, so they cannot tell the two apart.",
+  "rationales": [
+   "Correct. The long, easily felt spinous process sets C7 apart from C4.",
+   "Rib facets belong to thoracic vertebrae, so neither C4 nor C7 has them.",
+   "Every cervical vertebra has transverse foramina, so this does not separate C7 from C4.",
+   "Both C4 and C7 have bodies. Only the atlas lacks one."
+  ]
+ },
+ {
+  "id": "m2-mc3-016",
+  "type": "mc",
+  "module": "m2",
+  "competency": "a-41",
+  "topic": "Axial Skeleton, Spine",
+  "dok": 3,
+  "stem": "A patient has fractures of ribs 2, 9, and 12. Which statement correctly describes how each of these ribs attaches in front?",
+  "options": [
+   "Rib 2 reaches the sternum by its own cartilage, rib 9 not at all, and rib 12 through the cartilage above it.",
+   "Ribs 2 and 9 both reach the sternum by their own cartilage, and rib 12 does not reach it at all.",
+   "Rib 2 reaches the sternum by its own cartilage, rib 9 through the cartilage above it, and rib 12 not at all.",
+   "Rib 2 reaches the sternum through the cartilage above it, rib 9 by its own cartilage, and rib 12 not at all."
+  ],
+  "answer": 2,
+  "why": "Rib 2 is a true rib (pairs 1 to 7), attached directly by its own costal cartilage. Rib 9 is a false rib whose cartilage joins the cartilage of the rib above, and rib 12 is a floating rib with no anterior attachment.",
+  "rationales": [
+   "Rib 9 joins the cartilage above it, and rib 12 is a floating rib with no front attachment.",
+   "Rib 9 is a false rib, in pairs 8 to 12, so it has no cartilage of its own reaching the sternum.",
+   "Correct. A true rib, a false rib joined to the cartilage above, and a floating rib.",
+   "Rib 2 is a true rib with its own cartilage, while rib 9 is a false rib that lacks one."
+  ]
+ },
+ {
+  "id": "m2-mc3-017",
+  "type": "mc",
+  "module": "m2",
+  "competency": "a-42",
+  "topic": "Appendicular, Upper Extremity",
+  "dok": 3,
+  "stem": "After a clavicle fracture, the shoulder on that side sags downward and forward. Which explanation fits?",
+  "options": [
+   "The clavicle joins the medial border of the scapula to the vertebral column.",
+   "The clavicle anchors the rotator cuff muscles that hold the humerus up.",
+   "The clavicle is the strut that braces the scapula and limb against the sternum.",
+   "The clavicle forms the glenoid cavity that holds the head of the humerus."
+  ],
+  "answer": 2,
+  "why": "The clavicle is the only bony link between the upper limb and the axial skeleton, running from the manubrium to the acromion. When it breaks, the scapula and limb lose that brace and drop down and forward under their own weight.",
+  "rationales": [
+   "The medial border of the scapula has no joint with the vertebral column. Muscles hold the scapula in place.",
+   "The rotator cuff muscles arise from the scapula, not the clavicle.",
+   "Correct. The clavicle props the shoulder out from the sternum, so a break lets it drop.",
+   "The glenoid cavity is part of the scapula, not the clavicle."
+  ]
+ },
+ {
+  "id": "m2-mc3-018",
+  "type": "mc",
+  "module": "m2",
+  "competency": "a-43",
+  "topic": "Appendicular, Upper Extremity",
+  "dok": 3,
+  "stem": "An X-ray shows a fracture through the bony point at the tip of the elbow. Which bone is broken, and which humeral pit does that part fill when the elbow is fully straightened?",
+  "options": [
+   "The ulna, and it fills the olecranon fossa",
+   "The radius, and it fills the olecranon fossa",
+   "The humerus, and it fills the radial fossa",
+   "The ulna, and it fills the coronoid fossa"
+  ],
+  "answer": 0,
+  "why": "The bony point of the elbow is the olecranon, the proximal end of the ulna. When the elbow straightens, the olecranon swings into the olecranon fossa on the back of the distal humerus.",
+  "rationales": [
+   "Correct. The olecranon belongs to the ulna and fits into the olecranon fossa when the elbow is straight.",
+   "The olecranon is part of the ulna, not the radius.",
+   "The olecranon is part of the ulna, and the radial fossa receives the head of the radius in full flexion.",
+   "The coronoid fossa receives the coronoid process when the elbow bends, not when it straightens."
+  ]
+ },
+ {
+  "id": "m2-mc3-019",
+  "type": "mc",
+  "module": "m2",
+  "competency": "a-44",
+  "topic": "Appendicular, Upper Extremity",
+  "dok": 3,
+  "stem": "A patient has numbness in the thumb and index finger that gets worse when the wrist stays bent for long periods. Which structure is compressed, and what forms the tunnel it passes through?",
+  "options": [
+   "The ulnar nerve, in a tunnel formed between the radius and the ulna",
+   "The median nerve, in a tunnel formed between the metacarpals and phalanges",
+   "The median nerve, in a tunnel of carpal bones roofed by the flexor retinaculum",
+   "The radial nerve, in the radial groove on the back of the humerus"
+  ],
+  "answer": 2,
+  "why": "In carpal tunnel syndrome, the median nerve is squeezed in the carpal tunnel along with the flexor tendons. The carpal bones form the floor and sides of the tunnel, and the flexor retinaculum forms its roof.",
+  "rationales": [
+   "The ulnar nerve does not pass through the carpal tunnel, and the radius and ulna are forearm bones.",
+   "The nerve is right, but the carpal tunnel is formed by the carpal bones of the wrist, not the bones of the hand.",
+   "Correct. The median nerve runs through the carpal tunnel beneath the flexor retinaculum.",
+   "The radial groove is on the humerus, far from the wrist."
+  ]
+ },
+ {
+  "id": "m2-mc3-020",
+  "type": "mc",
+  "module": "m2",
+  "competency": "a-45",
+  "topic": "Appendicular Skeleton",
+  "dok": 3,
+  "stem": "Condyles and facets have smooth surfaces, while tuberosities and crests are rough. What explains the difference?",
+  "options": [
+   "Smooth markings occur only on long bones, and rough markings occur only on flat bones.",
+   "Smooth markings anchor tendons and ligaments, and rough markings form joints with cartilage.",
+   "Smooth markings are openings for vessels, and rough markings are depressions for nerves.",
+   "Smooth markings form joints with cartilage, and rough markings anchor tendons and ligaments."
+  ],
+  "answer": 3,
+  "why": "Condyles and facets are articular surfaces, covered with cartilage where one bone meets another, so they are smooth. Tuberosities and crests are projections where tendons and ligaments attach, and their rough surface gives those attachments a firm hold.",
+  "rationales": [
+   "Both kinds appear on many bone types. The femur, a long bone, has smooth condyles and a rough gluteal tuberosity.",
+   "This reverses them. Tuberosities and crests are the attachment sites.",
+   "Condyles and facets are articular surfaces, not openings, and tuberosities are projections, not depressions.",
+   "Correct. Articular surfaces are smooth for joints, and rough projections are attachment sites."
+  ]
+ },
+ {
+  "id": "m2-mc3-021",
+  "type": "mc",
+  "module": "m2",
+  "competency": "a-46",
+  "topic": "Appendicular, Lower Extremity",
+  "dok": 3,
+  "stem": "A forensic team examines a pelvis with a narrow pubic angle of about 60 degrees, a heart-shaped pelvic inlet, and a narrow greater sciatic notch. What is the most likely sex, and why?",
+  "options": [
+   "Male, because the male pubic angle is wider than the female angle",
+   "Male, because each of these features is narrower than in a typical female pelvis",
+   "Female, because a heart-shaped inlet is an adaptation for childbirth",
+   "Female, because a narrow pubic angle widens the pelvic outlet"
+  ],
+  "answer": 1,
+  "why": "A typical male pelvis has a narrow pubic angle, a heart-shaped inlet, and a narrow greater sciatic notch. A female pelvis has a broader pubic angle, a rounder inlet, and a wider sciatic notch, which together enlarge the birth canal.",
+  "rationales": [
+   "Male is right, but the male pubic angle is narrower than the female angle, not wider.",
+   "Correct. A narrow angle, a heart-shaped inlet, and a narrow notch all fit a male pelvis.",
+   "The female inlet is wider and rounder. A heart-shaped inlet is typical of a male pelvis.",
+   "A narrow pubic angle makes the outlet smaller, not larger, and it fits a male pelvis."
+  ]
+ },
+ {
+  "id": "m2-mc3-022",
+  "type": "mc",
+  "module": "m2",
+  "competency": "a-47",
+  "topic": "Appendicular, Lower Extremity",
+  "dok": 3,
+  "stem": "A student holds a loose femur with its patellar surface facing her and its head at the top, pointing to her left. Which side of the body is this femur from?",
+  "options": [
+   "The left side, because the greater trochanter points medially",
+   "The right side, because the linea aspera is facing her",
+   "The left side, because the head always points medially",
+   "The right side, because the head always points medially"
+  ],
+  "answer": 2,
+  "why": "The femoral head always points medially, toward the acetabulum. Facing the anterior surface is like facing a person, whose right side is on your left, so a head pointing to your left points toward the person's right, which is medial only for a left femur.",
+  "rationales": [
+   "The greater trochanter is on the lateral side. The head is the part that points medially.",
+   "The linea aspera is on the posterior surface, so it faces away from her when the patellar surface faces her.",
+   "Correct. The head points medially, and a femur seen from the front with its head pointing to your left is a left femur.",
+   "The rule about the head is right, but a right femur seen from the front has its head pointing to your right."
+  ]
+ },
+ {
+  "id": "m2-mc3-023",
+  "type": "mc",
+  "module": "m2",
+  "competency": "a-48",
+  "topic": "Appendicular, Lower Extremity",
+  "dok": 3,
+  "stem": "The head of the fibula sits just below the knee, yet the fibula is not part of the knee joint. Why?",
+  "options": [
+   "Its head meets the lateral side of the tibia below the knee and never touches the femur.",
+   "It lies on the medial side of the leg, too far from the femur to reach it.",
+   "Its head meets the lateral condyle of the femur, but outside the knee capsule.",
+   "It ends at the tibial tuberosity, which blocks it from reaching the knee."
+  ],
+  "answer": 0,
+  "why": "The head of the fibula articulates with the lateral side of the tibia, just below the knee. At the knee, the femur meets only the tibia, so the fibula stays outside that joint.",
+  "rationales": [
+   "Correct. The fibula joins the tibia, not the femur, so it is not part of the knee joint.",
+   "The fibula is the lateral bone of the leg. The tibia is the medial one.",
+   "The head of the fibula does not reach the femur at all. It meets the tibia.",
+   "The tibial tuberosity is on the front of the tibia and anchors the patellar ligament. It has nothing to do with the fibula."
+  ]
+ },
+ {
+  "id": "m2-mc3-024",
+  "type": "mc",
+  "module": "m2",
+  "competency": "a-49",
+  "topic": "Appendicular, Lower Extremity",
+  "dok": 3,
+  "stem": "Trace the bones along the lateral edge of the foot from the heel to the tip of the little toe. Which order is correct?",
+  "options": [
+   "Calcaneus, cuboid, fifth metatarsal, phalanges of the fifth toe",
+   "Talus, navicular, first metatarsal, phalanges of the great toe",
+   "Calcaneus, lateral cuneiform, fifth metatarsal, phalanges of the fifth toe",
+   "Calcaneus, navicular, cuboid, phalanges of the fifth toe"
+  ],
+  "answer": 0,
+  "why": "The calcaneus forms the heel, and the cuboid sits in front of it on the lateral side of the foot. The cuboid meets the fifth metatarsal, which leads to the phalanges of the little toe.",
+  "rationales": [
+   "Correct. Heel, cuboid, fifth metatarsal, then the phalanges of the little toe.",
+   "This path runs along the medial side of the foot, toward the great toe.",
+   "The cuneiforms meet metatarsals I to III. The cuboid is the tarsal that meets the fifth metatarsal.",
+   "The navicular is on the medial side, and this path skips the fifth metatarsal."
+  ]
+ },
+ {
+  "id": "m2-mc3-025",
+  "type": "mc",
+  "module": "m2",
+  "competency": "a-50",
+  "topic": "Articulations and Joints",
+  "dok": 3,
+  "stem": "A joint is classified functionally as a synarthrosis. Which structural classes could it belong to?",
+  "options": [
+   "Synovial, as long as its capsule is very tight",
+   "Fibrous or cartilaginous, but not synovial",
+   "Cartilaginous only, since cartilage blocks all motion",
+   "Fibrous only, since only fibrous joints are immovable"
+  ],
+  "answer": 1,
+  "why": "A synarthrosis is an immovable joint. Adult sutures are fibrous synarthroses, and the joint between the first rib and the manubrium is a cartilaginous synarthrosis, while every synovial joint is a freely movable diarthrosis.",
+  "rationales": [
+   "All synovial joints are diarthroses. A tight capsule does not make one immovable.",
+   "Correct. Fibrous joints such as sutures and cartilaginous joints such as the first rib to the manubrium can both be immovable.",
+   "Adult sutures are fibrous and immovable, so cartilaginous joints are not the only option.",
+   "The joint between the first rib and the manubrium is cartilaginous and is still immovable."
+  ]
+ },
+ {
+  "id": "m2-mc3-026",
+  "type": "mc",
+  "module": "m2",
+  "competency": "a-51",
+  "topic": "Articulations and Joints",
+  "dok": 3,
+  "stem": "In advanced gum disease, teeth loosen in their sockets. Which joint type is failing, and which tissue holds that joint together?",
+  "options": [
+   "A syndesmosis, held by an interosseous membrane",
+   "A gomphosis, held by the periodontal ligament",
+   "A suture, held by short fibers of dense tissue",
+   "A synchondrosis, held by a plate of hyaline cartilage"
+  ],
+  "answer": 1,
+  "why": "A tooth sits in its bony socket at a gomphosis, a fibrous joint. The periodontal ligament anchors the tooth to the socket, so damage to that ligament lets the tooth loosen.",
+  "rationales": [
+   "A syndesmosis joins bones by a ligament or sheet, such as the membrane between the radius and ulna.",
+   "Correct. A tooth in its socket is a gomphosis, held by the periodontal ligament.",
+   "Sutures are found only between bones of the skull, not between teeth and their sockets.",
+   "A synchondrosis joins bones with hyaline cartilage, as at a growth plate."
+  ]
+ },
+ {
+  "id": "m2-mc3-027",
+  "type": "mc",
+  "module": "m2",
+  "competency": "a-52",
+  "topic": "Articulations and Joints",
+  "dok": 3,
+  "stem": "An arthroscope is pushed from outside the knee into its joint cavity until it touches bone. Which order of synovial joint structures does it pass?",
+  "options": [
+   "Fibrous membrane, articular cartilage, synovial fluid, synovial membrane",
+   "Articular cartilage, synovial membrane, fibrous membrane, synovial fluid",
+   "Synovial membrane, fibrous membrane, synovial fluid, articular cartilage",
+   "Fibrous membrane, synovial membrane, synovial fluid, articular cartilage"
+  ],
+  "answer": 3,
+  "why": "The articular capsule has an outer fibrous membrane and an inner synovial membrane. Inside the capsule is the joint cavity filled with synovial fluid, and the bone ends are capped with articular cartilage.",
+  "rationales": [
+   "Articular cartilage caps the bone, so it is reached last, not second.",
+   "The cartilage lies on the bone at the center of the joint, so it cannot be reached first.",
+   "The fibrous membrane is the outer layer of the capsule, so it comes before the synovial membrane.",
+   "Correct. Outer capsule layer, inner capsule layer, the fluid-filled cavity, then the cartilage on the bone."
+  ]
+ },
+ {
+  "id": "m2-mc3-028",
+  "type": "mc",
+  "module": "m2",
+  "competency": "a-53",
+  "topic": "Articulations and Joints",
+  "dok": 3,
+  "stem": "During the forward swing of a kick, the thigh moves forward and the knee straightens. Which movements happen at the hip and at the knee?",
+  "options": [
+   "Extension at the hip and flexion at the knee",
+   "Flexion at the hip and extension at the knee",
+   "Abduction at the hip and extension at the knee",
+   "Flexion at the hip and flexion at the knee"
+  ],
+  "answer": 1,
+  "why": "Swinging the thigh forward decreases the angle between the thigh and the trunk, which is hip flexion. Straightening the knee increases the angle between the thigh and the leg, which is knee extension.",
+  "rationales": [
+   "Both are reversed. Swinging the thigh forward flexes the hip, and straightening the knee extends it.",
+   "Correct. The thigh swinging forward is hip flexion, and straightening the knee is extension.",
+   "Abduction moves the thigh out to the side, away from the midline, not forward.",
+   "The hip is flexing, but a knee that straightens is extending, not flexing."
+  ]
+ },
+ {
+  "id": "m2-mc3-029",
+  "type": "mc",
+  "module": "m2",
+  "competency": "a-54",
+  "topic": "Articulations and Joints",
+  "dok": 3,
+  "stem": "Three joints are tested. One turns the head to shake no, one lets the wrist bend forward, back, and side to side without spinning, and one lets the thigh swing in every direction and rotate. Which list names the joint types and axes, in that order?",
+  "options": [
+   "Pivot (one axis), condyloid (two axes), ball-and-socket (three axes)",
+   "Pivot (one axis), plane (two axes), condyloid (three axes)",
+   "Hinge (one axis), saddle (two axes), ball-and-socket (three axes)",
+   "Pivot (two axes), condyloid (one axis), ball-and-socket (three axes)"
+  ],
+  "answer": 0,
+  "why": "The atlantoaxial joint is a pivot joint that only rotates, around one axis. The radiocarpal joint at the wrist is a condyloid joint that moves around two axes, and the hip is a ball-and-socket joint that moves around three.",
+  "rationales": [
+   "Correct. Pivot, condyloid, and ball-and-socket, with one, two, and three axes.",
+   "The wrist is condyloid, not plane, and the hip is ball-and-socket, not condyloid.",
+   "Shaking the head no is rotation at a pivot, not a hinge, and the wrist is condyloid, not saddle.",
+   "The joint types are right, but a pivot moves around one axis and a condyloid joint around two."
+  ]
+ },
+ {
+  "id": "m2-mc3-030",
+  "type": "mc",
+  "module": "m2",
+  "competency": "a-55",
+  "topic": "Articulations and Joints",
+  "dok": 3,
+  "stem": "A pitcher's shoulder keeps dislocating. Imaging shows a torn rim of fibrocartilage around the edge of the glenoid cavity. Which structure is torn, and why does the tear make dislocation more likely?",
+  "options": [
+   "The medial meniscus, because it cushions the humeral head inside the glenoid cavity",
+   "The glenoid labrum, because it deepens the shallow socket that holds the humeral head",
+   "The rotator cuff, because its fibrocartilage forms the floor of the glenoid cavity",
+   "The acetabular labrum, because it deepens the socket that holds the humeral head"
+  ],
+  "answer": 1,
+  "why": "The glenoid labrum is a rim of fibrocartilage around the edge of the glenoid cavity that makes the shallow socket deeper. When it tears, the socket is even shallower, so the humeral head slips out more easily.",
+  "rationales": [
+   "The menisci are fibrocartilage pads that rest on the tibial condyles in the knee, not in the shoulder.",
+   "Correct. The glenoid labrum deepens the glenoid cavity, so a tear leaves the humeral head held less securely.",
+   "The rotator cuff is four muscles whose tendons wrap the joint. It is not fibrocartilage and does not form the socket.",
+   "The acetabular labrum rims the acetabulum of the hip, which holds the head of the femur, not the humerus."
+  ]
+ }
+]

@@ -1,0 +1,866 @@
+[
+ {
+  "id": "m3-tf-b-001",
+  "type": "tf",
+  "module": "m3",
+  "competency": "a-72",
+  "topic": "Muscle Structure",
+  "dok": 2,
+  "statement": "Moving inward from the epimysium, the next connective tissue sheath you reach is the **perimysium**, which wraps each fascicle.",
+  "term": "perimysium",
+  "isTrue": true,
+  "correct": [],
+  "why": "The epimysium wraps the whole muscle, and just inside it the perimysium wraps each fascicle. The endomysium lies deeper still, around each fiber."
+ },
+ {
+  "id": "m3-tf-b-002",
+  "type": "tf",
+  "module": "m3",
+  "competency": "a-72",
+  "topic": "Muscle Structure",
+  "dok": 3,
+  "statement": "A needle pushed into a muscle belly stops between two fibers inside one fascicle, so its tip sits in the **perimysium**.",
+  "term": "perimysium",
+  "isTrue": false,
+  "correct": [
+   "endomysium"
+  ],
+  "why": "The tip sits in the endomysium, the fine areolar sheath around each fiber. The needle passed through the epimysium and then the perimysium, which wraps the whole fascicle rather than the spaces between its fibers."
+ },
+ {
+  "id": "m3-tf-b-003",
+  "type": "tf",
+  "module": "m3",
+  "competency": "a-72",
+  "topic": "Muscle Structure",
+  "dok": 2,
+  "statement": "In a direct (fleshy) attachment, the **perimysium** of the muscle is fused to the periosteum of the bone.",
+  "term": "perimysium",
+  "isTrue": false,
+  "correct": [
+   "epimysium"
+  ],
+  "why": "In a direct attachment the epimysium, the outer sheath around the whole muscle, fuses with the periosteum. The perimysium is the sheath around each fascicle inside the muscle."
+ },
+ {
+  "id": "m3-tf-b-004",
+  "type": "tf",
+  "module": "m3",
+  "competency": "a-72",
+  "topic": "Muscle Structure",
+  "dok": 3,
+  "statement": "The pull of one muscle fiber deep inside a muscle reaches the bone because the endomysium, perimysium, and epimysium are continuous with each other and merge into the **tendon**.",
+  "term": "tendon",
+  "isTrue": true,
+  "correct": [],
+  "why": "The three sheaths are one continuous network that extends past the muscle as the tendon. Force from a single fiber passes outward through each sheath and then through the tendon to the bone."
+ },
+ {
+  "id": "m3-tf-b-005",
+  "type": "tf",
+  "module": "m3",
+  "competency": "a-73",
+  "topic": "Muscle Structure",
+  "dok": 2,
+  "statement": "The myofibril and the **myofilament** are the two levels of skeletal muscle organization that have no connective tissue sheath of their own.",
+  "term": "myofilament",
+  "isTrue": true,
+  "correct": [],
+  "why": "The whole muscle has the epimysium, each fascicle has the perimysium, and each fiber has the endomysium. Myofibrils and myofilaments sit inside the fiber and have no sheath of their own."
+ },
+ {
+  "id": "m3-tf-b-006",
+  "type": "tf",
+  "module": "m3",
+  "competency": "a-73",
+  "topic": "Muscle Structure",
+  "dok": 2,
+  "statement": "In the nested levels of skeletal muscle, the level that lies directly between the fascicle and the myofibril is the **myofilament**.",
+  "term": "myofilament",
+  "isTrue": false,
+  "correct": [
+   "muscle fiber",
+   "muscle fibers",
+   "muscle cell",
+   "fiber"
+  ],
+  "why": "The order is muscle, fascicle, muscle fiber, myofibril, myofilament, so the muscle fiber sits between the fascicle and the myofibril. Myofilaments are the smallest level, the thick and thin protein strands inside a myofibril."
+ },
+ {
+  "id": "m3-tf-b-007",
+  "type": "tf",
+  "module": "m3",
+  "competency": "a-73",
+  "topic": "Muscle Structure",
+  "dok": 3,
+  "statement": "An electron micrograph shows a long striped rod inside a muscle fiber, built of repeating units that each run from one Z disc to the next. This rod is a **fascicle**.",
+  "term": "fascicle",
+  "isTrue": false,
+  "correct": [
+   "myofibril",
+   "myofibrils"
+  ],
+  "why": "A rod of sarcomeres repeated end to end inside one fiber is a myofibril. A fascicle is a much larger bundle of whole muscle fibers wrapped in perimysium."
+ },
+ {
+  "id": "m3-tf-b-008",
+  "type": "tf",
+  "module": "m3",
+  "competency": "a-73",
+  "topic": "Muscle Structure",
+  "dok": 2,
+  "statement": "Moving inward from the whole muscle, the first level of organization that is a single cell is the **muscle fiber**.",
+  "term": "muscle fiber",
+  "isTrue": true,
+  "correct": [],
+  "why": "The whole muscle and each fascicle are groups of many cells. The muscle fiber is one long multinucleated cell, and the myofibrils and myofilaments below it are structures inside that cell."
+ },
+ {
+  "id": "m3-tf-b-009",
+  "type": "tf",
+  "module": "m3",
+  "competency": "a-74",
+  "topic": "Muscle Structure",
+  "dok": 2,
+  "statement": "In a triad, the narrow central tube flanked by two terminal cisternae is an inward extension of the **sarcoplasmic reticulum**.",
+  "term": "sarcoplasmic reticulum",
+  "isTrue": false,
+  "correct": [
+   "sarcolemma"
+  ],
+  "why": "The central tube is the T tubule, an inward extension of the sarcolemma. The sarcoplasmic reticulum supplies the two terminal cisternae on either side of it."
+ },
+ {
+  "id": "m3-tf-b-010",
+  "type": "tf",
+  "module": "m3",
+  "competency": "a-74",
+  "topic": "Muscle Structure",
+  "dok": 3,
+  "statement": "A toxin that damages only the terminal cisternae would disrupt the triads, because terminal cisternae are the enlarged end sacs of the **sarcoplasmic reticulum**.",
+  "term": "sarcoplasmic reticulum",
+  "isTrue": true,
+  "correct": [],
+  "why": "Terminal cisternae are enlarged ends of the sarcoplasmic reticulum. Each triad is one T tubule flanked by two of them, so damaging the cisternae breaks up every triad."
+ },
+ {
+  "id": "m3-tf-b-011",
+  "type": "tf",
+  "module": "m3",
+  "competency": "a-74",
+  "topic": "Muscle Structure",
+  "dok": 2,
+  "statement": "The many nuclei of a skeletal muscle fiber sit at the edge of the fiber, just under the **sarcolemma**.",
+  "term": "sarcolemma",
+  "isTrue": true,
+  "correct": [],
+  "why": "A skeletal muscle fiber is multinucleated, and its nuclei are pressed against the inner surface of the sarcolemma, the fiber's plasma membrane. The center of the fiber is filled with myofibrils."
+ },
+ {
+  "id": "m3-tf-b-012",
+  "type": "tf",
+  "module": "m3",
+  "competency": "a-74",
+  "topic": "Muscle Structure",
+  "dok": 3,
+  "statement": "A fatigue-resistant muscle looks deep red when cut, mainly because its sarcoplasm is rich in **glycosomes**.",
+  "term": "glycosomes",
+  "isTrue": false,
+  "correct": [
+   "myoglobin"
+  ],
+  "why": "The red color comes from myoglobin, a red pigment in the sarcoplasm that stores oxygen. Glycosomes are granules of stored glycogen and do not give muscle its red color."
+ },
+ {
+  "id": "m3-tf-b-013",
+  "type": "tf",
+  "module": "m3",
+  "competency": "a-75",
+  "topic": "Muscle Structure",
+  "dok": 2,
+  "statement": "The region of the sarcomere that contains only thin filaments is the **H zone**.",
+  "term": "H zone",
+  "isTrue": false,
+  "correct": [
+   "I band",
+   "I bands"
+  ],
+  "why": "The I band contains only thin filaments. The H zone, in the center of the A band, contains only thick filaments."
+ },
+ {
+  "id": "m3-tf-b-014",
+  "type": "tf",
+  "module": "m3",
+  "competency": "a-75",
+  "topic": "Muscle Structure",
+  "dok": 2,
+  "statement": "Moving across half a sarcomere from its border to its center, the zone of overlap is followed by the **H zone**.",
+  "term": "H zone",
+  "isTrue": true,
+  "correct": [],
+  "why": "The order from border to center is Z disc, I band, zone of overlap, H zone, then M line. The H zone begins where the thin filaments end."
+ },
+ {
+  "id": "m3-tf-b-015",
+  "type": "tf",
+  "module": "m3",
+  "competency": "a-75",
+  "topic": "Muscle Structure",
+  "dok": 3,
+  "statement": "A cross section through the edge of the A band, where each thick filament is surrounded by thin filaments, passes through the **H zone**.",
+  "term": "H zone",
+  "isTrue": false,
+  "correct": [
+   "zone of overlap",
+   "overlap zone",
+   "region of overlap"
+  ],
+  "why": "Where thick and thin filaments lie interleaved at each edge of the A band is the zone of overlap. A cut through the H zone would show thick filaments only."
+ },
+ {
+  "id": "m3-tf-b-016",
+  "type": "tf",
+  "module": "m3",
+  "competency": "a-75",
+  "topic": "Muscle Structure",
+  "dok": 3,
+  "statement": "When a muscle fiber shortens, the **A band** keeps the same width, because it is as wide as the thick filaments are long.",
+  "term": "A band",
+  "isTrue": true,
+  "correct": [],
+  "why": "The A band spans the full length of the thick filaments, and those filaments do not change length. The I band and H zone narrow instead as the thin filaments slide toward the center."
+ },
+ {
+  "id": "m3-tf-b-017",
+  "type": "tf",
+  "module": "m3",
+  "competency": "a-76",
+  "topic": "Muscle Structure",
+  "dok": 2,
+  "statement": "The protein that anchors the thin filaments and titin to the Z disc is **myomesin**.",
+  "term": "myomesin",
+  "isTrue": false,
+  "correct": [
+   "alpha-actinin",
+   "alpha actinin"
+  ],
+  "why": "Alpha-actinin anchors the thin filaments and titin at the Z disc. Myomesin sits at the M line, where it binds the thick filaments together."
+ },
+ {
+  "id": "m3-tf-b-018",
+  "type": "tf",
+  "module": "m3",
+  "competency": "a-76",
+  "topic": "Muscle Structure",
+  "dok": 2,
+  "statement": "The thin filament is made mainly of actin and is anchored at the **Z disc**.",
+  "term": "Z disc",
+  "isTrue": true,
+  "correct": [],
+  "why": "Thin filaments are made of actin and are anchored at the Z disc at each end of the sarcomere. Thick filaments are made of myosin and are joined at the M line."
+ },
+ {
+  "id": "m3-tf-b-019",
+  "type": "tf",
+  "module": "m3",
+  "competency": "a-76",
+  "topic": "Muscle Structure",
+  "dok": 3,
+  "statement": "A filament that has nebulin running along its length and tropomyosin and troponin lying on it is the **thick filament**.",
+  "term": "thick filament",
+  "isTrue": false,
+  "correct": [
+   "thin filament",
+   "thin filaments",
+   "actin filament"
+  ],
+  "why": "Nebulin, tropomyosin, and troponin all belong to the thin filament, which is made of actin and anchored at the Z disc. The thick filament is made of myosin, has no nebulin, and is anchored at the M line."
+ },
+ {
+  "id": "m3-tf-b-020",
+  "type": "tf",
+  "module": "m3",
+  "competency": "a-76",
+  "topic": "Muscle Structure",
+  "dok": 3,
+  "statement": "In Duchenne muscular dystrophy, fibers damage themselves with ordinary use because faulty **dystrophin** no longer links the thin filaments to the sarcolemma.",
+  "term": "dystrophin",
+  "isTrue": true,
+  "correct": [],
+  "why": "Dystrophin passes the force of contraction from the thin filaments out to the sarcolemma and connective tissue. Without a working dystrophin link, that force tears at the fiber instead."
+ },
+ {
+  "id": "m3-tf-b-021",
+  "type": "tf",
+  "module": "m3",
+  "competency": "a-77",
+  "topic": "Muscle Structure",
+  "dok": 2,
+  "statement": "Cardiac muscle is striated like skeletal muscle but involuntary like **smooth muscle**.",
+  "term": "smooth muscle",
+  "isTrue": true,
+  "correct": [],
+  "why": "Cardiac muscle shares striations with skeletal muscle and involuntary control with smooth muscle. Skeletal muscle is the only voluntary type."
+ },
+ {
+  "id": "m3-tf-b-022",
+  "type": "tf",
+  "module": "m3",
+  "competency": "a-77",
+  "topic": "Muscle Structure",
+  "dok": 2,
+  "statement": "Spindle-shaped cells with one central nucleus and no striations describe **cardiac muscle**.",
+  "term": "cardiac muscle",
+  "isTrue": false,
+  "correct": [
+   "smooth muscle"
+  ],
+  "why": "These are smooth muscle cells, which taper at both ends and lack striations. Cardiac muscle cells are short, branched, and striated, and they are joined by intercalated discs."
+ },
+ {
+  "id": "m3-tf-b-023",
+  "type": "tf",
+  "module": "m3",
+  "competency": "a-77",
+  "topic": "Muscle Structure",
+  "dok": 3,
+  "statement": "A slide shows short, branched, striated cells joined end to end by dark bands, with one central nucleus in each cell. This tissue is **skeletal muscle**.",
+  "term": "skeletal muscle",
+  "isTrue": false,
+  "correct": [
+   "cardiac muscle",
+   "cardiac"
+  ],
+  "why": "Short branched cells with one central nucleus, joined by intercalated discs, are cardiac muscle. Skeletal muscle fibers are long and cylindrical with many nuclei at the edge and no intercalated discs."
+ },
+ {
+  "id": "m3-tf-b-024",
+  "type": "tf",
+  "module": "m3",
+  "competency": "a-77",
+  "topic": "Muscle Structure",
+  "dok": 2,
+  "statement": "The muscle layer in the walls of the stomach, urinary bladder, and arteries is **smooth muscle**, while cardiac muscle is found only in the heart wall.",
+  "term": "smooth muscle",
+  "isTrue": true,
+  "correct": [],
+  "why": "Smooth muscle forms the contracting layer in the walls of hollow organs and blood vessels. Cardiac muscle makes up the myocardium and is found nowhere else."
+ },
+ {
+  "id": "m3-tf-b-025",
+  "type": "tf",
+  "module": "m3",
+  "competency": "a-78",
+  "topic": "Fascicle Arrangement",
+  "dok": 2,
+  "statement": "The pectoralis major, with a broad origin whose fascicles narrow onto a single tendon, is an example of a **pennate** muscle.",
+  "term": "pennate",
+  "isTrue": false,
+  "correct": [
+   "convergent"
+  ],
+  "why": "A broad origin that narrows to one tendon in a fan shape is the convergent pattern. A pennate muscle has short fascicles attached at an angle to a central tendon, like a feather."
+ },
+ {
+  "id": "m3-tf-b-026",
+  "type": "tf",
+  "module": "m3",
+  "competency": "a-78",
+  "topic": "Fascicle Arrangement",
+  "dok": 2,
+  "statement": "The orbicularis oris, with fascicles arranged in rings around the mouth, has a **circular** fascicle arrangement.",
+  "term": "circular",
+  "isTrue": true,
+  "correct": [],
+  "why": "Fascicles in concentric rings around an opening form the circular pattern, as in the orbicularis oris. Contracting the ring narrows or closes the opening."
+ },
+ {
+  "id": "m3-tf-b-027",
+  "type": "tf",
+  "module": "m3",
+  "competency": "a-78",
+  "topic": "Fascicle Arrangement",
+  "dok": 3,
+  "statement": "A surgeon planning a tendon transfer who needs a muscle built for power should look for a **pennate** muscle.",
+  "term": "pennate",
+  "isTrue": true,
+  "correct": [],
+  "why": "Pennate muscles pack many short fascicles at an angle around a central tendon. More fibers pulling on the tendon means more force, at the cost of a smaller range of motion."
+ },
+ {
+  "id": "m3-tf-b-028",
+  "type": "tf",
+  "module": "m3",
+  "competency": "a-78",
+  "topic": "Fascicle Arrangement",
+  "dok": 3,
+  "statement": "A fusiform muscle such as the biceps brachii has long fascicles and groups with the **pennate** muscles, favoring range of motion over power.",
+  "term": "pennate",
+  "isTrue": false,
+  "correct": [
+   "parallel"
+  ],
+  "why": "Fusiform muscles group with the parallel muscles, whose long fascicles shorten a large distance and favor range of motion. Pennate muscles favor power over range of motion."
+ },
+ {
+  "id": "m3-tf-b-029",
+  "type": "tf",
+  "module": "m3",
+  "competency": "a-79",
+  "topic": "Fascicle Arrangement",
+  "dok": 2,
+  "statement": "During elbow flexion by the biceps brachii, the triceps brachii relaxes and lengthens, acting as the **antagonist**.",
+  "term": "antagonist",
+  "isTrue": true,
+  "correct": [],
+  "why": "The biceps brachii is the agonist for elbow flexion. The triceps brachii opposes that movement, so it relaxes and stretches as the antagonist."
+ },
+ {
+  "id": "m3-tf-b-030",
+  "type": "tf",
+  "module": "m3",
+  "competency": "a-79",
+  "topic": "Fascicle Arrangement",
+  "dok": 2,
+  "statement": "The name sternocleidomastoid is based on the muscle's **action**.",
+  "term": "action",
+  "isTrue": false,
+  "correct": [
+   "origin and insertion",
+   "attachments",
+   "origins and insertions"
+  ],
+  "why": "Sternocleidomastoid is named for its origin and insertion: the sternum, the clavicle (cleido), and the mastoid process. Nothing in the name describes the movement it produces."
+ },
+ {
+  "id": "m3-tf-b-031",
+  "type": "tf",
+  "module": "m3",
+  "competency": "a-79",
+  "topic": "Fascicle Arrangement",
+  "dok": 3,
+  "statement": "When the deltoid abducts the arm, scapular muscles that contract to hold the scapula steady are fixators, a special kind of **antagonist**.",
+  "term": "antagonist",
+  "isTrue": false,
+  "correct": [
+   "synergist",
+   "synergists"
+  ],
+  "why": "A fixator is a special kind of synergist that holds the origin bone steady so the prime mover can pull efficiently. An antagonist opposes the movement and relaxes as the agonist contracts."
+ },
+ {
+  "id": "m3-tf-b-032",
+  "type": "tf",
+  "module": "m3",
+  "competency": "a-79",
+  "topic": "Fascicle Arrangement",
+  "dok": 3,
+  "statement": "The first words of rectus abdominis and transversus abdominis both come from fascicle **direction**, with rectus meaning straight and transversus meaning across.",
+  "term": "direction",
+  "isTrue": true,
+  "correct": [],
+  "why": "Rectus means the fascicles run parallel to the midline, and transversus means they run perpendicular to it. Abdominis, the second word in both names, gives the location."
+ },
+ {
+  "id": "m3-tf-b-033",
+  "type": "tf",
+  "module": "m3",
+  "competency": "a-80",
+  "topic": "Fascicle Arrangement",
+  "dok": 2,
+  "statement": "Standing on tiptoe, with the body weight lying between the ball of the foot and the calf muscles pulling up on the heel, uses a **second-class** lever.",
+  "term": "second-class",
+  "isTrue": true,
+  "correct": [],
+  "why": "The ball of the foot is the fulcrum, the calf muscles supply the effort at the heel, and the body weight is the load between them. A load in the middle makes a second-class lever."
+ },
+ {
+  "id": "m3-tf-b-034",
+  "type": "tf",
+  "module": "m3",
+  "competency": "a-80",
+  "topic": "Fascicle Arrangement",
+  "dok": 2,
+  "statement": "Nodding the head at the atlanto-occipital joint uses a **third-class** lever, because the fulcrum lies between the effort and the load.",
+  "term": "third-class",
+  "isTrue": false,
+  "correct": [
+   "first-class",
+   "first class"
+  ],
+  "why": "A fulcrum between the effort and the load makes a first-class lever. In a third-class lever the effort lies between the fulcrum and the load."
+ },
+ {
+  "id": "m3-tf-b-035",
+  "type": "tf",
+  "module": "m3",
+  "competency": "a-80",
+  "topic": "Fascicle Arrangement",
+  "dok": 3,
+  "statement": "Cracking a hard nut is easier with the back teeth because they sit closer to the jaw joint, which acts as the **effort** in this lever.",
+  "term": "effort",
+  "isTrue": false,
+  "correct": [
+   "fulcrum"
+  ],
+  "why": "The jaw joint is the fulcrum, the point the mandible turns around. The effort is the pull of the jaw-closing muscles, and placing the nut closer to the fulcrum means less effort is needed."
+ },
+ {
+  "id": "m3-tf-b-036",
+  "type": "tf",
+  "module": "m3",
+  "competency": "a-80",
+  "topic": "Fascicle Arrangement",
+  "dok": 3,
+  "statement": "Most body movements run on third-class levers, which work at a mechanical disadvantage but gain **speed** and range of motion.",
+  "term": "speed",
+  "isTrue": true,
+  "correct": [],
+  "why": "In a third-class lever the muscle inserts close to the joint, so a small shortening swings the far end of the bone through a wide, fast arc. The trade is that more effort is needed to move the load."
+ },
+ {
+  "id": "m3-tf-b-037",
+  "type": "tf",
+  "module": "m3",
+  "competency": "a-81",
+  "topic": "Blood",
+  "dok": 2,
+  "statement": "In a centrifuged tube of blood, the thin pale layer of leukocytes and platelets between the plasma and the erythrocytes is the **buffy coat**.",
+  "term": "buffy coat",
+  "isTrue": true,
+  "correct": [],
+  "why": "Spun blood separates into plasma on top, the thin buffy coat of leukocytes and platelets in the middle, and erythrocytes on the bottom."
+ },
+ {
+  "id": "m3-tf-b-038",
+  "type": "tf",
+  "module": "m3",
+  "competency": "a-81",
+  "topic": "Blood",
+  "dok": 2,
+  "statement": "Ranked from most to least abundant, the three plasma protein groups are albumin, then **globulins**, then fibrinogen.",
+  "term": "globulins",
+  "isTrue": true,
+  "correct": [],
+  "why": "Albumin makes up about 60 percent of the plasma proteins, the globulins about 35 percent, and fibrinogen about 4 percent. Fibrinogen is the largest single molecule but the smallest share."
+ },
+ {
+  "id": "m3-tf-b-039",
+  "type": "tf",
+  "module": "m3",
+  "competency": "a-81",
+  "topic": "Blood",
+  "dok": 3,
+  "statement": "In severe liver failure, the plasma proteins least directly affected are the **albumins**, because they are made by plasma cells rather than the liver.",
+  "term": "albumins",
+  "isTrue": false,
+  "correct": [
+   "gamma globulins",
+   "gamma globulin",
+   "antibodies",
+   "immunoglobulins"
+  ],
+  "why": "The gamma globulins (antibodies) are made by plasma cells, so they are least affected when the liver fails. Albumin is made in the liver, along with fibrinogen and the alpha and beta globulins."
+ },
+ {
+  "id": "m3-tf-b-040",
+  "type": "tf",
+  "module": "m3",
+  "competency": "a-81",
+  "topic": "Blood",
+  "dok": 3,
+  "statement": "A person who moves to a high altitude and gradually makes more red blood cells would show a higher **hematocrit** on a blood test.",
+  "term": "hematocrit",
+  "isTrue": true,
+  "correct": [],
+  "why": "The hematocrit is the percentage of blood volume made up of erythrocytes. Making more red cells raises that percentage."
+ },
+ {
+  "id": "m3-tf-b-041",
+  "type": "tf",
+  "module": "m3",
+  "competency": "a-82",
+  "topic": "Blood",
+  "dok": 2,
+  "statement": "The two agranulocytes are the lymphocyte and the **basophil**.",
+  "term": "basophil",
+  "isTrue": false,
+  "correct": [
+   "monocyte",
+   "monocytes"
+  ],
+  "why": "The agranulocytes are the lymphocyte and the monocyte. The basophil is a granulocyte, along with the neutrophil and eosinophil."
+ },
+ {
+  "id": "m3-tf-b-042",
+  "type": "tf",
+  "module": "m3",
+  "competency": "a-82",
+  "topic": "Blood",
+  "dok": 2,
+  "statement": "When the five leukocytes are listed from most to least numerous, the **monocyte** falls in the middle position.",
+  "term": "monocyte",
+  "isTrue": true,
+  "correct": [],
+  "why": "The order is neutrophils, lymphocytes, monocytes, eosinophils, basophils, so the monocyte is third of five."
+ },
+ {
+  "id": "m3-tf-b-043",
+  "type": "tf",
+  "module": "m3",
+  "competency": "a-82",
+  "topic": "Blood",
+  "dok": 3,
+  "statement": "A white cell on a smear has a large round nucleus that fills almost the whole cell, leaving only a thin rim of cytoplasm. This cell is a **monocyte**.",
+  "term": "monocyte",
+  "isTrue": false,
+  "correct": [
+   "lymphocyte",
+   "lymphocytes"
+  ],
+  "why": "A large round nucleus with a thin rim of cytoplasm marks a lymphocyte. A monocyte is larger, with a kidney-shaped nucleus and more cytoplasm."
+ },
+ {
+  "id": "m3-tf-b-044",
+  "type": "tf",
+  "module": "m3",
+  "competency": "a-82",
+  "topic": "Blood",
+  "dok": 3,
+  "statement": "Because a developing erythrocyte ejects its **nucleus**, the mature cell has more room for hemoglobin but cannot divide.",
+  "term": "nucleus",
+  "isTrue": true,
+  "correct": [],
+  "why": "A mature erythrocyte is anucleate, which frees space for hemoglobin. Without a nucleus or organelles it cannot divide or make new proteins."
+ },
+ {
+  "id": "m3-tf-b-045",
+  "type": "tf",
+  "module": "m3",
+  "competency": "a-83",
+  "topic": "Blood",
+  "dok": 2,
+  "statement": "The myeloid stem cell gives rise to every formed element except the **lymphocyte**.",
+  "term": "lymphocyte",
+  "isTrue": true,
+  "correct": [],
+  "why": "The hemocytoblast splits into the myeloid and lymphoid lines. Lymphocytes come from the lymphoid line, and the myeloid line makes all the other formed elements."
+ },
+ {
+  "id": "m3-tf-b-046",
+  "type": "tf",
+  "module": "m3",
+  "competency": "a-83",
+  "topic": "Blood",
+  "dok": 2,
+  "statement": "In erythropoiesis, the stage that comes immediately before the reticulocyte is the **erythroblast**.",
+  "term": "erythroblast",
+  "isTrue": false,
+  "correct": [
+   "normoblast",
+   "normoblasts"
+  ],
+  "why": "The sequence is proerythroblast, erythroblast, normoblast, reticulocyte, erythrocyte. The normoblast ejects its nucleus and becomes the reticulocyte, while the erythroblast comes one step earlier."
+ },
+ {
+  "id": "m3-tf-b-047",
+  "type": "tf",
+  "module": "m3",
+  "competency": "a-83",
+  "topic": "Blood",
+  "dok": 3,
+  "statement": "An adult's bone marrow sample is taken from the iliac crest of the hip bone because blood cells form in the **yellow bone marrow** found there.",
+  "term": "yellow bone marrow",
+  "isTrue": false,
+  "correct": [
+   "red bone marrow",
+   "red marrow"
+  ],
+  "why": "In adults, blood cells form in red bone marrow, found in the spongy bone of the axial skeleton, the girdles, and the proximal ends of the femur and humerus. Yellow bone marrow is mostly stored fat and normally does not make blood cells."
+ },
+ {
+  "id": "m3-tf-b-048",
+  "type": "tf",
+  "module": "m3",
+  "competency": "a-83",
+  "topic": "Blood",
+  "dok": 3,
+  "statement": "A giant marrow cell seen breaking its cytoplasm into thousands of fragments is a megakaryocyte of the **myeloid** line, making platelets.",
+  "term": "myeloid",
+  "isTrue": true,
+  "correct": [],
+  "why": "The megakaryocyte comes from the myeloid stem cell by way of the megakaryoblast. Its cytoplasm breaks into fragments that become platelets."
+ },
+ {
+  "id": "m3-tf-b-049",
+  "type": "tf",
+  "module": "m3",
+  "competency": "a-84",
+  "topic": "Blood",
+  "dok": 2,
+  "statement": "Thrombocytopenia and hemophilia both raise the risk of bleeding, but hemophilia affects a **clotting factor** rather than the platelets.",
+  "term": "clotting factor",
+  "isTrue": true,
+  "correct": [],
+  "why": "Thrombocytopenia is a low platelet count. Hemophilia is an inherited deficiency of a clotting factor, so blood clots slowly even with a normal platelet count."
+ },
+ {
+  "id": "m3-tf-b-050",
+  "type": "tf",
+  "module": "m3",
+  "competency": "a-84",
+  "topic": "Blood",
+  "dok": 3,
+  "statement": "A blood test shows a very high white cell count, and a marrow sample is packed with abnormal immature leukocytes that crowd out the other cell lines. This fits **leukopenia**.",
+  "term": "leukopenia",
+  "isTrue": false,
+  "correct": [
+   "leukemia"
+  ],
+  "why": "A cancer of white cell formation that fills the marrow with abnormal leukocytes is leukemia. Leukopenia is the opposite finding, a low white blood cell count."
+ },
+ {
+  "id": "m3-tf-b-051",
+  "type": "tf",
+  "module": "m3",
+  "competency": "a-84",
+  "topic": "Blood",
+  "dok": 3,
+  "statement": "A patient's hematocrit is well above normal and the blood is thick and slow-moving. These findings fit **anemia**.",
+  "term": "anemia",
+  "isTrue": false,
+  "correct": [
+   "polycythemia"
+  ],
+  "why": "Too many erythrocytes, with a high hematocrit and thick blood, is polycythemia. Anemia is the opposite problem, too few red cells or too little hemoglobin."
+ },
+ {
+  "id": "m3-tf-b-052",
+  "type": "tf",
+  "module": "m3",
+  "competency": "a-84",
+  "topic": "Blood",
+  "dok": 3,
+  "statement": "A child has painful blockages of small vessels in the hands and feet, and a smear shows many stiff, crescent-shaped red cells. This fits **sickle cell disease**.",
+  "term": "sickle cell disease",
+  "isTrue": true,
+  "correct": [],
+  "why": "In sickle cell disease, hemoglobin S makes erythrocytes stiff and sickle-shaped. These rigid cells jam small vessels and block blood flow."
+ },
+ {
+  "id": "m3-tf-b-053",
+  "type": "tf",
+  "module": "m3",
+  "competency": "a-95",
+  "topic": "Head and Neck Lab Muscles",
+  "dok": 2,
+  "statement": "On each side of the neck, the **sternocleidomastoid** runs diagonally and divides the neck into an anterior triangle and a posterior triangle.",
+  "term": "sternocleidomastoid",
+  "isTrue": true,
+  "correct": [],
+  "why": "The sternocleidomastoid crosses the side of the neck from the sternum and clavicle up to the mastoid process. The region in front of it is the anterior triangle and the region behind it is the posterior triangle."
+ },
+ {
+  "id": "m3-tf-b-054",
+  "type": "tf",
+  "module": "m3",
+  "competency": "a-95",
+  "topic": "Head and Neck Lab Muscles",
+  "dok": 2,
+  "statement": "The strap-like muscles that lie below the hyoid bone, such as the sternohyoid and omohyoid, are the **suprahyoid** muscles.",
+  "term": "suprahyoid",
+  "isTrue": false,
+  "correct": [
+   "infrahyoid",
+   "infrahyoids"
+  ],
+  "why": "Muscles below the hyoid bone are the infrahyoid (strap) muscles. The suprahyoid muscles, such as the digastric and mylohyoid, lie above the hyoid."
+ },
+ {
+  "id": "m3-tf-b-055",
+  "type": "tf",
+  "module": "m3",
+  "competency": "a-95",
+  "topic": "Head and Neck Lab Muscles",
+  "dok": 3,
+  "statement": "During hard breathing after a sprint, neck muscles that run from the cervical vertebrae down to the first two ribs help lift the rib cage. These muscles are the **sternocleidomastoids**.",
+  "term": "sternocleidomastoids",
+  "isTrue": false,
+  "correct": [
+   "scalenes",
+   "scalene muscles",
+   "scalene"
+  ],
+  "why": "Muscles running from the cervical vertebrae to the first and second ribs are the scalenes. The sternocleidomastoid also helps in forced breathing, but it runs from the sternum and clavicle to the mastoid process."
+ },
+ {
+  "id": "m3-tf-b-056",
+  "type": "tf",
+  "module": "m3",
+  "competency": "a-95",
+  "topic": "Head and Neck Lab Muscles",
+  "dok": 3,
+  "statement": "A muscle above the hyoid bone with an anterior belly attached to the mandible and a posterior belly attached near the mastoid process, joined by an intermediate tendon, is the **digastric**.",
+  "term": "digastric",
+  "isTrue": true,
+  "correct": [],
+  "why": "Digastric means two bellies. It is a suprahyoid muscle whose anterior and posterior bellies are joined by an intermediate tendon held to the hyoid bone."
+ },
+ {
+  "id": "m3-tf-b-057",
+  "type": "tf",
+  "module": "m3",
+  "competency": "a-96",
+  "topic": "Head and Neck Lab Muscles",
+  "dok": 2,
+  "statement": "The extraocular muscle that arises from the floor of the orbit, rather than from the back of the orbit, is the **inferior oblique**.",
+  "term": "inferior oblique",
+  "isTrue": true,
+  "correct": [],
+  "why": "The inferior oblique arises from the front of the orbital floor and runs back under the eyeball. The four rectus muscles arise from the common tendinous ring at the back of the orbit."
+ },
+ {
+  "id": "m3-tf-b-058",
+  "type": "tf",
+  "module": "m3",
+  "competency": "a-96",
+  "topic": "Head and Neck Lab Muscles",
+  "dok": 2,
+  "statement": "The thin muscle that lies on top of the superior rectus and inserts into the upper eyelid to raise it is the **orbicularis oculi**.",
+  "term": "orbicularis oculi",
+  "isTrue": false,
+  "correct": [
+   "levator palpebrae superioris",
+   "levator palpebrae"
+  ],
+  "why": "The levator palpebrae superioris lies above the superior rectus and raises the upper eyelid. The orbicularis oculi is a facial muscle that encircles the eye and closes the eyelids."
+ },
+ {
+  "id": "m3-tf-b-059",
+  "type": "tf",
+  "module": "m3",
+  "competency": "a-96",
+  "topic": "Head and Neck Lab Muscles",
+  "dok": 3,
+  "statement": "A patient whose right eye cannot turn outward toward the ear most likely has a weak right **medial rectus**.",
+  "term": "medial rectus",
+  "isTrue": false,
+  "correct": [
+   "lateral rectus"
+  ],
+  "why": "The lateral rectus, on the lateral side of the eyeball, turns the eye outward. The medial rectus, on the side toward the nose, turns the eye inward."
+ },
+ {
+  "id": "m3-tf-b-060",
+  "type": "tf",
+  "module": "m3",
+  "competency": "a-96",
+  "topic": "Head and Neck Lab Muscles",
+  "dok": 3,
+  "statement": "Two muscles at the top of the orbit both attach to the eyeball. The one that runs straight forward from the common tendinous ring, instead of looping through the trochlea, is the **superior rectus**.",
+  "term": "superior rectus",
+  "isTrue": true,
+  "correct": [],
+  "why": "The superior rectus runs straight forward from the common tendinous ring to the top of the eyeball. The superior oblique also attaches to the top of the eyeball, but its tendon passes through the trochlea, a pulley on the upper medial wall of the orbit."
+ }
+]

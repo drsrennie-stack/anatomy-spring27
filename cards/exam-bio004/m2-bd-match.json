@@ -1,0 +1,959 @@
+[
+ {
+  "id": "m2-bd-01",
+  "type": "bd",
+  "module": "m2",
+  "competency": "a-26",
+  "topic": "Bone Histology",
+  "dok": 3,
+  "prompt": "Compare the three types of cartilage. For each one, give its fiber content and at least two places you find it. Then describe how a chondrocyte is housed and fed, and explain why a torn meniscus heals so slowly.",
+  "checklist": [
+   {
+    "text": "Hyaline cartilage has fine collagen fibers and a smooth, glassy look",
+    "keywords": [
+     "hyaline"
+    ]
+   },
+   {
+    "text": "Hyaline locations: articular cartilage, costal cartilages, nose, airways",
+    "keywords": [
+     "articular",
+     "costal",
+     "trachea",
+     "airway",
+     "nose",
+     "nasal"
+    ]
+   },
+   {
+    "text": "Elastic cartilage has many elastic fibers, so it bends and springs back",
+    "keywords": [
+     "elastic fiber",
+     "elastic"
+    ]
+   },
+   {
+    "text": "Elastic locations: external ear and epiglottis",
+    "keywords": [
+     "external ear",
+     "outer ear",
+     "auricle",
+     "pinna",
+     "epiglottis",
+     "ear cartilage"
+    ]
+   },
+   {
+    "text": "Fibrocartilage has thick bundles of collagen fibers and absorbs shock",
+    "keywords": [
+     "fibrocartilage",
+     "thick collagen"
+    ]
+   },
+   {
+    "text": "Fibrocartilage locations: intervertebral discs, knee menisci, pubic symphysis",
+    "keywords": [
+     "intervertebral disc",
+     "disc",
+     "pubic symphysis",
+     "symphysis"
+    ]
+   },
+   {
+    "text": "Each chondrocyte sits in a lacuna in the matrix",
+    "keywords": [
+     "lacuna"
+    ]
+   },
+   {
+    "text": "Perichondrium, a dense connective tissue sheath, wraps most cartilage",
+    "keywords": [
+     "perichondrium"
+    ]
+   },
+   {
+    "text": "Cartilage is avascular, so nutrients diffuse slowly through the matrix and repair is slow",
+    "keywords": [
+     "avascular",
+     "no blood",
+     "diffus"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "m2-bd-02",
+  "type": "bd",
+  "module": "m2",
+  "competency": "a-36",
+  "topic": "Axial Skeleton, Skull",
+  "dok": 3,
+  "prompt": "Name the bones that build the orbit, the bony nasal septum, and the hard palate. Then locate the four paranasal sinuses by the bone each one sits in, and explain why an infection at the root of an upper tooth can spread into a sinus.",
+  "checklist": [
+   {
+    "text": "Orbit: frontal bone forms the roof, zygomatic the lateral wall, maxilla most of the floor",
+    "keywords": [
+     "zygomatic",
+     "roof",
+     "floor"
+    ]
+   },
+   {
+    "text": "Orbit also includes the sphenoid, ethmoid, lacrimal, and palatine, seven bones in all",
+    "keywords": [
+     "lacrimal",
+     "seven"
+    ]
+   },
+   {
+    "text": "Nasal septum: perpendicular plate of the ethmoid above, vomer below, septal cartilage in front",
+    "keywords": [
+     "perpendicular plate",
+     "vomer",
+     "septal cartilage"
+    ]
+   },
+   {
+    "text": "Hard palate: palatine processes of the maxillae in front, palatine bones behind",
+    "keywords": [
+     "palatine process",
+     "palatine bone",
+     "horizontal plate"
+    ]
+   },
+   {
+    "text": "Frontal sinus in the frontal bone above the orbits",
+    "keywords": [
+     "frontal sinus"
+    ]
+   },
+   {
+    "text": "Sphenoidal sinus in the body of the sphenoid, below the sella turcica",
+    "keywords": [
+     "sphenoidal sinus",
+     "sphenoid sinus"
+    ]
+   },
+   {
+    "text": "Ethmoidal sinuses (air cells) in the ethmoid between the orbits",
+    "keywords": [
+     "ethmoidal",
+     "ethmoid sinus",
+     "air cell"
+    ]
+   },
+   {
+    "text": "Maxillary sinus, the largest, in the body of the maxilla",
+    "keywords": [
+     "maxillary sinus",
+     "largest"
+    ]
+   },
+   {
+    "text": "The maxillary sinus floor sits just above the roots of the upper teeth",
+    "keywords": [
+     "above the roots",
+     "above the teeth",
+     "above the upper teeth",
+     "close to the roots",
+     "near the roots",
+     "thin bone",
+     "floor of the maxillary sinus",
+     "sinus floor",
+     "roots of the upper teeth",
+     "roots of the teeth"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "m2-bd-03",
+  "type": "bd",
+  "module": "m2",
+  "competency": "a-39",
+  "topic": "Axial Skeleton, Spine",
+  "dok": 3,
+  "prompt": "Walk around a typical vertebra from the body to the tip of the spinous process and name every part you pass, plus the openings it forms with its neighbors. Then describe the two parts of an intervertebral disc and trace how a herniated lumbar disc causes pain that runs down the leg.",
+  "checklist": [
+   {
+    "text": "Body (centrum), the thick weight-bearing front part",
+    "keywords": [
+     "centrum",
+     "weight-bearing",
+     "weight bearing",
+     "vertebral body"
+    ]
+   },
+   {
+    "text": "Pedicles connect the vertebral arch to the body",
+    "keywords": [
+     "pedicle"
+    ]
+   },
+   {
+    "text": "Laminae complete the arch behind",
+    "keywords": [
+     "lamina"
+    ]
+   },
+   {
+    "text": "Spinous process points back, transverse processes point out to the sides",
+    "keywords": [
+     "transverse"
+    ]
+   },
+   {
+    "text": "Superior and inferior articular processes join the vertebrae above and below",
+    "keywords": [
+     "articular process",
+     "facet"
+    ]
+   },
+   {
+    "text": "Vertebral foramen; stacked foramina form the vertebral canal around the spinal cord",
+    "keywords": [
+     "vertebral canal",
+     "spinal cord"
+    ]
+   },
+   {
+    "text": "Intervertebral foramina between two vertebrae let the spinal nerves out",
+    "keywords": [
+     "intervertebral foram",
+     "spinal nerve"
+    ]
+   },
+   {
+    "text": "Disc is fibrocartilage with a tough outer anulus fibrosus",
+    "keywords": [
+     "anulus",
+     "annulus"
+    ]
+   },
+   {
+    "text": "Soft gel core, the nucleus pulposus",
+    "keywords": [
+     "nucleus pulposus"
+    ]
+   },
+   {
+    "text": "Herniation: the nucleus pulposus pushes through a torn anulus and presses a nerve at the intervertebral foramen",
+    "keywords": [
+     "pushes through",
+     "push through",
+     "pushed through",
+     "squeez",
+     "bulges through",
+     "bulge through",
+     "presses on",
+     "press on",
+     "compresses",
+     "compressing",
+     "pinch",
+     "sciatic"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "m2-bd-04",
+  "type": "bd",
+  "module": "m2",
+  "competency": "a-42",
+  "topic": "Appendicular, Upper Extremity",
+  "dok": 3,
+  "prompt": "Trace the bony path from the sternum out to the shoulder socket, naming each joint and the marking at each end of the clavicle. Then name the markings on the front and back of the scapula, and explain why the shoulder moves so freely while the clavicle breaks so easily.",
+  "checklist": [
+   {
+    "text": "Sternal end of the clavicle meets the manubrium at the sternoclavicular joint",
+    "keywords": [
+     "sternoclavicular",
+     "manubrium",
+     "sternal end"
+    ]
+   },
+   {
+    "text": "The sternoclavicular joint is the only joint linking the upper limb to the axial skeleton",
+    "keywords": [
+     "only joint",
+     "only bony",
+     "only direct",
+     "axial"
+    ]
+   },
+   {
+    "text": "Acromial end of the clavicle meets the acromion at the acromioclavicular joint",
+    "keywords": [
+     "acromioclavicular",
+     "acromial end"
+    ]
+   },
+   {
+    "text": "Glenoid cavity of the scapula receives the head of the humerus",
+    "keywords": [
+     "glenoid"
+    ]
+   },
+   {
+    "text": "Spine of the scapula on the back, with the supraspinous fossa above and infraspinous fossa below",
+    "keywords": [
+     "supraspinous",
+     "infraspinous"
+    ]
+   },
+   {
+    "text": "Subscapular fossa on the front surface, facing the ribs",
+    "keywords": [
+     "subscapular"
+    ]
+   },
+   {
+    "text": "Coracoid process hooks forward below the clavicle",
+    "keywords": [
+     "coracoid"
+    ]
+   },
+   {
+    "text": "The scapula is held mainly by muscles, so the loose attachment gives a wide range of motion",
+    "keywords": [
+     "muscle",
+     "range of motion",
+     "mobil",
+     "loose attachment",
+     "loosely attached"
+    ]
+   },
+   {
+    "text": "The clavicle is a slender strut carrying force from arm to trunk, so a fall on an outstretched arm breaks it, often in the middle third",
+    "keywords": [
+     "strut",
+     "outstretched",
+     "middle third",
+     "fall on",
+     "brace",
+     "transmits force",
+     "carries force"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "m2-bd-05",
+  "type": "bd",
+  "module": "m2",
+  "competency": "a-44",
+  "topic": "Appendicular, Upper Extremity",
+  "dok": 3,
+  "prompt": "Name all eight carpals by row, in order from the thumb side. Then give the metacarpals and phalanges with their counts. Finally, locate the carpal tunnel, say what runs through it, and explain why a scaphoid fracture missed on the first X-ray is a concern.",
+  "checklist": [
+   {
+    "text": "Proximal row, thumb side first: scaphoid, lunate, triquetrum, pisiform",
+    "keywords": [
+     "scaphoid",
+     "lunate",
+     "triquetrum",
+     "pisiform"
+    ]
+   },
+   {
+    "text": "Distal row, thumb side first: trapezium, trapezoid, capitate, hamate",
+    "keywords": [
+     "trapezium",
+     "trapezoid",
+     "capitate",
+     "hamate"
+    ]
+   },
+   {
+    "text": "Trapezium meets the first metacarpal at the base of the thumb",
+    "keywords": [
+     "first metacarpal",
+     "base of the thumb",
+     "metacarpal 1"
+    ]
+   },
+   {
+    "text": "Five metacarpals form the palm, numbered 1 to 5 from the thumb",
+    "keywords": [
+     "metacarpal",
+     "palm"
+    ]
+   },
+   {
+    "text": "Fourteen phalanges: the thumb (pollex) has two, each finger has proximal, middle, and distal",
+    "keywords": [
+     "phalang",
+     "pollex",
+     "fourteen",
+     "14"
+    ]
+   },
+   {
+    "text": "Carpal tunnel on the palm side: carpal bones form the floor and walls, the flexor retinaculum forms the roof",
+    "keywords": [
+     "flexor retinaculum",
+     "transverse carpal ligament",
+     "roof"
+    ]
+   },
+   {
+    "text": "The median nerve and the flexor tendons pass through the tunnel",
+    "keywords": [
+     "median nerve",
+     "flexor tendon"
+    ]
+   },
+   {
+    "text": "The scaphoid has a poor blood supply, so a missed fracture may never heal properly",
+    "keywords": [
+     "blood supply",
+     "heal"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "m2-bd-06",
+  "type": "bd",
+  "module": "m2",
+  "competency": "a-45",
+  "topic": "Appendicular Skeleton",
+  "dok": 3,
+  "prompt": "Sort bone markings into three groups: projections, depressions, and openings. Describe each term you use and give a real example of it from a named bone. Then use the vocabulary to predict what you will find at the lateral epicondyle of the femur and the olecranon fossa of the humerus before you ever see them.",
+  "checklist": [
+   {
+    "text": "Tuberosity: a large, rough projection (deltoid or radial tuberosity)",
+    "keywords": [
+     "tuberosity"
+    ]
+   },
+   {
+    "text": "Condyle: a rounded articular knob; epicondyle: a raised area above it",
+    "keywords": [
+     "rounded articular",
+     "articular knob",
+     "rounded knob",
+     "rounded projection",
+     "rounded bump",
+     "occipital condyle",
+     "mandibular condyle",
+     "medial condyle",
+     "femoral condyle",
+     "tibial condyle"
+    ]
+   },
+   {
+    "text": "Other projections such as a process, crest, spine, or trochanter (mastoid process, iliac crest, greater trochanter)",
+    "keywords": [
+     "process",
+     "crest",
+     "trochanter",
+     "spine"
+    ]
+   },
+   {
+    "text": "Fossa: a shallow basin, a depression (mandibular fossa)",
+    "keywords": [
+     "basin",
+     "shallow depression",
+     "mandibular fossa",
+     "iliac fossa",
+     "supraspinous fossa",
+     "infraspinous fossa",
+     "subscapular fossa",
+     "coronoid fossa",
+     "radial fossa",
+     "cranial fossa"
+    ]
+   },
+   {
+    "text": "Sulcus: a groove, a depression (intertubercular sulcus)",
+    "keywords": [
+     "sulcus",
+     "groove"
+    ]
+   },
+   {
+    "text": "Foramen: a hole through bone for vessels or nerves (mental foramen, nutrient foramen)",
+    "keywords": [
+     "foramen",
+     "foramina",
+     "hole"
+    ]
+   },
+   {
+    "text": "Canal, meatus, or fissure as other openings (carotid canal, external acoustic meatus, superior orbital fissure)",
+    "keywords": [
+     "meatus",
+     "canal",
+     "fissure"
+    ]
+   },
+   {
+    "text": "Lateral epicondyle of the femur: a bump just above the lateral condyle that meets the tibia",
+    "keywords": [
+     "above the lateral condyle",
+     "above the condyle",
+     "above a condyle"
+    ]
+   },
+   {
+    "text": "Olecranon fossa: a basin on the back of the humerus that receives the olecranon of the ulna",
+    "keywords": [
+     "receives the olecranon",
+     "olecranon of the ulna",
+     "olecranon process",
+     "back of the humerus",
+     "posterior humerus",
+     "posterior side of the humerus",
+     "posterior surface of the humerus",
+     "back of the distal humerus"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "m2-bd-07",
+  "type": "bd",
+  "module": "m2",
+  "competency": "a-49",
+  "topic": "Appendicular, Lower Extremity",
+  "dok": 3,
+  "prompt": "Name all seven tarsals and say where each one sits in the foot, then give the metatarsals and phalanges with their counts. Trace how body weight moves from the tibia into the foot, and explain what the three arches do and what changes when a person has flat feet.",
+  "checklist": [
+   {
+    "text": "Talus articulates with the tibia and fibula and takes the weight of the leg",
+    "keywords": [
+     "talus"
+    ]
+   },
+   {
+    "text": "Calcaneus, the heel bone and largest tarsal, sits under the talus",
+    "keywords": [
+     "calcaneus",
+     "heel"
+    ]
+   },
+   {
+    "text": "Navicular sits in front of the talus on the medial side",
+    "keywords": [
+     "navicular"
+    ]
+   },
+   {
+    "text": "Cuboid sits on the lateral side, in front of the calcaneus",
+    "keywords": [
+     "cuboid"
+    ]
+   },
+   {
+    "text": "Three cuneiforms articulate with metatarsals I, II, and III",
+    "keywords": [
+     "cuneiform"
+    ]
+   },
+   {
+    "text": "Five metatarsals, numbered I to V from the great toe",
+    "keywords": [
+     "five metatarsal",
+     "5 metatarsal",
+     "i to v",
+     "i-v",
+     "1 to 5",
+     "numbered from the great toe",
+     "first metatarsal"
+    ]
+   },
+   {
+    "text": "Fourteen phalanges: the great toe (hallux) has two and lacks a middle phalanx, the other toes have three",
+    "keywords": [
+     "fourteen",
+     "14",
+     "hallux",
+     "no middle phalanx",
+     "two phalanges",
+     "2 phalanges",
+     "three phalanges",
+     "3 phalanges"
+    ]
+   },
+   {
+    "text": "Weight from the talus spreads back to the heel and forward to the heads of the metatarsals",
+    "keywords": [
+     "heads of the metatarsals",
+     "metatarsal heads",
+     "ball of the foot",
+     "forward"
+    ]
+   },
+   {
+    "text": "Medial and lateral longitudinal arches plus the transverse arch spread weight and absorb shock",
+    "keywords": [
+     "longitudinal",
+     "transverse arch"
+    ]
+   },
+   {
+    "text": "In flat feet the medial longitudinal arch drops and the inner sole touches the floor",
+    "keywords": [
+     "arch drops",
+     "arch collapse",
+     "arch falls",
+     "arches drop",
+     "arches collapse",
+     "arches fall",
+     "fallen arch",
+     "collapsed arch",
+     "inner sole",
+     "sole touches",
+     "whole sole",
+     "arch flattens",
+     "flattened arch",
+     "loss of the arch"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "m2-bd-08",
+  "type": "bd",
+  "module": "m2",
+  "competency": "a-52",
+  "topic": "Articulations and Joints",
+  "dok": 3,
+  "prompt": "Build a synovial joint from the bone ends outward, naming each layer and what it is made of. Then add the accessory structures (ligaments, menisci, labra, bursae, tendon sheaths) and say where you would find each. Finish by explaining why a joint held in a cast for several weeks becomes stiff.",
+  "checklist": [
+   {
+    "text": "Articular cartilage, made of hyaline cartilage, caps the bone ends",
+    "keywords": [
+     "articular cartilage",
+     "hyaline"
+    ]
+   },
+   {
+    "text": "Joint cavity filled with synovial fluid",
+    "keywords": [
+     "joint cavity",
+     "synovial cavity",
+     "synovial fluid"
+    ]
+   },
+   {
+    "text": "Synovial membrane, the inner layer of the capsule, secretes the fluid",
+    "keywords": [
+     "synovial membrane"
+    ]
+   },
+   {
+    "text": "Fibrous membrane, the outer layer, is dense irregular connective tissue attached to the periosteum",
+    "keywords": [
+     "fibrous membrane",
+     "fibrous capsule",
+     "dense irregular",
+     "periosteum"
+    ]
+   },
+   {
+    "text": "Ligaments inside the capsule (cruciates) are intracapsular; outside it (fibular collateral) are extracapsular",
+    "keywords": [
+     "intracapsular",
+     "extracapsular",
+     "cruciate",
+     "collateral"
+    ]
+   },
+   {
+    "text": "Menisci (articular discs) of fibrocartilage in the knee",
+    "keywords": [
+     "knee",
+     "articular disc",
+     "temporomandibular"
+    ]
+   },
+   {
+    "text": "Labrum, a fibrocartilage rim deepening the socket at the shoulder and hip",
+    "keywords": [
+     "shoulder",
+     "glenoid",
+     "acetabul",
+     "hip joint",
+     "the hip",
+     "and hip"
+    ]
+   },
+   {
+    "text": "Bursae cushion where tendons rub over bone; a tendon sheath wraps a tendon in a tight space such as the wrist",
+    "keywords": [
+     "rub",
+     "friction",
+     "cushion",
+     "wrist",
+     "tight space",
+     "wraps a tendon",
+     "wraps the tendon",
+     "around a tendon",
+     "around tendons"
+    ]
+   },
+   {
+    "text": "Articular cartilage is avascular and is fed by synovial fluid that movement circulates",
+    "keywords": [
+     "avascular",
+     "nourish",
+     "nutrient",
+     "circulat"
+    ]
+   },
+   {
+    "text": "In a cast, unused connective tissue tightens and the cartilage loses the nourishment movement brings",
+    "keywords": [
+     "tighten",
+     "shorten",
+     "lose nourish",
+     "loses nourish",
+     "lost nourish",
+     "less nourish",
+     "not circulat",
+     "no movement",
+     "lack of movement",
+     "without movement",
+     "adhesion",
+     "contracture"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "m2-match-01",
+  "type": "matching",
+  "module": "m2",
+  "competency": "a-37",
+  "topic": "Axial Skeleton, Skull",
+  "title": "Skull opening to what passes through it",
+  "pairs": [
+   {
+    "left": "Foramen magnum",
+    "right": "Spinal cord, where it continues from the medulla (occipital bone)"
+   },
+   {
+    "left": "Optic canal",
+    "right": "Optic nerve (CN II), through the sphenoid at the back of the orbit"
+   },
+   {
+    "left": "Carotid canal",
+    "right": "Internal carotid artery, through the temporal bone into the cranium"
+   },
+   {
+    "left": "Jugular foramen",
+    "right": "Internal jugular vein, between the temporal and occipital bones"
+   },
+   {
+    "left": "Stylomastoid foramen",
+    "right": "Facial nerve leaving the underside of the temporal bone"
+   },
+   {
+    "left": "Hypoglossal canal",
+    "right": "Cranial nerve XII, through the occipital bone near its condyles"
+   },
+   {
+    "left": "Foramen ovale",
+    "right": "Branch of the trigeminal nerve to the lower jaw, through the sphenoid"
+   },
+   {
+    "left": "Cribriform foramina",
+    "right": "Olfactory nerve filaments (CN I), through the ethmoid"
+   },
+   {
+    "left": "Mental foramen",
+    "right": "Nerve and vessels to the chin and lower lip, through the mandible"
+   },
+   {
+    "left": "Infraorbital foramen",
+    "right": "Nerve to the face below the eye, through the maxilla"
+   }
+  ]
+ },
+ {
+  "id": "m2-bd-09",
+  "type": "bd",
+  "module": "m2",
+  "competency": "a-48",
+  "topic": "Appendicular, Lower Extremity",
+  "dok": 3,
+  "prompt": "You are handed one loose leg bone. Explain how you would decide whether it is the tibia or the fibula, naming the markings of each bone from the knee end down to the ankle end. Then explain why a broken fibula is usually less serious for standing and walking than a broken tibia.",
+  "checklist": [
+   {
+    "text": "Tibia is the thick, medial, weight-bearing shin bone",
+    "keywords": [
+     "thick",
+     "thicker",
+     "larger",
+     "weight-bearing",
+     "weight bearing",
+     "shin bone",
+     "medial bone",
+     "medial leg bone"
+    ]
+   },
+   {
+    "text": "Medial and lateral condyles of the tibia meet the condyles of the femur at the knee",
+    "keywords": [
+     "condyle"
+    ]
+   },
+   {
+    "text": "Intercondylar eminence rises between the tibial condyles",
+    "keywords": [
+     "intercondylar eminence",
+     "eminence"
+    ]
+   },
+   {
+    "text": "Tibial tuberosity on the front anchors the patellar ligament",
+    "keywords": [
+     "tibial tuberosity",
+     "tuberosity",
+     "patellar ligament"
+    ]
+   },
+   {
+    "text": "Sharp anterior border (crest) of the tibia is the shin felt under the skin",
+    "keywords": [
+     "anterior border",
+     "anterior crest",
+     "shin"
+    ]
+   },
+   {
+    "text": "Distal tibia: medial malleolus, with the fibular notch on its lateral side",
+    "keywords": [
+     "medial malleolus",
+     "fibular notch"
+    ]
+   },
+   {
+    "text": "Fibula is slender and lateral, stays out of the knee joint, and has a head just below the knee",
+    "keywords": [
+     "head of the fibula",
+     "fibular head",
+     "slender",
+     "thinner",
+     "thin bone",
+     "lateral bone",
+     "lateral leg bone",
+     "not part of the knee",
+     "not in the knee",
+     "out of the knee"
+    ]
+   },
+   {
+    "text": "Lateral malleolus, the distal fibula, forms the outer ankle bump",
+    "keywords": [
+     "lateral malleolus"
+    ]
+   },
+   {
+    "text": "The tibia carries weight from femur to talus while the fibula does not, so losing the fibula matters less (it can even be used for a graft)",
+    "keywords": [
+     "not bear",
+     "doesn't bear",
+     "does not bear",
+     "no weight",
+     "non-weight",
+     "graft"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "m2-bd-10",
+  "type": "bd",
+  "module": "m2",
+  "competency": "a-53",
+  "topic": "Articulations and Joints",
+  "dok": 3,
+  "prompt": "Starting from anatomical position, list the movements allowed at synovial joints, pairing each movement with its opposite and describing what it does. Include gliding, the angular and rotational movements, and the special movements. Then describe what happens at the shoulder when you raise your arm out to the side until it is overhead and lower it again.",
+  "checklist": [
+   {
+    "text": "Gliding: one flat surface slides on another with no change in angle",
+    "keywords": [
+     "glide",
+     "slide",
+     "sliding",
+     "slides",
+     "no change in angle",
+     "flat surface"
+    ]
+   },
+   {
+    "text": "Flexion decreases the angle between bones and extension increases it; hyperextension goes past anatomical position",
+    "keywords": [
+     "extension",
+     "decreases the angle"
+    ]
+   },
+   {
+    "text": "Abduction moves away from the midline and adduction moves toward it",
+    "keywords": [
+     "abduction",
+     "adduction"
+    ]
+   },
+   {
+    "text": "Circumduction: the distal end traces a circle while the proximal end stays fixed",
+    "keywords": [
+     "circumduction"
+    ]
+   },
+   {
+    "text": "Rotation: a bone turns around its own long axis, as when shaking the head no",
+    "keywords": [
+     "rotate",
+     "long axis",
+     "own axis",
+     "shaking the head",
+     "turns around"
+    ]
+   },
+   {
+    "text": "Pronation turns the palm posteriorly as the radius crosses over the ulna; supination turns it anteriorly",
+    "keywords": [
+     "pronation",
+     "supination"
+    ]
+   },
+   {
+    "text": "Dorsiflexion lifts the toes up; plantar flexion points them down",
+    "keywords": [
+     "dorsiflexion",
+     "plantar flexion"
+    ]
+   },
+   {
+    "text": "Inversion turns the sole medially; eversion turns it laterally",
+    "keywords": [
+     "inversion",
+     "eversion"
+    ]
+   },
+   {
+    "text": "Elevation and depression, protraction and retraction, and opposition of the thumb",
+    "keywords": [
+     "elevation",
+     "depression",
+     "protraction",
+     "retraction",
+     "opposition"
+    ]
+   },
+   {
+    "text": "Raising the arm to the side is abduction and lowering it is adduction, at the ball-and-socket glenohumeral joint",
+    "keywords": [
+     "ball and socket",
+     "ball-and-socket",
+     "glenohumeral"
+    ]
+   }
+  ]
+ }
+]

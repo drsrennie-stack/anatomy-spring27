@@ -1,0 +1,878 @@
+[
+ {
+  "id": "m2-tf-a-001",
+  "type": "tf",
+  "module": "m2",
+  "competency": "a-26",
+  "topic": "Bone Histology",
+  "dok": 2,
+  "statement": "The external ear and the epiglottis are built from **elastic cartilage**, which lets them bend and spring back to shape.",
+  "term": "elastic cartilage",
+  "isTrue": true,
+  "correct": [],
+  "why": "Elastic cartilage holds a network of elastic fibers, so it bends and recoils. It forms the external ear and the epiglottis."
+ },
+ {
+  "id": "m2-tf-a-002",
+  "type": "tf",
+  "module": "m2",
+  "competency": "a-26",
+  "topic": "Bone Histology",
+  "dok": 2,
+  "statement": "The intervertebral discs and the menisci of the knee are made of **hyaline cartilage**.",
+  "term": "hyaline cartilage",
+  "isTrue": false,
+  "correct": [
+   "fibrocartilage",
+   "fibrous cartilage"
+  ],
+  "why": "Intervertebral discs and knee menisci are fibrocartilage, which has thick collagen fibers that resist compression. Hyaline cartilage is the glassy type found at the ends of long bones, in the airways and in the costal cartilages."
+ },
+ {
+  "id": "m2-tf-a-003",
+  "type": "tf",
+  "module": "m2",
+  "competency": "a-26",
+  "topic": "Bone Histology",
+  "dok": 3,
+  "statement": "Cartilage heals slowly after an injury because it has no **perichondrium** of its own.",
+  "term": "perichondrium",
+  "isTrue": false,
+  "correct": [
+   "blood vessels",
+   "blood supply",
+   "blood vessel"
+  ],
+  "why": "Cartilage heals slowly because it has no blood vessels of its own, so repair materials arrive only by slow diffusion. The perichondrium is the connective tissue sheath that wraps most cartilage, and most cartilage does have one."
+ },
+ {
+  "id": "m2-tf-a-004",
+  "type": "tf",
+  "module": "m2",
+  "competency": "a-26",
+  "topic": "Bone Histology",
+  "dok": 2,
+  "statement": "On a slide, the matrix of hyaline cartilage looks smooth and glassy, while the matrix of fibrocartilage shows thick bundles of **collagen** fibers.",
+  "term": "collagen",
+  "isTrue": true,
+  "correct": [],
+  "why": "Hyaline cartilage has fine collagen fibers that give its matrix a smooth, glassy look. Fibrocartilage is packed with thick collagen bundles, which you can see between its chondrocytes and which make it tough."
+ },
+ {
+  "id": "m2-tf-a-005",
+  "type": "tf",
+  "module": "m2",
+  "competency": "a-27",
+  "topic": "Bone Histology",
+  "dok": 2,
+  "statement": "Bone uses the same growth names as cartilage, so a long bone that gets wider as new layers form beneath its periosteum is growing by **appositional** growth.",
+  "term": "appositional",
+  "isTrue": true,
+  "correct": [],
+  "why": "Appositional growth adds new tissue at a covered surface: beneath the perichondrium in cartilage and beneath the periosteum in bone, which makes a bone wider. Interstitial growth works from within, as at the epiphyseal plate, where a bone grows longer."
+ },
+ {
+  "id": "m2-tf-a-006",
+  "type": "tf",
+  "module": "m2",
+  "competency": "a-27",
+  "topic": "Bone Histology",
+  "dok": 2,
+  "statement": "In interstitial growth, cartilage expands from within as **osteoblasts** divide inside the matrix.",
+  "term": "osteoblasts",
+  "isTrue": false,
+  "correct": [
+   "chondrocytes",
+   "chondrocyte"
+  ],
+  "why": "Interstitial growth comes from chondrocytes dividing inside the cartilage matrix. Osteoblasts are bone-building cells, not cartilage cells."
+ },
+ {
+  "id": "m2-tf-a-007",
+  "type": "tf",
+  "module": "m2",
+  "competency": "a-27",
+  "topic": "Bone Histology",
+  "dok": 3,
+  "statement": "Fibrocartilage has no perichondrium, so a knee meniscus cannot grow by **interstitial** growth.",
+  "term": "interstitial",
+  "isTrue": false,
+  "correct": [
+   "appositional",
+   "appositional growth"
+  ],
+  "why": "Without a perichondrium, a meniscus cannot use appositional growth, which starts from the perichondrium. Interstitial growth comes from chondrocytes inside the matrix and does not need a perichondrium."
+ },
+ {
+  "id": "m2-tf-a-008",
+  "type": "tf",
+  "module": "m2",
+  "competency": "a-27",
+  "topic": "Bone Histology",
+  "dok": 3,
+  "statement": "If the chondrocytes deep inside a piece of hyaline cartilage die but the perichondrium around it stays intact, the cartilage can still grow by **appositional** growth.",
+  "term": "appositional",
+  "isTrue": true,
+  "correct": [],
+  "why": "Appositional growth starts from the perichondrium at the outer surface, so it can continue as long as the perichondrium is intact. Interstitial growth would stop because it depends on the chondrocytes inside the matrix."
+ },
+ {
+  "id": "m2-tf-a-009",
+  "type": "tf",
+  "module": "m2",
+  "competency": "a-28",
+  "topic": "Bone Histology",
+  "dok": 2,
+  "statement": "A vertebra, a rib, and a carpal are classified as irregular, flat, and **short** bones, in that order.",
+  "term": "short",
+  "isTrue": true,
+  "correct": [],
+  "why": "Vertebrae are irregular bones, ribs are flat bones, and carpals are short bones because they are roughly cube-shaped."
+ },
+ {
+  "id": "m2-tf-a-010",
+  "type": "tf",
+  "module": "m2",
+  "competency": "a-28",
+  "topic": "Bone Histology",
+  "dok": 2,
+  "statement": "Because it forms inside a tendon, the patella is classified as a **short** bone.",
+  "term": "short",
+  "isTrue": false,
+  "correct": [
+   "sesamoid",
+   "sesamoid bone"
+  ],
+  "why": "A bone that forms within a tendon is a sesamoid bone, and the patella is the classic example. Short bones are cube-shaped bones like the carpals and tarsals."
+ },
+ {
+  "id": "m2-tf-a-011",
+  "type": "tf",
+  "module": "m2",
+  "competency": "a-28",
+  "topic": "Bone Histology",
+  "dok": 3,
+  "statement": "The sternum and the hip bone both have broad surfaces, but only the sternum is a flat bone, while the hip bone is an **irregular** bone.",
+  "term": "irregular",
+  "isTrue": true,
+  "correct": [],
+  "why": "Shape class depends on the whole shape, not just a broad surface. The sternum is flat, while the hip bone has a complex shape and is classified as irregular, like the vertebrae."
+ },
+ {
+  "id": "m2-tf-a-012",
+  "type": "tf",
+  "module": "m2",
+  "competency": "a-28",
+  "topic": "Bone Histology",
+  "dok": 2,
+  "statement": "The parietal bones and most other bones of the skull roof are classified as **irregular** bones.",
+  "term": "irregular",
+  "isTrue": false,
+  "correct": [
+   "flat",
+   "flat bones",
+   "flat bone"
+  ],
+  "why": "Most skull bones, including the parietal bones, are flat bones, along with the sternum and ribs. Irregular bones are complex shapes like the vertebrae and hip bones."
+ },
+ {
+  "id": "m2-tf-a-013",
+  "type": "tf",
+  "module": "m2",
+  "competency": "a-29",
+  "topic": "Bone Histology",
+  "dok": 3,
+  "statement": "A drill entering the middle of an adult femur's shaft from the outside passes through the periosteum, compact bone, and endosteum before it reaches **yellow marrow**.",
+  "term": "yellow marrow",
+  "isTrue": true,
+  "correct": [],
+  "why": "The periosteum covers the outside, compact bone forms the wall of the shaft, and the endosteum lines the medullary cavity. In an adult, the medullary cavity holds yellow marrow."
+ },
+ {
+  "id": "m2-tf-a-014",
+  "type": "tf",
+  "module": "m2",
+  "competency": "a-29",
+  "topic": "Bone Histology",
+  "dok": 2,
+  "statement": "The **metaphysis** is the expanded end of a long bone that is capped by articular cartilage at the joint.",
+  "term": "metaphysis",
+  "isTrue": false,
+  "correct": [
+   "epiphysis",
+   "epiphyses"
+  ],
+  "why": "The epiphysis is the expanded end capped by articular cartilage. The metaphysis lies between the diaphysis and the epiphysis and holds the growth plate or its remnant."
+ },
+ {
+  "id": "m2-tf-a-015",
+  "type": "tf",
+  "module": "m2",
+  "competency": "a-29",
+  "topic": "Bone Histology",
+  "dok": 3,
+  "statement": "An adult X-ray that shows an **epiphyseal plate** at the end of a long bone tells the clinician the bone has stopped growing in length.",
+  "term": "epiphyseal plate",
+  "isTrue": false,
+  "correct": [
+   "epiphyseal line",
+   "epiphyseal lines"
+  ],
+  "why": "An epiphyseal line, the remnant of the growth plate, shows that growth in length has ended. An epiphyseal plate is the cartilage growth plate of a bone that is still growing."
+ },
+ {
+  "id": "m2-tf-a-016",
+  "type": "tf",
+  "module": "m2",
+  "competency": "a-29",
+  "topic": "Bone Histology",
+  "dok": 2,
+  "statement": "In an adult long bone, the spongy bone of the epiphyses holds **red marrow**, while the medullary cavity of the shaft holds yellow marrow.",
+  "term": "red marrow",
+  "isTrue": true,
+  "correct": [],
+  "why": "Red marrow fills the spaces between the trabeculae of spongy bone in the epiphyses. The medullary cavity of an adult shaft holds yellow, fatty marrow."
+ },
+ {
+  "id": "m2-tf-a-017",
+  "type": "tf",
+  "module": "m2",
+  "competency": "a-30",
+  "topic": "Bone Histology",
+  "dok": 3,
+  "statement": "Each osteon needs a central canal at its core because the osteocytes buried in hard matrix depend on nearby **blood vessels**.",
+  "term": "blood vessels",
+  "isTrue": true,
+  "correct": [],
+  "why": "The central canal carries blood vessels and nerves. Hard bone matrix blocks diffusion, so osteocytes must be close to a vessel to survive."
+ },
+ {
+  "id": "m2-tf-a-018",
+  "type": "tf",
+  "module": "m2",
+  "competency": "a-30",
+  "topic": "Bone Histology",
+  "dok": 2,
+  "statement": "The **central canal** runs crosswise through compact bone and links the canals of neighboring osteons.",
+  "term": "central canal",
+  "isTrue": false,
+  "correct": [
+   "perforating canal",
+   "Volkmann canal",
+   "perforating canals",
+   "Volkmann's canal"
+  ],
+  "why": "The perforating (Volkmann) canal runs crosswise and links neighboring osteons. The central canal runs lengthwise at the core of each osteon."
+ },
+ {
+  "id": "m2-tf-a-019",
+  "type": "tf",
+  "module": "m2",
+  "competency": "a-30",
+  "topic": "Bone Histology",
+  "dok": 3,
+  "statement": "The trabeculae of spongy bone line up along lines of **stress**, which gives the ends of long bones strength with less weight.",
+  "term": "stress",
+  "isTrue": true,
+  "correct": [],
+  "why": "Trabeculae are not random. They follow the lines of stress, so spongy bone is strong where force is applied while staying light."
+ },
+ {
+  "id": "m2-tf-a-020",
+  "type": "tf",
+  "module": "m2",
+  "competency": "a-30",
+  "topic": "Bone Histology",
+  "dok": 3,
+  "statement": "Osteocytes deep in compact bone depend on **lamellae** to pass nutrients and wastes between their lacunae and the central canal.",
+  "term": "lamellae",
+  "isTrue": false,
+  "correct": [
+   "canaliculi",
+   "canaliculus"
+  ],
+  "why": "Canaliculi are the tiny channels that link lacunae to each other and to the central canal. Lamellae are the concentric rings of matrix around the central canal."
+ },
+ {
+  "id": "m2-tf-a-021",
+  "type": "tf",
+  "module": "m2",
+  "competency": "a-31",
+  "topic": "Bone Histology",
+  "dok": 2,
+  "statement": "The osteogenic cell, osteoblast, and osteocyte form one developmental line, while the **osteoclast** comes from a blood-cell line.",
+  "term": "osteoclast",
+  "isTrue": true,
+  "correct": [],
+  "why": "Osteogenic cells divide to make osteoblasts, which become osteocytes once walled in by matrix. The osteoclast is the one bone cell that comes from a blood-cell line."
+ },
+ {
+  "id": "m2-tf-a-022",
+  "type": "tf",
+  "module": "m2",
+  "competency": "a-31",
+  "topic": "Bone Histology",
+  "dok": 3,
+  "statement": "On a bone slide, a single cell sitting in a lacuna between lamellae and linked to its neighbors by canaliculi is an **osteoblast**.",
+  "term": "osteoblast",
+  "isTrue": false,
+  "correct": [
+   "osteocyte",
+   "osteocytes"
+  ],
+  "why": "A cell walled into a lacuna and linked by canaliculi is an osteocyte, which maintains the matrix. An osteoblast builds new matrix at a bone surface and becomes an osteocyte once it is surrounded."
+ },
+ {
+  "id": "m2-tf-a-023",
+  "type": "tf",
+  "module": "m2",
+  "competency": "a-31",
+  "topic": "Bone Histology",
+  "dok": 3,
+  "statement": "In a patient whose bones are thinning because matrix is broken down faster than it is rebuilt, the overactive bone cell is the **osteoblast**.",
+  "term": "osteoblast",
+  "isTrue": false,
+  "correct": [
+   "osteoclast",
+   "osteoclasts"
+  ],
+  "why": "The osteoclast is the large, multinucleated cell that resorbs bone matrix, so too much osteoclast activity thins bone. The osteoblast does the opposite job and builds new matrix."
+ },
+ {
+  "id": "m2-tf-a-024",
+  "type": "tf",
+  "module": "m2",
+  "competency": "a-31",
+  "topic": "Bone Histology",
+  "dok": 3,
+  "statement": "A weight lifter's bones become denser over years of training because **osteoblasts** add matrix where mechanical stress is greatest.",
+  "term": "osteoblasts",
+  "isTrue": true,
+  "correct": [],
+  "why": "Bone remodels in response to load. Osteoblasts lay down new matrix where stress is greatest, so repeated heavy loading makes bone denser."
+ },
+ {
+  "id": "m2-tf-a-025",
+  "type": "tf",
+  "module": "m2",
+  "competency": "a-32",
+  "topic": "Bone Histology",
+  "dok": 2,
+  "statement": "The flat bones of the skull form by **intramembranous** ossification, directly within a sheet of connective tissue with no cartilage model.",
+  "term": "intramembranous",
+  "isTrue": true,
+  "correct": [],
+  "why": "Intramembranous ossification builds bone directly within a fibrous membrane. Endochondral ossification is the route that replaces a hyaline cartilage model."
+ },
+ {
+  "id": "m2-tf-a-026",
+  "type": "tf",
+  "module": "m2",
+  "competency": "a-32",
+  "topic": "Bone Histology",
+  "dok": 2,
+  "statement": "Moving from the epiphysis toward the diaphysis, the zone of hypertrophy comes directly after the zone of **calcification**.",
+  "term": "calcification",
+  "isTrue": false,
+  "correct": [
+   "proliferation",
+   "zone of proliferation"
+  ],
+  "why": "From epiphysis to diaphysis the zones are resting cartilage, proliferation, hypertrophy, calcification, and ossification, so the zone of proliferation comes directly before hypertrophy. The zone of calcification comes after hypertrophy, where the matrix hardens."
+ },
+ {
+  "id": "m2-tf-a-027",
+  "type": "tf",
+  "module": "m2",
+  "competency": "a-32",
+  "topic": "Bone Histology",
+  "dok": 3,
+  "statement": "A child's growth plate shows up as a dark gap on an X-ray because it is made of **fibrocartilage**, which is not mineralized like bone.",
+  "term": "fibrocartilage",
+  "isTrue": false,
+  "correct": [
+   "hyaline cartilage",
+   "hyaline"
+  ],
+  "why": "The epiphyseal plate is a disc of hyaline cartilage, which is not mineralized and so looks like a gap. Fibrocartilage forms structures such as intervertebral discs and menisci."
+ },
+ {
+  "id": "m2-tf-a-028",
+  "type": "tf",
+  "module": "m2",
+  "competency": "a-32",
+  "topic": "Bone Histology",
+  "dok": 3,
+  "statement": "A fracture that runs through a child's growth plate is serious because it can slow or stop the bone from growing in **length**.",
+  "term": "length",
+  "isTrue": true,
+  "correct": [],
+  "why": "The epiphyseal plate is where a long bone grows longer. Damage to it can slow or stop lengthwise growth, which is why pediatric fractures are described by how they cross the plate."
+ },
+ {
+  "id": "m2-tf-a-029",
+  "type": "tf",
+  "module": "m2",
+  "competency": "a-33",
+  "topic": "Axial Skeleton, Skull",
+  "dok": 2,
+  "statement": "The **sphenoid** is the one cranial bone that articulates with every other cranial bone.",
+  "term": "sphenoid",
+  "isTrue": true,
+  "correct": [],
+  "why": "The sphenoid sits in the middle of the cranial base and touches every other cranial bone, which is why it is often called the keystone of the cranium."
+ },
+ {
+  "id": "m2-tf-a-030",
+  "type": "tf",
+  "module": "m2",
+  "competency": "a-33",
+  "topic": "Axial Skeleton, Skull",
+  "dok": 3,
+  "statement": "Because the ethmoid bone forms part of the nasal cavity, it is counted among the **facial bones**.",
+  "term": "facial bones",
+  "isTrue": false,
+  "correct": [
+   "cranial bones",
+   "cranial bone",
+   "cranial"
+  ],
+  "why": "The ethmoid is one of the eight cranial bones even though it helps form the nasal cavity. It is the deepest cranial bone, lying between the orbits."
+ },
+ {
+  "id": "m2-tf-a-031",
+  "type": "tf",
+  "module": "m2",
+  "competency": "a-33",
+  "topic": "Axial Skeleton, Skull",
+  "dok": 2,
+  "statement": "The parietal and **occipital** bones are the cranial bones that come in pairs.",
+  "term": "occipital",
+  "isTrue": false,
+  "correct": [
+   "temporal",
+   "temporal bones",
+   "temporal bone"
+  ],
+  "why": "The paired cranial bones are the parietal and temporal bones. The occipital bone is a single bone at the back and base of the skull."
+ },
+ {
+  "id": "m2-tf-a-032",
+  "type": "tf",
+  "module": "m2",
+  "competency": "a-33",
+  "topic": "Axial Skeleton, Skull",
+  "dok": 3,
+  "statement": "The zygomatic arch joins a facial bone, the zygomatic bone, to a cranial bone, the **temporal** bone.",
+  "term": "temporal",
+  "isTrue": true,
+  "correct": [],
+  "why": "The arch forms where the zygomatic bone of the face meets the zygomatic process of the temporal bone, which is one of the cranial bones."
+ },
+ {
+  "id": "m2-tf-a-033",
+  "type": "tf",
+  "module": "m2",
+  "competency": "a-34",
+  "topic": "Axial Skeleton, Skull",
+  "dok": 3,
+  "statement": "A patient who loses the sense of smell after a head injury most likely has damage to the **cribriform plate** of the ethmoid bone.",
+  "term": "cribriform plate",
+  "isTrue": true,
+  "correct": [],
+  "why": "The olfactory nerve filaments pass through the small holes of the cribriform plate. This thin plate fractures easily, which can tear those filaments."
+ },
+ {
+  "id": "m2-tf-a-034",
+  "type": "tf",
+  "module": "m2",
+  "competency": "a-34",
+  "topic": "Axial Skeleton, Skull",
+  "dok": 2,
+  "statement": "The **coronoid process** of the mandible has a head that fits into the mandibular fossa of the temporal bone.",
+  "term": "coronoid process",
+  "isTrue": false,
+  "correct": [
+   "condylar process",
+   "mandibular condyle",
+   "condyle"
+  ],
+  "why": "The condylar process has the head that fits into the mandibular fossa at the jaw joint. The coronoid process is the anterior process where the temporalis muscle attaches."
+ },
+ {
+  "id": "m2-tf-a-035",
+  "type": "tf",
+  "module": "m2",
+  "competency": "a-34",
+  "topic": "Axial Skeleton, Skull",
+  "dok": 2,
+  "statement": "The sella turcica, the saddle-shaped seat that cradles the pituitary gland, is a marking of the **ethmoid** bone.",
+  "term": "ethmoid",
+  "isTrue": false,
+  "correct": [
+   "sphenoid",
+   "sphenoid bone"
+  ],
+  "why": "The sella turcica sits on the body of the sphenoid bone. The ethmoid lies anterior to it, between the orbits, and carries the crista galli and cribriform plate."
+ },
+ {
+  "id": "m2-tf-a-036",
+  "type": "tf",
+  "module": "m2",
+  "competency": "a-34",
+  "topic": "Axial Skeleton, Skull",
+  "dok": 3,
+  "statement": "The delicate hearing and balance organs are well protected because they sit inside the dense **petrous part** of the temporal bone.",
+  "term": "petrous part",
+  "isTrue": true,
+  "correct": [],
+  "why": "The petrous part is a dense wedge of the temporal bone that houses the middle and inner ear, so very hard bone surrounds these fragile organs."
+ },
+ {
+  "id": "m2-tf-a-037",
+  "type": "tf",
+  "module": "m2",
+  "competency": "a-35",
+  "topic": "Axial Skeleton, Skull",
+  "dok": 2,
+  "statement": "The **lambdoid suture** joins the parietal bones to the occipital bone at the back of the skull.",
+  "term": "lambdoid suture",
+  "isTrue": true,
+  "correct": [],
+  "why": "The lambdoid suture runs across the back of the skull between the two parietal bones and the occipital bone."
+ },
+ {
+  "id": "m2-tf-a-038",
+  "type": "tf",
+  "module": "m2",
+  "competency": "a-35",
+  "topic": "Axial Skeleton, Skull",
+  "dok": 3,
+  "statement": "A blow to the side of the head that fractures the skull at the pterion puts the **internal carotid artery** at risk of tearing.",
+  "term": "internal carotid artery",
+  "isTrue": false,
+  "correct": [
+   "middle meningeal artery",
+   "middle meningeal"
+  ],
+  "why": "The middle meningeal artery runs just beneath the thin bone at the pterion. The internal carotid artery enters the skull through the carotid canal of the temporal bone, not under the pterion."
+ },
+ {
+  "id": "m2-tf-a-039",
+  "type": "tf",
+  "module": "m2",
+  "competency": "a-35",
+  "topic": "Axial Skeleton, Skull",
+  "dok": 2,
+  "statement": "The pterion is the H-shaped junction of the frontal, parietal, temporal, and **occipital** bones.",
+  "term": "occipital",
+  "isTrue": false,
+  "correct": [
+   "sphenoid",
+   "sphenoid bone"
+  ],
+  "why": "The pterion is where the frontal, parietal, temporal, and sphenoid bones meet on the side of the skull. The occipital bone sits at the back of the skull, far from the pterion."
+ },
+ {
+  "id": "m2-tf-a-040",
+  "type": "tf",
+  "module": "m2",
+  "competency": "a-35",
+  "topic": "Axial Skeleton, Skull",
+  "dok": 3,
+  "statement": "A nurse who checks an infant for dehydration by feeling the soft spot where the frontal bone meets the two parietal bones is feeling the **anterior fontanelle**.",
+  "term": "anterior fontanelle",
+  "isTrue": true,
+  "correct": [],
+  "why": "The anterior fontanelle lies where the frontal bone meets the two parietal bones on top of the skull. It is the largest fontanelle and the one used for this check."
+ },
+ {
+  "id": "m2-tf-a-041",
+  "type": "tf",
+  "module": "m2",
+  "competency": "a-36",
+  "topic": "Axial Skeleton, Skull",
+  "dok": 2,
+  "statement": "From top to bottom, the bony nasal septum is formed by the perpendicular plate of the ethmoid and then the **vomer**.",
+  "term": "vomer",
+  "isTrue": true,
+  "correct": [],
+  "why": "The perpendicular plate of the ethmoid forms the upper bony septum and the vomer forms the lower part. Septal cartilage completes the septum in front."
+ },
+ {
+  "id": "m2-tf-a-042",
+  "type": "tf",
+  "module": "m2",
+  "competency": "a-36",
+  "topic": "Axial Skeleton, Skull",
+  "dok": 2,
+  "statement": "The anterior part of the hard palate is formed by the palatine processes of the maxillae, and the posterior part is formed by the **vomer**.",
+  "term": "vomer",
+  "isTrue": false,
+  "correct": [
+   "palatine bones",
+   "palatine bone",
+   "palatine"
+  ],
+  "why": "The palatine bones form the back of the hard palate, behind the palatine processes of the maxillae. The vomer forms the lower part of the nasal septum."
+ },
+ {
+  "id": "m2-tf-a-043",
+  "type": "tf",
+  "module": "m2",
+  "competency": "a-36",
+  "topic": "Axial Skeleton, Skull",
+  "dok": 3,
+  "statement": "An infection at the root of an upper tooth is most likely to spread into the **sphenoidal sinus**.",
+  "term": "sphenoidal sinus",
+  "isTrue": false,
+  "correct": [
+   "maxillary sinus",
+   "maxillary sinuses"
+  ],
+  "why": "The roots of the upper teeth sit in the maxilla, just below the maxillary sinus, so that sinus is the one most likely involved. The sphenoidal sinus lies deep in the body of the sphenoid, below the sella turcica."
+ },
+ {
+  "id": "m2-tf-a-044",
+  "type": "tf",
+  "module": "m2",
+  "competency": "a-36",
+  "topic": "Axial Skeleton, Skull",
+  "dok": 3,
+  "statement": "A blunt blow to the eye can break the thin orbital **floor** while the sturdy rim of the orbit stays intact.",
+  "term": "floor",
+  "isTrue": true,
+  "correct": [],
+  "why": "The orbital floor is a thin wall, so a sudden rise in pressure inside the orbit breaks it before the thick rim. This is a blowout fracture."
+ },
+ {
+  "id": "m2-tf-a-045",
+  "type": "tf",
+  "module": "m2",
+  "competency": "a-37",
+  "topic": "Axial Skeleton, Skull",
+  "dok": 3,
+  "statement": "The facial nerve enters the temporal bone at the internal acoustic meatus and leaves the skull through the **stylomastoid foramen**.",
+  "term": "stylomastoid foramen",
+  "isTrue": true,
+  "correct": [],
+  "why": "The facial nerve passes into the temporal bone through the internal acoustic meatus and exits the skull base through the stylomastoid foramen, between the styloid and mastoid processes."
+ },
+ {
+  "id": "m2-tf-a-046",
+  "type": "tf",
+  "module": "m2",
+  "competency": "a-37",
+  "topic": "Axial Skeleton, Skull",
+  "dok": 2,
+  "statement": "The optic canal and the superior orbital fissure are both openings in the **ethmoid** bone.",
+  "term": "ethmoid",
+  "isTrue": false,
+  "correct": [
+   "sphenoid",
+   "sphenoid bone"
+  ],
+  "why": "Both openings are in the sphenoid bone. The optic canal passes the optic nerve and the superior orbital fissure passes the nerves that move the eye. The cribriform foramina for the olfactory nerve are in the ethmoid."
+ },
+ {
+  "id": "m2-tf-a-047",
+  "type": "tf",
+  "module": "m2",
+  "competency": "a-37",
+  "topic": "Axial Skeleton, Skull",
+  "dok": 3,
+  "statement": "A dentist who needs to numb all of the lower teeth on one side injects near the **mental foramen**.",
+  "term": "mental foramen",
+  "isTrue": false,
+  "correct": [
+   "mandibular foramen"
+  ],
+  "why": "The nerve to the lower teeth enters the mandible at the mandibular foramen on the inner surface of the ramus, so that is the injection target. The mental foramen is on the front of the mandible and passes the nerve and vessels to the chin and lower lip."
+ },
+ {
+  "id": "m2-tf-a-048",
+  "type": "tf",
+  "module": "m2",
+  "competency": "a-37",
+  "topic": "Axial Skeleton, Skull",
+  "dok": 2,
+  "statement": "The hypoglossal canal, which passes cranial nerve XII, is found in the **occipital** bone.",
+  "term": "occipital",
+  "isTrue": true,
+  "correct": [],
+  "why": "The hypoglossal canal runs through the occipital bone near the occipital condyles and carries the hypoglossal nerve, cranial nerve XII."
+ },
+ {
+  "id": "m2-tf-a-049",
+  "type": "tf",
+  "module": "m2",
+  "competency": "a-38",
+  "topic": "Axial Skeleton, Spine",
+  "dok": 3,
+  "statement": "An infant who can hold up its head but has not yet stood or walked has thoracic, sacral, and cervical curvatures, but no **lumbar** curvature yet.",
+  "term": "lumbar",
+  "isTrue": true,
+  "correct": [],
+  "why": "The thoracic and sacral curvatures are primary and present at birth. The cervical curvature forms when the infant holds up its head, and the lumbar curvature forms later with standing and walking."
+ },
+ {
+  "id": "m2-tf-a-050",
+  "type": "tf",
+  "module": "m2",
+  "competency": "a-38",
+  "topic": "Axial Skeleton, Spine",
+  "dok": 2,
+  "statement": "The thoracic and **cervical** curvatures are the primary curvatures, present from birth.",
+  "term": "cervical",
+  "isTrue": false,
+  "correct": [
+   "sacral",
+   "sacral curvature"
+  ],
+  "why": "The primary curvatures are the thoracic and sacral curvatures. The cervical curvature is secondary and develops as the infant begins to hold up its head."
+ },
+ {
+  "id": "m2-tf-a-051",
+  "type": "tf",
+  "module": "m2",
+  "competency": "a-38",
+  "topic": "Axial Skeleton, Spine",
+  "dok": 3,
+  "statement": "An older patient with a rounded, hunched upper back from an exaggerated thoracic curve has **lordosis**.",
+  "term": "lordosis",
+  "isTrue": false,
+  "correct": [
+   "kyphosis"
+  ],
+  "why": "An exaggerated thoracic curve is kyphosis. Lordosis is an exaggerated inward sway of the lumbar curve in the lower back."
+ },
+ {
+  "id": "m2-tf-a-052",
+  "type": "tf",
+  "module": "m2",
+  "competency": "a-38",
+  "topic": "Axial Skeleton, Spine",
+  "dok": 3,
+  "statement": "The adult vertebral column has 26 bones rather than 33 vertebrae because the five sacral and four coccygeal vertebrae fuse into **two** bones.",
+  "term": "two",
+  "isTrue": true,
+  "correct": [],
+  "why": "The 24 movable vertebrae (7 cervical, 12 thoracic, 5 lumbar) plus the sacrum and coccyx make 26 bones, because 9 vertebrae fuse into those 2 bones."
+ },
+ {
+  "id": "m2-tf-a-053",
+  "type": "tf",
+  "module": "m2",
+  "competency": "a-39",
+  "topic": "Axial Skeleton, Spine",
+  "dok": 3,
+  "statement": "Moving from the front of a vertebra straight back on one side of the vertebral foramen, you pass the body, the pedicle, the **lamina**, and then the spinous process.",
+  "term": "lamina",
+  "isTrue": true,
+  "correct": [],
+  "why": "The body is in front, the pedicles connect the arch to the body, the laminae complete the arch behind, and the spinous process points backward where the laminae meet."
+ },
+ {
+  "id": "m2-tf-a-054",
+  "type": "tf",
+  "module": "m2",
+  "competency": "a-39",
+  "topic": "Axial Skeleton, Spine",
+  "dok": 3,
+  "statement": "In a herniated disc, the soft core called the **anulus fibrosus** pushes out through a tear in the tough outer ring and presses on a spinal nerve.",
+  "term": "anulus fibrosus",
+  "isTrue": false,
+  "correct": [
+   "nucleus pulposus"
+  ],
+  "why": "The soft, gel-like core is the nucleus pulposus, and it pushes through the torn outer ring. The anulus fibrosus is the tough outer ring of fibrocartilage."
+ },
+ {
+  "id": "m2-tf-a-055",
+  "type": "tf",
+  "module": "m2",
+  "competency": "a-39",
+  "topic": "Axial Skeleton, Spine",
+  "dok": 2,
+  "statement": "Spinal nerves leave the vertebral column through the **vertebral foramina**.",
+  "term": "vertebral foramina",
+  "isTrue": false,
+  "correct": [
+   "intervertebral foramina",
+   "intervertebral foramen"
+  ],
+  "why": "Spinal nerves exit through the intervertebral foramina, the openings between adjacent vertebrae. The vertebral foramina line up to form the vertebral canal that holds the spinal cord."
+ },
+ {
+  "id": "m2-tf-a-056",
+  "type": "tf",
+  "module": "m2",
+  "competency": "a-39",
+  "topic": "Axial Skeleton, Spine",
+  "dok": 3,
+  "statement": "A broken vertebra is an emergency because bone fragments can shift into the **vertebral canal** and injure the spinal cord inside it.",
+  "term": "vertebral canal",
+  "isTrue": true,
+  "correct": [],
+  "why": "The stacked vertebral foramina form the vertebral canal, the bony tunnel that holds the spinal cord. A fracture can push bone into the canal and injure the cord."
+ },
+ {
+  "id": "m2-tf-a-057",
+  "type": "tf",
+  "module": "m2",
+  "competency": "a-40",
+  "topic": "Axial Skeleton, Spine",
+  "dok": 2,
+  "statement": "A loose vertebra with a hole in each transverse process and a short, forked spinous process comes from the **cervical** region.",
+  "term": "cervical",
+  "isTrue": true,
+  "correct": [],
+  "why": "Transverse foramina and a bifid spinous process are features of cervical vertebrae. The transverse foramina carry the vertebral arteries."
+ },
+ {
+  "id": "m2-tf-a-058",
+  "type": "tf",
+  "module": "m2",
+  "competency": "a-40",
+  "topic": "Axial Skeleton, Spine",
+  "dok": 2,
+  "statement": "The **lumbar** vertebrae carry costal facets where the ribs articulate.",
+  "term": "lumbar",
+  "isTrue": false,
+  "correct": [
+   "thoracic",
+   "thoracic vertebrae"
+  ],
+  "why": "Costal facets are found on the thoracic vertebrae, because the ribs articulate with the spine only in the thoracic region. Lumbar vertebrae have thick, kidney-shaped bodies and no rib facets."
+ },
+ {
+  "id": "m2-tf-a-059",
+  "type": "tf",
+  "module": "m2",
+  "competency": "a-40",
+  "topic": "Axial Skeleton, Spine",
+  "dok": 2,
+  "statement": "Shaking your head no happens at the **atlanto-occipital joint**, where the atlas pivots around the dens.",
+  "term": "atlanto-occipital joint",
+  "isTrue": false,
+  "correct": [
+   "atlanto-axial joint",
+   "atlantoaxial joint",
+   "atlanto-axial"
+  ],
+  "why": "Shaking no happens at the atlanto-axial joint, where the atlas turns around the dens of the axis. The atlanto-occipital joint, between the atlas and the occipital condyles, is the joint for nodding yes."
+ },
+ {
+  "id": "m2-tf-a-060",
+  "type": "tf",
+  "module": "m2",
+  "competency": "a-40",
+  "topic": "Axial Skeleton, Spine",
+  "dok": 3,
+  "statement": "A diver who strikes the top of the head on the pool floor and breaks the bony peg held against the atlas by a ligament has fractured the **dens** of the axis.",
+  "term": "dens",
+  "isTrue": true,
+  "correct": [],
+  "why": "The dens is the upward peg on the axis (C2) that fits into the ring of the atlas and is held there by a ligament."
+ }
+]

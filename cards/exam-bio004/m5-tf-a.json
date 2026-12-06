@@ -1,0 +1,866 @@
+[
+ {
+  "id": "m5-tf-a-001",
+  "type": "tf",
+  "module": "m5",
+  "competency": "a-133",
+  "topic": "Urinary",
+  "dok": 2,
+  "statement": "The outermost layer around the kidney, which anchors the kidney and its fat to the abdominal wall, is the **adipose capsule**.",
+  "term": "adipose capsule",
+  "isTrue": false,
+  "correct": [
+   "renal fascia",
+   "fascia"
+  ],
+  "why": "The renal fascia is the outermost layer and anchors the kidney to the abdominal wall. The adipose capsule is the middle layer of fat that cushions the kidney."
+ },
+ {
+  "id": "m5-tf-a-002",
+  "type": "tf",
+  "module": "m5",
+  "competency": "a-133",
+  "topic": "Urinary",
+  "dok": 2,
+  "statement": "Because the liver fills the upper right side of the abdomen, the **right kidney** usually sits slightly lower than the left.",
+  "term": "right kidney",
+  "isTrue": true,
+  "correct": [],
+  "why": "Both kidneys lie between about T12 and L3, but the liver above the right kidney pushes it slightly lower than the left."
+ },
+ {
+  "id": "m5-tf-a-003",
+  "type": "tf",
+  "module": "m5",
+  "competency": "a-134",
+  "topic": "Urinary",
+  "dok": 3,
+  "statement": "A kidney biopsy that must include renal corpuscles has to sample the **renal cortex**.",
+  "term": "renal cortex",
+  "isTrue": true,
+  "correct": [],
+  "why": "All renal corpuscles sit in the renal cortex. The medulla holds nephron loops and collecting ducts but no corpuscles."
+ },
+ {
+  "id": "m5-tf-a-004",
+  "type": "tf",
+  "module": "m5",
+  "competency": "a-134",
+  "topic": "Urinary",
+  "dok": 2,
+  "statement": "The renal columns that dip down between the renal pyramids are extensions of the **renal medulla**.",
+  "term": "renal medulla",
+  "isTrue": false,
+  "correct": [
+   "renal cortex",
+   "cortex",
+   "cortical tissue"
+  ],
+  "why": "The renal columns are extensions of the renal cortex. The renal medulla is the inner region made of the pyramids that the columns separate."
+ },
+ {
+  "id": "m5-tf-a-005",
+  "type": "tf",
+  "module": "m5",
+  "competency": "a-135",
+  "topic": "Urinary",
+  "dok": 2,
+  "statement": "Filtrate leaving the nephron loop flows next into the **proximal convoluted tubule**.",
+  "term": "proximal convoluted tubule",
+  "isTrue": false,
+  "correct": [
+   "distal convoluted tubule",
+   "DCT"
+  ],
+  "why": "After the nephron loop, filtrate enters the distal convoluted tubule. The proximal convoluted tubule comes before the loop, right after the glomerular capsule."
+ },
+ {
+  "id": "m5-tf-a-006",
+  "type": "tf",
+  "module": "m5",
+  "competency": "a-135",
+  "topic": "Urinary",
+  "dok": 3,
+  "statement": "The brush border of microvilli lining the **proximal convoluted tubule** adds surface area for reclaiming water and nutrients from the filtrate.",
+  "term": "proximal convoluted tubule",
+  "isTrue": true,
+  "correct": [],
+  "why": "The proximal convoluted tubule is lined with a brush border of microvilli. The extra surface area suits its job of reclaiming water and nutrients from the filtrate."
+ },
+ {
+  "id": "m5-tf-a-007",
+  "type": "tf",
+  "module": "m5",
+  "competency": "a-136",
+  "topic": "Urinary",
+  "dok": 2,
+  "statement": "Juxtamedullary nephrons, about 15 percent of all nephrons, have long loops that are served by the **vasa recta**.",
+  "term": "vasa recta",
+  "isTrue": true,
+  "correct": [],
+  "why": "Juxtamedullary nephrons make up about 15 percent of nephrons. Their long loops reach deep into the medulla, and the long, straight vasa recta run beside them."
+ },
+ {
+  "id": "m5-tf-a-008",
+  "type": "tf",
+  "module": "m5",
+  "competency": "a-136",
+  "topic": "Urinary",
+  "dok": 3,
+  "statement": "A nephron whose renal corpuscle sits in the outer cortex, just under the renal capsule, has a short loop wrapped by the **vasa recta**.",
+  "term": "vasa recta",
+  "isTrue": false,
+  "correct": [
+   "peritubular capillaries",
+   "peritubular capillary"
+  ],
+  "why": "A corpuscle in the outer cortex belongs to a cortical nephron, whose short loop is wrapped by peritubular capillaries. The vasa recta run beside the long loops of juxtamedullary nephrons."
+ },
+ {
+  "id": "m5-tf-a-009",
+  "type": "tf",
+  "module": "m5",
+  "competency": "a-137",
+  "topic": "Urinary",
+  "dok": 2,
+  "statement": "The juxtaglomerular (granular) cells are found in the wall of the **efferent arteriole**.",
+  "term": "efferent arteriole",
+  "isTrue": false,
+  "correct": [
+   "afferent arteriole",
+   "afferent arterioles"
+  ],
+  "why": "The juxtaglomerular cells sit in the wall of the afferent arteriole. The efferent arteriole carries blood out of the glomerulus."
+ },
+ {
+  "id": "m5-tf-a-010",
+  "type": "tf",
+  "module": "m5",
+  "competency": "a-137",
+  "topic": "Urinary",
+  "dok": 3,
+  "statement": "If podocyte feet flatten and the filtration slits are lost while the endothelium and basement membrane stay intact, smaller proteins that get past the **basement membrane** will begin to appear in the filtrate.",
+  "term": "basement membrane",
+  "isTrue": true,
+  "correct": [],
+  "why": "The basement membrane blocks large proteins, and the filtration slits between podocytes hold back most of the smaller proteins that get past it. Losing the slits lets those smaller proteins through."
+ },
+ {
+  "id": "m5-tf-a-011",
+  "type": "tf",
+  "module": "m5",
+  "competency": "a-138",
+  "topic": "Urinary",
+  "dok": 2,
+  "statement": "In the kidney, the interlobar arteries bend at the bases of the renal pyramids to become the **cortical radiate arteries**.",
+  "term": "cortical radiate arteries",
+  "isTrue": false,
+  "correct": [
+   "arcuate arteries",
+   "arcuate artery"
+  ],
+  "why": "The interlobar arteries become the arcuate arteries, which arch along the bases of the pyramids. The cortical radiate arteries branch from the arcuate arteries up into the cortex."
+ },
+ {
+  "id": "m5-tf-a-012",
+  "type": "tf",
+  "module": "m5",
+  "competency": "a-138",
+  "topic": "Urinary",
+  "dok": 3,
+  "statement": "Blood leaving a cortical nephron's glomerulus travels through the efferent arteriole into a second capillary bed, the **peritubular capillaries**, before draining toward the renal vein.",
+  "term": "peritubular capillaries",
+  "isTrue": true,
+  "correct": [],
+  "why": "The efferent arteriole links the two capillary beds of the kidney. It carries blood from the glomerulus to the peritubular capillaries around the tubules, and the blood then drains into veins leading to the renal vein."
+ },
+ {
+  "id": "m5-tf-a-013",
+  "type": "tf",
+  "module": "m5",
+  "competency": "a-139",
+  "topic": "Urinary",
+  "dok": 2,
+  "statement": "The three corners of the trigone are marked by the two ureteral openings and the **external urethral orifice**.",
+  "term": "external urethral orifice",
+  "isTrue": false,
+  "correct": [
+   "internal urethral orifice",
+   "internal urethral opening"
+  ],
+  "why": "The trigone on the bladder floor is marked by the two ureteral openings and the internal urethral orifice. The external urethral orifice is where the urethra opens to the outside of the body."
+ },
+ {
+  "id": "m5-tf-a-014",
+  "type": "tf",
+  "module": "m5",
+  "competency": "a-139",
+  "topic": "Urinary",
+  "dok": 3,
+  "statement": "A person who holds urine until reaching a restroom is relying on the **external urethral sphincter**, the voluntary ring of skeletal muscle around the urethra.",
+  "term": "external urethral sphincter",
+  "isTrue": true,
+  "correct": [],
+  "why": "The external urethral sphincter is voluntary skeletal muscle, so it lets a person choose when to urinate. The internal sphincter is involuntary smooth muscle at the bladder outlet."
+ },
+ {
+  "id": "m5-tf-a-015",
+  "type": "tf",
+  "module": "m5",
+  "competency": "a-140",
+  "topic": "Urinary",
+  "dok": 3,
+  "statement": "After rapid, severe weight loss, a kidney that drops out of position and kinks the ureter has lost the support of its **renal capsule**.",
+  "term": "renal capsule",
+  "isTrue": false,
+  "correct": [
+   "adipose capsule",
+   "perirenal fat",
+   "perirenal fat capsule"
+  ],
+  "why": "This is nephroptosis, caused by shrinking of the adipose capsule, the fat that cushions the kidney and holds it in place. The renal capsule is the thin fibrous layer on the kidney surface that keeps its shape."
+ },
+ {
+  "id": "m5-tf-a-016",
+  "type": "tf",
+  "module": "m5",
+  "competency": "a-140",
+  "topic": "Urinary",
+  "dok": 3,
+  "statement": "A kidney stone that forms in the renal pelvis often causes no pain until it moves into the **ureter**, the narrow tube that carries urine to the bladder.",
+  "term": "ureter",
+  "isTrue": true,
+  "correct": [],
+  "why": "The renal pelvis narrows at the hilum into the ureter, a tube only millimeters wide. A stone lodging there blocks urine flow and causes pain."
+ },
+ {
+  "id": "m5-tf-a-017",
+  "type": "tf",
+  "module": "m5",
+  "competency": "a-141",
+  "topic": "Male Reproductive",
+  "dok": 2,
+  "statement": "The cells that line the seminiferous tubules and form the blood-testis barrier are the **interstitial (Leydig) cells**.",
+  "term": "interstitial (Leydig) cells",
+  "isTrue": false,
+  "correct": [
+   "sustentacular cells",
+   "Sertoli cells",
+   "sustentacular cell",
+   "Sertoli cell"
+  ],
+  "why": "The sustentacular (Sertoli) cells line the seminiferous tubules and form the blood-testis barrier. The interstitial (Leydig) cells lie in the spaces between the tubules and make testosterone."
+ },
+ {
+  "id": "m5-tf-a-018",
+  "type": "tf",
+  "module": "m5",
+  "competency": "a-141",
+  "topic": "Male Reproductive",
+  "dok": 3,
+  "statement": "On a cold day the **cremaster** muscle pulls the testes up against the warm body, so they do not drop below the temperature that sperm production needs.",
+  "term": "cremaster",
+  "isTrue": true,
+  "correct": [],
+  "why": "Sperm production needs a temperature a few degrees below core body temperature, but not colder. The cremaster muscle in the spermatic cord raises the testes toward the warm body when it is cold and relaxes to let them hang lower when it is warm."
+ },
+ {
+  "id": "m5-tf-a-019",
+  "type": "tf",
+  "module": "m5",
+  "competency": "a-142",
+  "topic": "Male Reproductive",
+  "dok": 3,
+  "statement": "In a vasectomy, the surgeon cuts and ties the **ductus deferens**, the duct that carries sperm up out of the scrotum within the spermatic cord.",
+  "term": "ductus deferens",
+  "isTrue": true,
+  "correct": [],
+  "why": "The ductus deferens carries sperm from the epididymis up through the spermatic cord. Cutting it keeps sperm from reaching the ejaculatory duct."
+ },
+ {
+  "id": "m5-tf-a-020",
+  "type": "tf",
+  "module": "m5",
+  "competency": "a-142",
+  "topic": "Male Reproductive",
+  "dok": 2,
+  "statement": "Each ejaculatory duct forms where the ductus deferens joins the duct of the **prostate**.",
+  "term": "prostate",
+  "isTrue": false,
+  "correct": [
+   "seminal vesicle",
+   "seminal vesicles"
+  ],
+  "why": "The ejaculatory duct forms where the ductus deferens joins the duct of the seminal vesicle. The ejaculatory ducts then pass through the prostate to empty into the prostatic urethra."
+ },
+ {
+  "id": "m5-tf-a-021",
+  "type": "tf",
+  "module": "m5",
+  "competency": "a-143",
+  "topic": "Male Reproductive",
+  "dok": 3,
+  "statement": "A sperm that swims normally but never formed the enzyme-filled cap over its nucleus could not get through to the oocyte, because it is missing its **acrosome**.",
+  "term": "acrosome",
+  "isTrue": true,
+  "correct": [],
+  "why": "The acrosome is the enzyme-filled cap over the head of the sperm that helps it penetrate the oocyte. Without it, the sperm can still swim but cannot get through to the oocyte."
+ },
+ {
+  "id": "m5-tf-a-022",
+  "type": "tf",
+  "module": "m5",
+  "competency": "a-143",
+  "topic": "Male Reproductive",
+  "dok": 2,
+  "statement": "In a sperm cell, the mitochondria-packed middle piece lies between the neck and the **end piece**.",
+  "term": "end piece",
+  "isTrue": false,
+  "correct": [
+   "principal piece"
+  ],
+  "why": "From head to tip the tail runs neck, middle piece, principal piece, end piece. The end piece is the very tip of the tail, after the principal piece."
+ },
+ {
+  "id": "m5-tf-a-023",
+  "type": "tf",
+  "module": "m5",
+  "competency": "a-144",
+  "topic": "Male Reproductive",
+  "dok": 2,
+  "statement": "The single column of erectile tissue that surrounds the urethra on the ventral side of the penis is the **corpus cavernosum**.",
+  "term": "corpus cavernosum",
+  "isTrue": false,
+  "correct": [
+   "corpus spongiosum"
+  ],
+  "why": "The single ventral column around the urethra is the corpus spongiosum. The two corpora cavernosa are the paired dorsal columns."
+ },
+ {
+  "id": "m5-tf-a-024",
+  "type": "tf",
+  "module": "m5",
+  "competency": "a-144",
+  "topic": "Male Reproductive",
+  "dok": 3,
+  "statement": "Following the duct system from the testis to the outside, the first accessory gland whose duct joins the path of the sperm is the **seminal vesicle**, followed by the prostate and then the bulbourethral glands.",
+  "term": "seminal vesicle",
+  "isTrue": true,
+  "correct": [],
+  "why": "The seminal vesicle duct joins the ductus deferens to form the ejaculatory duct. The prostate ducts open farther along into the prostatic urethra, and the bulbourethral ducts open into the spongy urethra after that."
+ },
+ {
+  "id": "m5-tf-a-025",
+  "type": "tf",
+  "module": "m5",
+  "competency": "a-145",
+  "topic": "Male Reproductive",
+  "dok": 3,
+  "statement": "In benign prostatic hyperplasia, the enlarged gland squeezes the **prostatic urethra**, which weakens the urine stream.",
+  "term": "prostatic urethra",
+  "isTrue": true,
+  "correct": [],
+  "why": "The prostate sits just below the bladder and surrounds the prostatic urethra. A non-cancerous enlargement narrows that part of the urethra and makes urination difficult."
+ },
+ {
+  "id": "m5-tf-a-026",
+  "type": "tf",
+  "module": "m5",
+  "competency": "a-145",
+  "topic": "Male Reproductive",
+  "dok": 2,
+  "statement": "Before birth, each testis descends from the abdomen into the scrotum through the **femoral canal**.",
+  "term": "femoral canal",
+  "isTrue": false,
+  "correct": [
+   "inguinal canal"
+  ],
+  "why": "The testis travels through the inguinal canal in the abdominal wall. The femoral canal is a separate passage below the inguinal ligament that does not carry the testis."
+ },
+ {
+  "id": "m5-tf-a-027",
+  "type": "tf",
+  "module": "m5",
+  "competency": "a-146",
+  "topic": "Female Reproductive",
+  "dok": 2,
+  "statement": "The ligament that anchors the ovary to the uterus is the **suspensory ligament**.",
+  "term": "suspensory ligament",
+  "isTrue": false,
+  "correct": [
+   "ovarian ligament"
+  ],
+  "why": "The ovarian ligament anchors the ovary to the uterus. The suspensory ligament attaches the ovary to the lateral pelvic wall and carries the ovarian artery and vein."
+ },
+ {
+  "id": "m5-tf-a-028",
+  "type": "tf",
+  "module": "m5",
+  "competency": "a-146",
+  "topic": "Female Reproductive",
+  "dok": 3,
+  "statement": "A pale patch of fibrous scar tissue with no oocyte in the cortex of an adult ovary is a **corpus albicans**, left behind when a corpus luteum broke down.",
+  "term": "corpus albicans",
+  "isTrue": true,
+  "correct": [],
+  "why": "After ovulation the follicle becomes the corpus luteum. If no pregnancy occurs it degenerates into the corpus albicans, a white scar of connective tissue."
+ },
+ {
+  "id": "m5-tf-a-029",
+  "type": "tf",
+  "module": "m5",
+  "competency": "a-147",
+  "topic": "Female Reproductive",
+  "dok": 2,
+  "statement": "After passing through the ampulla, an oocyte moves next into the **isthmus** of the uterine tube on its way to the uterus.",
+  "term": "isthmus",
+  "isTrue": true,
+  "correct": [],
+  "why": "The uterine tube runs infundibulum, ampulla, isthmus, then into the uterus. The isthmus is the narrow part next to the uterus."
+ },
+ {
+  "id": "m5-tf-a-030",
+  "type": "tf",
+  "module": "m5",
+  "competency": "a-147",
+  "topic": "Female Reproductive",
+  "dok": 3,
+  "statement": "In pelvic inflammatory disease, infection can spread into the pelvic cavity because the **isthmus** of the uterine tube opens directly into it.",
+  "term": "isthmus",
+  "isTrue": false,
+  "correct": [
+   "infundibulum"
+  ],
+  "why": "The infundibulum, the funnel at the ovary end of the tube, opens into the pelvic cavity. The isthmus is the narrow part of the tube next to the uterus."
+ },
+ {
+  "id": "m5-tf-a-031",
+  "type": "tf",
+  "module": "m5",
+  "competency": "a-148",
+  "topic": "Female Reproductive",
+  "dok": 3,
+  "statement": "A non-cancerous smooth muscle tumor in the rounded top of the uterus, above where the uterine tubes enter, lies in the myometrium of the **fundus**.",
+  "term": "fundus",
+  "isTrue": true,
+  "correct": [],
+  "why": "The fundus is the rounded region of the uterus above the uterine tube openings. Uterine fibroids arise in the myometrium, the smooth muscle layer."
+ },
+ {
+  "id": "m5-tf-a-032",
+  "type": "tf",
+  "module": "m5",
+  "competency": "a-148",
+  "topic": "Female Reproductive",
+  "dok": 2,
+  "statement": "The paired ligaments that connect the uterus posteriorly to the sacrum are the **round ligaments**.",
+  "term": "round ligaments",
+  "isTrue": false,
+  "correct": [
+   "uterosacral ligaments",
+   "uterosacral ligament"
+  ],
+  "why": "The uterosacral ligaments run from the uterus back to the sacrum. The round ligaments run from the uterus forward to the labia majora."
+ },
+ {
+  "id": "m5-tf-a-033",
+  "type": "tf",
+  "module": "m5",
+  "competency": "a-149",
+  "topic": "Female Reproductive",
+  "dok": 2,
+  "statement": "Within the vestibule, the urethral orifice lies **posterior** to the vaginal orifice.",
+  "term": "posterior",
+  "isTrue": false,
+  "correct": [
+   "anterior"
+  ],
+  "why": "The urethral orifice lies anterior to the vaginal orifice in the vestibule. The vaginal orifice is the opening toward the back."
+ },
+ {
+  "id": "m5-tf-a-034",
+  "type": "tf",
+  "module": "m5",
+  "competency": "a-149",
+  "topic": "Female Reproductive",
+  "dok": 3,
+  "statement": "A pea-sized swelling beside the back part of the vaginal orifice, caused by a blocked duct, most likely involves a **greater vestibular gland**.",
+  "term": "greater vestibular gland",
+  "isTrue": true,
+  "correct": [],
+  "why": "The greater vestibular (Bartholin's) glands sit beside the vaginal orifice, toward the back, and their ducts open into the vestibule. A blocked duct causes a swelling there."
+ },
+ {
+  "id": "m5-tf-a-035",
+  "type": "tf",
+  "module": "m5",
+  "competency": "a-150",
+  "topic": "Female Reproductive",
+  "dok": 3,
+  "statement": "A lactiferous duct blocked just before the nipple stops milk drainage from one **lobe**, because each lobe drains through its own lactiferous duct.",
+  "term": "lobe",
+  "isTrue": true,
+  "correct": [],
+  "why": "Each lobe of the mammary gland drains through its own lactiferous duct to the nipple. Blocking one duct affects only that lobe."
+ },
+ {
+  "id": "m5-tf-a-036",
+  "type": "tf",
+  "module": "m5",
+  "competency": "a-150",
+  "topic": "Female Reproductive",
+  "dok": 2,
+  "statement": "The bands of connective tissue that run between the lobes from the skin to the fascia over the pectoralis major are the **lactiferous ducts**.",
+  "term": "lactiferous ducts",
+  "isTrue": false,
+  "correct": [
+   "suspensory ligaments",
+   "suspensory ligament",
+   "Cooper's ligaments"
+  ],
+  "why": "These bands are the suspensory (Cooper's) ligaments, which support the breast. The lactiferous ducts carry milk from the lobes toward the nipple."
+ },
+ {
+  "id": "m5-tf-a-037",
+  "type": "tf",
+  "module": "m5",
+  "competency": "a-151",
+  "topic": "Brain",
+  "dok": 2,
+  "statement": "Moving down the central axis of the brain toward the spinal cord, the divisions run cerebrum, **cerebellum**, brainstem.",
+  "term": "cerebellum",
+  "isTrue": false,
+  "correct": [
+   "diencephalon"
+  ],
+  "why": "The central axis runs cerebrum, diencephalon, brainstem, then spinal cord. The cerebellum sits behind the brainstem, off the central axis."
+ },
+ {
+  "id": "m5-tf-a-038",
+  "type": "tf",
+  "module": "m5",
+  "competency": "a-151",
+  "topic": "Brain",
+  "dok": 3,
+  "statement": "On a coronal brain slice, the darker patches buried deep within the pale cerebral white matter, such as the basal nuclei, are islands of **gray matter**.",
+  "term": "gray matter",
+  "isTrue": true,
+  "correct": [],
+  "why": "The cerebrum has gray matter in the cortex on the outside and white matter beneath it. Darker patches deep inside the white matter, such as the basal nuclei, are clusters of neuron cell bodies, so they are gray matter."
+ },
+ {
+  "id": "m5-tf-a-039",
+  "type": "tf",
+  "module": "m5",
+  "competency": "a-152",
+  "topic": "Brain",
+  "dok": 3,
+  "statement": "A lesion involving both the cerebellum and the upper part of the fourth ventricle affects structures that developed from the **myelencephalon**.",
+  "term": "myelencephalon",
+  "isTrue": false,
+  "correct": [
+   "metencephalon"
+  ],
+  "why": "The metencephalon gives rise to the pons, the cerebellum, and the upper part of the fourth ventricle. The myelencephalon becomes the medulla oblongata and the lower part of the fourth ventricle."
+ },
+ {
+  "id": "m5-tf-a-040",
+  "type": "tf",
+  "module": "m5",
+  "competency": "a-152",
+  "topic": "Brain",
+  "dok": 2,
+  "statement": "The cerebral aqueduct that runs through the adult midbrain is the cavity left from the **mesencephalon**.",
+  "term": "mesencephalon",
+  "isTrue": true,
+  "correct": [],
+  "why": "The mesencephalon becomes the midbrain, and its cavity becomes the cerebral aqueduct."
+ },
+ {
+  "id": "m5-tf-a-041",
+  "type": "tf",
+  "module": "m5",
+  "competency": "a-153",
+  "topic": "Brain",
+  "dok": 2,
+  "statement": "The **central sulcus** separates the frontal lobe in front from the parietal lobe behind.",
+  "term": "central sulcus",
+  "isTrue": true,
+  "correct": [],
+  "why": "The central sulcus divides the frontal lobe from the parietal lobe. The precentral gyrus lies in front of it and the postcentral gyrus behind it."
+ },
+ {
+  "id": "m5-tf-a-042",
+  "type": "tf",
+  "module": "m5",
+  "competency": "a-153",
+  "topic": "Brain",
+  "dok": 3,
+  "statement": "To see the insula on a brain specimen, you gently pull the **occipital lobe** away from the frontal and parietal lobes.",
+  "term": "occipital lobe",
+  "isTrue": false,
+  "correct": [
+   "temporal lobe"
+  ],
+  "why": "The insula is buried in the lateral sulcus, so you pull the temporal lobe down and away from the frontal and parietal lobes. The occipital lobe sits at the back of the cerebrum, far from the insula."
+ },
+ {
+  "id": "m5-tf-a-043",
+  "type": "tf",
+  "module": "m5",
+  "competency": "a-154",
+  "topic": "Brain",
+  "dok": 3,
+  "statement": "A small stroke that destroys part of the left precentral gyrus would most likely weaken voluntary movement on the **left** side of the body.",
+  "term": "left",
+  "isTrue": false,
+  "correct": [
+   "right",
+   "right side"
+  ],
+  "why": "The precentral gyrus holds the primary motor cortex, which controls voluntary movement on the opposite side. Damage on the left weakens the right side of the body."
+ },
+ {
+  "id": "m5-tf-a-044",
+  "type": "tf",
+  "module": "m5",
+  "competency": "a-154",
+  "topic": "Brain",
+  "dok": 3,
+  "statement": "A patient who understands speech but talks in slow, broken, effortful phrases most likely has damage in the **frontal lobe**, where Broca's area sits.",
+  "term": "frontal lobe",
+  "isTrue": true,
+  "correct": [],
+  "why": "Broca's area in the frontal lobe produces speech. Damage there blocks fluent speech while comprehension, handled by Wernicke's area, stays intact."
+ },
+ {
+  "id": "m5-tf-a-045",
+  "type": "tf",
+  "module": "m5",
+  "competency": "a-155",
+  "topic": "Brain",
+  "dok": 2,
+  "statement": "The corpus callosum is the largest bundle of **association fibers**, connecting the two cerebral hemispheres.",
+  "term": "association fibers",
+  "isTrue": false,
+  "correct": [
+   "commissural fibers",
+   "commissural fiber",
+   "commissural"
+  ],
+  "why": "The corpus callosum is the largest set of commissural fibers, which connect the two hemispheres. Association fibers connect gyri within the same hemisphere."
+ },
+ {
+  "id": "m5-tf-a-046",
+  "type": "tf",
+  "module": "m5",
+  "competency": "a-155",
+  "topic": "Brain",
+  "dok": 3,
+  "statement": "A small stroke in the **internal capsule** can weaken an entire side of the body, because nearly all projection fibers between the cortex and the body funnel through it.",
+  "term": "internal capsule",
+  "isTrue": true,
+  "correct": [],
+  "why": "The internal capsule is the main band of projection fibers linking the cortex with lower brain regions and the spinal cord. Because the fibers are packed tightly there, a small lesion affects a whole side of the body."
+ },
+ {
+  "id": "m5-tf-a-047",
+  "type": "tf",
+  "module": "m5",
+  "competency": "a-156",
+  "topic": "Brain",
+  "dok": 3,
+  "statement": "On a coronal section, the paler inner part of the lens-shaped gray mass just lateral to the internal capsule is the **globus pallidus**.",
+  "term": "globus pallidus",
+  "isTrue": true,
+  "correct": [],
+  "why": "The lentiform nucleus has a darker outer putamen and a paler inner globus pallidus. The globus pallidus is the part that touches the internal capsule."
+ },
+ {
+  "id": "m5-tf-a-048",
+  "type": "tf",
+  "module": "m5",
+  "competency": "a-156",
+  "topic": "Brain",
+  "dok": 2,
+  "statement": "The head of the caudate nucleus pairs with the **globus pallidus** to form the striatum.",
+  "term": "globus pallidus",
+  "isTrue": false,
+  "correct": [
+   "putamen"
+  ],
+  "why": "The caudate nucleus and the putamen together form the striatum. The globus pallidus pairs with the putamen to form the lentiform nucleus."
+ },
+ {
+  "id": "m5-tf-a-049",
+  "type": "tf",
+  "module": "m5",
+  "competency": "a-157",
+  "topic": "Brain",
+  "dok": 2,
+  "statement": "The pineal gland, which projects backward from the roof of the third ventricle, is part of the **hypothalamus**.",
+  "term": "hypothalamus",
+  "isTrue": false,
+  "correct": [
+   "epithalamus"
+  ],
+  "why": "The pineal gland belongs to the epithalamus. The hypothalamus lies below the thalamus and forms the floor of the third ventricle."
+ },
+ {
+  "id": "m5-tf-a-050",
+  "type": "tf",
+  "module": "m5",
+  "competency": "a-157",
+  "topic": "Brain",
+  "dok": 3,
+  "statement": "On a midsagittal section, the small cut oval in the middle of the thalamus that crosses the third ventricle is the **massa intermedia**.",
+  "term": "massa intermedia",
+  "isTrue": true,
+  "correct": [],
+  "why": "The massa intermedia (interthalamic adhesion) is a bridge joining the right and left thalami. A midsagittal cut slices through it where it crosses the third ventricle."
+ },
+ {
+  "id": "m5-tf-a-051",
+  "type": "tf",
+  "module": "m5",
+  "competency": "a-158",
+  "topic": "Brain",
+  "dok": 2,
+  "statement": "The largest of the three cerebellar peduncles, the one that runs forward into the pons, is the **superior cerebellar peduncle**.",
+  "term": "superior cerebellar peduncle",
+  "isTrue": false,
+  "correct": [
+   "middle cerebellar peduncle",
+   "middle cerebellar peduncles"
+  ],
+  "why": "The middle cerebellar peduncle is the largest and connects the cerebellum to the pons. The superior cerebellar peduncle connects to the midbrain."
+ },
+ {
+  "id": "m5-tf-a-052",
+  "type": "tf",
+  "module": "m5",
+  "competency": "a-158",
+  "topic": "Brain",
+  "dok": 3,
+  "statement": "A patient who can move every limb but has clumsy, poorly coordinated movement and poor balance most likely has damage to the **cerebellum**.",
+  "term": "cerebellum",
+  "isTrue": true,
+  "correct": [],
+  "why": "The cerebellum coordinates movement, posture, and balance but does not start movement. Damage causes clumsiness rather than paralysis."
+ },
+ {
+  "id": "m5-tf-a-053",
+  "type": "tf",
+  "module": "m5",
+  "competency": "a-159",
+  "topic": "Brain",
+  "dok": 3,
+  "statement": "A patient who remembers childhood events clearly but cannot form any new long-term memories most likely has damage to the **amygdala**.",
+  "term": "amygdala",
+  "isTrue": false,
+  "correct": [
+   "hippocampus"
+  ],
+  "why": "The hippocampus is essential for forming new long-term memories. The amygdala handles fear and aggression."
+ },
+ {
+  "id": "m5-tf-a-054",
+  "type": "tf",
+  "module": "m5",
+  "competency": "a-159",
+  "topic": "Brain",
+  "dok": 2,
+  "statement": "On a midsagittal section, the first gyrus above the corpus callosum is the **cingulate gyrus**, part of the limbic ring.",
+  "term": "cingulate gyrus",
+  "isTrue": true,
+  "correct": [],
+  "why": "The cingulate gyrus arches just above the corpus callosum. It is one of the limbic structures that ring the diencephalon."
+ },
+ {
+  "id": "m5-tf-a-055",
+  "type": "tf",
+  "module": "m5",
+  "competency": "a-160",
+  "topic": "Brain",
+  "dok": 3,
+  "statement": "A blockage of the **anterior cerebral artery**, which runs in the longitudinal fissure and arches over the corpus callosum, most affects the leg on the opposite side.",
+  "term": "anterior cerebral artery",
+  "isTrue": true,
+  "correct": [],
+  "why": "The anterior cerebral artery supplies the medial surface of the hemisphere, where the motor and sensory cortex for the leg sits. Each hemisphere serves the opposite side of the body."
+ },
+ {
+  "id": "m5-tf-a-056",
+  "type": "tf",
+  "module": "m5",
+  "competency": "a-160",
+  "topic": "Brain",
+  "dok": 2,
+  "statement": "At its upper end, the basilar artery divides into the two **middle cerebral arteries**.",
+  "term": "middle cerebral arteries",
+  "isTrue": false,
+  "correct": [
+   "posterior cerebral arteries",
+   "posterior cerebral artery"
+  ],
+  "why": "The basilar artery divides into the two posterior cerebral arteries. The middle cerebral arteries are branches of the internal carotid arteries."
+ },
+ {
+  "id": "m5-tf-a-057",
+  "type": "tf",
+  "module": "m5",
+  "competency": "a-161",
+  "topic": "Brainstem",
+  "dok": 2,
+  "statement": "The brainstem region that is continuous with the spinal cord at the foramen magnum is the **pons**.",
+  "term": "pons",
+  "isTrue": false,
+  "correct": [
+   "medulla oblongata",
+   "medulla"
+  ],
+  "why": "The medulla oblongata is the lowest region of the brainstem and becomes the spinal cord at the foramen magnum. The pons is the middle region, above the medulla."
+ },
+ {
+  "id": "m5-tf-a-058",
+  "type": "tf",
+  "module": "m5",
+  "competency": "a-161",
+  "topic": "Brainstem",
+  "dok": 3,
+  "statement": "One small brainstem stroke can weaken one side of the body and the tongue at the same time, because **cranial nerve nuclei** sit right beside the long motor tracts passing through the brainstem.",
+  "term": "cranial nerve nuclei",
+  "isTrue": true,
+  "correct": [],
+  "why": "Every descending motor tract passes through the brainstem, and the nuclei of most cranial nerves lie right next to them. A single small lesion can hit both."
+ },
+ {
+  "id": "m5-tf-a-059",
+  "type": "tf",
+  "module": "m5",
+  "competency": "a-162",
+  "topic": "Brainstem",
+  "dok": 2,
+  "statement": "On a cross section of the midbrain, the superior and inferior colliculi sit on the **tectum**, behind the cerebral aqueduct.",
+  "term": "tectum",
+  "isTrue": true,
+  "correct": [],
+  "why": "The tectum is the roof of the midbrain behind the cerebral aqueduct. Its four bumps are the paired superior and inferior colliculi."
+ },
+ {
+  "id": "m5-tf-a-060",
+  "type": "tf",
+  "module": "m5",
+  "competency": "a-162",
+  "topic": "Brainstem",
+  "dok": 3,
+  "statement": "When a sudden bright flash makes a person turn the eyes and head toward it, the reflex is handled by the **inferior colliculi**.",
+  "term": "inferior colliculi",
+  "isTrue": false,
+  "correct": [
+   "superior colliculi",
+   "superior colliculus"
+  ],
+  "why": "The superior colliculi are centers for visual reflexes like this one. The inferior colliculi are centers for auditory reflexes."
+ }
+]

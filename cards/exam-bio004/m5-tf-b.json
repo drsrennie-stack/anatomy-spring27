@@ -1,0 +1,876 @@
+[
+ {
+  "id": "m5-tf-b-001",
+  "type": "tf",
+  "module": "m5",
+  "competency": "a-163",
+  "topic": "Brainstem",
+  "dok": 3,
+  "statement": "A stroke that damages both middle cerebellar peduncles cuts off the relay of motor information from the cerebral cortex through the **pontine nuclei** to the cerebellum.",
+  "term": "pontine nuclei",
+  "isTrue": true,
+  "correct": [],
+  "why": "The pontine nuclei in the basilar pons receive motor information from the cerebral cortex, and their axons leave the pons as the middle cerebellar peduncles. Damage to both peduncles cuts this relay into the cerebellum."
+ },
+ {
+  "id": "m5-tf-b-002",
+  "type": "tf",
+  "module": "m5",
+  "competency": "a-163",
+  "topic": "Brainstem",
+  "dok": 2,
+  "statement": "On a midsagittal model, the back of the pons and upper medulla form the floor of the fourth ventricle, and the **cerebrum** lies over its roof.",
+  "term": "cerebrum",
+  "isTrue": false,
+  "correct": [
+   "cerebellum",
+   "the cerebellum"
+  ],
+  "why": "The cerebellum lies over the roof of the fourth ventricle, behind the pons and upper medulla. The cerebrum sits far above, over the diencephalon and brainstem."
+ },
+ {
+  "id": "m5-tf-b-003",
+  "type": "tf",
+  "module": "m5",
+  "competency": "a-164",
+  "topic": "Brainstem",
+  "dok": 2,
+  "statement": "A stroke in the right cerebral hemisphere weakens the left side of the body because most corticospinal fibers cross at the decussation of the pyramids in the **pons**.",
+  "term": "pons",
+  "isTrue": false,
+  "correct": [
+   "medulla oblongata",
+   "medulla",
+   "lower medulla"
+  ],
+  "why": "The decussation of the pyramids is in the lower medulla oblongata, where most corticospinal fibers cross to the opposite side. The pons lies above the medulla and is not where the pyramids cross."
+ },
+ {
+  "id": "m5-tf-b-004",
+  "type": "tf",
+  "module": "m5",
+  "competency": "a-164",
+  "topic": "Brainstem",
+  "dok": 3,
+  "statement": "A small injury to the **medulla oblongata** is more likely to be immediately fatal than a similar injury to one cerebral lobe, because it holds the cardiac, respiratory, and vasomotor centers.",
+  "term": "medulla oblongata",
+  "isTrue": true,
+  "correct": [],
+  "why": "The medulla oblongata holds the three vital centers that adjust the heartbeat, set the basic rhythm of breathing, and control blood vessel diameter. Losing them can stop breathing and disrupt circulation within minutes."
+ },
+ {
+  "id": "m5-tf-b-005",
+  "type": "tf",
+  "module": "m5",
+  "competency": "a-165",
+  "topic": "Brainstem",
+  "dok": 3,
+  "statement": "A clinician who finds a weak abducens nerve (CN VI) looks for the lesion in the **pons**, which also houses the nuclei of CN V, VII, and VIII.",
+  "term": "pons",
+  "isTrue": true,
+  "correct": [],
+  "why": "The abducens nucleus sits in the pons along with the nuclei of the trigeminal, facial, and vestibulocochlear nerves. Because each nucleus has a fixed home, a weak CN VI points to the pons."
+ },
+ {
+  "id": "m5-tf-b-006",
+  "type": "tf",
+  "module": "m5",
+  "competency": "a-165",
+  "topic": "Brainstem",
+  "dok": 2,
+  "statement": "The nuclei of the oculomotor nerve (CN III) and the trochlear nerve (CN IV), both of which move the eye, sit in the **medulla oblongata**.",
+  "term": "medulla oblongata",
+  "isTrue": false,
+  "correct": [
+   "midbrain",
+   "mesencephalon"
+  ],
+  "why": "The nuclei of CN III and CN IV sit in the midbrain, the highest brainstem region. The medulla oblongata holds the nuclei of CN IX, X, and XII."
+ },
+ {
+  "id": "m5-tf-b-007",
+  "type": "tf",
+  "module": "m5",
+  "competency": "a-166",
+  "topic": "Brainstem",
+  "dok": 3,
+  "statement": "A patient can lose a large area of cerebral cortex and stay awake, but a small brainstem injury that damages the **reticular activating system** can cause coma.",
+  "term": "reticular activating system",
+  "isTrue": true,
+  "correct": [],
+  "why": "The reticular activating system is the ascending part of the reticular formation, and it sends a steady stream of arousing signals up to the cortex. Damage to this small brainstem network can withdraw that arousal and cause coma."
+ },
+ {
+  "id": "m5-tf-b-008",
+  "type": "tf",
+  "module": "m5",
+  "competency": "a-166",
+  "topic": "Brainstem",
+  "dok": 2,
+  "statement": "Reticular formation fibers that run down to the spinal cord and help set resting muscle tone and posture make up the **reticular activating system**.",
+  "term": "reticular activating system",
+  "isTrue": false,
+  "correct": [
+   "descending component",
+   "descending reticular formation",
+   "descending part"
+  ],
+  "why": "Fibers running down to the spinal cord form the descending component of the reticular formation, which helps set resting muscle tone and posture. The reticular activating system is the ascending part that keeps the cortex awake."
+ },
+ {
+  "id": "m5-tf-b-009",
+  "type": "tf",
+  "module": "m5",
+  "competency": "a-167",
+  "topic": "Meninges and CSF",
+  "dok": 3,
+  "statement": "A clot in the right transverse sinus cuts off inflow to the right **cavernous sinus**, the S-shaped sinus that curves down to become the internal jugular vein.",
+  "term": "cavernous sinus",
+  "isTrue": false,
+  "correct": [
+   "sigmoid sinus",
+   "sigmoid"
+  ],
+  "why": "Each transverse sinus curves down as the S-shaped sigmoid sinus, which becomes the internal jugular vein at the jugular foramen. The cavernous sinus sits beside the sphenoid bone and is not on this drainage route."
+ },
+ {
+  "id": "m5-tf-b-010",
+  "type": "tf",
+  "module": "m5",
+  "competency": "a-167",
+  "topic": "Meninges and CSF",
+  "dok": 2,
+  "statement": "The tentorium cerebelli lies in the transverse fissure like a tent over the cerebellum and separates it from the **occipital lobes** above.",
+  "term": "occipital lobes",
+  "isTrue": true,
+  "correct": [],
+  "why": "The tentorium cerebelli is the dural reflection in the transverse fissure. It separates the cerebellum below from the occipital lobes of the cerebrum above."
+ },
+ {
+  "id": "m5-tf-b-011",
+  "type": "tf",
+  "module": "m5",
+  "competency": "a-168",
+  "topic": "Meninges and CSF",
+  "dok": 2,
+  "statement": "In the vertebral canal, the space between the spinal dura mater and the vertebrae, filled with fat and veins, is the **subdural space**.",
+  "term": "subdural space",
+  "isTrue": false,
+  "correct": [
+   "epidural space",
+   "epidural"
+  ],
+  "why": "The fat- and vein-filled space between the spinal dura and the bone is the epidural space. The subdural space lies beneath the dura, between it and the arachnoid, and is normally only a potential space."
+ },
+ {
+  "id": "m5-tf-b-012",
+  "type": "tf",
+  "module": "m5",
+  "competency": "a-168",
+  "topic": "Meninges and CSF",
+  "dok": 3,
+  "statement": "After a head injury, blood that collects between the dura mater and the arachnoid mater, forcing the two layers apart, forms a **subdural hematoma**.",
+  "term": "subdural hematoma",
+  "isTrue": true,
+  "correct": [],
+  "why": "Sub means beneath, so a subdural hematoma is blood beneath the dura, in the potential space between the dura and arachnoid. A bleed between the dura and the skull would be an epidural hematoma instead."
+ },
+ {
+  "id": "m5-tf-b-013",
+  "type": "tf",
+  "module": "m5",
+  "competency": "a-169",
+  "topic": "Meninges and CSF",
+  "dok": 3,
+  "statement": "A lumbar puncture between the L3 and L4 spinous processes does not hit the spinal cord because the cord ends at the **conus medullaris** near the L1 to L2 disc.",
+  "term": "conus medullaris",
+  "isTrue": true,
+  "correct": [],
+  "why": "The cord ends at the conus medullaris near the L1 to L2 disc, but the subarachnoid space continues lower as the lumbar cistern. A needle at L3 to L4 enters this CSF pool, where only the floating cauda equina lies."
+ },
+ {
+  "id": "m5-tf-b-014",
+  "type": "tf",
+  "module": "m5",
+  "competency": "a-169",
+  "topic": "Meninges and CSF",
+  "dok": 2,
+  "statement": "During a lumbar puncture, the last ligament the needle crosses just before it enters the epidural space is the **interspinous ligament**.",
+  "term": "interspinous ligament",
+  "isTrue": false,
+  "correct": [
+   "ligamentum flavum",
+   "ligamenta flava",
+   "flavum"
+  ],
+  "why": "The needle crosses the supraspinous ligament, then the interspinous ligament, and then the ligamentum flavum just before the epidural space. The interspinous ligament lies between the spinous processes, one layer more superficial."
+ },
+ {
+  "id": "m5-tf-b-015",
+  "type": "tf",
+  "module": "m5",
+  "competency": "a-170",
+  "topic": "Meninges and CSF",
+  "dok": 3,
+  "statement": "A tumor that blocks the cerebral aqueduct traps CSF in both lateral ventricles and the **fourth ventricle**, so they enlarge.",
+  "term": "fourth ventricle",
+  "isTrue": false,
+  "correct": [
+   "third ventricle",
+   "third"
+  ],
+  "why": "The lateral ventricles and the third ventricle lie upstream of the cerebral aqueduct, so they fill and enlarge when it is blocked. The fourth ventricle lies downstream of the aqueduct and stays normal in size."
+ },
+ {
+  "id": "m5-tf-b-016",
+  "type": "tf",
+  "module": "m5",
+  "competency": "a-170",
+  "topic": "Meninges and CSF",
+  "dok": 2,
+  "statement": "Each lateral ventricle, inside one cerebral hemisphere, opens into the midline third ventricle through an **interventricular foramen**.",
+  "term": "interventricular foramen",
+  "isTrue": true,
+  "correct": [],
+  "why": "Each lateral ventricle connects to the third ventricle through an interventricular foramen (of Monro). The third ventricle then drains through the cerebral aqueduct to the fourth ventricle."
+ },
+ {
+  "id": "m5-tf-b-017",
+  "type": "tf",
+  "module": "m5",
+  "competency": "a-171",
+  "topic": "Meninges and CSF",
+  "dok": 2,
+  "statement": "Cerebrospinal fluid is produced by the **arachnoid granulations** found in the lateral, third, and fourth ventricles.",
+  "term": "arachnoid granulations",
+  "isTrue": false,
+  "correct": [
+   "choroid plexus",
+   "choroid plexuses"
+  ],
+  "why": "CSF is produced by the choroid plexus, capillary networks wrapped in ependymal cells inside the ventricles. The arachnoid granulations are where CSF is reabsorbed into the dural venous sinuses, outside the ventricles."
+ },
+ {
+  "id": "m5-tf-b-018",
+  "type": "tf",
+  "module": "m5",
+  "competency": "a-171",
+  "topic": "Meninges and CSF",
+  "dok": 3,
+  "statement": "If CSF production continues normally but reabsorption at the arachnoid granulations is blocked, CSF builds up in the ventricles and **hydrocephalus** results.",
+  "term": "hydrocephalus",
+  "isTrue": true,
+  "correct": [],
+  "why": "CSF volume stays steady only when reabsorption keeps pace with production. If the arachnoid granulations cannot return CSF to the venous blood, the fluid accumulates, the ventricles enlarge, and the result is hydrocephalus."
+ },
+ {
+  "id": "m5-tf-b-019",
+  "type": "tf",
+  "module": "m5",
+  "competency": "a-172",
+  "topic": "Meninges and CSF",
+  "dok": 2,
+  "statement": "Moving from the blood outward into brain tissue, a substance crosses the capillary endothelium, then the basement membrane, and then the **astrocyte end-feet**.",
+  "term": "astrocyte end-feet",
+  "isTrue": true,
+  "correct": [],
+  "why": "The capillary endothelium lines the vessel, the basement membrane surrounds it, and the astrocyte end-feet wrap the outside of the capillary. Together these three layers form the blood-brain barrier."
+ },
+ {
+  "id": "m5-tf-b-020",
+  "type": "tf",
+  "module": "m5",
+  "competency": "a-172",
+  "topic": "Meninges and CSF",
+  "dok": 3,
+  "statement": "A drug that leaves capillaries easily in many tissues cannot enter brain tissue, mainly because brain capillary endothelial cells are sealed together by **gap junctions** and lack pores.",
+  "term": "gap junctions",
+  "isTrue": false,
+  "correct": [
+   "tight junctions",
+   "tight junction"
+  ],
+  "why": "Brain capillary endothelial cells are sealed by tight junctions and lack pores, so substances must pass through the cells themselves. Gap junctions are channels that connect the cytoplasm of neighboring cells; they do not seal the space between them."
+ },
+ {
+  "id": "m5-tf-b-021",
+  "type": "tf",
+  "module": "m5",
+  "competency": "a-173",
+  "topic": "Functional Organization and Nervous Tissue",
+  "dok": 3,
+  "statement": "An injury that cuts only the motor fibers to the heart, smooth muscle, and glands, while skeletal muscle still works, has damaged the **somatic nervous system**.",
+  "term": "somatic nervous system",
+  "isTrue": false,
+  "correct": [
+   "autonomic nervous system",
+   "autonomic",
+   "ANS"
+  ],
+  "why": "Motor fibers to cardiac muscle, smooth muscle, and glands belong to the autonomic nervous system, part of the PNS. The somatic nervous system carries voluntary commands to skeletal muscle, which still works here."
+ },
+ {
+  "id": "m5-tf-b-022",
+  "type": "tf",
+  "module": "m5",
+  "competency": "a-173",
+  "topic": "Functional Organization and Nervous Tissue",
+  "dok": 2,
+  "statement": "The sensory receptors in the skin belong to the **peripheral nervous system**, even though the signals they start travel to the CNS.",
+  "term": "peripheral nervous system",
+  "isTrue": true,
+  "correct": [],
+  "why": "The peripheral nervous system includes every neural structure outside the brain and spinal cord, including nerves, ganglia, and sensory receptors. Skin receptors start signals that sensory neurons carry toward the CNS, but the receptors themselves are part of the PNS."
+ },
+ {
+  "id": "m5-tf-b-023",
+  "type": "tf",
+  "module": "m5",
+  "competency": "a-174",
+  "topic": "Functional Organization and Nervous Tissue",
+  "dok": 3,
+  "statement": "On a neuron slide, the process that leaves the cell body from a pale cone with no dark Nissl bodies is the **axon**.",
+  "term": "axon",
+  "isTrue": true,
+  "correct": [],
+  "why": "Nissl bodies stain dark in the cell body and dendrites but are absent from the axon hillock, the pale cone where the axon begins. A process arising from that cone is the axon."
+ },
+ {
+  "id": "m5-tf-b-024",
+  "type": "tf",
+  "module": "m5",
+  "competency": "a-174",
+  "topic": "Functional Organization and Nervous Tissue",
+  "dok": 2,
+  "statement": "Within one neuron, a signal passes from the dendrites to the cell body and then to the **axon terminals**, the cone-shaped region where the axon begins.",
+  "term": "axon terminals",
+  "isTrue": false,
+  "correct": [
+   "axon hillock",
+   "hillock"
+  ],
+  "why": "The cone-shaped region where the cell body joins the axon is the axon hillock. The axon terminals are the fine branches at the far end of the axon that pass the signal to the next cell."
+ },
+ {
+  "id": "m5-tf-b-025",
+  "type": "tf",
+  "module": "m5",
+  "competency": "a-175",
+  "topic": "Functional Organization and Nervous Tissue",
+  "dok": 2,
+  "statement": "An axon from one neuron that ends on the cell body of another neuron forms an **axodendritic** synapse.",
+  "term": "axodendritic",
+  "isTrue": false,
+  "correct": [
+   "axosomatic",
+   "axosomatic synapse"
+  ],
+  "why": "An axon ending on a cell body (soma) forms an axosomatic synapse. An axodendritic synapse is one where the axon ends on a dendrite."
+ },
+ {
+  "id": "m5-tf-b-026",
+  "type": "tf",
+  "module": "m5",
+  "competency": "a-175",
+  "topic": "Functional Organization and Nervous Tissue",
+  "dok": 3,
+  "statement": "Signals cross a chemical synapse in only one direction because only the presynaptic terminal holds **synaptic vesicles** filled with neurotransmitter.",
+  "term": "synaptic vesicles",
+  "isTrue": true,
+  "correct": [],
+  "why": "Synaptic vesicles sit in the synaptic end bulbs of the sending neuron only. They release neurotransmitter into the synaptic cleft, and it acts on the postsynaptic membrane, so the signal can only move from sender to receiver."
+ },
+ {
+  "id": "m5-tf-b-027",
+  "type": "tf",
+  "module": "m5",
+  "competency": "a-176",
+  "topic": "Functional Organization and Nervous Tissue",
+  "dok": 3,
+  "statement": "A neuron that carries input from a skin receptor toward the spinal cord, with a single process leaving its cell body, is structurally **unipolar** and functionally sensory.",
+  "term": "unipolar",
+  "isTrue": true,
+  "correct": [],
+  "why": "A single process leaving the cell body makes a neuron unipolar, and carrying input from a receptor toward the CNS makes it sensory (afferent). Most sensory neurons have this shape."
+ },
+ {
+  "id": "m5-tf-b-028",
+  "type": "tf",
+  "module": "m5",
+  "competency": "a-176",
+  "topic": "Functional Organization and Nervous Tissue",
+  "dok": 2,
+  "statement": "A neuron in the retina with exactly one dendrite and one axon leaving opposite sides of its cell body is classified as **multipolar**.",
+  "term": "multipolar",
+  "isTrue": false,
+  "correct": [
+   "bipolar",
+   "bipolar neuron"
+  ],
+  "why": "A neuron with exactly two processes, one dendrite and one axon, is bipolar, and these are found in the retina, inner ear, and olfactory area. Multipolar neurons have many dendrites and one axon."
+ },
+ {
+  "id": "m5-tf-b-029",
+  "type": "tf",
+  "module": "m5",
+  "competency": "a-177",
+  "topic": "Functional Organization and Nervous Tissue",
+  "dok": 3,
+  "statement": "After a small stroke, the CNS glial cells that engulf dead cells and debris in the damaged brain tissue are **astrocytes**.",
+  "term": "astrocytes",
+  "isTrue": false,
+  "correct": [
+   "microglia",
+   "microglial cells",
+   "microglial cell"
+  ],
+  "why": "Microglia are the small phagocytic glia of the CNS that move in and remove dead cells, debris, and microbes. Astrocytes support neurons and help form the blood-brain barrier."
+ },
+ {
+  "id": "m5-tf-b-030",
+  "type": "tf",
+  "module": "m5",
+  "competency": "a-177",
+  "topic": "Functional Organization and Nervous Tissue",
+  "dok": 2,
+  "statement": "**Satellite cells** surround the neuron cell bodies inside a posterior root ganglion, much as astrocytes support neurons in the CNS.",
+  "term": "Satellite cells",
+  "isTrue": true,
+  "correct": [],
+  "why": "Satellite cells are one of the two PNS glia, and they form a layer around each neuron cell body inside a ganglion. The other PNS glial cell, the Schwann cell, wraps peripheral axons."
+ },
+ {
+  "id": "m5-tf-b-031",
+  "type": "tf",
+  "module": "m5",
+  "competency": "a-178",
+  "topic": "Functional Organization and Nervous Tissue",
+  "dok": 3,
+  "statement": "A cut nerve in the forearm can often regrow because its Schwann cells leave a **neurolemma** that guides the regrowing axon, while a cut tract in the spinal cord usually cannot regrow.",
+  "term": "neurolemma",
+  "isTrue": true,
+  "correct": [],
+  "why": "In the PNS, each Schwann cell leaves its outer layer, the neurolemma, around the axon, and after a cut it forms a tube that guides regrowth. CNS oligodendrocytes leave no neurolemma, so CNS axons regrow very poorly."
+ },
+ {
+  "id": "m5-tf-b-032",
+  "type": "tf",
+  "module": "m5",
+  "competency": "a-178",
+  "topic": "Functional Organization and Nervous Tissue",
+  "dok": 2,
+  "statement": "In the spinal cord, one **Schwann cell** sends out several processes, and each process wraps a segment of a different axon in myelin.",
+  "term": "Schwann cell",
+  "isTrue": false,
+  "correct": [
+   "oligodendrocyte",
+   "oligodendrocytes"
+  ],
+  "why": "The oligodendrocyte is the CNS myelin-forming cell, and each of its processes wraps a segment of a different axon. A Schwann cell is in the PNS and wraps one segment of one axon."
+ },
+ {
+  "id": "m5-tf-b-033",
+  "type": "tf",
+  "module": "m5",
+  "competency": "a-179",
+  "topic": "Gross Anatomy and Neuronal Integration",
+  "dok": 2,
+  "statement": "The clusters of motor neuron cell bodies in the anterior horn of the spinal cord are called **ganglia**.",
+  "term": "ganglia",
+  "isTrue": false,
+  "correct": [
+   "nuclei",
+   "nucleus"
+  ],
+  "why": "A cluster of neuron cell bodies inside the CNS is a nucleus, so the anterior horn clusters are motor nuclei. Ganglia are cell body clusters outside the CNS."
+ },
+ {
+  "id": "m5-tf-b-034",
+  "type": "tf",
+  "module": "m5",
+  "competency": "a-179",
+  "topic": "Gross Anatomy and Neuronal Integration",
+  "dok": 2,
+  "statement": "A bundle of axons that runs from the spinal cord up to the brainstem without ever leaving the CNS is called a **tract**, not a nerve.",
+  "term": "tract",
+  "isTrue": true,
+  "correct": [],
+  "why": "A bundle of axons inside the brain or spinal cord is a tract, and tracts make up much of the white matter. A nerve is the matching bundle of axons outside the CNS, in the PNS."
+ },
+ {
+  "id": "m5-tf-b-035",
+  "type": "tf",
+  "module": "m5",
+  "competency": "a-180",
+  "topic": "Gross Anatomy and Neuronal Integration",
+  "dok": 2,
+  "statement": "In the spinal cord, gray matter forms the central core and **white matter** surrounds it, the reverse of the arrangement in the cerebrum.",
+  "term": "white matter",
+  "isTrue": true,
+  "correct": [],
+  "why": "The spinal cord has a butterfly-shaped gray core surrounded by white matter tracts. In the cerebrum, gray matter forms the outer cortex and white matter lies beneath it."
+ },
+ {
+  "id": "m5-tf-b-036",
+  "type": "tf",
+  "module": "m5",
+  "competency": "a-180",
+  "topic": "Gross Anatomy and Neuronal Integration",
+  "dok": 3,
+  "statement": "An MRI showing damage to the band of myelinated axons just beneath the cerebral cortex points to an injury of the **gray matter**.",
+  "term": "gray matter",
+  "isTrue": false,
+  "correct": [
+   "white matter"
+  ],
+  "why": "Myelinated axons make up white matter, which lies beneath the cerebral cortex. Gray matter is made of cell bodies, dendrites, and unmyelinated axons and forms the cortex itself."
+ },
+ {
+  "id": "m5-tf-b-037",
+  "type": "tf",
+  "module": "m5",
+  "competency": "a-181",
+  "topic": "Gross Anatomy and Neuronal Integration",
+  "dok": 3,
+  "statement": "If the sensory neuron of the patellar reflex is cut, the signal from the stretched thigh muscle never reaches the **integration center** in the spinal cord, so the leg does not kick.",
+  "term": "integration center",
+  "isTrue": true,
+  "correct": [],
+  "why": "The sensory neuron carries the signal from the receptor to the integration center in the spinal cord gray matter. With that link cut, the motor neuron is never activated and the effector does not respond."
+ },
+ {
+  "id": "m5-tf-b-038",
+  "type": "tf",
+  "module": "m5",
+  "competency": "a-181",
+  "topic": "Gross Anatomy and Neuronal Integration",
+  "dok": 2,
+  "statement": "In a withdrawal reflex, the arm muscles that contract to pull the hand off a hot stove are the reflex arc's **receptor**.",
+  "term": "receptor",
+  "isTrue": false,
+  "correct": [
+   "effector",
+   "effectors"
+  ],
+  "why": "The muscles that carry out the response are the effector, the last component of the reflex arc. The receptor is the first component, the structure in the skin that detects the painful stimulus."
+ },
+ {
+  "id": "m5-tf-b-039",
+  "type": "tf",
+  "module": "m5",
+  "competency": "a-182",
+  "topic": "Gross Anatomy and Neuronal Integration",
+  "dok": 3,
+  "statement": "The withdrawal reflex acts on skeletal muscle and has interneurons in the spinal cord, so it is classified as somatic and **monosynaptic**.",
+  "term": "monosynaptic",
+  "isTrue": false,
+  "correct": [
+   "polysynaptic"
+  ],
+  "why": "Interneurons between the sensory and motor neurons give the withdrawal reflex two or more synapses, so it is polysynaptic. A monosynaptic reflex, such as the stretch reflex, has a single synapse with no interneuron."
+ },
+ {
+  "id": "m5-tf-b-040",
+  "type": "tf",
+  "module": "m5",
+  "competency": "a-182",
+  "topic": "Gross Anatomy and Neuronal Integration",
+  "dok": 2,
+  "statement": "The pupillary light reflex acts on smooth muscle in the iris, so by its effector it is classified as an **autonomic** reflex.",
+  "term": "autonomic",
+  "isTrue": true,
+  "correct": [],
+  "why": "An autonomic reflex acts on smooth muscle, cardiac muscle, or a gland, and the iris muscle is smooth muscle. A somatic reflex, like the knee-jerk, acts on skeletal muscle."
+ },
+ {
+  "id": "m5-tf-b-041",
+  "type": "tf",
+  "module": "m5",
+  "competency": "a-183",
+  "topic": "Gross Anatomy and Neuronal Integration",
+  "dok": 3,
+  "statement": "A single sensory neuron that branches in the spinal cord and passes its signal to many interneurons at several levels is an example of **divergence**.",
+  "term": "divergence",
+  "isTrue": true,
+  "correct": [],
+  "why": "In divergence, one presynaptic neuron branches and synapses on many postsynaptic neurons. Here one sensory neuron spreads its signal to many interneurons."
+ },
+ {
+  "id": "m5-tf-b-042",
+  "type": "tf",
+  "module": "m5",
+  "competency": "a-183",
+  "topic": "Gross Anatomy and Neuronal Integration",
+  "dok": 2,
+  "statement": "A stroke on the left side of the brain weakens the right side of the body because most motor pathways undergo **convergence** along their route.",
+  "term": "convergence",
+  "isTrue": false,
+  "correct": [
+   "decussation",
+   "decussate"
+  ],
+  "why": "Decussation is the crossing of a pathway to the opposite side of the CNS, which is why each half of the brain controls the opposite side of the body. Convergence is a circuit pattern in which many neurons feed onto one."
+ },
+ {
+  "id": "m5-tf-b-043",
+  "type": "tf",
+  "module": "m5",
+  "competency": "a-184",
+  "topic": "The Spinal Cord",
+  "dok": 2,
+  "statement": "The **lumbar enlargement** of the spinal cord holds the extra neurons for the nerves of the upper limbs.",
+  "term": "lumbar enlargement",
+  "isTrue": false,
+  "correct": [
+   "cervical enlargement",
+   "cervical"
+  ],
+  "why": "The cervical enlargement, from about C4 to T1, serves the upper limbs through the brachial plexus. The lumbar enlargement, behind about T9 to T12, serves the lower limbs."
+ },
+ {
+  "id": "m5-tf-b-044",
+  "type": "tf",
+  "module": "m5",
+  "competency": "a-184",
+  "topic": "The Spinal Cord",
+  "dok": 3,
+  "statement": "The adult spinal cord ends near the L1 to L2 disc because the cord stops lengthening in early childhood while the **vertebral column** keeps growing.",
+  "term": "vertebral column",
+  "isTrue": true,
+  "correct": [],
+  "why": "The spinal cord stops lengthening at about 4 to 5 years of age, but the vertebral column keeps growing into adulthood. As a result, the end of the cord sits higher, and the cauda equina fills the canal below it."
+ },
+ {
+  "id": "m5-tf-b-045",
+  "type": "tf",
+  "module": "m5",
+  "competency": "a-185",
+  "topic": "The Spinal Cord",
+  "dok": 3,
+  "statement": "Cutting only the posterior roots of one spinal segment causes loss of **sensation** in the area that segment serves, while voluntary movement is preserved.",
+  "term": "sensation",
+  "isTrue": true,
+  "correct": [],
+  "why": "The posterior root is the sensory root, carrying sensory axons into the cord. The anterior root, which carries the motor axons, is left intact, so movement is preserved."
+ },
+ {
+  "id": "m5-tf-b-046",
+  "type": "tf",
+  "module": "m5",
+  "competency": "a-185",
+  "topic": "The Spinal Cord",
+  "dok": 2,
+  "statement": "The posterior and anterior roots join just beyond the posterior root ganglion to form a spinal nerve, which leaves the vertebral canal through the **vertebral foramen**.",
+  "term": "vertebral foramen",
+  "isTrue": false,
+  "correct": [
+   "intervertebral foramen",
+   "intervertebral foramina"
+  ],
+  "why": "A spinal nerve leaves the vertebral canal through the intervertebral foramen, the gap between the notches of two neighboring vertebrae. The vertebral foramen is the large central hole in each vertebra, and stacked together these holes form the vertebral canal that holds the cord."
+ },
+ {
+  "id": "m5-tf-b-047",
+  "type": "tf",
+  "module": "m5",
+  "competency": "a-187",
+  "topic": "The Peripheral Nervous System",
+  "dok": 2,
+  "statement": "On a nerve cross section, each round fascicle is outlined by its own thin ring of **epineurium**.",
+  "term": "epineurium",
+  "isTrue": false,
+  "correct": [
+   "perineurium"
+  ],
+  "why": "Each fascicle is wrapped by perineurium. The epineurium is the thick outer layer that surrounds the entire nerve and all its fascicles."
+ },
+ {
+  "id": "m5-tf-b-048",
+  "type": "tf",
+  "module": "m5",
+  "competency": "a-187",
+  "topic": "The Peripheral Nervous System",
+  "dok": 3,
+  "statement": "The sciatic nerve is stretched and pressed as the limb moves, and its axons are protected mainly by its connective tissue wrappings, especially the tough outer **epineurium**.",
+  "term": "epineurium",
+  "isTrue": true,
+  "correct": [],
+  "why": "A nerve is protected by three connective tissue wrappings, and the epineurium around the whole nerve is the outermost and toughest. It cushions the axons against stretching and pressure."
+ },
+ {
+  "id": "m5-tf-b-049",
+  "type": "tf",
+  "module": "m5",
+  "competency": "a-188",
+  "topic": "The Peripheral Nervous System",
+  "dok": 3,
+  "statement": "A nerve injury that weakens the limbs but spares the muscles and skin of the back most likely involved the **posterior rami**.",
+  "term": "posterior rami",
+  "isTrue": false,
+  "correct": [
+   "anterior rami",
+   "ventral rami",
+   "anterior ramus"
+  ],
+  "why": "The anterior rami supply the limbs and the front and sides of the trunk, and they form the limb plexuses. The posterior rami supply the deep back muscles and the skin of the back, which were spared."
+ },
+ {
+  "id": "m5-tf-b-050",
+  "type": "tf",
+  "module": "m5",
+  "competency": "a-188",
+  "topic": "The Peripheral Nervous System",
+  "dok": 2,
+  "statement": "Of the 31 pairs of spinal nerves, the **thoracic** region gives rise to the most, with 12 pairs.",
+  "term": "thoracic",
+  "isTrue": true,
+  "correct": [],
+  "why": "There are 8 cervical, 12 thoracic, 5 lumbar, 5 sacral, and 1 coccygeal pair. The thoracic region has the most, one pair for each thoracic vertebra."
+ },
+ {
+  "id": "m5-tf-b-051",
+  "type": "tf",
+  "module": "m5",
+  "competency": "a-189",
+  "topic": "The Peripheral Nervous System",
+  "dok": 3,
+  "statement": "A patch of skin that can still feel pain and temperature but cannot sense fine touch still has working **free nerve endings**.",
+  "term": "free nerve endings",
+  "isTrue": true,
+  "correct": [],
+  "why": "Free nerve endings, bare dendrite tips with no capsule, sense pain and temperature. Fine, discriminative touch depends on encapsulated receptors such as tactile (Meissner) corpuscles."
+ },
+ {
+  "id": "m5-tf-b-052",
+  "type": "tf",
+  "module": "m5",
+  "competency": "a-189",
+  "topic": "The Peripheral Nervous System",
+  "dok": 2,
+  "statement": "**Tendon organs** lie among the ordinary fibers within a skeletal muscle and detect how much the muscle is being stretched.",
+  "term": "Tendon organs",
+  "isTrue": false,
+  "correct": [
+   "muscle spindles",
+   "muscle spindle"
+  ],
+  "why": "Muscle spindles lie within skeletal muscle and detect muscle stretch. Tendon organs lie in the tendon near the muscle and detect the tension a contracting muscle places on its tendon."
+ },
+ {
+  "id": "m5-tf-b-053",
+  "type": "tf",
+  "module": "m5",
+  "competency": "a-190",
+  "topic": "The Cranial Nerves",
+  "dok": 3,
+  "statement": "A tumor at the jugular foramen that causes trouble swallowing, a hoarse voice, and weakness shrugging one shoulder is compressing CN IX, CN X, and the **hypoglossal nerve**.",
+  "term": "hypoglossal nerve",
+  "isTrue": false,
+  "correct": [
+   "accessory nerve",
+   "accessory",
+   "CN XI"
+  ],
+  "why": "The jugular foramen carries the glossopharyngeal (IX), vagus (X), and accessory (XI) nerves, and the accessory nerve shrugs the shoulder. The hypoglossal nerve (XII) moves the tongue and leaves through the hypoglossal canal."
+ },
+ {
+  "id": "m5-tf-b-054",
+  "type": "tf",
+  "module": "m5",
+  "competency": "a-190",
+  "topic": "The Cranial Nerves",
+  "dok": 2,
+  "statement": "The **trigeminal nerve** (CN V) is classified as mixed because it carries sensation from the face and motor fibers to the chewing muscles.",
+  "term": "trigeminal nerve",
+  "isTrue": true,
+  "correct": [],
+  "why": "The trigeminal nerve carries touch, pain, and temperature from the face through its three branches and sends motor fibers to the muscles of chewing. Carrying both makes it a mixed nerve."
+ },
+ {
+  "id": "m5-tf-b-055",
+  "type": "tf",
+  "module": "m5",
+  "competency": "a-191",
+  "topic": "The Nerve Plexuses",
+  "dok": 3,
+  "statement": "A spinal cord injury high in the neck can leave a patient unable to breathe without a ventilator because the phrenic nerve to the diaphragm arises from the **cervical plexus**.",
+  "term": "cervical plexus",
+  "isTrue": true,
+  "correct": [],
+  "why": "The phrenic nerve arises from the cervical plexus, mainly from C3, C4, and C5, and is the only motor supply to the diaphragm. An injury above those levels cuts off the diaphragm's command."
+ },
+ {
+  "id": "m5-tf-b-056",
+  "type": "tf",
+  "module": "m5",
+  "competency": "a-191",
+  "topic": "The Nerve Plexuses",
+  "dok": 2,
+  "statement": "The sciatic nerve, which runs down the back of the thigh, is the largest branch of the **lumbar plexus**.",
+  "term": "lumbar plexus",
+  "isTrue": false,
+  "correct": [
+   "sacral plexus",
+   "sacral"
+  ],
+  "why": "The sciatic nerve is the largest branch of the sacral plexus, formed from L4 to S4. The lumbar plexus (L1 to L4) serves the lower abdominal wall and the front and inner thigh."
+ },
+ {
+  "id": "m5-tf-b-057",
+  "type": "tf",
+  "module": "m5",
+  "competency": "a-192",
+  "topic": "The Autonomic Nervous System",
+  "dok": 2,
+  "statement": "In an autonomic motor pathway, the **preganglionic neuron** has its cell body in the autonomic ganglion and sends an unmyelinated axon to the effector.",
+  "term": "preganglionic neuron",
+  "isTrue": false,
+  "correct": [
+   "postganglionic neuron",
+   "postganglionic"
+  ],
+  "why": "The postganglionic neuron has its cell body in the autonomic ganglion and an unmyelinated axon that runs to the effector. The preganglionic neuron has its cell body in the brain or spinal cord and a lightly myelinated axon that ends in the ganglion."
+ },
+ {
+  "id": "m5-tf-b-058",
+  "type": "tf",
+  "module": "m5",
+  "competency": "a-192",
+  "topic": "The Autonomic Nervous System",
+  "dok": 3,
+  "statement": "A tumor that destroys preganglionic cell bodies in the lateral gray matter of the T5 spinal segment removes the first neuron of a pathway whose axon would have ended in an **autonomic ganglion**.",
+  "term": "autonomic ganglion",
+  "isTrue": true,
+  "correct": [],
+  "why": "The preganglionic neuron has its cell body in the CNS, here the lateral gray matter of T5. Its axon runs to an autonomic ganglion, where it synapses with the postganglionic neuron that reaches the effector."
+ },
+ {
+  "id": "m5-tf-b-059",
+  "type": "tf",
+  "module": "m5",
+  "competency": "a-193",
+  "topic": "The Autonomic Nervous System",
+  "dok": 3,
+  "statement": "In an autonomic pathway to the stomach, a second neuron that sits in the stomach wall and sends an axon only a few millimeters long belongs to the **sympathetic division**.",
+  "term": "sympathetic division",
+  "isTrue": false,
+  "correct": [
+   "parasympathetic division",
+   "parasympathetic"
+  ],
+  "why": "A ganglion in the wall of the organ is an intramural (terminal) ganglion, which belongs to the parasympathetic division with its short postganglionic axons. Sympathetic ganglia sit close to the spinal cord, so their postganglionic axons are long."
+ },
+ {
+  "id": "m5-tf-b-060",
+  "type": "tf",
+  "module": "m5",
+  "competency": "a-193",
+  "topic": "The Autonomic Nervous System",
+  "dok": 2,
+  "statement": "The celiac ganglion is a **prevertebral** ganglion, lying in front of the vertebral column beside the celiac trunk.",
+  "term": "prevertebral",
+  "isTrue": true,
+  "correct": [],
+  "why": "Prevertebral (collateral) ganglia are sympathetic ganglia anterior to the vertebral column, clustered around the large abdominal arteries. The celiac ganglion lies beside the celiac trunk."
+ }
+]

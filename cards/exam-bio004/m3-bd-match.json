@@ -1,0 +1,1697 @@
+[
+ {
+  "id": "m3-bd-01",
+  "type": "bd",
+  "module": "m3",
+  "competency": "a-58",
+  "topic": "Cardiovascular",
+  "dok": 3,
+  "prompt": "Name the four heart valves. For each one, give its type, the two chambers or vessels it sits between, and where it stops blood from flowing back. Then predict where blood leaks if the mitral valve cannot close.",
+  "checklist": [
+   {
+    "text": "Tricuspid valve, between the right atrium and right ventricle, three cusps",
+    "keywords": [
+     "tricuspid"
+    ]
+   },
+   {
+    "text": "Mitral (bicuspid) valve, between the left atrium and left ventricle, two cusps",
+    "keywords": [
+     "bicuspid",
+     "left atrioventricular",
+     "left av",
+     "two cusps",
+     "2 cusps",
+     "mitral valve between",
+     "mitral valve sits between",
+     "mitral valve is between",
+     "mitral: between",
+     "between the left atrium and the left ventricle",
+     "between the left atrium and left ventricle",
+     "between left atrium and left ventricle"
+    ]
+   },
+   {
+    "text": "Pulmonary valve, between the right ventricle and the pulmonary trunk",
+    "keywords": [
+     "pulmonary valve",
+     "pulmonary semilunar",
+     "pulmonic"
+    ]
+   },
+   {
+    "text": "Aortic valve, between the left ventricle and the aorta",
+    "keywords": [
+     "aortic valve",
+     "aortic semilunar"
+    ]
+   },
+   {
+    "text": "Tricuspid and mitral are the atrioventricular (AV) valves",
+    "keywords": [
+     "atrioventricular",
+     "av valve"
+    ]
+   },
+   {
+    "text": "Pulmonary and aortic are the semilunar valves, with pocket-shaped cusps",
+    "keywords": [
+     "semilunar"
+    ]
+   },
+   {
+    "text": "AV valves stop backflow from the ventricles into the atria; semilunar valves stop backflow from the arteries into the ventricles",
+    "keywords": [
+     "into the atri",
+     "into the ventricle",
+     "back into the atria",
+     "back into the ventricles"
+    ]
+   },
+   {
+    "text": "A mitral valve that cannot close leaks blood back into the left atrium when the left ventricle contracts",
+    "keywords": [
+     "back into the left atrium",
+     "back to the left atrium",
+     "backward into the left atrium",
+     "leaks into the left atrium",
+     "flows into the left atrium",
+     "regurgitat"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "m3-bd-02",
+  "type": "bd",
+  "module": "m3",
+  "competency": "a-61",
+  "topic": "Cardiovascular",
+  "dok": 3,
+  "prompt": "Start with a drop of oxygen-rich blood in a pulmonary vein. Follow it through the left side of the heart, out to the body, back into the right side of the heart, and out toward the lungs. Name every chamber, valve and great vessel in order.",
+  "checklist": [
+   {
+    "text": "Pulmonary vein into the left atrium",
+    "keywords": [
+     "left atrium"
+    ]
+   },
+   {
+    "text": "Mitral (bicuspid) valve",
+    "keywords": [
+     "mitral",
+     "bicuspid",
+     "left atrioventricular"
+    ]
+   },
+   {
+    "text": "Left ventricle",
+    "keywords": [
+     "left ventricle"
+    ]
+   },
+   {
+    "text": "Aortic valve into the aorta",
+    "keywords": [
+     "aortic valve",
+     "aortic semilunar"
+    ]
+   },
+   {
+    "text": "Through the systemic circuit, where the blood becomes oxygen-poor",
+    "keywords": [
+     "systemic",
+     "body"
+    ]
+   },
+   {
+    "text": "Back through the superior or inferior vena cava",
+    "keywords": [
+     "vena cava",
+     "venae cavae"
+    ]
+   },
+   {
+    "text": "Right atrium",
+    "keywords": [
+     "right atrium"
+    ]
+   },
+   {
+    "text": "Tricuspid valve",
+    "keywords": [
+     "tricuspid",
+     "right atrioventricular"
+    ]
+   },
+   {
+    "text": "Right ventricle",
+    "keywords": [
+     "right ventricle"
+    ]
+   },
+   {
+    "text": "Pulmonary valve into the pulmonary trunk",
+    "keywords": [
+     "pulmonary valve",
+     "pulmonary trunk",
+     "pulmonary semilunar"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "m3-bd-03",
+  "type": "bd",
+  "module": "m3",
+  "competency": "a-63",
+  "topic": "Cardiovascular",
+  "dok": 3,
+  "prompt": "Trace the blood supply of the heart wall from the aorta back to the right atrium. Name the two main coronary arteries and their major branches, the cardiac veins, and where the veins drain. Then say which part of the heart is most at risk if the LAD is blocked.",
+  "checklist": [
+   {
+    "text": "Right and left coronary arteries branch from the base of the aorta",
+    "keywords": [
+     "base of the aorta",
+     "ascending aorta",
+     "aortic root",
+     "root of the aorta",
+     "aortic sinus",
+     "branch off the aorta",
+     "branch from the aorta"
+    ]
+   },
+   {
+    "text": "Left coronary artery gives off the anterior interventricular artery (LAD) and the circumflex artery",
+    "keywords": [
+     "circumflex",
+     "anterior interventricular"
+    ]
+   },
+   {
+    "text": "Right coronary artery gives off the right marginal artery and the posterior interventricular artery (PDA)",
+    "keywords": [
+     "right marginal",
+     "posterior interventricular",
+     "posterior descending",
+     "pda"
+    ]
+   },
+   {
+    "text": "Blood passes through capillaries in the myocardium",
+    "keywords": [
+     "capillar"
+    ]
+   },
+   {
+    "text": "Great cardiac vein runs with the LAD, middle with the PDA, small with the right marginal",
+    "keywords": [
+     "great cardiac",
+     "middle cardiac",
+     "small cardiac"
+    ]
+   },
+   {
+    "text": "Cardiac veins drain into the coronary sinus on the posterior heart",
+    "keywords": [
+     "coronary sinus"
+    ]
+   },
+   {
+    "text": "Coronary sinus empties into the right atrium; anterior cardiac veins drain straight into it",
+    "keywords": [
+     "sinus empties",
+     "sinus drains",
+     "sinus opens",
+     "sinus into the right atrium",
+     "sinus to the right atrium",
+     "sinus returns",
+     "anterior cardiac"
+    ]
+   },
+   {
+    "text": "LAD blockage threatens the anterior septum, the front of the left ventricle and the apex",
+    "keywords": [
+     "apex",
+     "anterior septum",
+     "front of the left ventricle",
+     "anterior left ventricle",
+     "anterior wall",
+     "anterior interventricular septum"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "m3-bd-04",
+  "type": "bd",
+  "module": "m3",
+  "competency": "a-64",
+  "topic": "Cardiovascular",
+  "dok": 3,
+  "prompt": "List the parts of the cardiac conduction system in the order the signal travels. For each part, say exactly where it sits in the heart. Then predict what happens if the AV bundle is destroyed.",
+  "checklist": [
+   {
+    "text": "SA node in the right atrial wall near the opening of the superior vena cava; the pacemaker",
+    "keywords": [
+     "sa node",
+     "sinoatrial"
+    ]
+   },
+   {
+    "text": "Signal spreads across both atria",
+    "keywords": [
+     "both atria",
+     "across the atria",
+     "through the atria",
+     "over the atria",
+     "atrial muscle",
+     "atrial wall"
+    ]
+   },
+   {
+    "text": "AV node in the floor of the right atrium near the interatrial septum",
+    "keywords": [
+     "av node",
+     "atrioventricular node"
+    ]
+   },
+   {
+    "text": "Brief pause at the AV node lets the atria finish emptying into the ventricles",
+    "keywords": [
+     "delay",
+     "pause"
+    ]
+   },
+   {
+    "text": "AV bundle (bundle of His) in the interventricular septum",
+    "keywords": [
+     "bundle of his",
+     "his bundle",
+     "atrioventricular bundle",
+     "av bundle in",
+     "av bundle runs",
+     "av bundle passes",
+     "av bundle sits",
+     "av bundle travels",
+     "av bundle (",
+     "av bundle down",
+     "top of the interventricular septum",
+     "upper interventricular septum"
+    ]
+   },
+   {
+    "text": "Right and left bundle branches run down the two sides of the interventricular septum",
+    "keywords": [
+     "bundle branch"
+    ]
+   },
+   {
+    "text": "Purkinje fibers spread through the ventricle walls to the contractile cells",
+    "keywords": [
+     "purkinje"
+    ]
+   },
+   {
+    "text": "AV bundle is the only electrical link, so destroying it cuts the atria off from the ventricles (heart block)",
+    "keywords": [
+     "only link",
+     "only electrical",
+     "heart block",
+     "disconnect",
+     "cut off"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "m3-bd-05",
+  "type": "bd",
+  "module": "m3",
+  "competency": "a-66",
+  "topic": "Cardiovascular",
+  "dok": 3,
+  "prompt": "Describe a cross section of a medium artery from the lumen outward. Name each tunic, the tissue in it and its job, and the elastic layers between them. Then explain why a capillary wall has only one of these layers.",
+  "checklist": [
+   {
+    "text": "Lumen, the hollow channel blood flows through",
+    "keywords": [
+     "hollow",
+     "where blood flows",
+     "blood flows through",
+     "open space",
+     "central space",
+     "central channel"
+    ]
+   },
+   {
+    "text": "Tunica intima, the innermost tunic",
+    "keywords": [
+     "intima"
+    ]
+   },
+   {
+    "text": "Intima is endothelium (simple squamous) on a basement membrane",
+    "keywords": [
+     "endothelium",
+     "simple squamous",
+     "basement membrane"
+    ]
+   },
+   {
+    "text": "Internal elastic lamina between the intima and media",
+    "keywords": [
+     "internal elastic"
+    ]
+   },
+   {
+    "text": "Tunica media, smooth muscle and elastic fibers that set the vessel diameter",
+    "keywords": [
+     "tunica media",
+     "middle tunic",
+     "middle layer",
+     "smooth muscle"
+    ]
+   },
+   {
+    "text": "External elastic lamina between the media and externa",
+    "keywords": [
+     "external elastic"
+    ]
+   },
+   {
+    "text": "Tunica externa, mostly collagen, anchors the vessel",
+    "keywords": [
+     "externa",
+     "adventitia",
+     "collagen"
+    ]
+   },
+   {
+    "text": "Vasa vasorum in the externa supply the wall of large vessels",
+    "keywords": [
+     "vasa vasorum"
+    ]
+   },
+   {
+    "text": "A capillary is only tunica intima, so the distance for exchange is as short as possible",
+    "keywords": [
+     "only intima",
+     "only the intima",
+     "only tunica intima",
+     "only endothelium",
+     "only the endothelium",
+     "one cell thick",
+     "one layer of cells",
+     "diffusion",
+     "exchange"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "m3-bd-06",
+  "type": "bd",
+  "module": "m3",
+  "competency": "a-68",
+  "topic": "Cardiovascular",
+  "dok": 3,
+  "prompt": "Compare the two kinds of artery and the three kinds of capillary by wall structure and where each is found. Then explain the structures that keep blood in a leg vein moving toward the heart.",
+  "checklist": [
+   {
+    "text": "Elastic arteries are the largest, near the heart, with a media full of elastic fibers (aorta, common carotid)",
+    "keywords": [
+     "elastic arter"
+    ]
+   },
+   {
+    "text": "Muscular arteries are medium sized, with a media of mostly smooth muscle, and distribute blood to organs",
+    "keywords": [
+     "muscular arter"
+    ]
+   },
+   {
+    "text": "Continuous capillaries have an unbroken lining (skin, skeletal muscle, brain)",
+    "keywords": [
+     "continuous"
+    ]
+   },
+   {
+    "text": "Fenestrated capillaries have small pores (kidney, small intestine)",
+    "keywords": [
+     "fenestrat"
+    ]
+   },
+   {
+    "text": "Sinusoids are wide and leaky with large gaps (liver, spleen, red bone marrow)",
+    "keywords": [
+     "sinusoid"
+    ]
+   },
+   {
+    "text": "Veins have one-way valves, folds of the tunica intima, that stop backflow",
+    "keywords": [
+     "valve"
+    ]
+   },
+   {
+    "text": "Contracting leg muscles squeeze the deep veins (skeletal muscle pump)",
+    "keywords": [
+     "muscle pump",
+     "squeez",
+     "muscles contract",
+     "muscle contraction",
+     "contracting muscle",
+     "contracting leg muscle"
+    ]
+   },
+   {
+    "text": "Valves matter most below the heart, where blood moves at low pressure against gravity",
+    "keywords": [
+     "gravity",
+     "low pressure"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "m3-bd-07",
+  "type": "bd",
+  "module": "m3",
+  "competency": "a-70",
+  "topic": "Cardiovascular",
+  "dok": 3,
+  "prompt": "Explain step by step how atherosclerosis changes an artery wall and how it can end in a heart attack. Then name one more arterial disorder and two venous disorders, and give the structure each one affects.",
+  "checklist": [
+   {
+    "text": "Starts with injury to the endothelium of the tunica intima",
+    "keywords": [
+     "endotheli",
+     "intima",
+     "inner lining"
+    ]
+   },
+   {
+    "text": "Fatty plaque (atheroma) builds up inside the artery wall",
+    "keywords": [
+     "plaque",
+     "atheroma"
+    ]
+   },
+   {
+    "text": "Plaque bulges inward and narrows the lumen",
+    "keywords": [
+     "lumen",
+     "narrow"
+    ]
+   },
+   {
+    "text": "A clot (thrombus) forms on the rough plaque and can fully block the artery",
+    "keywords": [
+     "thrombus",
+     "clot"
+    ]
+   },
+   {
+    "text": "In a coronary artery this is coronary artery disease, and the myocardium beyond the block dies (myocardial infarction)",
+    "keywords": [
+     "coronary artery disease",
+     "myocardial infarction",
+     "myocardium",
+     "heart muscle dies",
+     "heart muscle die",
+     "infarct"
+    ]
+   },
+   {
+    "text": "Aneurysm: a weak artery wall balloons outward and can rupture",
+    "keywords": [
+     "aneurysm"
+    ]
+   },
+   {
+    "text": "Varicose veins: failed venous valves let blood pool in superficial veins",
+    "keywords": [
+     "varicose",
+     "valve"
+    ]
+   },
+   {
+    "text": "Deep vein thrombosis: a clot in a deep vein that can break free and lodge in the lung (pulmonary embolism)",
+    "keywords": [
+     "deep vein",
+     "dvt",
+     "embol"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "m3-bd-08",
+  "type": "bd",
+  "module": "m3",
+  "competency": "a-71",
+  "topic": "Cardiovascular",
+  "dok": 3,
+  "prompt": "Trace oxygen-rich blood from the placenta through the fetus and back to the placenta. Name each fetal vessel and all three shunts, say what each shunt bypasses, and name the adult remnant of each one.",
+  "checklist": [
+   {
+    "text": "Umbilical vein carries oxygen-rich blood from the placenta",
+    "keywords": [
+     "umbilical vein"
+    ]
+   },
+   {
+    "text": "Ductus venosus lets most blood bypass the liver on its way to the inferior vena cava",
+    "keywords": [
+     "ductus venosus"
+    ]
+   },
+   {
+    "text": "Foramen ovale in the interatrial septum moves blood from the right atrium to the left atrium, bypassing the lungs",
+    "keywords": [
+     "foramen ovale"
+    ]
+   },
+   {
+    "text": "Ductus arteriosus moves blood from the pulmonary trunk to the aorta, bypassing the lungs",
+    "keywords": [
+     "ductus arteriosus"
+    ]
+   },
+   {
+    "text": "Two umbilical arteries carry oxygen-poor blood back to the placenta",
+    "keywords": [
+     "umbilical arter"
+    ]
+   },
+   {
+    "text": "Umbilical vein becomes the ligamentum teres (round ligament of the liver)",
+    "keywords": [
+     "ligamentum teres",
+     "round ligament"
+    ]
+   },
+   {
+    "text": "Ductus venosus becomes the ligamentum venosum",
+    "keywords": [
+     "ligamentum venosum"
+    ]
+   },
+   {
+    "text": "Foramen ovale becomes the fossa ovalis",
+    "keywords": [
+     "fossa ovalis"
+    ]
+   },
+   {
+    "text": "Ductus arteriosus becomes the ligamentum arteriosum",
+    "keywords": [
+     "ligamentum arteriosum"
+    ]
+   },
+   {
+    "text": "Umbilical arteries become the medial umbilical ligaments",
+    "keywords": [
+     "medial umbilical"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "m3-bd-09",
+  "type": "bd",
+  "module": "m3",
+  "competency": "a-72",
+  "topic": "Muscle Structure",
+  "dok": 3,
+  "prompt": "Start with one muscle fiber deep inside a muscle and work outward to the bone. Name each connective tissue layer and what it wraps, then explain how the pull of that one fiber reaches the bone. Include the different ways a muscle can attach.",
+  "checklist": [
+   {
+    "text": "Endomysium wraps each muscle fiber",
+    "keywords": [
+     "endomysium"
+    ]
+   },
+   {
+    "text": "Perimysium wraps each fascicle (bundle of fibers)",
+    "keywords": [
+     "perimysium"
+    ]
+   },
+   {
+    "text": "Epimysium wraps the whole muscle",
+    "keywords": [
+     "epimysium"
+    ]
+   },
+   {
+    "text": "Deep fascia separates muscles and binds them into groups",
+    "keywords": [
+     "fascia"
+    ]
+   },
+   {
+    "text": "The three sheaths are continuous and merge into the tendon",
+    "keywords": [
+     "continuous",
+     "merge"
+    ]
+   },
+   {
+    "text": "Tendon (indirect attachment) carries the pull to the bone",
+    "keywords": [
+     "tendon",
+     "indirect"
+    ]
+   },
+   {
+    "text": "Aponeurosis is a broad flat sheet used by wide flat muscles",
+    "keywords": [
+     "aponeuros"
+    ]
+   },
+   {
+    "text": "Direct (fleshy) attachment: epimysium fused to the periosteum",
+    "keywords": [
+     "fleshy",
+     "periosteum"
+    ]
+   },
+   {
+    "text": "Sheaths carry the blood vessels and nerves to the fibers",
+    "keywords": [
+     "blood vessel",
+     "nerve"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "m3-bd-10",
+  "type": "bd",
+  "module": "m3",
+  "competency": "a-74",
+  "topic": "Muscle Structure",
+  "dok": 3,
+  "prompt": "Describe the inside of one skeletal muscle fiber from its outer membrane inward. Name each structure and what it is, and explain how the T tubules and sarcoplasmic reticulum meet to form a triad.",
+  "checklist": [
+   {
+    "text": "Sarcolemma, the plasma membrane of the fiber",
+    "keywords": [
+     "sarcolemma"
+    ]
+   },
+   {
+    "text": "Sarcoplasm, the cytoplasm, holding myoglobin and glycosomes",
+    "keywords": [
+     "sarcoplasm ",
+     "sarcoplasm,",
+     "sarcoplasm.",
+     "cytoplasm",
+     "myoglobin",
+     "glycosome"
+    ]
+   },
+   {
+    "text": "Many nuclei (myonuclei) pressed against the inner sarcolemma",
+    "keywords": [
+     "nuclei",
+     "multinucleat",
+     "myonucle"
+    ]
+   },
+   {
+    "text": "Myofibrils fill the fiber, with mitochondria in rows between them",
+    "keywords": [
+     "myofibril"
+    ]
+   },
+   {
+    "text": "Sarcoplasmic reticulum, smooth ER wrapped around each myofibril, stores calcium",
+    "keywords": [
+     "smooth er",
+     "smooth endoplasmic",
+     "stores calcium",
+     "store calcium",
+     "calcium store",
+     "wrapped around",
+     "wraps each myofibril",
+     "surrounds each myofibril",
+     "around each myofibril",
+     "around the myofibrils"
+    ]
+   },
+   {
+    "text": "Terminal cisternae, the enlarged ends of the sarcoplasmic reticulum",
+    "keywords": [
+     "terminal cistern"
+    ]
+   },
+   {
+    "text": "T tubules, inward tunnels of the sarcolemma that carry the signal deep into the fiber",
+    "keywords": [
+     "inward tunnel",
+     "inward extension",
+     "inward fold",
+     "extend inward",
+     "run inward",
+     "dip inward",
+     "invagination",
+     "tunnel",
+     "extension of the sarcolemma",
+     "extensions of the sarcolemma",
+     "folds of the sarcolemma",
+     "deep into the fiber",
+     "carry the signal",
+     "carry the impulse",
+     "transverse tubule"
+    ]
+   },
+   {
+    "text": "Triad: one T tubule between two terminal cisternae, at the A band and I band junction",
+    "keywords": [
+     "two terminal",
+     "between two",
+     "pair of terminal",
+     "on each side",
+     "either side",
+     "flanked",
+     "sandwich",
+     "a band and i band"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "m3-bd-11",
+  "type": "bd",
+  "module": "m3",
+  "competency": "a-76",
+  "topic": "Muscle Structure",
+  "dok": 3,
+  "prompt": "Compare the thick and thin filaments of a sarcomere by protein and anchor point. Then name the structural proteins that hold the sarcomere together and say where each one sits and what it does.",
+  "checklist": [
+   {
+    "text": "Thick filament is made of myosin, with heads that project outward",
+    "keywords": [
+     "made of myosin",
+     "myosin head",
+     "myosin molecule",
+     "thick filaments are myosin",
+     "thick filament is myosin",
+     "myosin protein"
+    ]
+   },
+   {
+    "text": "Thick filaments are anchored at the M line",
+    "keywords": [
+     "m line"
+    ]
+   },
+   {
+    "text": "Thin filament is made of actin and anchored at the Z disc",
+    "keywords": [
+     "made of actin",
+     "actin filament",
+     "thin filaments are actin",
+     "thin filament is actin",
+     "actin strand",
+     "f actin",
+     "g actin",
+     "f-actin",
+     "g-actin"
+    ]
+   },
+   {
+    "text": "Tropomyosin and troponin are the regulatory proteins on the thin filament",
+    "keywords": [
+     "tropomyosin",
+     "troponin"
+    ]
+   },
+   {
+    "text": "Titin runs from the Z disc to the M line, anchors the thick filament and gives elastic recoil",
+    "keywords": [
+     "titin"
+    ]
+   },
+   {
+    "text": "Nebulin runs along the thin filament and sets its length",
+    "keywords": [
+     "nebulin"
+    ]
+   },
+   {
+    "text": "Alpha-actinin anchors the thin filaments and titin to the Z disc",
+    "keywords": [
+     "actinin"
+    ]
+   },
+   {
+    "text": "Myomesin at the M line binds the thick filaments together",
+    "keywords": [
+     "myomesin"
+    ]
+   },
+   {
+    "text": "Dystrophin links the thin filaments to the sarcolemma and is faulty in Duchenne muscular dystrophy",
+    "keywords": [
+     "dystrophin"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "m3-bd-12",
+  "type": "bd",
+  "module": "m3",
+  "competency": "a-77",
+  "topic": "Muscle Structure",
+  "dok": 3,
+  "prompt": "Compare skeletal, cardiac and smooth muscle tissue. For each, give where it is found, whether it is striated, whether it is voluntary, and what its cells look like. Explain how you would tell cardiac from skeletal muscle on a slide.",
+  "checklist": [
+   {
+    "text": "Skeletal muscle is attached to bones",
+    "keywords": [
+     "bone",
+     "skeleton"
+    ]
+   },
+   {
+    "text": "Cardiac muscle is found only in the heart wall",
+    "keywords": [
+     "heart"
+    ]
+   },
+   {
+    "text": "Smooth muscle lines the walls of hollow organs and blood vessels",
+    "keywords": [
+     "hollow organ",
+     "vessel",
+     "digestive",
+     "stomach",
+     "intestin",
+     "bladder",
+     "uterus"
+    ]
+   },
+   {
+    "text": "Skeletal and cardiac are striated; smooth is not",
+    "keywords": [
+     "nonstriated",
+     "non-striated",
+     "not striated",
+     "no striation",
+     "unstriated",
+     "lack striation"
+    ]
+   },
+   {
+    "text": "Skeletal is voluntary; cardiac and smooth are involuntary",
+    "keywords": [
+     "involuntary"
+    ]
+   },
+   {
+    "text": "Skeletal fibers are long and cylindrical with many nuclei at the edge",
+    "keywords": [
+     "many nuclei",
+     "multinucleat",
+     "multiple nuclei",
+     "peripheral nuclei"
+    ]
+   },
+   {
+    "text": "Cardiac cells are short and branched with one central nucleus",
+    "keywords": [
+     "branch"
+    ]
+   },
+   {
+    "text": "Intercalated discs join cardiac cells end to end",
+    "keywords": [
+     "intercalated"
+    ]
+   },
+   {
+    "text": "Smooth muscle cells are spindle shaped with one central nucleus",
+    "keywords": [
+     "spindle",
+     "fusiform",
+     "tapered"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "m3-bd-13",
+  "type": "bd",
+  "module": "m3",
+  "competency": "a-78",
+  "topic": "Fascicle Arrangement",
+  "dok": 3,
+  "prompt": "Describe the five fascicle arrangements. For each, say how the fascicles are laid out and give one example muscle. Then explain why a pennate muscle is stronger but moves through less range than a parallel muscle.",
+  "checklist": [
+   {
+    "text": "Parallel: fascicles run along the long axis, like a strap (sartorius)",
+    "keywords": [
+     "strap",
+     "long axis",
+     "sartorius",
+     "rectus abdominis",
+     "run parallel to",
+     "parallel to the long"
+    ]
+   },
+   {
+    "text": "Fusiform: thick belly that tapers to a tendon at each end (biceps brachii)",
+    "keywords": [
+     "fusiform"
+    ]
+   },
+   {
+    "text": "Circular: rings around an opening, a sphincter (orbicularis oris)",
+    "keywords": [
+     "circular",
+     "sphincter"
+    ]
+   },
+   {
+    "text": "Convergent: broad origin narrowing to one tendon, fan shaped (pectoralis major)",
+    "keywords": [
+     "convergent"
+    ]
+   },
+   {
+    "text": "Pennate: short fascicles angled into a central tendon like a feather (deltoid is multipennate)",
+    "keywords": [
+     "feather",
+     "central tendon",
+     "obliquely",
+     "at an angle",
+     "deltoid",
+     "rectus femoris"
+    ]
+   },
+   {
+    "text": "Uni-, bi- and multipennate versions depend on how many sides of the tendon the fascicles attach to",
+    "keywords": [
+     "unipennate",
+     "bipennate",
+     "multipennate"
+    ]
+   },
+   {
+    "text": "Long parallel fascicles shorten a long distance, so they give more range of motion",
+    "keywords": [
+     "long fascicle",
+     "longer fascicle",
+     "long fiber",
+     "longer fiber",
+     "shorten farther",
+     "shorten more",
+     "shorten a long",
+     "longer distance"
+    ]
+   },
+   {
+    "text": "Angled packing fits more fibers into a pennate muscle, so it gives more power",
+    "keywords": [
+     "more fibers",
+     "more muscle fibers",
+     "more fibres",
+     "pack more",
+     "packed",
+     "more fibers per"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "m3-bd-14",
+  "type": "bd",
+  "module": "m3",
+  "competency": "a-80",
+  "topic": "Fascicle Arrangement",
+  "dok": 3,
+  "prompt": "Explain the four parts of a lever as they appear in the body. Then describe all three lever classes, give a body example of each, and explain what the body gains by using third-class levers so often.",
+  "checklist": [
+   {
+    "text": "The lever is a bone and the fulcrum is a joint",
+    "keywords": [
+     "joint is the fulcrum",
+     "joint acts as the fulcrum",
+     "joint as the fulcrum",
+     "fulcrum is the joint",
+     "fulcrum is a joint",
+     "bone is the lever",
+     "lever is the bone",
+     "lever is a bone",
+     "bone acts as the lever"
+    ]
+   },
+   {
+    "text": "The effort is the muscle pull and the load is the weight being moved",
+    "keywords": [
+     "muscle is the effort",
+     "effort is the muscle",
+     "muscle pull",
+     "muscle provides",
+     "muscle contraction",
+     "load is the weight",
+     "weight being moved",
+     "resistance"
+    ]
+   },
+   {
+    "text": "First class: fulcrum between the effort and the load",
+    "keywords": [
+     "first class",
+     "first-class",
+     "1st"
+    ]
+   },
+   {
+    "text": "First-class example: nodding the head at the atlanto-occipital joint",
+    "keywords": [
+     "nod",
+     "atlanto"
+    ]
+   },
+   {
+    "text": "Second class: load between the fulcrum and the effort",
+    "keywords": [
+     "second class",
+     "second-class",
+     "2nd"
+    ]
+   },
+   {
+    "text": "Second-class example: standing on tiptoe",
+    "keywords": [
+     "tiptoe",
+     "tip toe",
+     "tiptoes",
+     "ball of the foot",
+     "calf"
+    ]
+   },
+   {
+    "text": "Third class: effort between the fulcrum and the load, the most common in the body",
+    "keywords": [
+     "third class",
+     "3rd",
+     "effort between",
+     "effort is between",
+     "effort in the middle",
+     "effort lies between"
+    ]
+   },
+   {
+    "text": "Third-class example: biceps brachii flexing the elbow",
+    "keywords": [
+     "biceps",
+     "elbow"
+    ]
+   },
+   {
+    "text": "Third-class levers work at a mechanical disadvantage but gain speed and range of motion",
+    "keywords": [
+     "speed",
+     "range",
+     "mechanical disadvantage"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "m3-bd-15",
+  "type": "bd",
+  "module": "m3",
+  "competency": "a-81",
+  "topic": "Blood",
+  "dok": 3,
+  "prompt": "A tube of blood that cannot clot is spun in a centrifuge. Say what kind of tissue blood is. Then describe the tube from top to bottom, naming each layer with its rough percentage and what it holds, and explain what the hematocrit measures. Then list the three plasma proteins from most to least abundant with one job for each.",
+  "checklist": [
+   {
+    "text": "Blood is a fluid connective tissue with plasma as its matrix",
+    "keywords": [
+     "connective tissue"
+    ]
+   },
+   {
+    "text": "Top layer is plasma, about 55 percent of whole blood",
+    "keywords": [
+     "55",
+     "top layer"
+    ]
+   },
+   {
+    "text": "Plasma is about 92 percent water carrying dissolved solutes",
+    "keywords": [
+     "92",
+     "mostly water",
+     "90 percent water"
+    ]
+   },
+   {
+    "text": "Thin middle buffy coat holds the leukocytes and platelets",
+    "keywords": [
+     "buffy"
+    ]
+   },
+   {
+    "text": "Bottom layer is erythrocytes, about 45 percent; its share is the hematocrit",
+    "keywords": [
+     "45",
+     "percent red",
+     "percentage of red",
+     "red cell volume",
+     "volume of red",
+     "share of red"
+    ]
+   },
+   {
+    "text": "Albumin is the most abundant protein and holds water in the blood",
+    "keywords": [
+     "albumin"
+    ]
+   },
+   {
+    "text": "Globulins include transport proteins and the gamma globulins (antibodies)",
+    "keywords": [
+     "globulin",
+     "antibod"
+    ]
+   },
+   {
+    "text": "Fibrinogen is the least abundant of the three and becomes fibrin in a clot",
+    "keywords": [
+     "fibrinogen"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "m3-bd-16",
+  "type": "bd",
+  "module": "m3",
+  "competency": "a-83",
+  "topic": "Blood",
+  "dok": 3,
+  "prompt": "Describe the blood cell family tree. Start with where blood cells are made in an adult and the stem cell at the top, then lay out both lines and every formed element each one produces, including how platelets form.",
+  "checklist": [
+   {
+    "text": "In an adult, blood cells form in red bone marrow",
+    "keywords": [
+     "red bone marrow",
+     "red marrow"
+    ]
+   },
+   {
+    "text": "Hemocytoblast is the stem cell for every formed element",
+    "keywords": [
+     "hemocytoblast",
+     "hematopoietic stem"
+    ]
+   },
+   {
+    "text": "Myeloid stem cell makes every formed element except lymphocytes",
+    "keywords": [
+     "myeloid"
+    ]
+   },
+   {
+    "text": "Lymphoid stem cell makes the lymphocytes (B cells, T cells, NK cells)",
+    "keywords": [
+     "lymphoid"
+    ]
+   },
+   {
+    "text": "Red cell line: proerythroblast, erythroblast, normoblast, reticulocyte, erythrocyte",
+    "keywords": [
+     "proerythroblast",
+     "erythroblast",
+     "reticulocyte",
+     "normoblast"
+    ]
+   },
+   {
+    "text": "Megakaryoblast becomes the megakaryocyte, whose cytoplasm breaks into platelets",
+    "keywords": [
+     "megakaryocyte",
+     "megakaryoblast"
+    ]
+   },
+   {
+    "text": "Myeloblast gives rise to the granulocytes (neutrophils, eosinophils, basophils)",
+    "keywords": [
+     "myeloblast",
+     "granulocyte"
+    ]
+   },
+   {
+    "text": "Monoblast gives rise to monocytes",
+    "keywords": [
+     "monoblast"
+    ]
+   },
+   {
+    "text": "Lymphoblast gives rise to lymphocytes",
+    "keywords": [
+     "lymphoblast"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "m3-bd-17",
+  "type": "bd",
+  "module": "m3",
+  "competency": "a-84",
+  "topic": "Blood",
+  "dok": 3,
+  "prompt": "Name the seven blood disorders from class. For each, give the blood component it affects and what goes wrong with it. Then explain how you would tell apart two patients who both bruise and bleed easily.",
+  "checklist": [
+   {
+    "text": "Anemia: too few erythrocytes or too little hemoglobin",
+    "keywords": [
+     "anemia"
+    ]
+   },
+   {
+    "text": "Sickle cell disease: hemoglobin S makes red cells stiff and sickle shaped",
+    "keywords": [
+     "sickle"
+    ]
+   },
+   {
+    "text": "Polycythemia: too many erythrocytes, high hematocrit, thick blood",
+    "keywords": [
+     "polycythemia"
+    ]
+   },
+   {
+    "text": "Leukemia: cancer of white cell formation that crowds the marrow",
+    "keywords": [
+     "leukemia"
+    ]
+   },
+   {
+    "text": "Leukopenia: abnormally low white cell count",
+    "keywords": [
+     "leukopenia"
+    ]
+   },
+   {
+    "text": "Thrombocytopenia: too few platelets",
+    "keywords": [
+     "thrombocytopenia"
+    ]
+   },
+   {
+    "text": "Hemophilia: inherited lack of one clotting factor",
+    "keywords": [
+     "hemophilia"
+    ]
+   },
+   {
+    "text": "Easy bleeding with a low platelet count is thrombocytopenia; with a normal platelet count and a missing clotting factor it is hemophilia",
+    "keywords": [
+     "normal platelet",
+     "platelets are normal",
+     "platelet count is normal",
+     "normal number of platelets",
+     "platelets normal"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "m3-bd-18",
+  "type": "bd",
+  "module": "m3",
+  "competency": "a-96",
+  "topic": "Head and Neck Lab Muscles",
+  "dok": 3,
+  "prompt": "List the seven muscles in the orbit that move the eyeball or the upper eyelid. For each, say where it sits or attaches and which way it moves the eye or lid. Then predict what a person cannot do if the lateral rectus is paralyzed.",
+  "checklist": [
+   {
+    "text": "Four rectus muscles arise from the common tendinous ring at the back of the orbit",
+    "keywords": [
+     "common tendinous ring",
+     "tendinous ring",
+     "annulus"
+    ]
+   },
+   {
+    "text": "Superior rectus moves the eye up",
+    "keywords": [
+     "superior rectus"
+    ]
+   },
+   {
+    "text": "Inferior rectus moves the eye down",
+    "keywords": [
+     "inferior rectus"
+    ]
+   },
+   {
+    "text": "Medial rectus turns the eye toward the nose",
+    "keywords": [
+     "medial rectus"
+    ]
+   },
+   {
+    "text": "Lateral rectus turns the eye away from the nose",
+    "keywords": [
+     "lateral rectus abducts",
+     "lateral rectus moves",
+     "lateral rectus turns",
+     "lateral rectus pulls",
+     "lateral rectus:",
+     "away from the nose",
+     "abducts",
+     "abduct",
+     "laterally",
+     "outward",
+     "toward the ear"
+    ]
+   },
+   {
+    "text": "Superior oblique runs through the trochlea and turns the eye down and out",
+    "keywords": [
+     "superior oblique",
+     "trochlea"
+    ]
+   },
+   {
+    "text": "Inferior oblique arises from the floor of the orbit and turns the eye up and out",
+    "keywords": [
+     "inferior oblique"
+    ]
+   },
+   {
+    "text": "Levator palpebrae superioris raises the upper eyelid",
+    "keywords": [
+     "levator palpebrae",
+     "levator"
+    ]
+   },
+   {
+    "text": "If the lateral rectus is paralyzed, the eye cannot look outward and drifts toward the nose, causing double vision",
+    "keywords": [
+     "cannot look out",
+     "can't look out",
+     "cannot abduct",
+     "can't abduct",
+     "look laterally",
+     "look outward",
+     "drifts",
+     "turns inward",
+     "cross-eyed",
+     "crossed",
+     "double vision",
+     "diplopia"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "m3-match-01",
+  "type": "matching",
+  "module": "m3",
+  "competency": "a-56",
+  "topic": "Cardiovascular",
+  "title": "Heart covering, wall layer or internal feature to its description",
+  "pairs": [
+   {
+    "left": "Fibrous pericardium",
+    "right": "Tough outer sac of dense connective tissue that anchors the heart"
+   },
+   {
+    "left": "Parietal serous pericardium",
+    "right": "Thin serous layer lining the inner surface of the fibrous sac"
+   },
+   {
+    "left": "Pericardial cavity",
+    "right": "Space between the two serous layers, holding a film of fluid"
+   },
+   {
+    "left": "Epicardium",
+    "right": "Visceral serous layer on the heart surface, with fat and coronary vessels"
+   },
+   {
+    "left": "Myocardium",
+    "right": "Thick middle layer of cardiac muscle that contracts"
+   },
+   {
+    "left": "Endocardium",
+    "right": "Smooth endothelium lining the chambers and covering the valves"
+   },
+   {
+    "left": "Auricle",
+    "right": "Ear-shaped pouch projecting from the front of each atrium"
+   },
+   {
+    "left": "Pectinate muscles",
+    "right": "Parallel comb-like ridges on the inner walls of the atria and auricles"
+   },
+   {
+    "left": "Fossa ovalis",
+    "right": "Oval depression on the right atrial side of the interatrial septum"
+   },
+   {
+    "left": "Trabeculae carneae",
+    "right": "Irregular criss-crossing muscular ridges on the inner ventricle walls"
+   }
+  ]
+ },
+ {
+  "id": "m3-match-02",
+  "type": "matching",
+  "module": "m3",
+  "competency": "a-62",
+  "topic": "Cardiovascular",
+  "title": "Great vessel or arch structure to its description",
+  "pairs": [
+   {
+    "left": "Superior vena cava",
+    "right": "Returns oxygen-poor blood from the head, neck and arms to the right atrium"
+   },
+   {
+    "left": "Inferior vena cava",
+    "right": "Returns oxygen-poor blood from the lower body to the right atrium"
+   },
+   {
+    "left": "Pulmonary trunk",
+    "right": "Leaves the right ventricle and splits to carry blood toward both lungs"
+   },
+   {
+    "left": "Pulmonary veins",
+    "right": "Bring oxygen-rich blood from the lungs into the left atrium"
+   },
+   {
+    "left": "Ascending aorta",
+    "right": "Rises from the left ventricle to start the systemic circuit"
+   },
+   {
+    "left": "Brachiocephalic trunk",
+    "right": "First branch of the aortic arch; serves the right arm and right side of head and neck"
+   },
+   {
+    "left": "Left common carotid artery",
+    "right": "Second branch of the aortic arch, running up the left side of the neck"
+   },
+   {
+    "left": "Left subclavian artery",
+    "right": "Third branch of the aortic arch, supplying the left upper limb"
+   },
+   {
+    "left": "Ligamentum arteriosum",
+    "right": "Short fibrous cord tying the pulmonary trunk to the aortic arch"
+   }
+  ]
+ },
+ {
+  "id": "m3-match-03",
+  "type": "matching",
+  "module": "m3",
+  "competency": "a-75",
+  "topic": "Muscle Structure",
+  "title": "Sarcomere region to its description",
+  "pairs": [
+   {
+    "left": "Sarcomere",
+    "right": "Contractile unit of a myofibril, running from one Z disc to the next"
+   },
+   {
+    "left": "Z disc",
+    "right": "Boundary at each end of a sarcomere where the thin filaments attach"
+   },
+   {
+    "left": "A band",
+    "right": "Dark band as long as the thick filaments; keeps its width when the fiber shortens"
+   },
+   {
+    "left": "I band",
+    "right": "Light band of thin filaments only, split down its middle by a Z disc"
+   },
+   {
+    "left": "H zone",
+    "right": "Lighter region in the middle of the A band with thick filaments only"
+   },
+   {
+    "left": "M line",
+    "right": "Protein line at the exact center that binds the thick filaments together"
+   },
+   {
+    "left": "Zone of overlap",
+    "right": "Each end of the A band, where thick and thin filaments interleave"
+   },
+   {
+    "left": "Striations",
+    "right": "Visible stripes made by alternating dark and light bands along the fiber"
+   }
+  ]
+ },
+ {
+  "id": "m3-match-04",
+  "type": "matching",
+  "module": "m3",
+  "competency": "a-79",
+  "topic": "Fascicle Arrangement",
+  "title": "Muscle name to the naming criteria it uses",
+  "pairs": [
+   {
+    "left": "Coracobrachialis",
+    "right": "Origin and insertion (its attachments)"
+   },
+   {
+    "left": "Gluteus maximus",
+    "right": "Relative size and location"
+   },
+   {
+    "left": "Adductor longus",
+    "right": "Action and relative size"
+   },
+   {
+    "left": "Rectus abdominis",
+    "right": "Fiber direction and location"
+   },
+   {
+    "left": "Biceps brachii",
+    "right": "Number of origins and location"
+   },
+   {
+    "left": "Deltoid",
+    "right": "Shape alone"
+   },
+   {
+    "left": "Temporalis",
+    "right": "Location alone"
+   },
+   {
+    "left": "Orbicularis oris",
+    "right": "Shape and location"
+   },
+   {
+    "left": "Flexor carpi radialis",
+    "right": "Action, region and position"
+   }
+  ]
+ },
+ {
+  "id": "m3-match-05",
+  "type": "matching",
+  "module": "m3",
+  "competency": "a-82",
+  "topic": "Blood",
+  "title": "Blood cell or fragment to how you recognize it",
+  "pairs": [
+   {
+    "left": "Erythrocyte",
+    "right": "Anucleate biconcave disc about 7.5 micrometers across"
+   },
+   {
+    "left": "Platelet",
+    "right": "Small cell fragment, 2 to 4 micrometers, with no nucleus"
+   },
+   {
+    "left": "Neutrophil",
+    "right": "Most numerous white cell, nucleus of 3 to 5 lobes, fine pale granules"
+   },
+   {
+    "left": "Eosinophil",
+    "right": "Two-lobed nucleus with coarse red-orange granules"
+   },
+   {
+    "left": "Basophil",
+    "right": "Rarest white cell, its lobed nucleus hidden by large dark granules"
+   },
+   {
+    "left": "Lymphocyte",
+    "right": "Large round nucleus filling almost the whole cell, thin rim of cytoplasm"
+   },
+   {
+    "left": "Monocyte",
+    "right": "Largest white cell, an agranulocyte with a kidney-shaped nucleus"
+   },
+   {
+    "left": "Megakaryocyte",
+    "right": "Giant bone marrow cell whose cytoplasm breaks apart into fragments"
+   }
+  ]
+ },
+ {
+  "id": "m3-match-06",
+  "type": "matching",
+  "module": "m3",
+  "competency": "a-95",
+  "topic": "Head and Neck Lab Muscles",
+  "title": "Neck muscle to its attachments or shape",
+  "pairs": [
+   {
+    "left": "Sternocleidomastoid",
+    "right": "From the sternum and clavicle up to the mastoid process"
+   },
+   {
+    "left": "Scalenes",
+    "right": "From the cervical transverse processes down to the first and second ribs"
+   },
+   {
+    "left": "Digastric",
+    "right": "Anterior and posterior bellies joined by an intermediate tendon at the hyoid"
+   },
+   {
+    "left": "Mylohyoid",
+    "right": "Flat sheet forming the muscular floor of the mouth"
+   },
+   {
+    "left": "Geniohyoid",
+    "right": "Narrow strip from the inner chin to the hyoid, just above the mylohyoid"
+   },
+   {
+    "left": "Stylohyoid",
+    "right": "From the styloid process of the temporal bone to the hyoid"
+   },
+   {
+    "left": "Sternohyoid",
+    "right": "From the manubrium of the sternum straight up to the hyoid"
+   },
+   {
+    "left": "Sternothyroid",
+    "right": "From the sternum to the thyroid cartilage, deep to the sternohyoid"
+   },
+   {
+    "left": "Thyrohyoid",
+    "right": "From the thyroid cartilage up to the hyoid"
+   },
+   {
+    "left": "Omohyoid",
+    "right": "Inferior belly attaches to the scapula, superior belly to the hyoid"
+   }
+  ]
+ }
+]

@@ -1,0 +1,881 @@
+[
+ {
+  "id": "m2-tf-b-001",
+  "type": "tf",
+  "module": "m2",
+  "competency": "a-41",
+  "topic": "Axial Skeleton, Spine",
+  "dok": 2,
+  "statement": "Rib pairs 8 to 10 reach the sternum only by joining the costal cartilage of the rib above, so they are classified as **false ribs**.",
+  "term": "false ribs",
+  "isTrue": true,
+  "correct": [],
+  "why": "False ribs are pairs 8 to 12, the ribs that do not reach the sternum by their own costal cartilage. Pairs 8 to 10 connect indirectly through the cartilage of the rib above."
+ },
+ {
+  "id": "m2-tf-b-002",
+  "type": "tf",
+  "module": "m2",
+  "competency": "a-41",
+  "topic": "Axial Skeleton, Spine",
+  "dok": 2,
+  "statement": "The sternal angle, the ridge where the manubrium meets the body of the sternum, lies level with the **first rib**.",
+  "term": "first rib",
+  "isTrue": false,
+  "correct": [
+   "second rib",
+   "rib 2",
+   "2nd rib"
+  ],
+  "why": "The sternal angle lies level with the second rib, which is why clinicians start counting ribs there. The first rib is hidden behind the clavicle and is hard to feel."
+ },
+ {
+  "id": "m2-tf-b-003",
+  "type": "tf",
+  "module": "m2",
+  "competency": "a-41",
+  "topic": "Axial Skeleton, Spine",
+  "dok": 3,
+  "statement": "During CPR, a rescuer presses on the lower sternum just above the **xiphoid process**, because pressing on that small tip could break it and push it toward the liver.",
+  "term": "xiphoid process",
+  "isTrue": true,
+  "correct": [],
+  "why": "The xiphoid process is the small inferior tip of the sternum. Rescuers find it so their hands stay on the sternum body above it."
+ },
+ {
+  "id": "m2-tf-b-004",
+  "type": "tf",
+  "module": "m2",
+  "competency": "a-41",
+  "topic": "Axial Skeleton, Spine",
+  "dok": 3,
+  "statement": "A clinician slides a finger from the jugular notch down to the first ridge on the sternum. The part of the sternum just crossed is the **body of the sternum**.",
+  "term": "body of the sternum",
+  "isTrue": false,
+  "correct": [
+   "manubrium",
+   "the manubrium",
+   "manubrium of the sternum"
+  ],
+  "why": "The jugular notch sits on top of the manubrium, and the first ridge below it is the sternal angle, where the manubrium meets the body. So the finger crossed the manubrium. The body of the sternum lies below the sternal angle."
+ },
+ {
+  "id": "m2-tf-b-005",
+  "type": "tf",
+  "module": "m2",
+  "competency": "a-42",
+  "topic": "Appendicular, Upper Extremity",
+  "dok": 2,
+  "statement": "The spine of the scapula divides its posterior surface into the supraspinous fossa above and the **infraspinous fossa** below.",
+  "term": "infraspinous fossa",
+  "isTrue": true,
+  "correct": [],
+  "why": "Infra means below, so the infraspinous fossa is the larger hollow beneath the scapular spine. The smaller supraspinous fossa lies above it."
+ },
+ {
+  "id": "m2-tf-b-006",
+  "type": "tf",
+  "module": "m2",
+  "competency": "a-42",
+  "topic": "Appendicular, Upper Extremity",
+  "dok": 2,
+  "statement": "The hook-like process that projects forward from the upper scapula, just below the lateral clavicle, is the **acromion**.",
+  "term": "acromion",
+  "isTrue": false,
+  "correct": [
+   "coracoid process",
+   "coracoid"
+  ],
+  "why": "This hook is the coracoid process, a muscle and ligament attachment. The acromion is the flattened lateral end of the scapular spine that forms the point of the shoulder."
+ },
+ {
+  "id": "m2-tf-b-007",
+  "type": "tf",
+  "module": "m2",
+  "competency": "a-42",
+  "topic": "Appendicular, Upper Extremity",
+  "dok": 3,
+  "statement": "Tracing the bony path from the trunk to the shoulder socket, you go from the manubrium to the sternal end of the clavicle, then from the acromial end of the clavicle to the acromion, and finally to the **glenoid cavity** of the scapula.",
+  "term": "glenoid cavity",
+  "isTrue": true,
+  "correct": [],
+  "why": "The clavicle is the only bony strut between the upper limb and the axial skeleton. It meets the manubrium at the sternoclavicular joint and the acromion at the acromioclavicular joint, and the scapula carries the glenoid cavity for the humerus."
+ },
+ {
+  "id": "m2-tf-b-008",
+  "type": "tf",
+  "module": "m2",
+  "competency": "a-42",
+  "topic": "Appendicular, Upper Extremity",
+  "dok": 3,
+  "statement": "A hard fall onto the point of the shoulder often injures the joint where the lateral end of the clavicle meets the acromion, which is the **sternoclavicular joint**.",
+  "term": "sternoclavicular joint",
+  "isTrue": false,
+  "correct": [
+   "acromioclavicular joint",
+   "ac joint",
+   "acromioclavicular"
+  ],
+  "why": "The joint between the acromion and the clavicle is the acromioclavicular joint, injured in a separated shoulder. The sternoclavicular joint is at the medial end, where the clavicle meets the manubrium."
+ },
+ {
+  "id": "m2-tf-b-009",
+  "type": "tf",
+  "module": "m2",
+  "competency": "a-43",
+  "topic": "Appendicular, Upper Extremity",
+  "dok": 2,
+  "statement": "The ulna forms the hinge of the elbow by wrapping its trochlear notch around the **trochlea** of the humerus.",
+  "term": "trochlea",
+  "isTrue": true,
+  "correct": [],
+  "why": "The trochlea is the spool-shaped medial surface of the distal humerus. The trochlear notch of the ulna grips it, so the elbow bends and straightens in one plane."
+ },
+ {
+  "id": "m2-tf-b-010",
+  "type": "tf",
+  "module": "m2",
+  "competency": "a-43",
+  "topic": "Appendicular, Upper Extremity",
+  "dok": 2,
+  "statement": "The groove on the anterior proximal humerus that runs between the greater and lesser tubercles is the **radial groove**.",
+  "term": "radial groove",
+  "isTrue": false,
+  "correct": [
+   "intertubercular sulcus",
+   "intertubercular groove",
+   "bicipital groove"
+  ],
+  "why": "The groove between the tubercles is the intertubercular sulcus, where a biceps tendon slides. The radial groove is an oblique groove on the posterior shaft that carries the radial nerve."
+ },
+ {
+  "id": "m2-tf-b-011",
+  "type": "tf",
+  "module": "m2",
+  "competency": "a-43",
+  "topic": "Appendicular, Upper Extremity",
+  "dok": 3,
+  "statement": "An X-ray shows a humerus fracture at the narrowing just below the greater and lesser tubercles, so the doctor checks the axillary nerve. The fracture runs through the **anatomical neck**.",
+  "term": "anatomical neck",
+  "isTrue": false,
+  "correct": [
+   "surgical neck",
+   "the surgical neck",
+   "surgical neck of the humerus"
+  ],
+  "why": "The narrowing below the tubercles is the surgical neck, a common fracture site with the axillary nerve close by. The anatomical neck is higher, a slight groove right at the edge of the humeral head."
+ },
+ {
+  "id": "m2-tf-b-012",
+  "type": "tf",
+  "module": "m2",
+  "competency": "a-43",
+  "topic": "Appendicular, Upper Extremity",
+  "dok": 3,
+  "statement": "A loose forearm bone has a disc-shaped head at its proximal end and an ulnar notch at its distal end. This bone, which lies on the lateral, thumb side of the forearm, is the **radius**.",
+  "term": "radius",
+  "isTrue": true,
+  "correct": [],
+  "why": "A disc-shaped head and an ulnar notch belong to the radius. In anatomical position the radius is lateral, and its head meets the capitulum of the humerus."
+ },
+ {
+  "id": "m2-tf-b-013",
+  "type": "tf",
+  "module": "m2",
+  "competency": "a-44",
+  "topic": "Appendicular, Upper Extremity",
+  "dok": 2,
+  "statement": "In the proximal row of carpals, listed from the thumb side, the bone right after the lunate is the **triquetrum**.",
+  "term": "triquetrum",
+  "isTrue": true,
+  "correct": [],
+  "why": "The proximal row runs scaphoid, lunate, triquetrum, pisiform from the thumb side (So Long To Pinky). The triquetrum comes right after the lunate."
+ },
+ {
+  "id": "m2-tf-b-014",
+  "type": "tf",
+  "module": "m2",
+  "competency": "a-44",
+  "topic": "Appendicular, Upper Extremity",
+  "dok": 2,
+  "statement": "The base of the first metacarpal, at the thumb, articulates with the **trapezoid**.",
+  "term": "trapezoid",
+  "isTrue": false,
+  "correct": [
+   "trapezium",
+   "the trapezium"
+  ],
+  "why": "The first metacarpal meets the trapezium, forming the saddle joint of the thumb. The trapezoid is the next distal-row bone toward the little finger, and it meets the second metacarpal."
+ },
+ {
+  "id": "m2-tf-b-015",
+  "type": "tf",
+  "module": "m2",
+  "competency": "a-44",
+  "topic": "Appendicular, Upper Extremity",
+  "dok": 3,
+  "statement": "A person falls on an outstretched hand and breaks the proximal-row carpal on the thumb side. A missed break here may never heal well because this bone, the **scaphoid**, has a poor blood supply.",
+  "term": "scaphoid",
+  "isTrue": true,
+  "correct": [],
+  "why": "The scaphoid is the proximal-row carpal on the thumb side and the carpal fractured most often. Its blood supply is poor, so part of the bone can fail to heal."
+ },
+ {
+  "id": "m2-tf-b-016",
+  "type": "tf",
+  "module": "m2",
+  "competency": "a-44",
+  "topic": "Appendicular, Upper Extremity",
+  "dok": 3,
+  "statement": "The carpal tunnel is the passage on the palm side of the wrist formed by the carpal bones and the flexor retinaculum, so swelling inside it compresses the **ulnar nerve**.",
+  "term": "ulnar nerve",
+  "isTrue": false,
+  "correct": [
+   "median nerve",
+   "the median nerve",
+   "median"
+  ],
+  "why": "The median nerve runs through the carpal tunnel with the flexor tendons, which is why carpal tunnel swelling affects it. The ulnar nerve passes outside the tunnel, on the little-finger side of the wrist."
+ },
+ {
+  "id": "m2-tf-b-017",
+  "type": "tf",
+  "module": "m2",
+  "competency": "a-45",
+  "topic": "Appendicular Skeleton",
+  "dok": 2,
+  "statement": "The bump on the proximal radius where the strong biceps brachii tendon attaches is large and rough, so it is named the radial **tuberosity** rather than a tubercle.",
+  "term": "tuberosity",
+  "isTrue": true,
+  "correct": [],
+  "why": "A tuberosity is a large, rough projection where a strong tendon attaches, and the biceps brachii attaches at the radial tuberosity. A tubercle is a smaller, rounded bump, like the greater and lesser tubercles of the humerus."
+ },
+ {
+  "id": "m2-tf-b-018",
+  "type": "tf",
+  "module": "m2",
+  "competency": "a-45",
+  "topic": "Appendicular Skeleton",
+  "dok": 2,
+  "statement": "The intertubercular sulcus of the humerus is a groove, so in bone-marking vocabulary it is classified as a **projection**.",
+  "term": "projection",
+  "isTrue": false,
+  "correct": [
+   "depression",
+   "a depression"
+  ],
+  "why": "A sulcus is a groove, which dips into the bone without passing through it, so it is a depression. Projections such as tubercles and processes stick out from the bone."
+ },
+ {
+  "id": "m2-tf-b-019",
+  "type": "tf",
+  "module": "m2",
+  "competency": "a-45",
+  "topic": "Appendicular Skeleton",
+  "dok": 3,
+  "statement": "From the term alone, a student can predict that the lateral epicondyle of the femur is a raised area sitting just above the **lateral condyle**.",
+  "term": "lateral condyle",
+  "isTrue": true,
+  "correct": [],
+  "why": "An epicondyle is a projection above a condyle. On the femur, the lateral condyle is the distal knob that meets the tibia, so the lateral epicondyle sits just above it."
+ },
+ {
+  "id": "m2-tf-b-020",
+  "type": "tf",
+  "module": "m2",
+  "competency": "a-45",
+  "topic": "Appendicular Skeleton",
+  "dok": 3,
+  "statement": "Classifying three markings, the deltoid tuberosity is a projection, the olecranon fossa is a depression, and the mental foramen is a **depression**.",
+  "term": "depression",
+  "isTrue": false,
+  "correct": [
+   "opening",
+   "an opening"
+  ],
+  "why": "A foramen is a hole that passes through the bone for vessels or nerves, so the mental foramen is an opening. A depression, such as a fossa or sulcus, dips into the bone without going through it."
+ },
+ {
+  "id": "m2-tf-b-021",
+  "type": "tf",
+  "module": "m2",
+  "competency": "a-46",
+  "topic": "Appendicular, Lower Extremity",
+  "dok": 2,
+  "statement": "The obturator foramen, the largest opening in the skeleton, is framed by the ischium and the **pubis**.",
+  "term": "pubis",
+  "isTrue": true,
+  "correct": [],
+  "why": "The obturator foramen lies below and in front of the acetabulum, surrounded by the ischium and the pubis. The pubic rami help frame it."
+ },
+ {
+  "id": "m2-tf-b-022",
+  "type": "tf",
+  "module": "m2",
+  "competency": "a-46",
+  "topic": "Appendicular, Lower Extremity",
+  "dok": 2,
+  "statement": "When you sit upright on a hard chair, your weight rests on the left and right **ischial spines**.",
+  "term": "ischial spines",
+  "isTrue": false,
+  "correct": [
+   "ischial tuberosities",
+   "ischial tuberosity",
+   "sitting bones"
+  ],
+  "why": "You sit on the ischial tuberosities, the thick, rough knobs at the bottom of the ischium. The ischial spines are pointed projections above them that separate the greater and lesser sciatic notches."
+ },
+ {
+  "id": "m2-tf-b-023",
+  "type": "tf",
+  "module": "m2",
+  "competency": "a-46",
+  "topic": "Appendicular, Lower Extremity",
+  "dok": 3,
+  "statement": "A deep buttock wound injures the sciatic nerve where it passes from the pelvis into the gluteal region through the **lesser sciatic notch**.",
+  "term": "lesser sciatic notch",
+  "isTrue": false,
+  "correct": [
+   "greater sciatic notch",
+   "greater sciatic"
+  ],
+  "why": "The sciatic nerve passes through the greater sciatic notch on the posterior border of the ilium, above the ischial spine. The lesser sciatic notch is the smaller notch below the ischial spine."
+ },
+ {
+  "id": "m2-tf-b-024",
+  "type": "tf",
+  "module": "m2",
+  "competency": "a-46",
+  "topic": "Appendicular, Lower Extremity",
+  "dok": 3,
+  "statement": "A pelvis that is wide and shallow, with a broad pubic angle and a large outlet, most likely belongs to a **female**.",
+  "term": "female",
+  "isTrue": true,
+  "correct": [],
+  "why": "The typical female pelvis is wider and shallower with a broader pubic angle and larger outlet, which enlarges the birth canal. The typical male pelvis is narrower and deeper with a narrower pubic angle."
+ },
+ {
+  "id": "m2-tf-b-025",
+  "type": "tf",
+  "module": "m2",
+  "competency": "a-47",
+  "topic": "Appendicular, Lower Extremity",
+  "dok": 2,
+  "statement": "On the femur, the intertrochanteric line joins the greater and lesser trochanters on the anterior surface, and the **intertrochanteric crest** joins them on the posterior surface.",
+  "term": "intertrochanteric crest",
+  "isTrue": true,
+  "correct": [],
+  "why": "Both markings connect the two trochanters. The low line is on the front, and the more prominent crest is on the back."
+ },
+ {
+  "id": "m2-tf-b-026",
+  "type": "tf",
+  "module": "m2",
+  "competency": "a-47",
+  "topic": "Appendicular, Lower Extremity",
+  "dok": 2,
+  "statement": "The quadriceps tendon attaches along the broad superior border of the patella, which is called the **apex**.",
+  "term": "apex",
+  "isTrue": false,
+  "correct": [
+   "base",
+   "the base",
+   "base of the patella"
+  ],
+  "why": "The broad superior border of the patella is the base, where the quadriceps tendon attaches. The apex is the pointed inferior tip, where the patellar ligament leaves."
+ },
+ {
+  "id": "m2-tf-b-027",
+  "type": "tf",
+  "module": "m2",
+  "competency": "a-47",
+  "topic": "Appendicular, Lower Extremity",
+  "dok": 3,
+  "statement": "On a loose femur, a student sees the linea aspera running down the shaft and the intercondylar fossa between the distal condyles. The student is looking at the **anterior** surface of the femur.",
+  "term": "anterior",
+  "isTrue": false,
+  "correct": [
+   "posterior",
+   "posterior surface",
+   "back"
+  ],
+  "why": "The linea aspera and the intercondylar fossa are both on the posterior surface, so the student is looking at the back of the femur. The anterior distal femur has the smooth patellar surface instead."
+ },
+ {
+  "id": "m2-tf-b-028",
+  "type": "tf",
+  "module": "m2",
+  "competency": "a-47",
+  "topic": "Appendicular, Lower Extremity",
+  "dok": 3,
+  "statement": "An older adult with osteoporosis falls and breaks the narrow, angled region that joins the femoral head to the shaft. A fracture of this **femoral neck** can threaten the head because the head's blood supply runs close to the neck.",
+  "term": "femoral neck",
+  "isTrue": true,
+  "correct": [],
+  "why": "The femoral neck connects the head to the shaft and is the usual site of a broken hip in older adults. Damage to the vessels running near it can cut off blood to the femoral head."
+ },
+ {
+  "id": "m2-tf-b-029",
+  "type": "tf",
+  "module": "m2",
+  "competency": "a-48",
+  "topic": "Appendicular, Lower Extremity",
+  "dok": 2,
+  "statement": "The medial malleolus, the bump on the inner side of the ankle, is the distal end of the **tibia**.",
+  "term": "tibia",
+  "isTrue": true,
+  "correct": [],
+  "why": "The tibia is the medial leg bone, so its distal projection is the medial malleolus. The fibula ends in the lateral malleolus on the outer side of the ankle."
+ },
+ {
+  "id": "m2-tf-b-030",
+  "type": "tf",
+  "module": "m2",
+  "competency": "a-48",
+  "topic": "Appendicular, Lower Extremity",
+  "dok": 2,
+  "statement": "The patellar ligament runs from the patella down to the **intercondylar eminence** of the tibia.",
+  "term": "intercondylar eminence",
+  "isTrue": false,
+  "correct": [
+   "tibial tuberosity",
+   "the tibial tuberosity"
+  ],
+  "why": "The patellar ligament ends on the tibial tuberosity, the rough bump on the front of the tibia below the condyles. The intercondylar eminence is the ridge on top of the tibia between its condyles."
+ },
+ {
+  "id": "m2-tf-b-031",
+  "type": "tf",
+  "module": "m2",
+  "competency": "a-48",
+  "topic": "Appendicular, Lower Extremity",
+  "dok": 3,
+  "statement": "A surgeon can remove a segment of the **fibula** for a bone graft and the patient can still stand and walk, because this bone does not carry body weight.",
+  "term": "fibula",
+  "isTrue": true,
+  "correct": [],
+  "why": "The fibula is the slender lateral leg bone and does not bear body weight. The tibia carries the load, so part of the fibular shaft can be taken for a graft."
+ },
+ {
+  "id": "m2-tf-b-032",
+  "type": "tf",
+  "module": "m2",
+  "competency": "a-48",
+  "topic": "Appendicular, Lower Extremity",
+  "dok": 2,
+  "statement": "Only one leg bone has condyles that meet the femur, so only that bone forms part of the knee joint. That bone is the **fibula**.",
+  "term": "fibula",
+  "isTrue": false,
+  "correct": [
+   "tibia",
+   "the tibia"
+  ],
+  "why": "The tibia has the condyles that meet the femur, so it is the only leg bone in the knee joint. The fibula has a simple head just below the knee and stays out of the knee joint."
+ },
+ {
+  "id": "m2-tf-b-033",
+  "type": "tf",
+  "module": "m2",
+  "competency": "a-49",
+  "topic": "Appendicular, Lower Extremity",
+  "dok": 2,
+  "statement": "The tarsal bone that fits between the medial and lateral malleoli and receives the body's weight from the tibia is the **talus**.",
+  "term": "talus",
+  "isTrue": true,
+  "correct": [],
+  "why": "The talus is the highest tarsal and articulates with the tibia at the ankle joint. It passes weight back to the calcaneus and forward through the other tarsals."
+ },
+ {
+  "id": "m2-tf-b-034",
+  "type": "tf",
+  "module": "m2",
+  "competency": "a-49",
+  "topic": "Appendicular, Lower Extremity",
+  "dok": 2,
+  "statement": "On the lateral side of the foot, the tarsal that sits directly in front of the calcaneus is the **navicular**.",
+  "term": "navicular",
+  "isTrue": false,
+  "correct": [
+   "cuboid",
+   "the cuboid"
+  ],
+  "why": "The cuboid sits in front of the calcaneus on the lateral side. The navicular holds the matching spot on the medial side, in front of the talus."
+ },
+ {
+  "id": "m2-tf-b-035",
+  "type": "tf",
+  "module": "m2",
+  "competency": "a-49",
+  "topic": "Appendicular, Lower Extremity",
+  "dok": 3,
+  "statement": "A footprint that shows the whole sole touching the floor, with no gap along the inner edge of the foot, means the **lateral longitudinal arch** has dropped.",
+  "term": "lateral longitudinal arch",
+  "isTrue": false,
+  "correct": [
+   "medial longitudinal arch",
+   "medial arch",
+   "medial longitudinal"
+  ],
+  "why": "The gap along the inner edge of a normal footprint comes from the medial longitudinal arch, so its loss means that arch has dropped (flat feet). The lateral longitudinal arch is the lower arch along the outer edge."
+ },
+ {
+  "id": "m2-tf-b-036",
+  "type": "tf",
+  "module": "m2",
+  "competency": "a-49",
+  "topic": "Appendicular, Lower Extremity",
+  "dok": 3,
+  "statement": "Because it is large and projects backward behind the ankle, the **calcaneus** can take the impact of heel strike and give the calcaneal tendon leverage to raise the heel.",
+  "term": "calcaneus",
+  "isTrue": true,
+  "correct": [],
+  "why": "The calcaneus is the heel bone and the largest tarsal. The heel hits the ground first in walking, and its backward projection anchors the calcaneal (Achilles) tendon far behind the ankle."
+ },
+ {
+  "id": "m2-tf-b-037",
+  "type": "tf",
+  "module": "m2",
+  "competency": "a-50",
+  "topic": "Articulations and Joints",
+  "dok": 2,
+  "statement": "The structural classification of joints is based on whether a synovial cavity is present and what connective tissue binds the bones, while the functional classification is based on the **degree of movement**.",
+  "term": "degree of movement",
+  "isTrue": true,
+  "correct": [],
+  "why": "Structure looks at the cavity and the binding tissue, giving fibrous, cartilaginous, and synovial joints. Function looks only at how much the joint moves, giving synarthroses, amphiarthroses, and diarthroses."
+ },
+ {
+  "id": "m2-tf-b-038",
+  "type": "tf",
+  "module": "m2",
+  "competency": "a-50",
+  "topic": "Articulations and Joints",
+  "dok": 2,
+  "statement": "A joint whose bones are joined by hyaline cartilage or fibrocartilage, with no synovial cavity, is structurally a **fibrous joint**.",
+  "term": "fibrous joint",
+  "isTrue": false,
+  "correct": [
+   "cartilaginous joint",
+   "cartilaginous"
+  ],
+  "why": "Bones joined by cartilage with no cavity form a cartilaginous joint. A fibrous joint has no cavity either, but its bones are held by dense connective tissue rich in collagen."
+ },
+ {
+  "id": "m2-tf-b-039",
+  "type": "tf",
+  "module": "m2",
+  "competency": "a-50",
+  "topic": "Articulations and Joints",
+  "dok": 3,
+  "statement": "A lab model shows two bone ends capped with smooth cartilage inside a capsule around a fluid-filled space. Even before the joint is named, you can conclude that it is a **synarthrosis**.",
+  "term": "synarthrosis",
+  "isTrue": false,
+  "correct": [
+   "diarthrosis",
+   "a diarthrosis"
+  ],
+  "why": "A fluid-filled cavity inside an articular capsule makes this a synovial joint, and all synovial joints are diarthroses, freely movable. A synarthrosis is an immovable joint, such as an adult skull suture."
+ },
+ {
+  "id": "m2-tf-b-040",
+  "type": "tf",
+  "module": "m2",
+  "competency": "a-50",
+  "topic": "Articulations and Joints",
+  "dok": 3,
+  "statement": "The distal tibiofibular joint has no synovial cavity yet allows slight movement, which shows that a fibrous joint can still be an **amphiarthrosis**.",
+  "term": "amphiarthrosis",
+  "isTrue": true,
+  "correct": [],
+  "why": "The distal tibiofibular joint is a syndesmosis held by a ligament, so it is fibrous. It moves slightly, which makes it an amphiarthrosis and shows that structure and function are separate classifications."
+ },
+ {
+  "id": "m2-tf-b-041",
+  "type": "tf",
+  "module": "m2",
+  "competency": "a-51",
+  "topic": "Articulations and Joints",
+  "dok": 2,
+  "statement": "The joint between the first rib and the manubrium is joined by hyaline cartilage and is immovable, which makes it a **synchondrosis**.",
+  "term": "synchondrosis",
+  "isTrue": true,
+  "correct": [],
+  "why": "A synchondrosis is a cartilaginous joint joined by hyaline cartilage, and it is immovable. The first rib with the manubrium and the epiphyseal growth plate are classic examples."
+ },
+ {
+  "id": "m2-tf-b-042",
+  "type": "tf",
+  "module": "m2",
+  "competency": "a-51",
+  "topic": "Articulations and Joints",
+  "dok": 2,
+  "statement": "The interosseous membrane that binds the shafts of the radius and ulna is a fibrous joint of the **gomphosis** type.",
+  "term": "gomphosis",
+  "isTrue": false,
+  "correct": [
+   "syndesmosis",
+   "a syndesmosis"
+  ],
+  "why": "Bones joined by a ligament or an interosseous membrane form a syndesmosis, which is slightly movable. A gomphosis is the peg-in-socket joint that holds a tooth by the periodontal ligament."
+ },
+ {
+  "id": "m2-tf-b-043",
+  "type": "tf",
+  "module": "m2",
+  "competency": "a-51",
+  "topic": "Articulations and Joints",
+  "dok": 3,
+  "statement": "A skull suture is a synarthrosis in an adult, but in an infant the same suture is slightly movable, which classifies it as a **diarthrosis**.",
+  "term": "diarthrosis",
+  "isTrue": false,
+  "correct": [
+   "amphiarthrosis",
+   "an amphiarthrosis"
+  ],
+  "why": "A slightly movable joint is an amphiarthrosis, so infant sutures are amphiarthroses. A diarthrosis is freely movable, which describes synovial joints, not sutures."
+ },
+ {
+  "id": "m2-tf-b-044",
+  "type": "tf",
+  "module": "m2",
+  "competency": "a-51",
+  "topic": "Articulations and Joints",
+  "dok": 3,
+  "statement": "The pads between vertebral bodies compress to cushion loads and allow small movements at each level, which fits their joint type, a **symphysis** joined by fibrocartilage.",
+  "term": "symphysis",
+  "isTrue": true,
+  "correct": [],
+  "why": "The joints between vertebral bodies are symphyses, cartilaginous joints joined by a broad pad of fibrocartilage. They are slightly movable, and the small movements add up along the spine."
+ },
+ {
+  "id": "m2-tf-b-045",
+  "type": "tf",
+  "module": "m2",
+  "competency": "a-52",
+  "topic": "Articulations and Joints",
+  "dok": 2,
+  "statement": "The cruciate ligaments lie inside the knee's articular capsule, so they are classified as **intracapsular ligaments**.",
+  "term": "intracapsular ligaments",
+  "isTrue": true,
+  "correct": [],
+  "why": "Intra means inside, and the cruciate ligaments lie inside the capsule, kept out of the synovial cavity by synovial folds. The collateral ligaments lie outside it and are extracapsular."
+ },
+ {
+  "id": "m2-tf-b-046",
+  "type": "tf",
+  "module": "m2",
+  "competency": "a-52",
+  "topic": "Articulations and Joints",
+  "dok": 2,
+  "statement": "The outer fibrous membrane of an articular capsule attaches to the **endosteum** of the bones it unites.",
+  "term": "endosteum",
+  "isTrue": false,
+  "correct": [
+   "periosteum",
+   "the periosteum"
+  ],
+  "why": "The fibrous membrane attaches to the periosteum, the membrane on the outer surface of each bone. The endosteum lines the inner surfaces of bone, such as the medullary cavity."
+ },
+ {
+  "id": "m2-tf-b-047",
+  "type": "tf",
+  "module": "m2",
+  "competency": "a-52",
+  "topic": "Articulations and Joints",
+  "dok": 3,
+  "statement": "Kneeling on a hard floor for hours inflames the small fluid-filled sac that cushions the skin over the patella. That sac is a **meniscus**.",
+  "term": "meniscus",
+  "isTrue": false,
+  "correct": [
+   "bursa",
+   "a bursa",
+   "prepatellar bursa"
+  ],
+  "why": "A small fluid-filled sac that cushions friction where skin or tendons rub over bone is a bursa, here the prepatellar bursa. A meniscus is a crescent-shaped fibrocartilage pad inside the knee joint, between the femur and tibia."
+ },
+ {
+  "id": "m2-tf-b-048",
+  "type": "tf",
+  "module": "m2",
+  "competency": "a-52",
+  "topic": "Articulations and Joints",
+  "dok": 3,
+  "statement": "Articular cartilage has no blood supply, so it depends on joint movement to circulate the **synovial fluid** that brings it nutrients.",
+  "term": "synovial fluid",
+  "isTrue": true,
+  "correct": [],
+  "why": "Articular cartilage is avascular and gets oxygen and nutrients from synovial fluid. Movement helps push that fluid in and out of the cartilage, which is why immobilized joints lose cartilage health."
+ },
+ {
+  "id": "m2-tf-b-049",
+  "type": "tf",
+  "module": "m2",
+  "competency": "a-53",
+  "topic": "Articulations and Joints",
+  "dok": 2,
+  "statement": "Standing on tiptoe points the toes downward at the ankle, a movement called **plantar flexion**.",
+  "term": "plantar flexion",
+  "isTrue": true,
+  "correct": [],
+  "why": "Plantar flexion bends the foot toward the sole and points the toes down. Its opposite, dorsiflexion, lifts the toes toward the shin."
+ },
+ {
+  "id": "m2-tf-b-050",
+  "type": "tf",
+  "module": "m2",
+  "competency": "a-53",
+  "topic": "Articulations and Joints",
+  "dok": 2,
+  "statement": "Starting in anatomical position, turning the forearm so the palm faces posteriorly is **supination**.",
+  "term": "supination",
+  "isTrue": false,
+  "correct": [
+   "pronation"
+  ],
+  "why": "Turning the palm to face posteriorly is pronation, and the radius crosses over the ulna. Supination turns the palm to face anteriorly, the position it already has in anatomical position."
+ },
+ {
+  "id": "m2-tf-b-051",
+  "type": "tf",
+  "module": "m2",
+  "competency": "a-53",
+  "topic": "Articulations and Joints",
+  "dok": 3,
+  "statement": "Most ankle sprains happen when the sole of the foot is forced to turn inward too far, a movement called **eversion**.",
+  "term": "eversion",
+  "isTrue": false,
+  "correct": [
+   "inversion"
+  ],
+  "why": "Turning the sole inward, toward the other foot, is inversion, and rolled ankles usually happen this way. Eversion turns the sole outward."
+ },
+ {
+  "id": "m2-tf-b-052",
+  "type": "tf",
+  "module": "m2",
+  "competency": "a-53",
+  "topic": "Articulations and Joints",
+  "dok": 3,
+  "statement": "Drawing a circle in the air with a straight arm combines flexion, extension, abduction, and adduction in sequence, a movement called **circumduction**.",
+  "term": "circumduction",
+  "isTrue": true,
+  "correct": [],
+  "why": "In circumduction the distal end of a limb traces a circle while the proximal end stays fixed. It is a blend of those four movements, not a separate axis."
+ },
+ {
+  "id": "m2-tf-b-053",
+  "type": "tf",
+  "module": "m2",
+  "competency": "a-54",
+  "topic": "Articulations and Joints",
+  "dok": 2,
+  "statement": "The radiocarpal joint at the wrist, where an oval projection fits an oval depression, is a biaxial **condyloid joint**.",
+  "term": "condyloid joint",
+  "isTrue": true,
+  "correct": [],
+  "why": "A condyloid joint fits an oval projection into an oval depression and allows flexion, extension, abduction, and adduction. The radiocarpal and metacarpophalangeal joints are examples."
+ },
+ {
+  "id": "m2-tf-b-054",
+  "type": "tf",
+  "module": "m2",
+  "competency": "a-54",
+  "topic": "Articulations and Joints",
+  "dok": 2,
+  "statement": "The atlantoaxial joint, where the atlas turns around the dens when you shake your head no, is a **hinge joint**.",
+  "term": "hinge joint",
+  "isTrue": false,
+  "correct": [
+   "pivot joint",
+   "pivot"
+  ],
+  "why": "The atlantoaxial joint is a pivot joint, where the atlas rotates around the dens. A hinge joint, such as the elbow, allows only flexion and extension."
+ },
+ {
+  "id": "m2-tf-b-055",
+  "type": "tf",
+  "module": "m2",
+  "competency": "a-54",
+  "topic": "Articulations and Joints",
+  "dok": 3,
+  "statement": "The thumb can swing across the palm to touch the fingertips because its carpometacarpal joint, where the first metacarpal meets the trapezium, is a **plane joint**.",
+  "term": "plane joint",
+  "isTrue": false,
+  "correct": [
+   "saddle joint",
+   "saddle"
+  ],
+  "why": "The thumb's carpometacarpal joint is a saddle joint, with surfaces curved both ways that allow movement in two planes and make opposition possible. A plane joint only glides, as between the carpals."
+ },
+ {
+  "id": "m2-tf-b-056",
+  "type": "tf",
+  "module": "m2",
+  "competency": "a-54",
+  "topic": "Articulations and Joints",
+  "dok": 3,
+  "statement": "A joint that allows flexion, extension, abduction, adduction, and circumduction but no rotation needs only two axes, which is the pattern of a **biaxial** joint.",
+  "term": "biaxial",
+  "isTrue": true,
+  "correct": [],
+  "why": "Flexion and extension use one axis, and abduction and adduction use a second. Circumduction blends these four, so without rotation two axes are enough, as in the condyloid radiocarpal joint."
+ },
+ {
+  "id": "m2-tf-b-057",
+  "type": "tf",
+  "module": "m2",
+  "competency": "a-55",
+  "topic": "Articulations and Joints",
+  "dok": 2,
+  "statement": "The coracohumeral ligament runs from the coracoid process to the **greater tubercle** of the humerus and reinforces the top of the shoulder capsule.",
+  "term": "greater tubercle",
+  "isTrue": true,
+  "correct": [],
+  "why": "The coracohumeral ligament is named for the coracoid process and the humerus, and it attaches to the greater tubercle. It strengthens the superior part of the capsule."
+ },
+ {
+  "id": "m2-tf-b-058",
+  "type": "tf",
+  "module": "m2",
+  "competency": "a-55",
+  "topic": "Articulations and Joints",
+  "dok": 2,
+  "statement": "The four muscles of the rotator cuff are the supraspinatus, infraspinatus, teres minor, and **teres major**.",
+  "term": "teres major",
+  "isTrue": false,
+  "correct": [
+   "subscapularis"
+  ],
+  "why": "The fourth rotator cuff muscle is the subscapularis (SITS). The teres major is a nearby shoulder muscle, but it is not part of the rotator cuff."
+ },
+ {
+  "id": "m2-tf-b-059",
+  "type": "tf",
+  "module": "m2",
+  "competency": "a-55",
+  "topic": "Articulations and Joints",
+  "dok": 3,
+  "statement": "The cruciate ligament that stops the tibia from sliding backward under the femur, a job that matters most when walking down stairs, is the **anterior cruciate ligament**.",
+  "term": "anterior cruciate ligament",
+  "isTrue": false,
+  "correct": [
+   "posterior cruciate ligament",
+   "pcl",
+   "posterior cruciate"
+  ],
+  "why": "The posterior cruciate ligament stops the tibia from sliding backward. The anterior cruciate ligament stops it from sliding forward under the femur."
+ },
+ {
+  "id": "m2-tf-b-060",
+  "type": "tf",
+  "module": "m2",
+  "competency": "a-55",
+  "topic": "Articulations and Joints",
+  "dok": 3,
+  "statement": "A lateral blow to a planted knee that tears the tibial collateral ligament, the anterior cruciate ligament, and the **medial meniscus** together is called the unhappy triad.",
+  "term": "medial meniscus",
+  "isTrue": true,
+  "correct": [],
+  "why": "The unhappy triad comes from a blow to the lateral side of a planted leg, which bends the knee inward. The tibial collateral ligament, the medial meniscus, and the ACL tear together."
+ }
+]

@@ -1,0 +1,867 @@
+[
+ {
+  "id": "m4-tf-b-001",
+  "type": "tf",
+  "module": "m4",
+  "competency": "a-114",
+  "topic": "Alimentary Canal",
+  "dok": 2,
+  "statement": "The upper esophageal sphincter separates the **laryngopharynx** from the esophagus.",
+  "term": "laryngopharynx",
+  "isTrue": true,
+  "correct": [],
+  "why": "The upper esophageal sphincter sits at the top of the esophagus, where the laryngopharynx joins it. The lower esophageal sphincter is at the other end, where the esophagus meets the stomach."
+ },
+ {
+  "id": "m4-tf-b-002",
+  "type": "tf",
+  "module": "m4",
+  "competency": "a-114",
+  "topic": "Alimentary Canal",
+  "dok": 3,
+  "statement": "A camera pill leaving the stomach passes the pyloric sphincter, and the next sphincter it passes is the **internal anal sphincter**.",
+  "term": "internal anal sphincter",
+  "isTrue": false,
+  "correct": [
+   "ileocecal sphincter",
+   "ileocecal valve"
+  ],
+  "why": "After the pyloric sphincter, the pill travels the whole small intestine and passes the ileocecal sphincter where the ileum opens into the cecum. The internal anal sphincter comes much later, at the very end of the canal."
+ },
+ {
+  "id": "m4-tf-b-003",
+  "type": "tf",
+  "module": "m4",
+  "competency": "a-114",
+  "topic": "Alimentary Canal",
+  "dok": 2,
+  "statement": "Of the two anal sphincters, the one made of voluntary skeletal muscle is the **internal anal sphincter**.",
+  "term": "internal anal sphincter",
+  "isTrue": false,
+  "correct": [
+   "external anal sphincter",
+   "external sphincter"
+  ],
+  "why": "The external anal sphincter is skeletal muscle, so it is under voluntary control. The internal anal sphincter is a thickening of the smooth muscle of the canal wall and works involuntarily."
+ },
+ {
+  "id": "m4-tf-b-004",
+  "type": "tf",
+  "module": "m4",
+  "competency": "a-114",
+  "topic": "Alimentary Canal",
+  "dok": 3,
+  "statement": "A swallowed coin stuck in the esophagus just above the diaphragm has passed the upper esophageal sphincter but has not yet reached the **lower esophageal sphincter**.",
+  "term": "lower esophageal sphincter",
+  "isTrue": true,
+  "correct": [],
+  "why": "The upper esophageal sphincter guards the top of the esophagus in the neck. The lower esophageal sphincter sits at the bottom of the esophagus, below the diaphragm where it opens into the stomach, so a coin above the diaphragm has not reached it yet."
+ },
+ {
+  "id": "m4-tf-b-005",
+  "type": "tf",
+  "module": "m4",
+  "competency": "a-115",
+  "topic": "Alimentary Canal",
+  "dok": 2,
+  "statement": "Compared with the rest of the alimentary canal, the stomach muscularis has one extra smooth muscle layer, the **inner oblique layer**.",
+  "term": "inner oblique layer",
+  "isTrue": true,
+  "correct": [],
+  "why": "Most of the canal has an inner circular and an outer longitudinal layer. The stomach adds an inner oblique layer, so it has three layers that let it churn food."
+ },
+ {
+  "id": "m4-tf-b-006",
+  "type": "tf",
+  "module": "m4",
+  "competency": "a-115",
+  "topic": "Alimentary Canal",
+  "dok": 2,
+  "statement": "The rounded region of the stomach that bulges above and to the left of the cardia, and often holds swallowed air, is the **body**.",
+  "term": "body",
+  "isTrue": false,
+  "correct": [
+   "fundus",
+   "fundus of the stomach"
+  ],
+  "why": "The fundus is the dome that bulges above and to the left of the cardia, just under the diaphragm. The body is the large central portion of the stomach below the fundus."
+ },
+ {
+  "id": "m4-tf-b-007",
+  "type": "tf",
+  "module": "m4",
+  "competency": "a-115",
+  "topic": "Alimentary Canal",
+  "dok": 3,
+  "statement": "An ulcer on the border of the stomach where the lesser omentum attaches lies on the **greater curvature**.",
+  "term": "greater curvature",
+  "isTrue": false,
+  "correct": [
+   "lesser curvature"
+  ],
+  "why": "The lesser omentum attaches along the lesser curvature, the short concave border on the right side facing the liver. The greater curvature is the long convex left border, where the greater omentum hangs."
+ },
+ {
+  "id": "m4-tf-b-008",
+  "type": "tf",
+  "module": "m4",
+  "competency": "a-115",
+  "topic": "Alimentary Canal",
+  "dok": 3,
+  "statement": "Because they flatten out as a meal arrives, the **rugae** let the stomach stretch to hold more food.",
+  "term": "rugae",
+  "isTrue": true,
+  "correct": [],
+  "why": "Rugae are folds of the inner stomach lining that lie in ridges when the stomach is empty. As food arrives they flatten, which fits the stomach's role as a holding reservoir."
+ },
+ {
+  "id": "m4-tf-b-009",
+  "type": "tf",
+  "module": "m4",
+  "competency": "a-116",
+  "topic": "Alimentary Canal",
+  "dok": 2,
+  "statement": "The region of the small intestine that curves in a C shape around the head of the pancreas and is mostly retroperitoneal is the **jejunum**.",
+  "term": "jejunum",
+  "isTrue": false,
+  "correct": [
+   "duodenum"
+  ],
+  "why": "The duodenum is the short first region that curves from the pyloric sphincter around the head of the pancreas and lies mostly behind the peritoneum. The jejunum is the middle region and hangs in the peritoneal cavity on the mesentery."
+ },
+ {
+  "id": "m4-tf-b-010",
+  "type": "tf",
+  "module": "m4",
+  "competency": "a-116",
+  "topic": "Alimentary Canal",
+  "dok": 2,
+  "statement": "Unlike the rugae of the stomach, the **circular folds** of the small intestine are permanent ridges that do not flatten when the organ fills.",
+  "term": "circular folds",
+  "isTrue": true,
+  "correct": [],
+  "why": "The circular folds (plicae circulares) are folds of both the mucosa and the submucosa, so they stay in place when the intestine fills. Stomach rugae flatten out as the stomach stretches."
+ },
+ {
+  "id": "m4-tf-b-011",
+  "type": "tf",
+  "module": "m4",
+  "competency": "a-116",
+  "topic": "Alimentary Canal",
+  "dok": 3,
+  "statement": "Dietary fats absorbed by a villus enter its lacteal, so they first travel in the **blood**.",
+  "term": "blood",
+  "isTrue": false,
+  "correct": [
+   "lymph",
+   "lymphatic system"
+  ],
+  "why": "The lacteal is a lymphatic capillary in the core of each villus, so fats that enter it travel first in the lymph. The blood capillaries of the villus are a separate network."
+ },
+ {
+  "id": "m4-tf-b-012",
+  "type": "tf",
+  "module": "m4",
+  "competency": "a-116",
+  "topic": "Alimentary Canal",
+  "dok": 2,
+  "statement": "Listed from largest to smallest, the three features that expand the absorptive surface of the small intestine are the circular folds, the villi, and the **microvilli**.",
+  "term": "microvilli",
+  "isTrue": true,
+  "correct": [],
+  "why": "Circular folds are the largest, villi stand on those folds, and microvilli are microscopic projections on each absorptive cell of a villus. Each level multiplies the surface of the one before it."
+ },
+ {
+  "id": "m4-tf-b-013",
+  "type": "tf",
+  "module": "m4",
+  "competency": "a-117",
+  "topic": "Alimentary Canal",
+  "dok": 3,
+  "statement": "The colon wall bunches into haustra because the **teniae coli** are shorter than the wall they run along.",
+  "term": "teniae coli",
+  "isTrue": true,
+  "correct": [],
+  "why": "The teniae coli are three bands of longitudinal smooth muscle that are shorter than the colon wall. Their pull gathers the wall into the row of pouches called haustra."
+ },
+ {
+  "id": "m4-tf-b-014",
+  "type": "tf",
+  "module": "m4",
+  "competency": "a-117",
+  "topic": "Alimentary Canal",
+  "dok": 2,
+  "statement": "The vermiform appendix hangs from the **ascending colon**.",
+  "term": "ascending colon",
+  "isTrue": false,
+  "correct": [
+   "cecum"
+  ],
+  "why": "The vermiform appendix is attached to the cecum, the pouch at the start of the large intestine in the lower right abdomen. The ascending colon begins above the cecum and rises along the right side."
+ },
+ {
+  "id": "m4-tf-b-015",
+  "type": "tf",
+  "module": "m4",
+  "competency": "a-117",
+  "topic": "Alimentary Canal",
+  "dok": 2,
+  "statement": "The bend under the liver where the ascending colon turns to become the transverse colon is the **splenic flexure**.",
+  "term": "splenic flexure",
+  "isTrue": false,
+  "correct": [
+   "hepatic flexure",
+   "right colic flexure"
+  ],
+  "why": "The bend near the liver is the hepatic (right colic) flexure. The splenic flexure is the bend on the left, near the spleen, where the transverse colon turns down into the descending colon."
+ },
+ {
+  "id": "m4-tf-b-016",
+  "type": "tf",
+  "module": "m4",
+  "competency": "a-117",
+  "topic": "Alimentary Canal",
+  "dok": 3,
+  "statement": "A segment of the canal with teniae coli, haustra, and omental appendices on its surface is part of the **large intestine**.",
+  "term": "large intestine",
+  "isTrue": true,
+  "correct": [],
+  "why": "Teniae coli, haustra, and omental appendices are found on the large intestine and on no other part of the canal. Seeing all three identifies the segment as large intestine."
+ },
+ {
+  "id": "m4-tf-b-017",
+  "type": "tf",
+  "module": "m4",
+  "competency": "a-118",
+  "topic": "Alimentary Canal",
+  "dok": 2,
+  "statement": "A bite of food pushed back through the fauces leaves the oral cavity and enters the **oropharynx**.",
+  "term": "oropharynx",
+  "isTrue": true,
+  "correct": [],
+  "why": "The fauces is the opening between the oral cavity and the pharynx, and it leads straight into the oropharynx, the part of the pharynx behind the mouth. The nasopharynx sits above it, behind the nasal cavity, and food does not pass through it."
+ },
+ {
+  "id": "m4-tf-b-018",
+  "type": "tf",
+  "module": "m4",
+  "competency": "a-118",
+  "topic": "Alimentary Canal",
+  "dok": 2,
+  "statement": "After leaving the sigmoid colon, feces pass next into the **anal canal**.",
+  "term": "anal canal",
+  "isTrue": false,
+  "correct": [
+   "rectum"
+  ],
+  "why": "The sigmoid colon empties into the rectum, the straight segment in front of the sacrum and coccyx. The anal canal comes after the rectum and ends at the anus."
+ },
+ {
+  "id": "m4-tf-b-019",
+  "type": "tf",
+  "module": "m4",
+  "competency": "a-118",
+  "topic": "Alimentary Canal",
+  "dok": 2,
+  "statement": "A bolus that has just passed the lower esophageal sphincter is now in the region of the stomach called the **fundus**.",
+  "term": "fundus",
+  "isTrue": false,
+  "correct": [
+   "cardia",
+   "cardiac region",
+   "cardiac part"
+  ],
+  "why": "The lower esophageal sphincter opens into the cardia, the small region around the opening from the esophagus. The fundus is the dome that bulges above and to the left of the cardia."
+ },
+ {
+  "id": "m4-tf-b-020",
+  "type": "tf",
+  "module": "m4",
+  "competency": "a-118",
+  "topic": "Alimentary Canal",
+  "dok": 2,
+  "statement": "Food moving through the small intestine passes the duodenum, then the jejunum, and finally the **ileum** before reaching the large intestine.",
+  "term": "ileum",
+  "isTrue": true,
+  "correct": [],
+  "why": "The small intestine runs duodenum, jejunum, then ileum. The ileum empties through the ileocecal valve into the cecum of the large intestine."
+ },
+ {
+  "id": "m4-tf-b-021",
+  "type": "tf",
+  "module": "m4",
+  "competency": "a-119",
+  "topic": "Alimentary Canal",
+  "dok": 3,
+  "statement": "Burning pain behind the sternum after meals, from stomach contents rising into the esophagus, points to a weak **pyloric sphincter**.",
+  "term": "pyloric sphincter",
+  "isTrue": false,
+  "correct": [
+   "lower esophageal sphincter",
+   "cardiac sphincter"
+  ],
+  "why": "This is GERD, caused by a weak lower esophageal (cardiac) sphincter at the bottom of the esophagus. The pyloric sphincter guards the exit from the stomach into the duodenum."
+ },
+ {
+  "id": "m4-tf-b-022",
+  "type": "tf",
+  "module": "m4",
+  "competency": "a-119",
+  "topic": "Alimentary Canal",
+  "dok": 3,
+  "statement": "Imaging shows part of a patient's stomach pushed up into the thorax through the diaphragm opening that normally passes the esophagus. That opening is the **esophageal hiatus**.",
+  "term": "esophageal hiatus",
+  "isTrue": true,
+  "correct": [],
+  "why": "The esophagus passes from the thorax into the abdomen through the esophageal hiatus. In a hiatal hernia, part of the stomach pushes up through that same opening."
+ },
+ {
+  "id": "m4-tf-b-023",
+  "type": "tf",
+  "module": "m4",
+  "competency": "a-119",
+  "topic": "Alimentary Canal",
+  "dok": 3,
+  "statement": "If a peptic ulcer perforates the serosa of the stomach, stomach contents spill into the **pleural cavity**.",
+  "term": "pleural cavity",
+  "isTrue": false,
+  "correct": [
+   "peritoneal cavity"
+  ],
+  "why": "The serosa of the stomach is visceral peritoneum, and just outside it lies the peritoneal cavity. The pleural cavity surrounds the lungs in the thorax."
+ },
+ {
+  "id": "m4-tf-b-024",
+  "type": "tf",
+  "module": "m4",
+  "competency": "a-119",
+  "topic": "Alimentary Canal",
+  "dok": 2,
+  "statement": "In diverticulosis, the mucosa and submucosa of the colon bulge outward through weak spots in the **muscularis**.",
+  "term": "muscularis",
+  "isTrue": true,
+  "correct": [],
+  "why": "Diverticula form where the inner layers of the colon wall push out through weak points in the muscle layer, often where blood vessels pass through it. These pouches are not the same as haustra, the normal pouches of the colon."
+ },
+ {
+  "id": "m4-tf-b-025",
+  "type": "tf",
+  "module": "m4",
+  "competency": "a-120",
+  "topic": "Accessory Organs",
+  "dok": 3,
+  "statement": "A cavity that has eroded through the enamel and dentin and now causes a constant ache has reached the **pulp**.",
+  "term": "pulp",
+  "isTrue": true,
+  "correct": [],
+  "why": "Enamel covers the crown, dentin lies beneath it, and the pulp cavity is at the center. The pulp holds the blood vessels and nerves, so decay that reaches it causes pain."
+ },
+ {
+  "id": "m4-tf-b-026",
+  "type": "tf",
+  "module": "m4",
+  "competency": "a-120",
+  "topic": "Accessory Organs",
+  "dok": 2,
+  "statement": "Below the gum line, the outer surface of a tooth root is covered by **enamel**.",
+  "term": "enamel",
+  "isTrue": false,
+  "correct": [
+   "cementum"
+  ],
+  "why": "The root is covered by cementum, which also anchors the periodontal ligament. Enamel covers only the crown, the part above the gum."
+ },
+ {
+  "id": "m4-tf-b-027",
+  "type": "tf",
+  "module": "m4",
+  "competency": "a-120",
+  "topic": "Accessory Organs",
+  "dok": 2,
+  "statement": "The tongue muscles that begin and end inside the tongue and change its shape are the **extrinsic muscles**.",
+  "term": "extrinsic muscles",
+  "isTrue": false,
+  "correct": [
+   "intrinsic muscles",
+   "intrinsic tongue muscles"
+  ],
+  "why": "The intrinsic muscles lie entirely within the tongue and change its shape. The extrinsic muscles arise outside the tongue and move its position."
+ },
+ {
+  "id": "m4-tf-b-028",
+  "type": "tf",
+  "module": "m4",
+  "competency": "a-120",
+  "topic": "Accessory Organs",
+  "dok": 3,
+  "statement": "A 5-year-old with 20 teeth made up of incisors, canines, and molars, but no premolars, has a complete set of **deciduous teeth**.",
+  "term": "deciduous teeth",
+  "isTrue": true,
+  "correct": [],
+  "why": "The deciduous set has 20 teeth: incisors, canines, and molars, with no premolars. The premolars come in later with the permanent set of 32."
+ },
+ {
+  "id": "m4-tf-b-029",
+  "type": "tf",
+  "module": "m4",
+  "competency": "a-121",
+  "topic": "Accessory Organs",
+  "dok": 2,
+  "statement": "The duct that opens on the inside of the cheek beside the upper second molar drains the **submandibular gland**.",
+  "term": "submandibular gland",
+  "isTrue": false,
+  "correct": [
+   "parotid gland",
+   "parotid"
+  ],
+  "why": "The parotid duct crosses the cheek and opens beside the upper second molar. The submandibular duct opens under the tongue near the lingual frenulum."
+ },
+ {
+  "id": "m4-tf-b-030",
+  "type": "tf",
+  "module": "m4",
+  "competency": "a-121",
+  "topic": "Accessory Organs",
+  "dok": 2,
+  "statement": "Of the two salivary glands in the floor of the mouth, the one that sits higher, directly beneath the tongue, is the **sublingual gland**.",
+  "term": "sublingual gland",
+  "isTrue": true,
+  "correct": [],
+  "why": "The sublingual glands lie just beneath the tongue, and the submandibular glands sit below them along the inner side of the mandible."
+ },
+ {
+  "id": "m4-tf-b-031",
+  "type": "tf",
+  "module": "m4",
+  "competency": "a-121",
+  "topic": "Accessory Organs",
+  "dok": 3,
+  "statement": "A stone blocking the single duct that opens on a bump beside the lingual frenulum would make the **submandibular gland** swell.",
+  "term": "submandibular gland",
+  "isTrue": true,
+  "correct": [],
+  "why": "The single duct that opens beside the lingual frenulum is the submandibular duct. Blocking it backs saliva up into the submandibular gland along the inner mandible."
+ },
+ {
+  "id": "m4-tf-b-032",
+  "type": "tf",
+  "module": "m4",
+  "competency": "a-121",
+  "topic": "Accessory Organs",
+  "dok": 2,
+  "statement": "On its way into the mouth, the parotid duct pierces the **masseter** muscle of the cheek.",
+  "term": "masseter",
+  "isTrue": false,
+  "correct": [
+   "buccinator",
+   "buccinator muscle"
+  ],
+  "why": "The parotid duct runs across the surface of the masseter, then pierces the buccinator to open inside the cheek. The masseter is the chewing muscle the gland and duct lie over."
+ },
+ {
+  "id": "m4-tf-b-033",
+  "type": "tf",
+  "module": "m4",
+  "competency": "a-122",
+  "topic": "Accessory Organs",
+  "dok": 2,
+  "statement": "On the anterior surface of the liver, the falciform ligament separates the large right lobe from the smaller **left lobe**.",
+  "term": "left lobe",
+  "isTrue": true,
+  "correct": [],
+  "why": "The falciform ligament attaches to the front of the liver and marks the boundary between the right and left lobes. The caudate and quadrate lobes are seen only on the posterior and inferior surface."
+ },
+ {
+  "id": "m4-tf-b-034",
+  "type": "tf",
+  "module": "m4",
+  "competency": "a-122",
+  "topic": "Accessory Organs",
+  "dok": 3,
+  "statement": "Blood entering a liver lobule from a portal triad flows through the hepatic sinusoids and drains into the **bile canaliculi**.",
+  "term": "bile canaliculi",
+  "isTrue": false,
+  "correct": [
+   "central vein"
+  ],
+  "why": "Blood from the portal triad flows through the sinusoids toward the central vein of the lobule. Bile canaliculi are tiny channels between hepatocytes that carry bile, not blood."
+ },
+ {
+  "id": "m4-tf-b-035",
+  "type": "tf",
+  "module": "m4",
+  "competency": "a-122",
+  "topic": "Accessory Organs",
+  "dok": 2,
+  "statement": "The ligamentum teres, the fibrous cord in the free edge of the falciform ligament, is the remnant of the fetal **umbilical artery**.",
+  "term": "umbilical artery",
+  "isTrue": false,
+  "correct": [
+   "umbilical vein"
+  ],
+  "why": "The ligamentum teres is the remnant of the umbilical vein, which carried blood from the placenta up to the liver before birth. The umbilical arteries carried blood away from the fetus."
+ },
+ {
+  "id": "m4-tf-b-036",
+  "type": "tf",
+  "module": "m4",
+  "competency": "a-122",
+  "topic": "Accessory Organs",
+  "dok": 3,
+  "statement": "On the inferior surface of the liver, the small square lobe lying between the gallbladder and the ligamentum teres is the **quadrate lobe**.",
+  "term": "quadrate lobe",
+  "isTrue": true,
+  "correct": [],
+  "why": "The quadrate lobe is the small square lobe seen from below, between the gallbladder and the ligamentum teres. The caudate lobe is the other small lobe, seen on the posterior surface."
+ },
+ {
+  "id": "m4-tf-b-037",
+  "type": "tf",
+  "module": "m4",
+  "competency": "a-123",
+  "topic": "Accessory Organs",
+  "dok": 3,
+  "statement": "A drop of bile stored in the gallbladder overnight and released at breakfast passes through the **common hepatic duct** twice, once in each direction.",
+  "term": "common hepatic duct",
+  "isTrue": false,
+  "correct": [
+   "cystic duct"
+  ],
+  "why": "The cystic duct is the gallbladder's only duct, so bile goes up it to be stored and comes back down it when released. The common hepatic duct carries bile only one way, down from the liver."
+ },
+ {
+  "id": "m4-tf-b-038",
+  "type": "tf",
+  "module": "m4",
+  "competency": "a-123",
+  "topic": "Accessory Organs",
+  "dok": 2,
+  "statement": "Bile leaving the liver in the right and left hepatic ducts flows next into the **common bile duct**.",
+  "term": "common bile duct",
+  "isTrue": false,
+  "correct": [
+   "common hepatic duct"
+  ],
+  "why": "The right and left hepatic ducts join to form the common hepatic duct. The common bile duct forms farther down, where the common hepatic duct meets the cystic duct."
+ },
+ {
+  "id": "m4-tf-b-039",
+  "type": "tf",
+  "module": "m4",
+  "competency": "a-123",
+  "topic": "Accessory Organs",
+  "dok": 3,
+  "statement": "After the gallbladder is removed, bile still reaches the duodenum by flowing from the common hepatic duct directly into the **cystic duct**.",
+  "term": "cystic duct",
+  "isTrue": false,
+  "correct": [
+   "common bile duct"
+  ],
+  "why": "Without the gallbladder, bile flows from the common hepatic duct straight into the common bile duct and on to the duodenum. The cystic duct is the side branch that led to the gallbladder."
+ },
+ {
+  "id": "m4-tf-b-040",
+  "type": "tf",
+  "module": "m4",
+  "competency": "a-124",
+  "topic": "Accessory Organs",
+  "dok": 2,
+  "statement": "The region of the pancreas that sits in the C-shaped curve of the duodenum is the **tail**.",
+  "term": "tail",
+  "isTrue": false,
+  "correct": [
+   "head",
+   "head of the pancreas"
+  ],
+  "why": "The wide head of the pancreas sits in the curve of the duodenum on the right. The tail tapers toward the spleen on the left."
+ },
+ {
+  "id": "m4-tf-b-041",
+  "type": "tf",
+  "module": "m4",
+  "competency": "a-124",
+  "topic": "Accessory Organs",
+  "dok": 3,
+  "statement": "If a stone blocks the hepatopancreatic ampulla, pancreatic juice can still reach the duodenum through the **accessory pancreatic duct**.",
+  "term": "accessory pancreatic duct",
+  "isTrue": true,
+  "correct": [],
+  "why": "The main pancreatic duct joins the common bile duct at the hepatopancreatic ampulla. The accessory duct (duct of Santorini) empties separately at the minor duodenal papilla, so it bypasses the blockage."
+ },
+ {
+  "id": "m4-tf-b-042",
+  "type": "tf",
+  "module": "m4",
+  "competency": "a-124",
+  "topic": "Accessory Organs",
+  "dok": 2,
+  "statement": "On a stained pancreas slide, the darker clusters of gland cells around tiny ducts are the **acini**.",
+  "term": "acini",
+  "isTrue": true,
+  "correct": [],
+  "why": "The acini are the exocrine clusters that make up about 99 percent of the pancreas and send pancreatic juice into ducts. The pale, round patches scattered among them are the islets."
+ },
+ {
+  "id": "m4-tf-b-043",
+  "type": "tf",
+  "module": "m4",
+  "competency": "a-125",
+  "topic": "Accessory Organs",
+  "dok": 3,
+  "statement": "A single gallstone that blocks both bile and pancreatic juice at the same time is lodged in the **hepatopancreatic ampulla**.",
+  "term": "hepatopancreatic ampulla",
+  "isTrue": true,
+  "correct": [],
+  "why": "The common bile duct and the main pancreatic duct meet at the hepatopancreatic ampulla. It is the only place where bile and pancreatic juice share one passage, so one stone there blocks both."
+ },
+ {
+  "id": "m4-tf-b-044",
+  "type": "tf",
+  "module": "m4",
+  "competency": "a-125",
+  "topic": "Accessory Organs",
+  "dok": 2,
+  "statement": "Mumps causes swelling in front of and below the ears because it inflames the **submandibular glands**.",
+  "term": "submandibular glands",
+  "isTrue": false,
+  "correct": [
+   "parotid glands",
+   "parotid gland",
+   "parotids"
+  ],
+  "why": "Mumps inflames the parotid glands, which lie in front of and below each ear over the masseter. The submandibular glands lie along the inner side of the mandible."
+ },
+ {
+  "id": "m4-tf-b-045",
+  "type": "tf",
+  "module": "m4",
+  "competency": "a-125",
+  "topic": "Accessory Organs",
+  "dok": 3,
+  "statement": "A gallstone that blocks bile coming from both the liver and the gallbladder, but leaves pancreatic juice flowing, is lodged in the **cystic duct**.",
+  "term": "cystic duct",
+  "isTrue": false,
+  "correct": [
+   "common bile duct",
+   "bile duct"
+  ],
+  "why": "The common bile duct carries bile from both the common hepatic duct and the cystic duct, so a stone there blocks all bile and can cause jaundice. The cystic duct drains only the gallbladder, and a stone at the hepatopancreatic ampulla would block pancreatic juice too."
+ },
+ {
+  "id": "m4-tf-b-046",
+  "type": "tf",
+  "module": "m4",
+  "competency": "a-128",
+  "topic": "Endocrine",
+  "dok": 2,
+  "statement": "Moving from superior to inferior, the thyroid gland in the anterior neck lies above the **thymus** in the mediastinum.",
+  "term": "thymus",
+  "isTrue": true,
+  "correct": [],
+  "why": "The thyroid sits in the anterior neck just below the larynx. The thymus lies lower, in the mediastinum behind the sternum and above the heart."
+ },
+ {
+  "id": "m4-tf-b-047",
+  "type": "tf",
+  "module": "m4",
+  "competency": "a-128",
+  "topic": "Endocrine",
+  "dok": 2,
+  "statement": "The small, cone-shaped endocrine gland in the posterior roof of the third ventricle is the **hypothalamus**.",
+  "term": "hypothalamus",
+  "isTrue": false,
+  "correct": [
+   "pineal gland",
+   "pineal"
+  ],
+  "why": "The pineal gland sits in the posterior roof of the third ventricle as part of the epithalamus. The hypothalamus forms the floor of the same ventricle."
+ },
+ {
+  "id": "m4-tf-b-048",
+  "type": "tf",
+  "module": "m4",
+  "competency": "a-128",
+  "topic": "Endocrine",
+  "dok": 3,
+  "statement": "Imaging ordered to view a kidney often captures the **adrenal gland** too, because that gland caps the superior pole of the kidney.",
+  "term": "adrenal gland",
+  "isTrue": true,
+  "correct": [],
+  "why": "Each adrenal (suprarenal) gland rests on the superior pole of a kidney. The two are so close that kidney imaging usually shows the adrenal as well."
+ },
+ {
+  "id": "m4-tf-b-049",
+  "type": "tf",
+  "module": "m4",
+  "competency": "a-129",
+  "topic": "Endocrine",
+  "dok": 2,
+  "statement": "The pituitary lobe made of glandular epithelial tissue is the **neurohypophysis**.",
+  "term": "neurohypophysis",
+  "isTrue": false,
+  "correct": [
+   "adenohypophysis",
+   "anterior lobe",
+   "anterior pituitary"
+  ],
+  "why": "The anterior lobe, the adenohypophysis, is glandular epithelium (adeno means gland). The neurohypophysis is the posterior lobe, made of nervous tissue."
+ },
+ {
+  "id": "m4-tf-b-050",
+  "type": "tf",
+  "module": "m4",
+  "competency": "a-129",
+  "topic": "Endocrine",
+  "dok": 3,
+  "statement": "A pituitary tumor that grows out of the sella turcica tends to expand upward and press on the **optic chiasm**.",
+  "term": "optic chiasm",
+  "isTrue": true,
+  "correct": [],
+  "why": "The sella turcica has a bony floor and bony front and back walls, so the open side faces up. A growing tumor pushes upward into the optic chiasm, which lies just above and in front of the gland."
+ },
+ {
+  "id": "m4-tf-b-051",
+  "type": "tf",
+  "module": "m4",
+  "competency": "a-129",
+  "topic": "Endocrine",
+  "dok": 3,
+  "statement": "Because the posterior pituitary is nervous tissue, the hypothalamus connects to it through the **hypophyseal portal system** in the infundibulum.",
+  "term": "hypophyseal portal system",
+  "isTrue": false,
+  "correct": [
+   "hypothalamo-hypophyseal tract",
+   "nerve tract",
+   "tract of nerve fibers"
+  ],
+  "why": "The posterior lobe is linked by a tract of nerve fibers, the hypothalamo-hypophyseal tract, running down the infundibulum. The hypophyseal portal system is the set of blood vessels that serves the anterior lobe."
+ },
+ {
+  "id": "m4-tf-b-052",
+  "type": "tf",
+  "module": "m4",
+  "competency": "a-130",
+  "topic": "Endocrine",
+  "dok": 3,
+  "statement": "On a thyroid slide, a pale cell tucked at the outer edge of a follicle wall that does not touch the colloid is a **parafollicular cell**.",
+  "term": "parafollicular cell",
+  "isTrue": true,
+  "correct": [],
+  "why": "Follicular cells line the follicle and surround the colloid. Parafollicular (C) cells sit between follicles or at the outer edge of a follicle wall and never touch the colloid."
+ },
+ {
+  "id": "m4-tf-b-053",
+  "type": "tf",
+  "module": "m4",
+  "competency": "a-130",
+  "topic": "Endocrine",
+  "dok": 2,
+  "statement": "The main hormone-producing cells of the parathyroid glands are the **follicular cells**.",
+  "term": "follicular cells",
+  "isTrue": false,
+  "correct": [
+   "chief cells",
+   "chief cell",
+   "principal cells"
+  ],
+  "why": "The main hormone-producing cells of the parathyroid glands are the chief cells. Follicular cells belong to the thyroid, where they form the walls of the follicles."
+ },
+ {
+  "id": "m4-tf-b-054",
+  "type": "tf",
+  "module": "m4",
+  "competency": "a-130",
+  "topic": "Endocrine",
+  "dok": 2,
+  "statement": "In a parathyroid gland, the larger, less numerous cells that stain dark pink are the **oxyphil cells**.",
+  "term": "oxyphil cells",
+  "isTrue": true,
+  "correct": [],
+  "why": "Parathyroid tissue has two cell types. Chief cells are small and numerous, while oxyphil cells are larger, fewer, and stain dark pink."
+ },
+ {
+  "id": "m4-tf-b-055",
+  "type": "tf",
+  "module": "m4",
+  "competency": "a-131",
+  "topic": "Endocrine",
+  "dok": 2,
+  "statement": "Moving inward from the capsule, the adrenal cortex zone that lies directly against the medulla is the **zona reticularis**.",
+  "term": "zona reticularis",
+  "isTrue": true,
+  "correct": [],
+  "why": "From the capsule inward the cortex runs zona glomerulosa, zona fasciculata, then zona reticularis. The zona reticularis is the deepest zone and borders the medulla."
+ },
+ {
+  "id": "m4-tf-b-056",
+  "type": "tf",
+  "module": "m4",
+  "competency": "a-131",
+  "topic": "Endocrine",
+  "dok": 2,
+  "statement": "The thick middle zone of the adrenal cortex, with its cells lined up in straight columns, is the **zona glomerulosa**.",
+  "term": "zona glomerulosa",
+  "isTrue": false,
+  "correct": [
+   "zona fasciculata"
+  ],
+  "why": "The zona fasciculata is the thick middle zone with cells in straight columns. The zona glomerulosa is the thin outer zone of rounded clusters just under the capsule."
+ },
+ {
+  "id": "m4-tf-b-057",
+  "type": "tf",
+  "module": "m4",
+  "competency": "a-131",
+  "topic": "Endocrine",
+  "dok": 3,
+  "statement": "The adrenal medulla works like a sympathetic ganglion because its **chromaffin cells** are modified sympathetic neurons.",
+  "term": "chromaffin cells",
+  "isTrue": true,
+  "correct": [],
+  "why": "The adrenal medulla is modified nervous tissue of the sympathetic nervous system. Its chromaffin cells are modified sympathetic neurons, which is why it receives preganglionic sympathetic fibers."
+ },
+ {
+  "id": "m4-tf-b-058",
+  "type": "tf",
+  "module": "m4",
+  "competency": "a-132",
+  "topic": "Endocrine",
+  "dok": 3,
+  "statement": "If the main pancreatic duct is blocked, the **pancreatic islets** still deliver their product normally because they release it straight into the blood.",
+  "term": "pancreatic islets",
+  "isTrue": true,
+  "correct": [],
+  "why": "The islets are ductless endocrine tissue, so their hormones go into the blood and do not depend on the ducts. The acini are the part that needs the ducts to reach the duodenum."
+ },
+ {
+  "id": "m4-tf-b-059",
+  "type": "tf",
+  "module": "m4",
+  "competency": "a-132",
+  "topic": "Endocrine",
+  "dok": 2,
+  "statement": "The skin counts as an organ with endocrine tissue because the **keratinocytes** of its epidermis begin making a hormone when exposed to sunlight.",
+  "term": "keratinocytes",
+  "isTrue": true,
+  "correct": [],
+  "why": "Keratinocytes, the main cells of the epidermis, begin making a hormone when sunlight strikes the skin. Melanocytes, the other well-known cells of the epidermis, make pigment instead."
+ },
+ {
+  "id": "m4-tf-b-060",
+  "type": "tf",
+  "module": "m4",
+  "competency": "a-132",
+  "topic": "Endocrine",
+  "dok": 3,
+  "statement": "On a slide of a testis, the endocrine cells in the spaces between the seminiferous tubules are the **Sertoli cells**.",
+  "term": "Sertoli cells",
+  "isTrue": false,
+  "correct": [
+   "interstitial cells",
+   "Leydig cells",
+   "interstitial cell",
+   "Leydig cell"
+  ],
+  "why": "The endocrine cells between the seminiferous tubules are the interstitial (Leydig) cells. Sertoli cells sit inside the tubules, in the tubule wall."
+ }
+]

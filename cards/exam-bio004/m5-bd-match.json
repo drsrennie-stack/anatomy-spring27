@@ -1,0 +1,1805 @@
+[
+ {
+  "id": "m5-bd-01",
+  "type": "bd",
+  "module": "m5",
+  "competency": "a-138",
+  "topic": "Urinary",
+  "dok": 3,
+  "prompt": "Trace one drop of blood from the renal artery through the kidney and out the renal vein. Name every artery, arteriole, capillary bed and vein in order, and say where the arcuate vessels sit.",
+  "checklist": [
+   {
+    "text": "Renal artery enters at the hilum and splits into segmental arteries",
+    "keywords": [
+     "segmental"
+    ]
+   },
+   {
+    "text": "Interlobar arteries run through the renal columns between the pyramids",
+    "keywords": [
+     "interlobar"
+    ]
+   },
+   {
+    "text": "Arcuate arteries arch along the bases of the pyramids, at the border of cortex and medulla",
+    "keywords": [
+     "arcuate"
+    ]
+   },
+   {
+    "text": "Cortical radiate (interlobular) arteries rise up into the cortex",
+    "keywords": [
+     "cortical radiate",
+     "radiate",
+     "interlobular"
+    ]
+   },
+   {
+    "text": "Afferent arteriole carries blood into the glomerulus",
+    "keywords": [
+     "afferent"
+    ]
+   },
+   {
+    "text": "Glomerulus is the first capillary bed",
+    "keywords": [
+     "glomerul"
+    ]
+   },
+   {
+    "text": "Efferent arteriole carries blood out of the glomerulus",
+    "keywords": [
+     "efferent"
+    ]
+   },
+   {
+    "text": "Peritubular capillaries and vasa recta are the second capillary bed, around the tubules",
+    "keywords": [
+     "peritubular",
+     "vasa recta"
+    ]
+   },
+   {
+    "text": "Veins retrace the arteries in reverse: cortical radiate, arcuate, then interlobar veins",
+    "keywords": [
+     "radiate vein",
+     "arcuate vein",
+     "interlobar vein",
+     "interlobular vein"
+    ]
+   },
+   {
+    "text": "Renal vein leaves at the hilum and empties into the inferior vena cava",
+    "keywords": [
+     "renal vein",
+     "vena cava",
+     "ivc"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "m5-bd-02",
+  "type": "bd",
+  "module": "m5",
+  "competency": "a-139",
+  "topic": "Urinary",
+  "dok": 3,
+  "prompt": "Trace urine from a collecting duct until it leaves the body. Name each structure in order, and along the way describe the muscle of the bladder wall, the trigone, and the two urethral sphincters.",
+  "checklist": [
+   {
+    "text": "Collecting duct joins papillary ducts that open on the renal papilla",
+    "keywords": [
+     "papilla",
+     "papillary"
+    ]
+   },
+   {
+    "text": "Minor calyx, then major calyx",
+    "keywords": [
+     "calyx",
+     "calyces"
+    ]
+   },
+   {
+    "text": "Renal pelvis, which narrows into the ureter at the hilum",
+    "keywords": [
+     "pelvis"
+    ]
+   },
+   {
+    "text": "Ureter carries urine to the bladder by peristalsis",
+    "keywords": [
+     "ureter",
+     "peristal"
+    ]
+   },
+   {
+    "text": "Detrusor muscle: smooth muscle of the bladder wall that contracts to empty it",
+    "keywords": [
+     "detrusor"
+    ]
+   },
+   {
+    "text": "Trigone: smooth triangle on the bladder floor between the two ureteral openings and the internal urethral orifice",
+    "keywords": [
+     "triangle",
+     "triangular",
+     "ureteral opening",
+     "ureteral orifice",
+     "ureter openings",
+     "openings of the ureters",
+     "between the ureters"
+    ]
+   },
+   {
+    "text": "Internal urethral sphincter: involuntary smooth muscle at the bladder outlet",
+    "keywords": [
+     "internal urethral sphincter",
+     "internal sphincter"
+    ]
+   },
+   {
+    "text": "External urethral sphincter: voluntary skeletal muscle farther along the urethra",
+    "keywords": [
+     "external urethral sphincter",
+     "external sphincter"
+    ]
+   },
+   {
+    "text": "Urethra to the outside: short in females; prostatic, membranous and spongy regions in males",
+    "keywords": [
+     "prostatic",
+     "spongy",
+     "membranous",
+     "penile",
+     "female urethra",
+     "male urethra",
+     "short urethra",
+     "urethra is short",
+     "external urethral orifice"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "m5-bd-03",
+  "type": "bd",
+  "module": "m5",
+  "competency": "a-142",
+  "topic": "Male Reproductive",
+  "dok": 3,
+  "prompt": "Trace a sperm cell from where it is made to where it leaves the body. Name each structure in order, say where seminal vesicle fluid first joins the sperm, and list what travels in the spermatic cord.",
+  "checklist": [
+   {
+    "text": "Seminiferous tubules in the lobules of the testis, where sperm form",
+    "keywords": [
+     "seminiferous"
+    ]
+   },
+   {
+    "text": "Rete testis and efferent ductules carry sperm to the epididymis",
+    "keywords": [
+     "rete testis",
+     "efferent"
+    ]
+   },
+   {
+    "text": "Epididymis on the back of the testis, where sperm are stored and gain the ability to swim",
+    "keywords": [
+     "epididym"
+    ]
+   },
+   {
+    "text": "Ductus (vas) deferens carries sperm up out of the scrotum",
+    "keywords": [
+     "ductus deferens",
+     "vas deferens"
+    ]
+   },
+   {
+    "text": "Spermatic cord passes through the inguinal canal and holds the ductus deferens, testicular vessels (pampiniform plexus), nerves and cremaster muscle",
+    "keywords": [
+     "inguinal",
+     "pampiniform",
+     "cremaster",
+     "testicular arter",
+     "testicular vein",
+     "testicular vessel"
+    ]
+   },
+   {
+    "text": "Ampulla of the ductus deferens joins the duct of the seminal vesicle to form the ejaculatory duct",
+    "keywords": [
+     "ejaculatory"
+    ]
+   },
+   {
+    "text": "Seminal vesicle fluid first mixes with sperm in the ejaculatory duct",
+    "keywords": [
+     "mix in the ejaculatory",
+     "mixes in the ejaculatory",
+     "mixed in the ejaculatory",
+     "join in the ejaculatory",
+     "joins in the ejaculatory",
+     "fluid enters the ejaculatory",
+     "fluid is added in the ejaculatory"
+    ]
+   },
+   {
+    "text": "Ejaculatory duct passes through the prostate and empties into the prostatic urethra",
+    "keywords": [
+     "prostat"
+    ]
+   },
+   {
+    "text": "Membranous urethra, then spongy (penile) urethra, out the external urethral orifice",
+    "keywords": [
+     "membranous",
+     "spongy",
+     "penile",
+     "external urethral orifice"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "m5-bd-04",
+  "type": "bd",
+  "module": "m5",
+  "competency": "a-147",
+  "topic": "Female Reproductive",
+  "dok": 3,
+  "prompt": "Trace an oocyte from the moment it leaves the ovary until it reaches the uterus. Name each part of the uterine tube in order with a feature of each, explain how the oocyte is moved, and say where fertilization usually happens.",
+  "checklist": [
+   {
+    "text": "Oocyte is released from a mature follicle at ovulation into the pelvic cavity",
+    "keywords": [
+     "ovulat",
+     "follicle"
+    ]
+   },
+   {
+    "text": "Fimbriae: finger-like projections that sweep the oocyte into the tube",
+    "keywords": [
+     "fimbri"
+    ]
+   },
+   {
+    "text": "Infundibulum: funnel-shaped end that opens into the pelvic cavity near the ovary",
+    "keywords": [
+     "infundibul"
+    ]
+   },
+   {
+    "text": "Ampulla: the widest and longest region of the tube",
+    "keywords": [
+     "ampulla"
+    ]
+   },
+   {
+    "text": "Fertilization usually happens in the ampulla",
+    "keywords": [
+     "fertilization in the ampulla",
+     "fertilization occurs in the ampulla",
+     "fertilization happens in the ampulla",
+     "fertilization usually happens in the ampulla",
+     "fertilization usually occurs in the ampulla",
+     "fertilized in the ampulla",
+     "fertilisation in the ampulla",
+     "ampulla is where",
+     "ampulla, where",
+     "ampulla where"
+    ]
+   },
+   {
+    "text": "Isthmus: narrow, thick-walled segment that joins the uterus",
+    "keywords": [
+     "isthmus"
+    ]
+   },
+   {
+    "text": "Beating cilia and smooth muscle waves of the tube wall move the oocyte, since it cannot move on its own",
+    "keywords": [
+     "cilia",
+     "smooth muscle",
+     "peristal"
+    ]
+   },
+   {
+    "text": "Oocyte enters the uterine cavity",
+    "keywords": [
+     "uterine cavity",
+     "into the uterus",
+     "enters the uterus",
+     "enter the uterus",
+     "into the uterine"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "m5-bd-05",
+  "type": "bd",
+  "module": "m5",
+  "competency": "a-148",
+  "topic": "Female Reproductive",
+  "dok": 3,
+  "prompt": "Describe the uterus from top to bottom and from the outside in. Name its three regions, the three layers of its wall with the tissue of each, and at least three ligaments that hold it in place with where each one runs.",
+  "checklist": [
+   {
+    "text": "Fundus: dome-shaped top, above where the uterine tubes enter",
+    "keywords": [
+     "fundus"
+    ]
+   },
+   {
+    "text": "Body: main central region around the uterine cavity",
+    "keywords": [
+     "body of the uterus",
+     "uterine body",
+     "body of uterus",
+     "corpus",
+     "fundus, body",
+     "body, cervix",
+     "body, and cervix",
+     "body and cervix",
+     "body:"
+    ]
+   },
+   {
+    "text": "Cervix: narrow inferior region that opens into the vagina through the external os",
+    "keywords": [
+     "cervix",
+     "cervical"
+    ]
+   },
+   {
+    "text": "Perimetrium: outer serous layer",
+    "keywords": [
+     "perimetrium"
+    ]
+   },
+   {
+    "text": "Myometrium: thick middle layer of smooth muscle",
+    "keywords": [
+     "myometrium"
+    ]
+   },
+   {
+    "text": "Endometrium: inner mucous lining (epithelium over connective tissue) with a stratum functionalis that sheds and a stratum basalis that rebuilds it",
+    "keywords": [
+     "endometrium",
+     "functionalis",
+     "basalis"
+    ]
+   },
+   {
+    "text": "Broad ligament: fold of peritoneum that attaches the uterus and tubes to the pelvic walls",
+    "keywords": [
+     "broad ligament"
+    ]
+   },
+   {
+    "text": "Round ligament: runs from the uterus to the labia majora",
+    "keywords": [
+     "round ligament"
+    ]
+   },
+   {
+    "text": "Cardinal ligaments: run from the cervix and vagina to the lateral pelvic walls",
+    "keywords": [
+     "cardinal"
+    ]
+   },
+   {
+    "text": "Uterosacral ligaments: connect the uterus posteriorly to the sacrum",
+    "keywords": [
+     "uterosacral"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "m5-bd-06",
+  "type": "bd",
+  "module": "m5",
+  "competency": "a-160",
+  "topic": "Brain",
+  "dok": 3,
+  "prompt": "Starting at the internal carotid and vertebral arteries, trace blood to the cerebrum through the anterior and posterior circulations. Name the arteries that form the Circle of Willis, the vessels that link the two circulations, the cerebellar branches, and the area each cerebral artery supplies. Then explain why a slowly narrowing internal carotid may cause few symptoms.",
+  "checklist": [
+   {
+    "text": "Internal carotid arteries feed the anterior circulation",
+    "keywords": [
+     "internal carotid"
+    ]
+   },
+   {
+    "text": "Anterior cerebral arteries run in the longitudinal fissure over the corpus callosum and supply the medial surface of the cerebrum",
+    "keywords": [
+     "anterior cerebral"
+    ]
+   },
+   {
+    "text": "Middle cerebral arteries supply most of the lateral surface of the cerebrum",
+    "keywords": [
+     "middle cerebral"
+    ]
+   },
+   {
+    "text": "Anterior communicating artery joins the two anterior cerebral arteries",
+    "keywords": [
+     "anterior communicating"
+    ]
+   },
+   {
+    "text": "Vertebral arteries feed the posterior circulation",
+    "keywords": [
+     "vertebral"
+    ]
+   },
+   {
+    "text": "The two vertebral arteries unite to form the basilar artery",
+    "keywords": [
+     "basilar"
+    ]
+   },
+   {
+    "text": "Cerebellar arteries branch from the vertebral and basilar arteries to supply the cerebellum",
+    "keywords": [
+     "cerebellar"
+    ]
+   },
+   {
+    "text": "Basilar artery divides into the posterior cerebral arteries, which supply the occipital lobe",
+    "keywords": [
+     "posterior cerebral"
+    ]
+   },
+   {
+    "text": "Posterior communicating arteries join each internal carotid to a posterior cerebral artery",
+    "keywords": [
+     "posterior communicating"
+    ]
+   },
+   {
+    "text": "Communicating arteries let blood reroute around a narrowed vessel from the other sources",
+    "keywords": [
+     "reroute",
+     "collateral",
+     "alternate",
+     "other side",
+     "bypass",
+     "cross over"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "m5-bd-07",
+  "type": "bd",
+  "module": "m5",
+  "competency": "a-152",
+  "topic": "Brain",
+  "dok": 3,
+  "prompt": "Trace brain development from the neural tube to the adult brain. Name the three primary vesicles and the five secondary vesicles, and match each secondary vesicle to the adult structures and the ventricle or cavity it becomes.",
+  "checklist": [
+   {
+    "text": "Neural tube gives rise to the CNS; its cavity remains in the spinal cord as the central canal",
+    "keywords": [
+     "neural tube",
+     "central canal"
+    ]
+   },
+   {
+    "text": "Three primary vesicles: prosencephalon (forebrain), mesencephalon (midbrain), rhombencephalon (hindbrain)",
+    "keywords": [
+     "prosencephalon",
+     "rhombencephalon",
+     "forebrain",
+     "hindbrain"
+    ]
+   },
+   {
+    "text": "Telencephalon becomes the cerebrum, with the lateral ventricles",
+    "keywords": [
+     "telencephalon"
+    ]
+   },
+   {
+    "text": "Diencephalon becomes the thalamus, hypothalamus and epithalamus, with the third ventricle",
+    "keywords": [
+     "diencephalon"
+    ]
+   },
+   {
+    "text": "Mesencephalon does not divide and becomes the midbrain, with the cerebral aqueduct",
+    "keywords": [
+     "mesencephalon"
+    ]
+   },
+   {
+    "text": "Metencephalon becomes the pons and cerebellum, with the upper fourth ventricle",
+    "keywords": [
+     "metencephalon"
+    ]
+   },
+   {
+    "text": "Myelencephalon becomes the medulla oblongata, with the lower fourth ventricle",
+    "keywords": [
+     "myelencephalon"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "m5-bd-08",
+  "type": "bd",
+  "module": "m5",
+  "competency": "a-161",
+  "topic": "Brainstem",
+  "dok": 3,
+  "prompt": "Describe the brainstem from top to bottom. Name its three regions in order with a landmark for each, and explain how the brainstem connects the cerebrum, the cerebellum and the spinal cord.",
+  "checklist": [
+   {
+    "text": "Midbrain is the most superior region, just below the diencephalon",
+    "keywords": [
+     "midbrain",
+     "mesencephalon"
+    ]
+   },
+   {
+    "text": "Midbrain surrounds the cerebral aqueduct",
+    "keywords": [
+     "aqueduct"
+    ]
+   },
+   {
+    "text": "Pons is the middle region; its name means bridge",
+    "keywords": [
+     "pons",
+     "bridge"
+    ]
+   },
+   {
+    "text": "Medulla oblongata is the most inferior region",
+    "keywords": [
+     "medulla"
+    ]
+   },
+   {
+    "text": "Medulla is continuous with the spinal cord at the foramen magnum",
+    "keywords": [
+     "foramen magnum"
+    ]
+   },
+   {
+    "text": "Every ascending sensory tract and descending motor tract passes through the brainstem",
+    "keywords": [
+     "tract",
+     "ascending",
+     "descending"
+    ]
+   },
+   {
+    "text": "Cerebellum attaches by peduncles: superior to the midbrain, middle to the pons, inferior to the medulla",
+    "keywords": [
+     "peduncle"
+    ]
+   },
+   {
+    "text": "Fourth ventricle lies behind the pons and upper medulla, in front of the cerebellum",
+    "keywords": [
+     "fourth ventricle"
+    ]
+   },
+   {
+    "text": "Brainstem holds the nuclei of cranial nerves III through X and XII",
+    "keywords": [
+     "cranial nerve",
+     "cranial nuclei",
+     "cn iii",
+     "nerves iii"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "m5-bd-09",
+  "type": "bd",
+  "module": "m5",
+  "competency": "a-167",
+  "topic": "Meninges and CSF",
+  "dok": 3,
+  "prompt": "Describe the cranial meninges from the skull inward. Then name the three dural reflections and where each one sits, and trace venous blood through the dural sinuses from the superior sagittal sinus until it leaves the skull.",
+  "checklist": [
+   {
+    "text": "Dura mater: tough outer layer of dense connective tissue, with periosteal and meningeal layers in the skull",
+    "keywords": [
+     "dura"
+    ]
+   },
+   {
+    "text": "Arachnoid mater: delicate, web-like middle layer",
+    "keywords": [
+     "arachnoid"
+    ]
+   },
+   {
+    "text": "Pia mater: thin, vessel-rich layer that clings to the brain and follows every sulcus",
+    "keywords": [
+     "pia"
+    ]
+   },
+   {
+    "text": "Falx cerebri dips into the longitudinal fissure between the cerebral hemispheres",
+    "keywords": [
+     "falx cerebri"
+    ]
+   },
+   {
+    "text": "Tentorium cerebelli lies in the transverse fissure, between the cerebrum and cerebellum",
+    "keywords": [
+     "tentorium"
+    ]
+   },
+   {
+    "text": "Falx cerebelli separates the two cerebellar hemispheres",
+    "keywords": [
+     "falx cerebelli"
+    ]
+   },
+   {
+    "text": "Superior sagittal sinus drains to the confluence of sinuses at the back of the skull",
+    "keywords": [
+     "confluence"
+    ]
+   },
+   {
+    "text": "Paired transverse sinuses, then S-shaped sigmoid sinuses",
+    "keywords": [
+     "transverse sinus",
+     "sigmoid"
+    ]
+   },
+   {
+    "text": "Sigmoid sinuses become the internal jugular veins at the jugular foramen",
+    "keywords": [
+     "jugular"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "m5-bd-10",
+  "type": "bd",
+  "module": "m5",
+  "competency": "a-171",
+  "topic": "Meninges and CSF",
+  "dok": 3,
+  "prompt": "Trace cerebrospinal fluid from where it is made to where it returns to the blood. Name every ventricle, connecting channel and space it passes through, in order.",
+  "checklist": [
+   {
+    "text": "Made by the choroid plexus, capillary networks in the ventricles",
+    "keywords": [
+     "choroid"
+    ]
+   },
+   {
+    "text": "Lateral ventricles",
+    "keywords": [
+     "lateral ventricle"
+    ]
+   },
+   {
+    "text": "Interventricular foramina lead to the third ventricle",
+    "keywords": [
+     "interventricular"
+    ]
+   },
+   {
+    "text": "Third ventricle",
+    "keywords": [
+     "third ventricle"
+    ]
+   },
+   {
+    "text": "Cerebral aqueduct through the midbrain",
+    "keywords": [
+     "aqueduct"
+    ]
+   },
+   {
+    "text": "Fourth ventricle",
+    "keywords": [
+     "fourth ventricle"
+    ]
+   },
+   {
+    "text": "Two lateral and one median aperture open into the subarachnoid space (some CSF enters the central canal)",
+    "keywords": [
+     "aperture",
+     "central canal"
+    ]
+   },
+   {
+    "text": "Subarachnoid space around the brain and spinal cord",
+    "keywords": [
+     "subarachnoid"
+    ]
+   },
+   {
+    "text": "Arachnoid granulations project into a dural sinus",
+    "keywords": [
+     "granulation",
+     "villi"
+    ]
+   },
+   {
+    "text": "CSF is reabsorbed into venous blood of the superior sagittal sinus",
+    "keywords": [
+     "superior sagittal",
+     "dural sinus",
+     "venous sinus"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "m5-bd-11",
+  "type": "bd",
+  "module": "m5",
+  "competency": "a-169",
+  "topic": "Meninges and CSF",
+  "dok": 3,
+  "prompt": "A lumbar puncture is done between the L3 and L4 spinous processes. Explain where the spinal cord ends and why this site is safe, name the space the CSF comes from, and list in order every layer the needle crosses from the skin to that space.",
+  "checklist": [
+   {
+    "text": "Spinal cord ends as the conus medullaris near the L1 to L2 disc",
+    "keywords": [
+     "conus",
+     "l1",
+     "l2"
+    ]
+   },
+   {
+    "text": "Below the cord, the cauda equina roots float in CSF and move aside from the needle",
+    "keywords": [
+     "cauda equina"
+    ]
+   },
+   {
+    "text": "Target is the lumbar cistern, the enlarged subarachnoid space below the conus",
+    "keywords": [
+     "cistern"
+    ]
+   },
+   {
+    "text": "Skin, then subcutaneous fat",
+    "keywords": [
+     "subcutaneous",
+     "hypodermis",
+     "superficial fascia",
+     "adipose",
+     "fat layer",
+     "fatty tissue"
+    ]
+   },
+   {
+    "text": "Supraspinous ligament",
+    "keywords": [
+     "supraspinous"
+    ]
+   },
+   {
+    "text": "Interspinous ligament",
+    "keywords": [
+     "interspinous"
+    ]
+   },
+   {
+    "text": "Ligamentum flavum",
+    "keywords": [
+     "flavum"
+    ]
+   },
+   {
+    "text": "Epidural space",
+    "keywords": [
+     "epidural"
+    ]
+   },
+   {
+    "text": "Dura mater, then arachnoid mater",
+    "keywords": [
+     "dura mater",
+     "the dura",
+     "dura,",
+     "dura then",
+     "dural sac",
+     "arachnoid mater",
+     "the arachnoid"
+    ]
+   },
+   {
+    "text": "Subarachnoid space, where CSF is drawn",
+    "keywords": [
+     "subarachnoid"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "m5-bd-12",
+  "type": "bd",
+  "module": "m5",
+  "competency": "a-178",
+  "topic": "Functional Organization and Nervous Tissue",
+  "dok": 3,
+  "prompt": "Compare myelination in the PNS and the CNS. Describe the myelin sheath, the nodes of Ranvier and the neurolemma, name the glial cell that myelinates in each division and how many axons one cell wraps, and explain why a cut nerve in the arm can often regrow while a cut tract in the spinal cord usually cannot.",
+  "checklist": [
+   {
+    "text": "Myelin sheath: fatty wrapping that insulates the axon and speeds the impulse",
+    "keywords": [
+     "insulat",
+     "fatty",
+     "lipid",
+     "speed"
+    ]
+   },
+   {
+    "text": "Nodes of Ranvier: regular gaps in the myelin sheath along the axon",
+    "keywords": [
+     "gap",
+     "bare",
+     "exposed",
+     "between segments",
+     "between the segments",
+     "unmyelinated",
+     "uncovered"
+    ]
+   },
+   {
+    "text": "Schwann cells myelinate axons in the PNS",
+    "keywords": [
+     "schwann"
+    ]
+   },
+   {
+    "text": "One Schwann cell wraps one segment of a single axon",
+    "keywords": [
+     "one axon",
+     "single axon",
+     "one segment",
+     "one cell per"
+    ]
+   },
+   {
+    "text": "Oligodendrocytes myelinate axons in the CNS",
+    "keywords": [
+     "oligodendro"
+    ]
+   },
+   {
+    "text": "One oligodendrocyte wraps segments of many axons",
+    "keywords": [
+     "several axons",
+     "multiple axons",
+     "many different",
+     "wraps many",
+     "up to 50",
+     "up to 60",
+     "more than one axon",
+     "many neighboring",
+     "many nearby",
+     "many separate"
+    ]
+   },
+   {
+    "text": "Neurolemma: outer layer of the Schwann cell",
+    "keywords": [
+     "outer layer",
+     "outermost",
+     "cytoplasm and nucleus",
+     "nucleus and cytoplasm",
+     "nucleus of the schwann",
+     "outer part of the schwann",
+     "outer membrane",
+     "cell body of the schwann"
+    ]
+   },
+   {
+    "text": "The neurolemma guides a cut PNS axon as it regrows",
+    "keywords": [
+     "guide",
+     "tunnel",
+     "regeneration tube",
+     "tube for",
+     "path for",
+     "pathway for",
+     "channel for",
+     "scaffold"
+    ]
+   },
+   {
+    "text": "Oligodendrocytes leave no neurolemma, so cut CNS tracts rarely regrow",
+    "keywords": [
+     "no neurolemma",
+     "no neurilemma",
+     "lack a neurolemma",
+     "lacks a neurolemma",
+     "lack neurolemma",
+     "without a neurolemma",
+     "without neurolemma",
+     "don't have a neurolemma",
+     "do not have a neurolemma",
+     "do not form a neurolemma",
+     "don't form a neurolemma",
+     "not leave a neurolemma"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "m5-bd-13",
+  "type": "bd",
+  "module": "m5",
+  "competency": "a-181",
+  "topic": "Gross Anatomy and Neuronal Integration",
+  "dok": 3,
+  "prompt": "Name the five components of a reflex arc in order from stimulus to response. Then trace the patellar (knee-jerk) reflex through them, saying what plays each role, and predict what happens if the sensory neuron from the thigh muscle is cut.",
+  "checklist": [
+   {
+    "text": "Receptor detects the stimulus; in the knee-jerk, the stretch of the thigh muscle",
+    "keywords": [
+     "receptor",
+     "spindle"
+    ]
+   },
+   {
+    "text": "Sensory neuron carries the signal to the CNS",
+    "keywords": [
+     "afferent",
+     "carries the signal to",
+     "carries the impulse to",
+     "carries the message to",
+     "sends the signal to",
+     "to the spinal cord",
+     "to the cns",
+     "toward the cns",
+     "into the spinal cord",
+     "into the cord",
+     "to the cord"
+    ]
+   },
+   {
+    "text": "Integration center in the CNS processes the signal",
+    "keywords": [
+     "integration"
+    ]
+   },
+   {
+    "text": "In the knee-jerk, the integration center is the spinal cord, so the brain is not needed",
+    "keywords": [
+     "spinal cord"
+    ]
+   },
+   {
+    "text": "Motor neuron carries the command from the CNS to the effector",
+    "keywords": [
+     "motor neuron",
+     "efferent"
+    ]
+   },
+   {
+    "text": "Effector is the muscle or gland that responds",
+    "keywords": [
+     "effector"
+    ]
+   },
+   {
+    "text": "In the knee-jerk, the thigh (quadriceps) muscle contracts and the leg kicks",
+    "keywords": [
+     "quadricep",
+     "kick",
+     "leg extends",
+     "extends the leg",
+     "knee extends",
+     "extends the knee",
+     "leg jerks",
+     "lower leg moves"
+    ]
+   },
+   {
+    "text": "If the sensory neuron is cut, no reflex occurs because the signal never reaches the cord",
+    "keywords": [
+     "no reflex",
+     "reflex would not",
+     "reflex will not",
+     "reflex won't",
+     "reflex wouldn't",
+     "reflex is lost",
+     "reflex is absent",
+     "lose the reflex",
+     "loses the reflex",
+     "no kick",
+     "leg would not",
+     "leg won't",
+     "leg wouldn't",
+     "never reaches"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "m5-bd-14",
+  "type": "bd",
+  "module": "m5",
+  "competency": "a-185",
+  "topic": "The Spinal Cord",
+  "dok": 3,
+  "prompt": "Starting at the spinal cord, describe how a spinal nerve forms. Name the rootlets, both roots and the ganglion, say which root carries sensory axons and which carries motor axons, name where the nerve leaves the vertebral canal, and predict what happens if only the posterior roots of one segment are cut.",
+  "checklist": [
+   {
+    "text": "Rootlets attach in rows along the back and front of the cord and merge into roots",
+    "keywords": [
+     "rootlets merge",
+     "rootlets join",
+     "rootlets combine",
+     "rootlets form",
+     "rootlets unite",
+     "rootlets come together",
+     "rootlets converge",
+     "rootlets fuse",
+     "rows of rootlets",
+     "rootlets attach"
+    ]
+   },
+   {
+    "text": "Posterior (dorsal) root carries sensory axons into the cord",
+    "keywords": [
+     "posterior root carries sensory",
+     "dorsal root carries sensory",
+     "posterior root is sensory",
+     "dorsal root is sensory",
+     "posterior root: sensory",
+     "dorsal root: sensory",
+     "posterior (dorsal) root carries sensory",
+     "posterior root (sensory",
+     "dorsal root (sensory",
+     "posterior root, sensory",
+     "dorsal root, sensory",
+     "sensory root",
+     "dorsal root carries afferent",
+     "posterior root carries afferent"
+    ]
+   },
+   {
+    "text": "Posterior root ganglion holds the cell bodies of sensory neurons",
+    "keywords": [
+     "drg",
+     "dorsal root ganglion",
+     "posterior root ganglion",
+     "spinal ganglion",
+     "sensory ganglion",
+     "cell bodies of sensory",
+     "sensory cell bodies",
+     "sensory neuron cell bodies",
+     "cell bodies of the sensory"
+    ]
+   },
+   {
+    "text": "Anterior (ventral) root carries motor axons out of the cord",
+    "keywords": [
+     "anterior root",
+     "ventral root"
+    ]
+   },
+   {
+    "text": "The two roots join to form a spinal nerve that is mixed, carrying sensory and motor axons",
+    "keywords": [
+     "mixed",
+     "both sensory and motor",
+     "sensory and motor axons",
+     "motor and sensory"
+    ]
+   },
+   {
+    "text": "Spinal nerve leaves through the intervertebral foramen",
+    "keywords": [
+     "intervertebral foram"
+    ]
+   },
+   {
+    "text": "Cutting the posterior roots causes loss of sensation in that area while movement is kept",
+    "keywords": [
+     "lose sensation",
+     "loss of sensation",
+     "lost sensation",
+     "no sensation",
+     "lose feeling",
+     "loss of feeling",
+     "no feeling",
+     "numb",
+     "can't feel",
+     "cannot feel",
+     "could not feel",
+     "still move",
+     "movement is kept",
+     "movement stays",
+     "motor is intact",
+     "motor intact",
+     "can still move"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "m5-bd-15",
+  "type": "bd",
+  "module": "m5",
+  "competency": "a-188",
+  "topic": "The Peripheral Nervous System",
+  "dok": 3,
+  "prompt": "Describe the 31 pairs of spinal nerves. Give the number in each region, then name the branches a spinal nerve gives off just past the intervertebral foramen and the territory each branch supplies.",
+  "checklist": [
+   {
+    "text": "8 cervical pairs",
+    "keywords": [
+     "8 cervical",
+     "eight cervical",
+     "c1-c8",
+     "c1 to c8",
+     "c1 through c8",
+     "cervical (8)",
+     "cervical: 8",
+     "cervical 8",
+     "8 pairs of cervical",
+     "eight pairs of cervical"
+    ]
+   },
+   {
+    "text": "12 thoracic pairs",
+    "keywords": [
+     "12 thoracic",
+     "twelve thoracic",
+     "t1-t12",
+     "t1 to t12",
+     "t1 through t12",
+     "thoracic (12)",
+     "thoracic: 12",
+     "thoracic 12",
+     "12 pairs of thoracic",
+     "twelve pairs of thoracic"
+    ]
+   },
+   {
+    "text": "5 lumbar, 5 sacral and 1 coccygeal pair",
+    "keywords": [
+     "5 lumbar",
+     "five lumbar",
+     "5 sacral",
+     "five sacral",
+     "l1-l5",
+     "l1 to l5",
+     "lumbar (5)",
+     "lumbar: 5",
+     "lumbar 5",
+     "sacral (5)",
+     "sacral: 5",
+     "sacral 5",
+     "1 coccygeal",
+     "one coccygeal"
+    ]
+   },
+   {
+    "text": "Posterior (dorsal) ramus supplies the deep back muscles and skin of the posterior trunk",
+    "keywords": [
+     "posterior ramus",
+     "dorsal ramus",
+     "posterior rami",
+     "dorsal rami"
+    ]
+   },
+   {
+    "text": "Anterior (ventral) ramus supplies the limbs and the lateral and anterior trunk",
+    "keywords": [
+     "anterior ramus",
+     "ventral ramus",
+     "anterior rami",
+     "ventral rami"
+    ]
+   },
+   {
+    "text": "Anterior rami form the plexuses, except T2 to T12, which run as intercostal nerves",
+    "keywords": [
+     "plexus",
+     "intercostal"
+    ]
+   },
+   {
+    "text": "Meningeal branch re-enters the vertebral canal to supply the vertebrae and meninges",
+    "keywords": [
+     "meningeal"
+    ]
+   },
+   {
+    "text": "Rami communicantes carry autonomic fibers to and from the sympathetic trunk",
+    "keywords": [
+     "communicant",
+     "sympathetic"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "m5-bd-16",
+  "type": "bd",
+  "module": "m5",
+  "competency": "a-191",
+  "topic": "The Nerve Plexuses",
+  "dok": 3,
+  "prompt": "Name the five nerve plexuses from superior to inferior. For each one, give the spinal nerves that form it and the region it serves, and predict the deficit if it were damaged. Include the major nerve that leaves the cervical plexus and the one that leaves the sacral plexus.",
+  "checklist": [
+   {
+    "text": "Plexuses are formed by the anterior rami of spinal nerves",
+    "keywords": [
+     "anterior rami",
+     "ventral rami",
+     "anterior ramus"
+    ]
+   },
+   {
+    "text": "Cervical plexus: C1 to C4, neck and upper shoulders",
+    "keywords": [
+     "c1 to c4",
+     "c1-c4",
+     "c1 through c4",
+     "c1-4",
+     "c1 to 4",
+     "c1 - c4"
+    ]
+   },
+   {
+    "text": "Phrenic nerve leaves the cervical plexus for the diaphragm; damage weakens breathing",
+    "keywords": [
+     "phrenic",
+     "diaphragm"
+    ]
+   },
+   {
+    "text": "Brachial plexus: C5 to T1, shoulder and upper limb",
+    "keywords": [
+     "brachial"
+    ]
+   },
+   {
+    "text": "Brachial plexus damage causes loss of movement and sensation in the upper limb",
+    "keywords": [
+     "upper limb",
+     "the arm",
+     "arm and hand",
+     "arms and hands",
+     "of the arm",
+     "in the arm",
+     "the arms",
+     "shoulder and arm"
+    ]
+   },
+   {
+    "text": "Lumbar plexus: L1 to L4, lower abdominal wall and front of the thigh",
+    "keywords": [
+     "lumbar"
+    ]
+   },
+   {
+    "text": "Sacral plexus: L4 to S4, buttock, back of the thigh, leg and foot; gives off the sciatic nerve",
+    "keywords": [
+     "l4 to s4",
+     "l4-s4",
+     "l4 through s4",
+     "l4 - s4",
+     "sciatic",
+     "buttock"
+    ]
+   },
+   {
+    "text": "Coccygeal plexus: S4, S5 and Co1; serves a small patch of skin over the coccyx",
+    "keywords": [
+     "coccygeal",
+     "coccyx"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "m5-bd-17",
+  "type": "bd",
+  "module": "m5",
+  "competency": "a-192",
+  "topic": "The Autonomic Nervous System",
+  "dok": 3,
+  "prompt": "Contrast the somatic and autonomic motor pathways. For each, state the effectors it controls, how many motor neurons it uses, where each neuron's cell body sits, whether it is voluntary, and whether it can inhibit its effector. Then trace an autonomic command from the CNS to a gland.",
+  "checklist": [
+   {
+    "text": "Somatic motor system controls skeletal muscle",
+    "keywords": [
+     "skeletal"
+    ]
+   },
+   {
+    "text": "Somatic pathway uses one motor neuron, cell body in the anterior (ventral) gray horn, with no ganglion",
+    "keywords": [
+     "one neuron",
+     "single neuron",
+     "one motor",
+     "ventral horn",
+     "anterior horn",
+     "ventral gray",
+     "anterior gray"
+    ]
+   },
+   {
+    "text": "Autonomic effectors are smooth muscle, cardiac muscle and glands",
+    "keywords": [
+     "smooth",
+     "cardiac"
+    ]
+   },
+   {
+    "text": "Autonomic pathway uses two motor neurons",
+    "keywords": [
+     "two neuron",
+     "two motor",
+     "2 neuron",
+     "two-neuron"
+    ]
+   },
+   {
+    "text": "Preganglionic neuron has its cell body in the brain or spinal cord",
+    "keywords": [
+     "preganglionic"
+    ]
+   },
+   {
+    "text": "The two neurons synapse in an autonomic ganglion",
+    "keywords": [
+     "autonomic ganglion",
+     "autonomic ganglia",
+     "in a ganglion",
+     "in the ganglion",
+     "synapse in a ganglion",
+     "synapse in the ganglion",
+     "ganglion between"
+    ]
+   },
+   {
+    "text": "Postganglionic neuron has its cell body in the ganglion and sends an unmyelinated axon to the effector",
+    "keywords": [
+     "postganglionic"
+    ]
+   },
+   {
+    "text": "Somatic neurons always excite and are voluntary; autonomic neurons can excite or inhibit and are involuntary",
+    "keywords": [
+     "involuntary",
+     "excite or inhibit",
+     "inhibit or excite",
+     "excitatory or inhibitory",
+     "inhibitory or excitatory",
+     "always excit",
+     "only excit",
+     "either excite"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "m5-bd-18",
+  "type": "bd",
+  "module": "m5",
+  "competency": "a-193",
+  "topic": "The Autonomic Nervous System",
+  "dok": 3,
+  "prompt": "Compare the sympathetic and parasympathetic divisions. For each, give where it leaves the CNS, where its ganglia sit, and the relative lengths of its preganglionic and postganglionic axons. Name the sympathetic trunk, prevertebral ganglia and terminal ganglia, and give an example of an autonomic plexus and an enteric plexus.",
+  "checklist": [
+   {
+    "text": "Sympathetic leaves the cord from T1 to L2 (thoracolumbar), from the lateral gray horn",
+    "keywords": [
+     "thoracolumbar",
+     "t1",
+     "lateral horn",
+     "lateral gray"
+    ]
+   },
+   {
+    "text": "Sympathetic trunk: chain of paravertebral ganglia beside the vertebral column, skull base to coccyx",
+    "keywords": [
+     "chain",
+     "paravertebral",
+     "beside the vertebral column",
+     "alongside the vertebral column",
+     "next to the vertebral column",
+     "either side of the vertebral column",
+     "along the vertebral column",
+     "each side of the vertebral column",
+     "lateral to the vertebral column"
+    ]
+   },
+   {
+    "text": "Prevertebral (collateral) ganglia lie in front of the vertebral column near large abdominal arteries, such as the celiac ganglion",
+    "keywords": [
+     "collateral",
+     "celiac ganglion",
+     "in front of the vertebral column",
+     "anterior to the vertebral column",
+     "near the aorta",
+     "near large abdominal arteries",
+     "near the abdominal aorta",
+     "mesenteric ganglion",
+     "anterior to the aorta"
+    ]
+   },
+   {
+    "text": "Sympathetic: short preganglionic axons, long postganglionic axons",
+    "keywords": [
+     "short preganglionic",
+     "long postganglionic",
+     "preganglionic axons are short",
+     "preganglionic is short",
+     "preganglionic fibers are short",
+     "postganglionic axons are long",
+     "postganglionic is long",
+     "postganglionic fibers are long",
+     "short pre",
+     "long post"
+    ]
+   },
+   {
+    "text": "Parasympathetic leaves from the brainstem in CN III, VII, IX and X and from S2 to S4 (craniosacral)",
+    "keywords": [
+     "craniosacral",
+     "vagus",
+     "s2",
+     "cranial nerve"
+    ]
+   },
+   {
+    "text": "Parasympathetic terminal ganglia lie near or within the wall of the target organ",
+    "keywords": [
+     "intramural",
+     "near the target",
+     "near the organ",
+     "near or in the",
+     "near or within",
+     "within the wall",
+     "in the wall of",
+     "close to the organ",
+     "close to the target",
+     "near the effector",
+     "in the organ wall"
+    ]
+   },
+   {
+    "text": "Parasympathetic: long preganglionic axons, short postganglionic axons",
+    "keywords": [
+     "long preganglionic",
+     "short postganglionic",
+     "preganglionic axons are long",
+     "preganglionic is long",
+     "preganglionic fibers are long",
+     "postganglionic axons are short",
+     "postganglionic is short",
+     "postganglionic fibers are short",
+     "long pre",
+     "short post"
+    ]
+   },
+   {
+    "text": "Autonomic plexus example: cardiac, pulmonary, celiac (solar), mesenteric, renal or hypogastric plexus",
+    "keywords": [
+     "cardiac plexus",
+     "pulmonary plexus",
+     "celiac plexus",
+     "solar",
+     "hypogastric",
+     "mesenteric plexus",
+     "renal plexus",
+     "esophageal plexus"
+    ]
+   },
+   {
+    "text": "Enteric plexus example: submucosal or myenteric plexus in the gut wall",
+    "keywords": [
+     "submucosal",
+     "myenteric"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "m5-match-01",
+  "type": "matching",
+  "module": "m5",
+  "competency": "a-141",
+  "topic": "Male Reproductive",
+  "title": "Scrotum and testis structure to its description",
+  "pairs": [
+   {
+    "left": "Dartos muscle",
+    "right": "Smooth muscle in the scrotal wall that wrinkles the skin to reduce heat loss"
+   },
+   {
+    "left": "Cremaster muscle",
+    "right": "Skeletal muscle that raises and lowers the testes"
+   },
+   {
+    "left": "Tunica vaginalis",
+    "right": "Serous membrane from the peritoneum that partly covers each testis"
+   },
+   {
+    "left": "Tunica albuginea",
+    "right": "White fibrous capsule that divides the testis into lobules"
+   },
+   {
+    "left": "Seminiferous tubules",
+    "right": "Tightly coiled tubes packed in each lobule, where sperm are made"
+   },
+   {
+    "left": "Sustentacular (Sertoli) cells",
+    "right": "Cells lining the tubules that form the blood-testis barrier"
+   },
+   {
+    "left": "Interstitial (Leydig) cells",
+    "right": "Cells in the spaces between the tubules that make testosterone"
+   },
+   {
+    "left": "Rete testis",
+    "right": "Network of channels that collects sperm from the seminiferous tubules"
+   },
+   {
+    "left": "Efferent ductules",
+    "right": "Small ducts that carry sperm from the rete testis into the epididymis"
+   }
+  ]
+ },
+ {
+  "id": "m5-match-02",
+  "type": "matching",
+  "module": "m5",
+  "competency": "a-154",
+  "topic": "Brain",
+  "title": "Cortical area to its gyrus or lobe",
+  "pairs": [
+   {
+    "left": "Primary motor cortex",
+    "right": "Precentral gyrus of the frontal lobe"
+   },
+   {
+    "left": "Primary somatosensory cortex",
+    "right": "Postcentral gyrus of the parietal lobe"
+   },
+   {
+    "left": "Primary visual cortex",
+    "right": "Occipital lobe at the back of the cerebrum"
+   },
+   {
+    "left": "Primary auditory cortex",
+    "right": "Superior temporal gyrus, just below the lateral sulcus"
+   },
+   {
+    "left": "Primary gustatory cortex",
+    "right": "Insula, hidden deep in the lateral sulcus"
+   },
+   {
+    "left": "Primary olfactory cortex",
+    "right": "Medial surface of the temporal lobe"
+   },
+   {
+    "left": "Broca's area",
+    "right": "Inferior frontal gyrus, usually in the left hemisphere"
+   },
+   {
+    "left": "Wernicke's area",
+    "right": "Junction of the temporal and parietal lobes, usually on the left"
+   },
+   {
+    "left": "Premotor cortex",
+    "right": "Frontal lobe, just anterior to the precentral gyrus"
+   },
+   {
+    "left": "Prefrontal cortex",
+    "right": "Front of the frontal lobe; judgment, planning and personality"
+   }
+  ]
+ },
+ {
+  "id": "m5-match-03",
+  "type": "matching",
+  "module": "m5",
+  "competency": "a-162",
+  "topic": "Brainstem",
+  "title": "Midbrain and pons structure to its description",
+  "pairs": [
+   {
+    "left": "Tectum",
+    "right": "Roof of the midbrain, made of four rounded bumps"
+   },
+   {
+    "left": "Superior colliculi",
+    "right": "Upper pair of bumps on the midbrain roof; centers for visual reflexes"
+   },
+   {
+    "left": "Inferior colliculi",
+    "right": "Lower pair of bumps on the midbrain roof; centers for auditory reflexes"
+   },
+   {
+    "left": "Cerebral peduncles",
+    "right": "Paired stalks on the front of the midbrain carrying descending motor tracts"
+   },
+   {
+    "left": "Substantia nigra",
+    "right": "Darkly pigmented midbrain nucleus that works with the basal ganglia"
+   },
+   {
+    "left": "Cerebral aqueduct",
+    "right": "Channel through the midbrain carrying CSF from the third to the fourth ventricle"
+   },
+   {
+    "left": "Pontine nuclei",
+    "right": "Gray matter in the basilar pons relaying motor information from cortex to cerebellum"
+   },
+   {
+    "left": "Middle cerebellar peduncles",
+    "right": "Crosswise pons fibers that sweep around the sides into the cerebellum"
+   },
+   {
+    "left": "Fourth ventricle",
+    "right": "Diamond-shaped space behind the pons, with the cerebellum over its roof"
+   }
+  ]
+ },
+ {
+  "id": "m5-match-04",
+  "type": "matching",
+  "module": "m5",
+  "competency": "a-174",
+  "topic": "Functional Organization and Nervous Tissue",
+  "title": "Neuron and synapse part to its description",
+  "pairs": [
+   {
+    "left": "Cell body (soma)",
+    "right": "Region of the neuron that holds the nucleus"
+   },
+   {
+    "left": "Nissl bodies",
+    "right": "Dark-staining clusters of rough ER and ribosomes in the cell body"
+   },
+   {
+    "left": "Dendrites",
+    "right": "Branched processes that receive signals and carry them toward the cell body"
+   },
+   {
+    "left": "Axon hillock",
+    "right": "Cone-shaped region where the axon leaves the cell body"
+   },
+   {
+    "left": "Axon",
+    "right": "Single long process that carries the impulse away from the cell body"
+   },
+   {
+    "left": "Axon terminals",
+    "right": "Fine branches at the far end of the axon"
+   },
+   {
+    "left": "Synaptic vesicles",
+    "right": "Small sacs that store neurotransmitter"
+   },
+   {
+    "left": "Synaptic cleft",
+    "right": "Narrow gap between two cells that neurotransmitter diffuses across"
+   },
+   {
+    "left": "Axodendritic synapse",
+    "right": "An axon ends on a dendrite of another neuron"
+   },
+   {
+    "left": "Axosomatic synapse",
+    "right": "An axon ends on the cell body of another neuron"
+   }
+  ]
+ },
+ {
+  "id": "m5-match-05",
+  "type": "matching",
+  "module": "m5",
+  "competency": "a-189",
+  "topic": "The Peripheral Nervous System",
+  "title": "Sensory receptor to its location and stimulus",
+  "pairs": [
+   {
+    "left": "Tactile (Meissner) corpuscles",
+    "right": "Dermal papillae of hairless skin; fine, discriminative touch"
+   },
+   {
+    "left": "Lamellar (Pacinian) corpuscles",
+    "right": "Onion-like layered capsule in deep dermis and hypodermis; deep pressure and vibration"
+   },
+   {
+    "left": "Bulbous (Ruffini) corpuscles",
+    "right": "Deep dermis and joint capsules; continuous, steady pressure"
+   },
+   {
+    "left": "Muscle spindles",
+    "right": "Inside skeletal muscles; stretch of the muscle"
+   },
+   {
+    "left": "Tendon organs",
+    "right": "Where muscle meets tendon; tension the muscle places on its tendon"
+   },
+   {
+    "left": "Free nerve endings",
+    "right": "Bare dendrite tips with no capsule; pain and temperature"
+   },
+   {
+    "left": "Photoreceptors",
+    "right": "Retina of the eye; light"
+   },
+   {
+    "left": "Chemoreceptors",
+    "right": "Taste buds and other sites; chemicals dissolved in solution"
+   }
+  ]
+ },
+ {
+  "id": "m5-match-06",
+  "type": "matching",
+  "module": "m5",
+  "competency": "a-190",
+  "topic": "The Cranial Nerves",
+  "title": "Cranial nerve to its type, function or foramen",
+  "pairs": [
+   {
+    "left": "Olfactory nerve (I)",
+    "right": "Purely sensory; smell; passes through the cribriform plate"
+   },
+   {
+    "left": "Optic nerve (II)",
+    "right": "Purely sensory; vision; passes through the optic canal"
+   },
+   {
+    "left": "Oculomotor nerve (III)",
+    "right": "Raises the eyelid, moves most eye muscles and constricts the pupil"
+   },
+   {
+    "left": "Trigeminal nerve (V)",
+    "right": "Largest cranial nerve; face sensation and chewing"
+   },
+   {
+    "left": "Facial nerve (VII)",
+    "right": "Facial expression and taste from the front of the tongue"
+   },
+   {
+    "left": "Vestibulocochlear nerve (VIII)",
+    "right": "Purely sensory; hearing and balance"
+   },
+   {
+    "left": "Glossopharyngeal nerve (IX)",
+    "right": "Taste from the back of the tongue, swallowing and the parotid gland"
+   },
+   {
+    "left": "Vagus nerve (X)",
+    "right": "Parasympathetic supply to the heart, lungs and digestive tract"
+   },
+   {
+    "left": "Accessory nerve (XI)",
+    "right": "Purely motor; shrugging the shoulder and turning the head"
+   },
+   {
+    "left": "Hypoglossal nerve (XII)",
+    "right": "Moves the tongue; passes through the hypoglossal canal"
+   }
+  ]
+ }
+]

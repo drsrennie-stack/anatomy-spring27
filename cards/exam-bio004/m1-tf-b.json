@@ -1,0 +1,883 @@
+[
+ {
+  "id": "m1-tf-b-001",
+  "type": "tf",
+  "module": "m1",
+  "competency": "a-14",
+  "topic": "Cell Anatomy",
+  "dok": 2,
+  "statement": "The membrane of the rough ER is continuous with the outer membrane of the **nuclear envelope**.",
+  "term": "nuclear envelope",
+  "isTrue": true,
+  "correct": [],
+  "why": "The outer membrane of the nuclear envelope connects directly to the rough ER membranes, so the two form one membrane system. This places the nucleus at the start of the endomembrane system."
+ },
+ {
+  "id": "m1-tf-b-002",
+  "type": "tf",
+  "module": "m1",
+  "competency": "a-14",
+  "topic": "Cell Anatomy",
+  "dok": 3,
+  "statement": "A pancreatic cell that exports large amounts of digestive enzyme protein would be expected to contain an especially extensive **smooth ER**.",
+  "term": "smooth ER",
+  "isTrue": false,
+  "correct": [
+   "rough ER",
+   "rough endoplasmic reticulum",
+   "RER"
+  ],
+  "why": "Exported proteins are built by ribosomes on the rough ER, so a protein-exporting cell needs a lot of rough ER. Smooth ER has no ribosomes and makes lipids, detoxifies drugs, and stores calcium."
+ },
+ {
+  "id": "m1-tf-b-003",
+  "type": "tf",
+  "module": "m1",
+  "competency": "a-14",
+  "topic": "Cell Anatomy",
+  "dok": 2,
+  "statement": "On the secretory pathway, a **transport vesicle** carries a newly made protein from the rough ER to the Golgi apparatus.",
+  "term": "transport vesicle",
+  "isTrue": true,
+  "correct": [],
+  "why": "A transport vesicle buds from the rough ER and delivers the new protein to the Golgi apparatus. The secretory vesicle works later, carrying the finished product from the Golgi to the plasma membrane."
+ },
+ {
+  "id": "m1-tf-b-004",
+  "type": "tf",
+  "module": "m1",
+  "competency": "a-14",
+  "topic": "Cell Anatomy",
+  "dok": 2,
+  "statement": "Centrioles, built of microtubules in a 9 plus 0 arrangement, are classified as **non-membranous** organelles.",
+  "term": "non-membranous",
+  "isTrue": true,
+  "correct": [],
+  "why": "Centrioles are cylinders of microtubules with no membrane around them, so they are non-membranous, like ribosomes. The Golgi apparatus and lysosomes are examples of membranous organelles."
+ },
+ {
+  "id": "m1-tf-b-005",
+  "type": "tf",
+  "module": "m1",
+  "competency": "a-14",
+  "topic": "Cell Anatomy",
+  "dok": 3,
+  "statement": "In Tay-Sachs disease, lipids build up in nerve cells because a digestive enzyme normally found in the **peroxisomes** is missing.",
+  "term": "peroxisomes",
+  "isTrue": false,
+  "correct": [
+   "lysosomes",
+   "lysosome"
+  ],
+  "why": "Tay-Sachs is a lysosomal storage disease: a missing lysosomal enzyme lets undigested lipid pile up in nerve cells. Peroxisomes are separate enzyme sacs that break down hydrogen peroxide and fatty acids and help detoxify alcohol."
+ },
+ {
+  "id": "m1-tf-b-006",
+  "type": "tf",
+  "module": "m1",
+  "competency": "a-15",
+  "topic": "Tissues and Histology",
+  "dok": 3,
+  "statement": "In the stomach wall, the simple columnar lining comes from endoderm, while the smooth muscle deeper in the wall comes from **mesoderm**.",
+  "term": "mesoderm",
+  "isTrue": true,
+  "correct": [],
+  "why": "The epithelial lining of the digestive tract develops from endoderm. Muscle, including the smooth muscle of the stomach wall, develops from mesoderm."
+ },
+ {
+  "id": "m1-tf-b-007",
+  "type": "tf",
+  "module": "m1",
+  "competency": "a-15",
+  "topic": "Tissues and Histology",
+  "dok": 2,
+  "statement": "Nervous tissue and the epidermis of the skin both arise from **mesoderm**.",
+  "term": "mesoderm",
+  "isTrue": false,
+  "correct": [
+   "ectoderm"
+  ],
+  "why": "Nervous tissue and the epidermis both arise from ectoderm, the outer germ layer. Mesoderm is the middle layer that forms muscle, bone, cartilage, blood, and most connective tissue."
+ },
+ {
+  "id": "m1-tf-b-008",
+  "type": "tf",
+  "module": "m1",
+  "competency": "a-15",
+  "topic": "Tissues and Histology",
+  "dok": 3,
+  "statement": "In a section of thick skin, the dense irregular connective tissue of the dermis developed from **ectoderm**.",
+  "term": "ectoderm",
+  "isTrue": false,
+  "correct": [
+   "mesoderm"
+  ],
+  "why": "The dermis is connective tissue, and connective tissue develops from mesoderm. Ectoderm forms the epidermis that sits on top of the dermis."
+ },
+ {
+  "id": "m1-tf-b-009",
+  "type": "tf",
+  "module": "m1",
+  "competency": "a-15",
+  "topic": "Tissues and Histology",
+  "dok": 2,
+  "statement": "The epithelial lining of the respiratory tract and the epithelial lining of the digestive tract both come from **endoderm**.",
+  "term": "endoderm",
+  "isTrue": true,
+  "correct": [],
+  "why": "Endoderm, the inner germ layer, forms the epithelial linings of the digestive and respiratory tracts. The cartilage and muscle in the walls of those tubes come from mesoderm."
+ },
+ {
+  "id": "m1-tf-b-010",
+  "type": "tf",
+  "module": "m1",
+  "competency": "a-15",
+  "topic": "Tissues and Histology",
+  "dok": 2,
+  "statement": "Melanocytes of the epidermis come from the same germ layer as nervous tissue, the **ectoderm**.",
+  "term": "ectoderm",
+  "isTrue": true,
+  "correct": [],
+  "why": "Melanocytes, the pigment cells of the epidermis, develop from ectoderm. Nervous tissue also comes from ectoderm."
+ },
+ {
+  "id": "m1-tf-b-011",
+  "type": "tf",
+  "module": "m1",
+  "competency": "a-16",
+  "topic": "Tissues and Histology",
+  "dok": 2,
+  "statement": "Pseudostratified ciliated columnar epithelium looks layered because its nuclei sit at different heights, yet every cell touches the **basement membrane**.",
+  "term": "basement membrane",
+  "isTrue": true,
+  "correct": [],
+  "why": "Because every cell rests on the basement membrane, pseudostratified epithelium is truly a single layer. Its nuclei at different heights only make it look stratified."
+ },
+ {
+  "id": "m1-tf-b-012",
+  "type": "tf",
+  "module": "m1",
+  "competency": "a-16",
+  "topic": "Tissues and Histology",
+  "dok": 3,
+  "statement": "A slide from a full, stretched urinary bladder shows a few layers of fairly flat surface cells, so the tissue is **stratified squamous** epithelium.",
+  "term": "stratified squamous",
+  "isTrue": false,
+  "correct": [
+   "transitional epithelium",
+   "transitional"
+  ],
+  "why": "This is transitional epithelium, which lines the bladder and whose surface cells flatten when it is stretched. Stratified squamous epithelium is the wear-resistant tissue of the epidermis and esophagus lining."
+ },
+ {
+  "id": "m1-tf-b-013",
+  "type": "tf",
+  "module": "m1",
+  "competency": "a-16",
+  "topic": "Tissues and Histology",
+  "dok": 2,
+  "statement": "A single layer of cube-shaped cells with round, central nuclei lining a kidney tubule is **simple columnar** epithelium.",
+  "term": "simple columnar",
+  "isTrue": false,
+  "correct": [
+   "simple cuboidal epithelium",
+   "simple cuboidal"
+  ],
+  "why": "One layer of cube-shaped cells is simple cuboidal epithelium, found in kidney tubules. Simple columnar epithelium is one layer of tall cells, such as the lining of the intestine."
+ },
+ {
+  "id": "m1-tf-b-014",
+  "type": "tf",
+  "module": "m1",
+  "competency": "a-16",
+  "topic": "Tissues and Histology",
+  "dok": 3,
+  "statement": "When a smoker's bronchial lining is replaced by stratified squamous epithelium, the airway loses the **cilia** that sweep mucus and trapped debris away from the lungs.",
+  "term": "cilia",
+  "isTrue": true,
+  "correct": [],
+  "why": "The normal airway lining is pseudostratified ciliated columnar epithelium, whose cilia move mucus and trapped debris away from the lungs. Stratified squamous epithelium has no cilia, so that clearing action is lost."
+ },
+ {
+  "id": "m1-tf-b-015",
+  "type": "tf",
+  "module": "m1",
+  "competency": "a-16",
+  "topic": "Tissues and Histology",
+  "dok": 2,
+  "statement": "The thyroid gland has no duct and releases its hormones into the blood, so it is classified as an **exocrine** gland.",
+  "term": "exocrine",
+  "isTrue": false,
+  "correct": [
+   "endocrine gland",
+   "endocrine"
+  ],
+  "why": "A ductless gland that releases its product into the blood, such as the thyroid, is an endocrine gland. Exocrine glands, such as sweat glands, release their product through a duct onto a surface or into a lumen."
+ },
+ {
+  "id": "m1-tf-b-016",
+  "type": "tf",
+  "module": "m1",
+  "competency": "a-17",
+  "topic": "Tissues and Histology",
+  "dok": 3,
+  "statement": "A blistering disorder in which the whole epidermis lifts away from the basement membrane points to failure of the **desmosomes**.",
+  "term": "desmosomes",
+  "isTrue": false,
+  "correct": [
+   "hemidesmosomes",
+   "hemidesmosome"
+  ],
+  "why": "Hemidesmosomes anchor the basal cells of the epidermis to the basement membrane, so their failure lifts the epidermis off that membrane. Desmosomes bind neighboring cells to each other, so their failure separates cells from one another instead."
+ },
+ {
+  "id": "m1-tf-b-017",
+  "type": "tf",
+  "module": "m1",
+  "competency": "a-17",
+  "topic": "Tissues and Histology",
+  "dok": 3,
+  "statement": "A toxin that breaks down claudins and occludins in the intestinal lining lets substances leak between the cells because it destroys the **tight junctions**.",
+  "term": "tight junctions",
+  "isTrue": true,
+  "correct": [],
+  "why": "Claudins and occludins are the proteins of tight junctions, which fuse neighboring membranes and seal the space between cells. Without them, material can pass between the cells."
+ },
+ {
+  "id": "m1-tf-b-018",
+  "type": "tf",
+  "module": "m1",
+  "competency": "a-17",
+  "topic": "Tissues and Histology",
+  "dok": 2,
+  "statement": "At an intercalated disc in cardiac muscle, ions pass directly from one cell to the next through **desmosomes**.",
+  "term": "desmosomes",
+  "isTrue": false,
+  "correct": [
+   "gap junctions",
+   "gap junction"
+  ],
+  "why": "Gap junctions are connexin channels that let ions pass between neighboring cells. Desmosomes are also in the intercalated disc, but their job is to hold the cells together against pulling forces."
+ },
+ {
+  "id": "m1-tf-b-019",
+  "type": "tf",
+  "module": "m1",
+  "competency": "a-17",
+  "topic": "Tissues and Histology",
+  "dok": 2,
+  "statement": "The adherens junction forms a belt just deep to the tight junctions, where cadherins attach to **actin** microfilaments inside each cell.",
+  "term": "actin",
+  "isTrue": true,
+  "correct": [],
+  "why": "In an adherens junction, cadherins link neighboring cells and connect to actin microfilaments inside each cell. This belt sits just below the tight junctions and gives the epithelium mechanical stability."
+ },
+ {
+  "id": "m1-tf-b-020",
+  "type": "tf",
+  "module": "m1",
+  "competency": "a-17",
+  "topic": "Tissues and Histology",
+  "dok": 2,
+  "statement": "Desmosomes bind neighboring cells with cadherins that anchor inside each cell to **microtubules**.",
+  "term": "microtubules",
+  "isTrue": false,
+  "correct": [
+   "intermediate filaments",
+   "intermediate filament"
+  ],
+  "why": "Desmosome cadherins anchor to intermediate filaments, rope-like fibers that resist pulling. Microtubules are hollow tubes that serve as tracks for vesicles and are not part of desmosomes."
+ },
+ {
+  "id": "m1-tf-b-021",
+  "type": "tf",
+  "module": "m1",
+  "competency": "a-18",
+  "topic": "Tissues and Histology",
+  "dok": 3,
+  "statement": "A slide shows cells sitting in lacunae within a firm matrix, and the tissue has no blood vessels, so the tissue is **bone**.",
+  "term": "bone",
+  "isTrue": false,
+  "correct": [
+   "cartilage"
+  ],
+  "why": "Cells in lacunae with no blood vessels identify cartilage, which is avascular. Bone also has cells in lacunae, but it has a hard calcified matrix and a blood supply."
+ },
+ {
+  "id": "m1-tf-b-022",
+  "type": "tf",
+  "module": "m1",
+  "competency": "a-18",
+  "topic": "Tissues and Histology",
+  "dok": 3,
+  "statement": "A tendon tears more easily when twisted sideways than when pulled along its length because it is **dense regular** connective tissue, with all its collagen running parallel.",
+  "term": "dense regular",
+  "isTrue": true,
+  "correct": [],
+  "why": "Dense regular connective tissue has collagen fibers packed in parallel, so it resists pulling in one direction only. A sideways twist loads the tendon in a direction its fibers do not resist well."
+ },
+ {
+  "id": "m1-tf-b-023",
+  "type": "tf",
+  "module": "m1",
+  "competency": "a-18",
+  "topic": "Tissues and Histology",
+  "dok": 2,
+  "statement": "A slide from a lymph node shows a fine, dark-staining mesh of branching fibers with many cells in its spaces, so the tissue is **areolar** connective tissue.",
+  "term": "areolar",
+  "isTrue": false,
+  "correct": [
+   "reticular connective tissue",
+   "reticular tissue",
+   "reticular"
+  ],
+  "why": "A branching fiber mesh that supports cells in a lymph node is reticular connective tissue. Areolar connective tissue is a loose tissue with all three fiber types scattered loosely, wrapping and cushioning organs."
+ },
+ {
+  "id": "m1-tf-b-024",
+  "type": "tf",
+  "module": "m1",
+  "competency": "a-18",
+  "topic": "Tissues and Histology",
+  "dok": 3,
+  "statement": "The wall of a large artery stretches with each heartbeat and then springs back, so it is dominated by **collagen** fibers.",
+  "term": "collagen",
+  "isTrue": false,
+  "correct": [
+   "elastic fibers",
+   "elastic fiber",
+   "elastin fibers",
+   "elastic"
+  ],
+  "why": "Elastic fibers stretch and then recoil to their original shape, which suits an artery wall such as the aorta. Collagen fibers are strong and ropelike and resist pulling, but they do not recoil."
+ },
+ {
+  "id": "m1-tf-b-025",
+  "type": "tf",
+  "module": "m1",
+  "competency": "a-18",
+  "topic": "Tissues and Histology",
+  "dok": 2,
+  "statement": "On an areolar slide, large cells sitting along small blood vessels and packed with dark-staining granules are **mast cells**.",
+  "term": "mast cells",
+  "isTrue": true,
+  "correct": [],
+  "why": "Mast cells sit along blood vessels in connective tissue, and their granules hold histamine, which gives them their dark-staining look. Fibroblasts, by contrast, have flattened nuclei and no packed granules."
+ },
+ {
+  "id": "m1-tf-b-026",
+  "type": "tf",
+  "module": "m1",
+  "competency": "a-19",
+  "topic": "Tissues and Histology",
+  "dok": 3,
+  "statement": "A slide shows striated fibers that branch, each with one central nucleus, so the tissue is **skeletal** muscle.",
+  "term": "skeletal",
+  "isTrue": false,
+  "correct": [
+   "cardiac muscle",
+   "cardiac"
+  ],
+  "why": "Branching striated cells with one central nucleus are cardiac muscle. Skeletal muscle is also striated, but its fibers are long, cylindrical, unbranched, and have many nuclei at the edge."
+ },
+ {
+  "id": "m1-tf-b-027",
+  "type": "tf",
+  "module": "m1",
+  "competency": "a-19",
+  "topic": "Tissues and Histology",
+  "dok": 2,
+  "statement": "Skeletal muscle and cardiac muscle are both **striated**, while smooth muscle is not.",
+  "term": "striated",
+  "isTrue": true,
+  "correct": [],
+  "why": "Skeletal and cardiac muscle both show striations from their ordered sarcomeres. Smooth muscle has no striations, which is how it got its name."
+ },
+ {
+  "id": "m1-tf-b-028",
+  "type": "tf",
+  "module": "m1",
+  "competency": "a-19",
+  "topic": "Tissues and Histology",
+  "dok": 2,
+  "statement": "Smooth muscle cells in the wall of the small intestine are spindle-shaped, and each has **many nuclei**.",
+  "term": "many nuclei",
+  "isTrue": false,
+  "correct": [
+   "one nucleus",
+   "a single nucleus",
+   "single nucleus",
+   "one central nucleus"
+  ],
+  "why": "Each smooth muscle cell has a single nucleus in its center. Many nuclei is the pattern of skeletal muscle fibers, whose nuclei sit along the edge."
+ },
+ {
+  "id": "m1-tf-b-029",
+  "type": "tf",
+  "module": "m1",
+  "competency": "a-19",
+  "topic": "Tissues and Histology",
+  "dok": 3,
+  "statement": "Long, cylindrical, striated fibers with many nuclei pressed against their edges most likely came from a muscle attached to **bone**.",
+  "term": "bone",
+  "isTrue": true,
+  "correct": [],
+  "why": "These features identify skeletal muscle, which attaches to bone and is under voluntary control. Cardiac muscle is found in the heart wall and smooth muscle in the walls of hollow organs."
+ },
+ {
+  "id": "m1-tf-b-030",
+  "type": "tf",
+  "module": "m1",
+  "competency": "a-19",
+  "topic": "Tissues and Histology",
+  "dok": 2,
+  "statement": "Striated cells joined end to end at intercalated discs show that a muscle sample was taken from the **heart wall**.",
+  "term": "heart wall",
+  "isTrue": true,
+  "correct": [],
+  "why": "Intercalated discs join cardiac muscle cells end to end, and cardiac muscle makes up the heart wall. Skeletal muscle is also striated, but it has no intercalated discs."
+ },
+ {
+  "id": "m1-tf-b-031",
+  "type": "tf",
+  "module": "m1",
+  "competency": "a-20",
+  "topic": "Tissues and Histology",
+  "dok": 2,
+  "statement": "On a nervous tissue slide, the many small dark nuclei with no visible processes surrounding a large neuron belong to **neuroglia**.",
+  "term": "neuroglia",
+  "isTrue": true,
+  "correct": [],
+  "why": "Neuroglia are smaller and far more numerous than neurons, so they show up as many small nuclei around the larger neuron cell bodies. The large cell with long processes is the neuron."
+ },
+ {
+  "id": "m1-tf-b-032",
+  "type": "tf",
+  "module": "m1",
+  "competency": "a-20",
+  "topic": "Tissues and Histology",
+  "dok": 3,
+  "statement": "Tumors that start in the nervous tissue of the brain usually arise from **neurons**, because those cells keep the ability to divide.",
+  "term": "neurons",
+  "isTrue": false,
+  "correct": [
+   "neuroglia",
+   "glial cells",
+   "glia",
+   "glial cell",
+   "astrocytes",
+   "astrocyte"
+  ],
+  "why": "These tumors, called gliomas, arise from neuroglia (glial cells), which can still divide. Mature neurons cannot divide, so they are not the usual source of brain tumors."
+ },
+ {
+  "id": "m1-tf-b-033",
+  "type": "tf",
+  "module": "m1",
+  "competency": "a-20",
+  "topic": "Tissues and Histology",
+  "dok": 2,
+  "statement": "A multipolar neuron has many processes leaving its cell body, but only one of them is a **dendrite**.",
+  "term": "dendrite",
+  "isTrue": false,
+  "correct": [
+   "axon"
+  ],
+  "why": "A multipolar neuron has many dendrites but only one axon. The dendrites are short branching processes that receive signals, and the single axon carries the impulse away from the cell body."
+ },
+ {
+  "id": "m1-tf-b-034",
+  "type": "tf",
+  "module": "m1",
+  "competency": "a-20",
+  "topic": "Tissues and Histology",
+  "dok": 2,
+  "statement": "The axon hillock is the spot on the cell body of a multipolar neuron where the **axon** begins.",
+  "term": "axon",
+  "isTrue": true,
+  "correct": [],
+  "why": "The axon hillock is the cone-shaped region where the single long axon leaves the cell body. The many shorter dendrites branch from the rest of the cell body."
+ },
+ {
+  "id": "m1-tf-b-035",
+  "type": "tf",
+  "module": "m1",
+  "competency": "a-20",
+  "topic": "Tissues and Histology",
+  "dok": 3,
+  "statement": "A student sees one dark dot inside the nucleus of a large neuron cell body, and that dot is a **glial cell**.",
+  "term": "glial cell",
+  "isTrue": false,
+  "correct": [
+   "nucleolus"
+  ],
+  "why": "A dark dot inside the nucleus is the nucleolus. Glial cells are separate small cells whose nuclei sit around the neuron, outside its cell body."
+ },
+ {
+  "id": "m1-tf-b-036",
+  "type": "tf",
+  "module": "m1",
+  "competency": "a-21",
+  "topic": "Tissues and Histology",
+  "dok": 3,
+  "statement": "During abdominal surgery, the membrane covering the outer surface of the stomach is a **mucous** membrane.",
+  "term": "mucous",
+  "isTrue": false,
+  "correct": [
+   "serous membrane",
+   "serous",
+   "serosa"
+  ],
+  "why": "The outer covering of the stomach is a serous membrane (the serosa), part of the visceral peritoneum. The mucous membrane lines the inside of the stomach, which opens to the outside of the body."
+ },
+ {
+  "id": "m1-tf-b-037",
+  "type": "tf",
+  "module": "m1",
+  "competency": "a-21",
+  "topic": "Tissues and Histology",
+  "dok": 3,
+  "statement": "An infection of the inner lining of the urinary bladder involves a **mucous** membrane.",
+  "term": "mucous",
+  "isTrue": true,
+  "correct": [],
+  "why": "The urinary tract opens to the outside of the body, so its inner lining is a mucous membrane. Serous membranes line only closed cavities."
+ },
+ {
+  "id": "m1-tf-b-038",
+  "type": "tf",
+  "module": "m1",
+  "competency": "a-21",
+  "topic": "Tissues and Histology",
+  "dok": 2,
+  "statement": "The **synovial** membrane lines joint cavities and is made of connective tissue only, with no epithelium.",
+  "term": "synovial",
+  "isTrue": true,
+  "correct": [],
+  "why": "The synovial membrane is the only body membrane with no epithelial layer. It lines the cavities of freely movable joints and secretes synovial fluid."
+ },
+ {
+  "id": "m1-tf-b-039",
+  "type": "tf",
+  "module": "m1",
+  "competency": "a-21",
+  "topic": "Tissues and Histology",
+  "dok": 2,
+  "statement": "The cutaneous membrane differs from the mucous membrane lining the mouth because its epithelium is **keratinized** and dry.",
+  "term": "keratinized",
+  "isTrue": true,
+  "correct": [],
+  "why": "The cutaneous membrane (the skin) is keratinized epithelium over dense connective tissue and is a dry membrane. The mouth lining is a mucous membrane, a moist epithelium on loose connective tissue."
+ },
+ {
+  "id": "m1-tf-b-040",
+  "type": "tf",
+  "module": "m1",
+  "competency": "a-21",
+  "topic": "Tissues and Histology",
+  "dok": 2,
+  "statement": "The pleura and peritoneum are serous membranes, and their epithelium is **stratified squamous** epithelium.",
+  "term": "stratified squamous",
+  "isTrue": false,
+  "correct": [
+   "simple squamous epithelium",
+   "simple squamous",
+   "mesothelium"
+  ],
+  "why": "Serous membranes such as the pleura and peritoneum have a single layer of simple squamous epithelium, called mesothelium, over a thin layer of loose connective tissue. Stratified squamous epithelium is the many-layered epithelium of the skin and the lining of the mouth."
+ },
+ {
+  "id": "m1-tf-b-041",
+  "type": "tf",
+  "module": "m1",
+  "competency": "a-22",
+  "topic": "Integumentary",
+  "dok": 2,
+  "statement": "A needle pushed straight down from the skin surface to a muscle passes through the epidermis, then the dermis, then the **hypodermis**.",
+  "term": "hypodermis",
+  "isTrue": true,
+  "correct": [],
+  "why": "From superficial to deep the layers are epidermis, dermis, and hypodermis, and muscle lies deep to the hypodermis. The hypodermis is the last layer the needle crosses before the muscle."
+ },
+ {
+  "id": "m1-tf-b-042",
+  "type": "tf",
+  "module": "m1",
+  "competency": "a-22",
+  "topic": "Integumentary",
+  "dok": 2,
+  "statement": "A splinter that passes through the epidermis and lodges in dense irregular connective tissue has reached the **hypodermis**.",
+  "term": "hypodermis",
+  "isTrue": false,
+  "correct": [
+   "dermis",
+   "reticular layer",
+   "reticular dermis"
+  ],
+  "why": "Dense irregular connective tissue forms the reticular layer, the deep four fifths of the dermis, so the splinter is in the dermis. The hypodermis lies deeper and is made mostly of adipose tissue."
+ },
+ {
+  "id": "m1-tf-b-043",
+  "type": "tf",
+  "module": "m1",
+  "competency": "a-22",
+  "topic": "Integumentary",
+  "dok": 2,
+  "statement": "A subcutaneous injection places fluid into the **dermis**.",
+  "term": "dermis",
+  "isTrue": false,
+  "correct": [
+   "hypodermis",
+   "subcutaneous layer",
+   "subcutaneous tissue",
+   "subcutis"
+  ],
+  "why": "A subcutaneous injection reaches the hypodermis beneath the skin. An intradermal injection, such as a tuberculosis skin test, is the one that places fluid in the dermis."
+ },
+ {
+  "id": "m1-tf-b-044",
+  "type": "tf",
+  "module": "m1",
+  "competency": "a-22",
+  "topic": "Integumentary",
+  "dok": 3,
+  "statement": "A shallow paper cut that stays entirely within the epidermis does not bleed, because that layer is **avascular**.",
+  "term": "avascular",
+  "isTrue": true,
+  "correct": [],
+  "why": "The epidermis has no blood vessels, so a cut confined to it does not bleed. The blood vessels of the skin are in the dermis below."
+ },
+ {
+  "id": "m1-tf-b-045",
+  "type": "tf",
+  "module": "m1",
+  "competency": "a-22",
+  "topic": "Integumentary",
+  "dok": 2,
+  "statement": "The hypodermis lies deep to the dermis, is not part of the skin, and is made mostly of **dense irregular connective tissue**.",
+  "term": "dense irregular connective tissue",
+  "isTrue": false,
+  "correct": [
+   "adipose tissue",
+   "adipose",
+   "fat"
+  ],
+  "why": "The hypodermis is made mostly of adipose tissue. Dense irregular connective tissue makes up the dermis, the deeper layer of the skin itself."
+ },
+ {
+  "id": "m1-tf-b-046",
+  "type": "tf",
+  "module": "m1",
+  "competency": "a-23",
+  "topic": "Integumentary",
+  "dok": 2,
+  "statement": "In thin skin, the stratum directly beneath the stratum corneum is the **stratum lucidum**.",
+  "term": "stratum lucidum",
+  "isTrue": false,
+  "correct": [
+   "stratum granulosum",
+   "granulosum"
+  ],
+  "why": "Thin skin has four strata, and the stratum granulosum lies directly beneath the stratum corneum. The stratum lucidum is present only in the thick skin of the palms and soles."
+ },
+ {
+  "id": "m1-tf-b-047",
+  "type": "tf",
+  "module": "m1",
+  "competency": "a-23",
+  "topic": "Integumentary",
+  "dok": 3,
+  "statement": "A skin section from the sole of the foot shows a thin, clear band just deep to the surface layer, and that band is the **stratum lucidum**.",
+  "term": "stratum lucidum",
+  "isTrue": true,
+  "correct": [],
+  "why": "The stratum lucidum is a thin clear layer just deep to the stratum corneum. It is found only in thick skin, which fits a sample from the sole."
+ },
+ {
+  "id": "m1-tf-b-048",
+  "type": "tf",
+  "module": "m1",
+  "competency": "a-23",
+  "topic": "Integumentary",
+  "dok": 2,
+  "statement": "Tactile (Merkel) cells, which contact sensory nerve endings to detect touch, are located in the **stratum corneum**.",
+  "term": "stratum corneum",
+  "isTrue": false,
+  "correct": [
+   "stratum basale",
+   "basale",
+   "stratum germinativum"
+  ],
+  "why": "Tactile cells sit in the stratum basale, the deepest stratum, where they contact sensory nerve endings. The stratum corneum is the surface layer of dead, keratin-filled cells."
+ },
+ {
+  "id": "m1-tf-b-049",
+  "type": "tf",
+  "module": "m1",
+  "competency": "a-23",
+  "topic": "Integumentary",
+  "dok": 3,
+  "statement": "A superficial burn that spares the **stratum basale** can heal without a skin graft.",
+  "term": "stratum basale",
+  "isTrue": true,
+  "correct": [],
+  "why": "The stratum basale holds the dividing cells that regenerate the epidermis. As long as those cells survive, the epidermis can rebuild itself."
+ },
+ {
+  "id": "m1-tf-b-050",
+  "type": "tf",
+  "module": "m1",
+  "competency": "a-23",
+  "topic": "Integumentary",
+  "dok": 3,
+  "statement": "Inside a keratinocyte, melanin granules gather over the side of the nucleus that faces the **dermis**, which shields the DNA from ultraviolet light.",
+  "term": "dermis",
+  "isTrue": false,
+  "correct": [
+   "skin surface",
+   "surface",
+   "outer surface"
+  ],
+  "why": "Melanin granules gather over the side of the nucleus facing the skin surface, where ultraviolet light comes from. A cap on the dermis side would leave the DNA exposed to sunlight."
+ },
+ {
+  "id": "m1-tf-b-051",
+  "type": "tf",
+  "module": "m1",
+  "competency": "a-24",
+  "topic": "Integumentary",
+  "dok": 2,
+  "statement": "The papillary layer of the dermis is made of **areolar** connective tissue, which leaves room for capillary loops and touch receptors.",
+  "term": "areolar",
+  "isTrue": true,
+  "correct": [],
+  "why": "The papillary layer is areolar connective tissue with thin collagen and fine elastic fibers. This loose tissue holds capillary loops, Meissner corpuscles, and free nerve endings in the dermal papillae."
+ },
+ {
+  "id": "m1-tf-b-052",
+  "type": "tf",
+  "module": "m1",
+  "competency": "a-24",
+  "topic": "Integumentary",
+  "dok": 2,
+  "statement": "On the fingertips, the epidermal ridges that form fingerprints are pushed up by the **dermal papillae**.",
+  "term": "dermal papillae",
+  "isTrue": true,
+  "correct": [],
+  "why": "The dermal papillae of the papillary layer push up into the epidermis and raise the epidermal ridges. These ridges form fingerprints and improve grip and touch sensitivity."
+ },
+ {
+  "id": "m1-tf-b-053",
+  "type": "tf",
+  "module": "m1",
+  "competency": "a-24",
+  "topic": "Integumentary",
+  "dok": 2,
+  "statement": "The **papillary layer** makes up about four fifths of the dermis and gives the skin most of its strength and resistance to stretching.",
+  "term": "papillary layer",
+  "isTrue": false,
+  "correct": [
+   "reticular layer",
+   "reticular"
+  ],
+  "why": "The reticular layer is the deep four fifths of the dermis, and its dense irregular connective tissue gives the skin its strength. The papillary layer is the thin superficial fifth, made of areolar connective tissue."
+ },
+ {
+  "id": "m1-tf-b-054",
+  "type": "tf",
+  "module": "m1",
+  "competency": "a-24",
+  "topic": "Integumentary",
+  "dok": 3,
+  "statement": "A section through the palm that reaches the coiled sweat glands has entered the **reticular layer** of the dermis.",
+  "term": "reticular layer",
+  "isTrue": true,
+  "correct": [],
+  "why": "The reticular layer holds the sweat glands, sebaceous glands, hair follicles, and larger vessels. The papillary layer above it holds the capillary loops and touch receptors of the dermal papillae."
+ },
+ {
+  "id": "m1-tf-b-055",
+  "type": "tf",
+  "module": "m1",
+  "competency": "a-22",
+  "topic": "Integumentary",
+  "dok": 3,
+  "statement": "When a dehydrated patient's pinched skin stays tented instead of springing back, the skin layer that has lost tissue fluid is the **epidermis**.",
+  "term": "epidermis",
+  "isTrue": false,
+  "correct": [
+   "dermis"
+  ],
+  "why": "The dermis is the layer that loses tissue fluid in dehydration, so it is less plump and recoils poorly. The epidermis is avascular epithelium and is not what gives skin its springy recoil."
+ },
+ {
+  "id": "m1-tf-b-056",
+  "type": "tf",
+  "module": "m1",
+  "competency": "a-25",
+  "topic": "Integumentary",
+  "dok": 2,
+  "statement": "Eccrine sweat glands release sweat by **merocrine** secretion, which leaves the gland cell unharmed.",
+  "term": "merocrine",
+  "isTrue": true,
+  "correct": [],
+  "why": "Eccrine sweat glands use merocrine secretion, releasing their product by exocytosis. Sebaceous glands instead use holocrine secretion, where the whole cell ruptures."
+ },
+ {
+  "id": "m1-tf-b-057",
+  "type": "tf",
+  "module": "m1",
+  "competency": "a-25",
+  "topic": "Integumentary",
+  "dok": 2,
+  "statement": "Apocrine sweat glands in the skin of the axilla empty their ducts into **hair follicles** rather than onto the skin surface.",
+  "term": "hair follicles",
+  "isTrue": true,
+  "correct": [],
+  "why": "Apocrine sweat glands, found in areas like the axilla, open into hair follicles. Eccrine sweat glands, the most numerous type, open directly onto the skin surface."
+ },
+ {
+  "id": "m1-tf-b-058",
+  "type": "tf",
+  "module": "m1",
+  "competency": "a-25",
+  "topic": "Integumentary",
+  "dok": 2,
+  "statement": "Goose bumps form when the **sebaceous gland** attached to a hair follicle pulls the hair upright.",
+  "term": "sebaceous gland",
+  "isTrue": false,
+  "correct": [
+   "arrector pili",
+   "arrector pili muscle"
+  ],
+  "why": "The arrector pili, a small band of smooth muscle attached to the follicle, pulls the hair upright. The sebaceous gland also sits beside the follicle, but it secretes sebum and does not move the hair."
+ },
+ {
+  "id": "m1-tf-b-059",
+  "type": "tf",
+  "module": "m1",
+  "competency": "a-25",
+  "topic": "Integumentary",
+  "dok": 3,
+  "statement": "A partial-thickness burn that destroys the epidermis can still heal, because epidermal cells lining the hair follicles and sweat glands in the surviving **dermis** can regrow the epidermis.",
+  "term": "dermis",
+  "isTrue": true,
+  "correct": [],
+  "why": "Hair follicles and sweat glands sit in the dermis but are lined by epidermal cells. When the dermis survives, those cells spread out to rebuild the epidermis."
+ },
+ {
+  "id": "m1-tf-b-060",
+  "type": "tf",
+  "module": "m1",
+  "competency": "a-25",
+  "topic": "Integumentary",
+  "dok": 3,
+  "statement": "Most of the nail body looks pink because capillaries lie beneath it, while the **lunula** looks white because no capillaries lie beneath it.",
+  "term": "lunula",
+  "isTrue": false,
+  "correct": [
+   "free edge"
+  ],
+  "why": "The free edge looks white because it extends past the nail bed and has no capillaries beneath it. The lunula is the whitish crescent at the proximal end of the nail body, over the nail matrix."
+ }
+]
