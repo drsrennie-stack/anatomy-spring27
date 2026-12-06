@@ -1,6 +1,7 @@
 """Build the L01 lecture page (student-facing) from content.py."""
 import re, html, json, os
 import content_l01 as content
+from diagrams import DIAGRAMS
 E = html.escape
 
 GLOSS = {
@@ -77,9 +78,10 @@ for c in content.C:
     n = c["n"]; sid = f"c{n}"
     nav.append(f'<li><a href="#{sid}" target="_top"><span class="nn">#{n}</span> {E(c["name"])}</a></li>')
     used = set(); body = ""
-    for v, sents in c["teach"]:
+    for ti, (v, sents) in enumerate(c["teach"]):
         if v[0] != "state": body += visual(v)
         body += "<p>" + " ".join(glossify(s, used) for s in sents) + "</p>"
+        if n in DIAGRAMS and DIAGRAMS[n][0] == ti: body += DIAGRAMS[n][1]
     m = meta.get(str(n))
     base = m["base"] if m else f"BIO004-L01-C{n:02d}"
     mins = f' &middot; {m["minutes"]} min' if m else ""
@@ -104,11 +106,11 @@ PAGE = f'''<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>L01 Lecture: The Language of Anatomy · BIO 004 Human Anatomy</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@500;700&family=Lora:ital@0;1&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@500;700&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{{--navy:#0B1530;--navy-d:#060A18;--tint:#ECEFF4;--gold:#B8924A;--terra-d:#A0522D;--maroon:#8B3A2E;--maroon-h:#6E2D24;--off:#FAFAF9;--gray:#4A5A63;--line:#DCE0E6}}
+:root{{--navy:#0B1530;--navy-d:#060A18;--tint:#ECEFF4;--gold:#B8924A;--terra-d:#8B3A2E;--maroon:#8B3A2E;--maroon-h:#6E2D24;--off:#FAFAF9;--gray:#4A5A63;--line:#DCE0E6}}
 *{{box-sizing:border-box}}
-body{{margin:0;background:var(--off);color:var(--navy);font:18px/1.65 "Plus Jakarta Sans",system-ui,sans-serif}}
+body{{margin:0;background:var(--off);color:var(--navy);font:16px/1.6 "Plus Jakarta Sans",system-ui,sans-serif}}
 a{{color:var(--maroon)}} a:hover{{color:var(--maroon-h)}}
 .skip{{position:absolute;left:-999px;top:0;background:var(--navy);color:#fff;padding:10px 16px;z-index:9}} .skip:focus{{left:12px;top:12px}}
 :focus-visible{{outline:3px solid var(--maroon);outline-offset:3px}}
@@ -116,32 +118,31 @@ a{{color:var(--maroon)}} a:hover{{color:var(--maroon-h)}}
 header.hero{{text-align:center;padding:72px 24px 40px}}
 .sq{{width:22px;height:22px;background:var(--navy);margin:0 auto 22px}}
 .eyebrow{{font:700 12px/1.4 "DM Sans",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--terra-d);margin:0 0 8px}}
-h1{{font-weight:800;font-size:clamp(32px,5vw,50px);line-height:1.12;margin:0 0 14px}}
-.tag{{font-size:19px;color:var(--gray);margin:0 auto 20px;max-width:640px}}
-.rule{{width:64px;height:5px;background:var(--maroon);margin:0 auto 22px}}
-.how{{font:italic 17px/1.6 Lora,serif;color:var(--gray);max-width:660px;margin:0 auto}}
-nav.toc{{border-top:2px solid var(--gold);padding-top:18px;margin:10px 0 36px}}
+h1{{font-weight:800;font-size:clamp(28px,4vw,40px);line-height:1.12;margin:0 0 14px}}
+.tag{{font-size:17px;color:var(--gray);margin:0 auto 20px;max-width:640px}}
+.how{{font:15px/1.6 "Plus Jakarta Sans",sans-serif;color:var(--gray);max-width:660px;margin:0 auto}}
+nav.toc{{padding-top:18px;margin:10px 0 36px}}
 nav.toc h2{{font-size:20px;color:var(--terra-d);font-weight:600;margin:0 0 10px}}
 nav.toc ol{{list-style:none;padding:0;margin:0;columns:2;column-gap:32px}}
 nav.toc li{{margin:0 0 6px;break-inside:avoid}} .nn{{font-weight:800;color:var(--maroon);display:inline-block;min-width:38px}}
-.comp{{background:#fff;border:1px solid var(--line);border-radius:12px;padding:34px 36px;margin:0 0 34px;box-shadow:0 1px 3px rgba(0,0,0,.08)}}
-.comp h2{{font-size:30px;font-weight:800;margin:0 0 16px;line-height:1.2}}
-.comp h3{{font-size:21px;font-weight:600;color:var(--terra-d);margin:30px 0 10px}}
-.goal{{border-left:4px solid var(--gold);padding:4px 0 4px 18px;margin:0 0 22px}} .goal p{{margin:0}}
+.comp{{background:#fff;border:1px solid var(--line);border-radius:12px;padding:26px 30px;margin:0 0 28px;box-shadow:0 1px 3px rgba(0,0,0,.08)}}
+.comp h2{{font-size:24px;font-weight:800;margin:0 0 16px;line-height:1.2}}
+.comp h3{{font-size:18px;font-weight:600;color:var(--terra-d);margin:24px 0 8px}}
+.goal{{border:1px solid var(--line);border-radius:10px;padding:12px 18px;margin:0 0 22px}} .goal p{{margin:0}}
 .goal-l{{font:700 12px "DM Sans";letter-spacing:.12em;text-transform:uppercase;color:var(--terra-d)}}
-.goal p+p{{font:italic 18px/1.55 Lora,serif}}
+.goal p+p{{font-weight:600}}
 .video{{margin:0 0 8px}} video{{width:100%;border-radius:8px;background:var(--navy-d);display:block}}
 figcaption{{font-size:14px;color:var(--gray);margin-top:6px}}
 .vis{{border:1px solid var(--line);border-radius:10px;padding:16px 20px;margin:18px 0}}
 .vis-title,caption{{font-weight:700;color:var(--terra-d);text-align:left;margin:0 0 8px}}
 .pts{{margin:0;padding-left:20px}} .pts li{{margin:4px 0}} .pts strong{{color:var(--maroon)}}
-.tbl{{overflow-x:auto}} table{{border-collapse:collapse;width:100%;font-size:16px}}
+.tbl{{overflow-x:auto}} table{{border-collapse:collapse;width:100%;font-size:14.5px}}
 th,td{{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}}
 thead th{{background:var(--navy);color:#fff}} tbody th{{color:var(--maroon)}}
-.nest{{display:grid;grid-template-columns:1fr 1fr;gap:14px}} .cav{{border:2px solid var(--navy);border-radius:10px;padding:10px 14px}}
+.nest{{display:grid;grid-template-columns:1fr 1fr;gap:14px}} .cav{{border:1px solid var(--navy);border-radius:10px;padding:10px 14px}}
 .cav-name{{font-weight:800;margin:0 0 4px}} .cav ul{{margin:0;padding-left:18px}}
-.g9{{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(3,1fr);border:3px solid var(--navy)}}
-.g9 li{{border:1px solid var(--maroon);padding:10px;text-align:center;font-size:15px;line-height:1.3}} .g9 span{{display:block;color:var(--gray)}}
+.g9{{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(3,1fr);border:2px solid var(--navy)}}
+.g9 li{{border:1px solid var(--maroon);padding:8px;text-align:center;font-size:14px;line-height:1.3}} .g9 span{{display:block;color:var(--gray)}}
 .term{{position:relative;display:inline}}
 .term-btn{{font:inherit;color:inherit;background:none;border:0;padding:0;border-bottom:2px dotted var(--maroon);cursor:help}}
 .term-def{{display:none;position:absolute;left:0;top:1.6em;z-index:5;width:min(300px,70vw);background:var(--navy);color:#fff;font-size:15px;line-height:1.45;padding:10px 12px;border-radius:8px;box-shadow:0 8px 16px rgba(0,0,0,.10)}}
@@ -154,11 +155,12 @@ fieldset{{border:0;margin:0;padding:0}} legend{{font-weight:600;margin-bottom:12
 .btn{{font:700 16px "Plus Jakarta Sans";background:var(--maroon);color:#fff;border:0;border-radius:8px;padding:11px 20px;cursor:pointer;margin-top:8px}}
 .btn:hover{{background:var(--maroon-h)}}
 .fb{{font-weight:700;margin-top:10px}}
-.tip{{font:italic 17px/1.55 Lora,serif;border:2px solid var(--gold);border-radius:8px;padding:12px 16px}}
-.tip span{{display:block;font:700 12px "DM Sans";font-style:normal;letter-spacing:.12em;text-transform:uppercase;color:var(--terra-d)}}
-.why{{padding-left:0;list-style:none}} .why li{{padding:8px 12px;margin:6px 0;border-left:4px solid var(--line)}}
-.why li.ok{{border-color:var(--navy);background:var(--tint)}} .why li.no{{border-left-style:dashed;border-color:var(--maroon)}}
-.top{{font-size:15px;margin:22px 0 0}}
+.tip{{font-size:15px;border:1px solid var(--maroon);border-radius:8px;padding:12px 16px}}
+.tip span{{display:block;font:700 12px "DM Sans";letter-spacing:.12em;text-transform:uppercase;color:var(--terra-d)}}
+.why{{padding-left:0;list-style:none;font-size:15px}} .why li{{padding:8px 12px;margin:6px 0;border:1px solid var(--line);border-radius:8px}}
+.why li.ok{{border-color:var(--navy);background:var(--tint)}} .why li.no{{border-style:dashed;border-color:var(--maroon)}}
+.dgm{{margin:18px 0;border:1px solid var(--line);border-radius:10px;padding:14px}} .dgm svg{{width:100%;height:auto;display:block}} .dgm figcaption{{font-size:13.5px;color:var(--gray);margin-top:8px}}
+.top{{font-size:14px;margin:22px 0 0}}
 footer{{text-align:center;color:var(--gray);font-size:15px;padding:10px 24px 60px}}
 @media (max-width:640px){{nav.toc ol{{columns:1}} .comp{{padding:24px 18px}} .nest{{grid-template-columns:1fr}} .g9 li{{font-size:13px;padding:6px}}}}
 @media (prefers-reduced-motion:reduce){{*{{scroll-behavior:auto!important;transition:none!important}}}}
@@ -166,7 +168,7 @@ footer{{text-align:center;color:var(--gray);font-size:15px;padding:10px 24px 60p
 <body id="bio004-l01-lecture">
 <a class="skip" href="#main">Skip to the lecture</a>
 <header class="hero"><div class="sq" aria-hidden="true"></div><p class="eyebrow">BIO 004 Human Anatomy &middot; Lecture {L["code"]} &middot; {E(L["date"])}</p>
-<h1>{E(L["title"])}</h1><p class="tag">Ten competencies. For each one: the competency, the lecture, and two practice questions with every answer explained.</p><div class="rule" aria-hidden="true"></div>
+<h1>{E(L["title"])}</h1><p class="tag">Ten competencies. For each one: the competency, the lecture, and two practice questions with every answer explained.</p>
 <p class="how">Watch the video for a competency or read the lecture under it; they say the same thing. Then try both practice questions before you check. Read why every wrong answer is wrong, not just why the right one is right. That is how to study practice questions.</p></header>
 <main id="main" class="wrap" tabindex="-1">
 <nav class="toc" aria-label="Competencies in this lecture"><h2>Competencies 1 to 10</h2><ol>{"".join(nav)}</ol></nav>

@@ -4,7 +4,7 @@
 
 - Project: BIO 004 Lecture L01, "Introduction: The Language of Anatomy" (written lecture page and 10 competency videos)
 - Files covered: lectures/l01-lecture.html, lectures/video/BIO004-L01-C01 to C10 (.mp4, .vtt, -poster.png)
-- Date: December 6, 2026
+- Date: December 6, 2026 (restyled the same day: no italics, no side or bookend borders, maroon in place of rust orange)
 
 ## 2. WCAG version and level
 
@@ -18,7 +18,7 @@ Target: WCAG 2.2 AA, AAA where achievable.
 | 1.2.8 Media alternative (AAA) | Met. Full text alternative on the same page. |
 | 1.3.1 Info and relationships | Met. One h1, h2 per competency, h3 per part; tables use th with scope and a caption; questions use fieldset and legend; radio inputs use label for/id. |
 | 1.4.2 Audio control | Met. Videos never autoplay. |
-| 1.4.3 / 1.4.6 Contrast | Met at AAA for body text. See the audit below. Terra-dark eyebrow and h3 text is AA (5.4:1); it is used only for 12px bold uppercase labels and 21px headings. |
+| 1.4.3 / 1.4.6 Contrast | Met at AAA for all text except the 14px gray video note on off-white (6.9:1, AA). See the audit below. |
 | 1.4.10 Reflow | Met. Single column under 640px; tables scroll horizontally inside their box. |
 | 1.4.13 Content on hover or focus | Met. Glossary definitions open on hover, focus or click, stay open while hovered, and close with Escape or a click elsewhere. |
 | 2.1.1 Keyboard | Met. Glossary terms are buttons; radios, Check my answer buttons, links and native video controls are all keyboard operable. |
@@ -37,9 +37,9 @@ Target: WCAG 2.2 AA, AAA where achievable.
 | Maroon #8B3A2E on white (links, labels, letters) | 7.7:1 | AAA |
 | White on maroon #8B3A2E (buttons) | 7.7:1 | AAA |
 | Gray #4A5A63 on white / off-white | 7.2:1 / 6.9:1 | AAA / AA (captions under video, 14px) |
-| Terra-dark #A0522D on white / off-white | 5.6:1 / 5.4:1 | AA |
+| Maroon #8B3A2E on off-white (eyebrows, headings) | 7.3:1 | AAA |
 | White on navy #0B1530 (glossary popups, table headers) | 18.0:1 | AAA |
-| Video cover: gold #B8924A on #060A18 | 6.8:1 | AA large text |
+| Video cover: rose #D9A9A0 labels on #060A18 | 9.5:1 | AAA |
 | Video cover: #F2F4F8 on #060A18 | 17.9:1 | AAA |
 
 ## 4. Keyboard navigation flow

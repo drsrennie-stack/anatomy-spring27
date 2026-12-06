@@ -7,21 +7,21 @@ E = html.escape
 EYEBROW = "BIO 004 Human Anatomy &middot; L01 &middot; The Language of Anatomy"
 
 CSS = """
-@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Lora:ital,wght@1,500&family=DM+Sans:wght@600;700&display=block');
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=DM+Sans:wght@600;700&display=block');
 *{box-sizing:border-box;margin:0;padding:0}
-:root{--navy:#0B1530;--navy-d:#060A18;--tint:#ECEFF4;--gold:#B8924A;--rust:#8B3A2E;--terra-d:#A0522D;--off:#FAFAF9;--gray:#4A5A63}
+:root{--navy:#0B1530;--navy-d:#060A18;--tint:#ECEFF4;--gold:#B8924A;--rust:#8B3A2E;--terra-d:#8B3A2E;--off:#FAFAF9;--gray:#4A5A63}
 html,body{width:1920px;height:1080px;overflow:hidden;background:#fff;color:var(--navy);font-family:"Plus Jakarta Sans",system-ui,sans-serif}
-.hdr{height:150px;background:var(--off);border-bottom:1px solid #E3E6EA;display:flex;align-items:center;gap:36px;padding:0 90px}
+.hdr{height:150px;background:var(--off);display:flex;align-items:center;gap:36px;padding:0 90px}
 .num{font-size:84px;font-weight:800;color:var(--rust);letter-spacing:-2px;min-width:120px}
 .eb{font-family:"DM Sans",sans-serif;font-size:20px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--terra-d)}
 .ttl{font-size:46px;font-weight:800;margin-top:6px;letter-spacing:-.5px}
 .meta{margin-left:auto;font-family:"DM Sans";font-size:20px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--rust);text-align:right}
 .body{position:absolute;top:150px;left:0;right:0;bottom:70px;padding:56px 90px 0}
-.ft{position:absolute;bottom:0;left:0;right:0;height:70px;display:flex;align-items:center;justify-content:space-between;padding:0 90px;font-size:20px;color:var(--gray);border-top:1px solid #E3E6EA}
+.ft{position:absolute;bottom:0;left:0;right:0;height:70px;display:flex;align-items:center;justify-content:space-between;padding:0 90px;font-size:20px;color:var(--gray)}
 .ft b{color:var(--navy);font-weight:700}
 .sub{font-size:30px;font-weight:700;color:var(--terra-d);margin-bottom:30px}
 .pts{display:grid;gap:18px}
-.pt{background:#fff;border:1px solid #DCE0E6;border-left:6px solid var(--gold);border-radius:10px;padding:20px 30px;font-size:34px;line-height:1.3;box-shadow:0 1px 3px rgba(0,0,0,.08)}
+.pt{background:#fff;border:1px solid #DCE0E6;border-radius:10px;padding:20px 30px;font-size:34px;line-height:1.3;box-shadow:0 1px 3px rgba(0,0,0,.08)}
 .pt b{color:var(--rust);font-weight:800}
 .pts.many .pt{font-size:29px;padding:13px 26px}
 .pts.cols{grid-template-columns:1fr 1fr}
@@ -31,12 +31,12 @@ td{border-bottom:1px solid #DCE0E6;padding:14px 22px;vertical-align:top}
 td:first-child{font-weight:800;color:var(--rust)}
 table.dense{font-size:28px} table.dense td{padding:10px 22px}
 .cover{position:absolute;inset:0;background:var(--navy-d);color:#fff;padding:120px 140px;display:flex;flex-direction:column;justify-content:center}
-.cover .eb{color:var(--gold)}
+.cover .eb{color:#D9A9A0}
 .cover h1{font-size:110px;font-weight:800;letter-spacing:-2px;margin:24px 0 12px}
 .cover h2{font-size:52px;font-weight:600;color:#fff;margin-bottom:46px}
 .rule{width:140px;height:8px;background:var(--rust);margin-bottom:46px}
-.cover .lbl{font-family:"DM Sans";font-size:24px;letter-spacing:3px;text-transform:uppercase;color:var(--gold);font-weight:700;margin-bottom:14px}
-.cover .stmt{font-family:Lora,serif;font-style:italic;font-size:44px;line-height:1.4;max-width:1500px;color:#F2F4F8}
+.cover .lbl{font-family:"DM Sans";font-size:24px;letter-spacing:3px;text-transform:uppercase;color:#D9A9A0;font-weight:700;margin-bottom:14px}
+.cover .stmt{font-weight:500;font-size:44px;line-height:1.4;max-width:1500px;color:#F2F4F8}
 .cover .by{position:absolute;bottom:70px;left:140px;font-size:24px;color:#C9D0DC}
 .stem{font-size:38px;line-height:1.35;font-weight:600;margin-bottom:34px;max-width:1700px}
 .opts{display:grid;gap:16px}
@@ -50,15 +50,15 @@ table.dense{font-size:28px} table.dense td{padding:10px 22px}
 .opt.wrong .L{background:var(--rust);color:#fff}
 .tag{margin-left:auto;font-family:"DM Sans";font-size:20px;font-weight:700;letter-spacing:2px;text-transform:uppercase;padding:6px 14px;border-radius:999px;white-space:nowrap;align-self:center}
 .tag.r{background:var(--navy);color:#fff}.tag.w{background:var(--rust);color:#fff}
-.why{margin-top:26px;font-size:30px;line-height:1.38;border-left:6px solid var(--gold);padding:8px 0 8px 26px;max-width:1700px}
+.why{margin-top:26px;font-size:30px;line-height:1.38;border:1px solid #DCE0E6;border-radius:12px;padding:16px 26px;max-width:1700px}
 .why b{color:var(--rust)}
 .pause{position:absolute;right:90px;top:40px;background:var(--rust);color:#fff;font-weight:800;font-size:30px;padding:16px 30px;border-radius:999px}
-.tipbox{margin-top:26px;border:2px solid var(--gold);border-radius:12px;padding:22px 30px;font-family:Lora,serif;font-style:italic;font-size:32px;line-height:1.4}
-.tipbox span{font-family:"DM Sans";font-style:normal;font-weight:700;letter-spacing:2px;text-transform:uppercase;font-size:20px;color:var(--terra-d);display:block;margin-bottom:6px}
+.tipbox{margin-top:26px;border:1px solid var(--rust);border-radius:12px;padding:22px 30px;font-size:32px;line-height:1.4}
+.tipbox span{font-family:"DM Sans";font-weight:700;letter-spacing:2px;text-transform:uppercase;font-size:20px;color:var(--terra-d);display:block;margin-bottom:6px}
 .nest{display:grid;grid-template-columns:1fr 1fr;gap:40px}
-.cav{border:3px solid var(--navy);border-radius:18px;padding:24px 30px}
+.cav{border:1px solid var(--navy);border-radius:18px;padding:24px 30px}
 .cav h3{font-size:34px;font-weight:800;margin-bottom:18px}
-.cav div{border:2px solid var(--gold);border-radius:12px;padding:14px 20px;margin-bottom:14px;font-size:28px;line-height:1.3}
+.cav div{border:1px solid #DCE0E6;border-radius:12px;padding:14px 20px;margin-bottom:14px;font-size:28px;line-height:1.3}
 .cav div.dia{border:0;border-top:5px dashed var(--rust);border-radius:0;padding:8px 0 0;color:var(--rust);font-weight:800;text-align:center}
 .grid{display:flex;gap:70px;align-items:flex-start}
 .g9{display:grid;grid-template-columns:repeat(3,300px);grid-template-rows:repeat(3,190px);border:4px solid var(--navy)}
@@ -87,7 +87,7 @@ def term_line(s):
 
 def cover(c):
     return f"""<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><style>{CSS}</style></head><body>
-<div class="cover"><div class="eb">{EYEBROW}</div><h1>Competency #{c['n']}</h1><h2>{E(c['name'])}</h2><div class="rule"></div>
+<div class="cover"><div class="eb">{EYEBROW}</div><h1>Competency #{c['n']}</h1><h2>{E(c['name'])}</h2>
 <div class="lbl">You should be able to</div><div class="stmt">{E(c['statement'])}</div>
 <div class="by">Dr. Sharilyn Rennie &middot; BIO 004 Human Anatomy &middot; Solano Community College</div></div></body></html>"""
 
