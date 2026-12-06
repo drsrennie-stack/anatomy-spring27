@@ -161,10 +161,13 @@ def build(unit):
         cv_pages = len(cvp.pages)
     out = pikepdf.new()
     out.pages.extend(cvp.pages)
-    for _, _, d in docs: out.pages.extend(d.pages)
+    own = set()  # topic notes pages already carry their own footer
+    for (t, c, d), part in zip(docs, parts):
+        if part[0] == "T": own.update(range(len(out.pages), len(out.pages) + len(d.pages)))
+        out.pages.extend(d.pages)
     ov = pikepdf.open(io.BytesIO(footer_overlay(len(out.pages), unit)))
     for i, pg in enumerate(out.pages):
-        if i == 0: continue
+        if i == 0 or i in own: continue
         pg.add_overlay(ov.pages[i])
     target = OUT / ("BIO004-Unit%d-Lecture-Notes-Packet.pdf" % unit)
     out.save(target)
