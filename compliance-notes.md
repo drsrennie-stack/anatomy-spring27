@@ -128,92 +128,22 @@ Files: lab-packets/practical-i.html to practical-v.html and BIO004-Practical-I-L
 - Units 3 to 5 lecture notes packets (packets/) now use the Fall written notes by competency, with worked questions and a contents page with page numbers. Black and gray ink, DM Sans and light Plus Jakarta Sans.
 - Known limitation: the merged lecture notes packets are not tagged PDFs, because the pages are printed by Chromium and joined. Each written notes page is also online as HTML, which is the accessible version. Remediation: tag the merged PDF if a student needs a screen-reader copy.
 
----
+## Addendum, Nov 29, 2026: course home page (index.html, the main address)
 
-# Compliance notes: plain student pass (December 1, 2026)
-
-## 1. Project, files, date
-
-- Project: BIO 004 Spring 2027, plain student redesign (all company logos and labels removed; course named BIO 004 Human Anatomy throughout) of the student pages and a rebuilt Learning Guide as the one place for every study tool
-- Files covered: `learning-guide.html` (rebuilt), `s27-student.css` (new shared layer), and 136 student pages that now load it: course map and home, walkthrough decks, concept video pages, lecture slide pages, pre-work worksheets, walkthrough pages, note sheet packets, structure lists, practical lab packets, lecture sheets
-- Not changed: lecture note sheets and keys, the lecture desk, chalkcast pages, week-in-anatomy, and anything on the Fall 2026 site
-- Date: December 1, 2026
-
-## 2. WCAG version and level by criterion
-
-Target: WCAG 2.2 AA floor, AAA where achievable.
-
-| Criterion | Level reached | How |
-|---|---|---|
-| 1.3.1 Info and relationships | A | Course bar is a `nav` with an accessible name. Learning Guide: one h1, h2 per group, lists for every set of tools, unit pickers in labeled groups. |
-| 1.4.1 Use of color | A | The current unit or practical in the Learning Guide pickers is marked with `aria-current` and screen reader text, not only the dark fill. |
-| 1.4.3 / 1.4.6 Contrast | AAA for all new text | See section 3. |
-| 1.4.10 Reflow | AA | Learning Guide, worksheets and lecture slides checked at 390px: single column, no sideways scroll. |
-| 2.1.1 Keyboard | A | Every tool is a native link. No new custom controls. |
-| 2.4.1 Bypass blocks | A | The course bar sits after each page's skip link, so the skip link is still the first focusable element. |
-| 2.4.4 Link purpose | A | Each Learning Guide card has a name and one line on what it is for. Outside sites say "opens a new tab". |
-| 2.4.7 Focus visible | AA | 3px maroon outline, 3px offset, on bar links and cards. |
-| 2.5.8 Target size | AA | Cards are full-width blocks; picker buttons are 44 by 36px; bar links 32px tall. |
-| 2.3.3 Animation | AAA | Card lift is turned off under prefers-reduced-motion. |
-
-## 3. Color contrast audit (new text and backgrounds)
-
-| Text | Background | Ratio | Result |
-|---|---|---|---|
-| Gray #44525A (descriptions, labels) | Off-white #FAFAF9 | 7.73:1 | AAA |
-| Gray #44525A | White #FFFFFF | 8.1:1 | AAA |
-| Navy #0B1530 | Off-white #FAFAF9 | 17.27:1 | AAA |
-| Navy #0B1530 | White #FFFFFF | 18.04:1 | AAA |
-| White | Navy #0B1530 (current picker) | 18.04:1 | AAA |
-| Maroon #8B3A2E ("New" tag, focus ring) | White #FFFFFF | 7.66:1 | AAA |
-
-## 4. Keyboard navigation flow verified
-
-Skip link, course bar (course name, This week, All study tools), page content. On the Learning Guide: skip link, bar, glance links, This week cards, then each tool group in reading order, then the picker buttons row by row.
-
-## 5. Screen reader testing
-
-Checked in Chromium's accessibility tree: the bar reads as a navigation landmark named "Course"; each card reads as one link with its name and description; current pickers read "Unit 1, current". Not yet run through VoiceOver or NVDA by hand.
-
-## 5b. Automated scan
-
-axe-core 4 (WCAG 2.0, 2.1 and 2.2 A and AA rules) run on all 139 changed pages after the fixes below: 0 violations.
-Fixed during this pass: 20 answer blanks given role="note" so their labels are valid; button and Digital Atlas labels now match their visible text; faded eyebrow, caption and "coming soon" text darkened to pass contrast; monitor unit labels on the cardiac conduction slides made readable on the dark display.
-
-## 6. Known limitations and remediation plan
-
-- An automated scan finds about a third to half of real problems. A hand test with VoiceOver or NVDA on the Learning Guide, one worksheet and one slide deck is still needed.
-- Several PDFs are not tagged for screen readers (the unit lecture notes packets and the lecture sheet PDFs; the lab packets are tagged). Students using a screen reader should be pointed to the matching web page, which carries the same content.
-- The drawing canvases on the slide pages are visual by nature. The written prompts beside them are readable, and students can draw on paper instead.
-- Videos are Loom embeds. Check that captions are turned on and corrected for each one.
-- Images missing from the repo on 13 pages (Module 5 walkthrough decks, `slides-blood.html`, `slides-muscular-system.html`, `slides-cardiac-conduction.html`). These were missing before this pass and are not on the Fall site either. Upload the image folders to fix.
-- Many tool pages the Learning Guide links to live on the Fall site and still carry their own older header until they are copied over for Spring.
-- Pages still labeled Fall 2026 keep that label on purpose until the Fall term ends.
-
-## 7. Reviewer
-
-Built and checked by Claude for Dr. Sharilyn Rennie. Needs her review before posting.
-
----
-
-# Compliance notes: Unit 1 Study Guide (December 1, 2026)
-
-- Files: `study-guide-unit-1.html`, `study-guide-unit-1.pdf`, `tools/build_study_guide.py`, `tools/study-guide.css`
-- Automated scan: axe-core 4, WCAG 2.0 to 2.2 A and AA rules, 0 violations on the web page.
-- Structure: one h1, h2 for each part, h3 for each step, h4 for each competency and question set. The checklist is a table with row headers and a caption; every checkbox has its own label. Charts are tables with column and row headers and a caption; empty cells read "Fill in". Blanks in fill-in questions read "blank".
-- Contrast: same palette as the rest of the site, all text AAA (see the section above).
-- Keyboard: skip link, course bar, buttons, the competency checkboxes in order, part links. No custom controls.
-- Checkbox state is saved in the browser only (localStorage, wrapped so it fails quietly).
-- PDF: the study guide pages are printed from the web page with Chrome; the note sheets are inserted from the Unit 1 note sheet packet. After merging, the PDF is not reliably tagged, so screen reader users should use the web page, which has the same content except the drawing boxes.
-
-## Addendum: compact study guide and the answer key (December 1, 2026)
-
-- The study guide PDF is now one continuous Chrome print of the web page (43 pages), tagged, with the drawing box under each competency. It no longer merges in the note sheet packet.
-- New: `study-guide-unit-1-answers.html` and `.pdf`. Each drawing checklist is a fieldset with a legend ("If you drew Prompt A"), every checkbox has its own label, and the running count ("3 of 7 checked") is in an aria-live region. Completed charts are tables with row and column headers and a caption.
-- axe-core scan of both pages: 0 violations.
-
-## Addendum: Spring notes copies (December 1, 2026)
-
-- `m1-cavities-notes.html`, `m1-tissues-notes.html`, `m1-integumentary-notes.html`, `m2-bone-notes.html`: new sections use the page's own structure (h2 and h3 headings, tables with captions, column and row headers, lists). New sidebar links added for the new sections.
-- axe-core scan of all four: 0 violations. Phone width (390px): no sideways scrolling after a grid fix in `s27-student.css`.
-- `packets/BIO004-Unit1-Lecture-Notes-Packet.pdf`: the four rebuilt sections are Chrome prints of the web pages in a compact two-column layout; they are not tagged as thoroughly as the WeasyPrint sections. The web pages carry the same content.
+- File: `index.html` (the course map moved to `course-map.html`), a cinematic, minimal landing page whose main button opens the Course Map (`course-map.html`), with the Learning Guide (`learning-guide.html`) and the all-practicals lab structure list PDF. White background; color comes from dark navy, maroon, terra cotta and brushed gold. No sage, no cream.
+- WCAG 2.2 AA met; AAA reached for all body text and headings (7:1 or better).
+- Landmarks and structure: skip link (first Tab stop, "Skip to main content"), header, main, footer; one h1, an h2 per scene, h3 per unit, weekday card and door. The unit road map is an ordered list; the current unit carries aria-current="step" plus a visible "You are here" text tag, so the glow is never the only cue (1.4.1).
+- Color contrast on white (#FFFFFF): navy #0B1530 18.04:1 (AAA); maroon #8B3A2E 7.66:1 (AAA); white on maroon buttons 7.66:1 (AAA); maroon hover #6E2D24 10.18:1; gray #4A5A63 7.16:1 (AAA); terra-dark #A0522D 5.62:1 (AA, used only for 12px bold uppercase labels and large display text). Brushed gold #B8924A (2.90:1) and terra cotta #C2734D (3.59:1) are used only for decorative rings, rules and dots, never for text.
+- Non-text content: the opening ring graphic and the cell sketch are SVGs with role="img" and a title that describes them. Icons inside links are aria-hidden; link text carries the meaning. The PDF link says "(PDF)" to screen readers.
+- Motion (2.2.2, 2.3.3): the opening sequence plays once in about 3 seconds. The systems ticker and the ring rotation loop, so a "Pause motion" button (aria-pressed) stops them and shows all content at once. With prefers-reduced-motion: reduce, every animation and transition is off, the ticker becomes a static wrapped list, and all content is visible on load. Without JavaScript, nothing is hidden.
+- Daily reminder (affirmation): a different encouraging line from a bank of 40 each time the page opens (never the same one twice in a row). "Show me another" is a real button; the quote is an aria-live polite region. "Stop showing reminders" is a labeled checkbox; the choice is saved in this browser (localStorage, no personal data, nothing sent anywhere), and a "Turn daily reminders back on" button appears in the footer. Focus moves to that button when reminders are turned off, and back to "Show me another" when turned on.
+- Live status: "Next exam" with a day count is an aria-live polite region, computed from the published exam dates (preview any date with `?today=YYYY-MM-DD`).
+- Keyboard flow (verified in Chromium with Playwright): skip link, Pause motion, Show me another, Stop showing reminders, Open the course map, Learning Guide, the three doors, then the footer. A focused element inside a not-yet-revealed scene is revealed at once, so focus never lands on something invisible (2.4.11). Visible 3px terra-dark focus ring.
+- Target size: buttons and links 36px or taller (main actions 44 to 52px).
+- Reflow: no horizontal scroll at 390px (scrollWidth 390); the road map turns into a vertical timeline below 900px.
+- Iframe: height-sender before the closing body tag (id `bio004-home-sp27`, ResizeObserver, load and resize); internal links use target="_top". Scroll reveals use IntersectionObserver, which works inside an iframe.
+- Screen reader testing: structure checked through the accessibility tree in Chromium. Not yet tested with NVDA or VoiceOver. Remediation: run a VoiceOver pass on the published page.
+- Known limitation: the reminder opt-out is saved per browser, so a student who switches devices sees reminders again until they opt out there too.
+- Reviewer: pending, Dr. Sharilyn Rennie.
+- Update Nov 29, 2026 (her feedback): the rings are now solid color bands (navy, terra cotta, gold, maroon) around a round white nucleus. Ring labels: white on navy 18.04:1, navy on terra cotta 5.03:1, navy on gold 6.23:1, white on maroon 7.66:1 (all AA; the SVG title also carries the meaning). No pill shapes: the main button is a 150px circle ("Open the Learning Guide", white on maroon 7.66:1) with a gold outer ring; the course map is the second link. The Pause motion control is a 44px round icon button whose name ("Pause motion" or "Play motion") is in visually hidden text, with aria-pressed. The affirmation is larger, Plus Jakarta Sans light, navy (18.04:1). The Monday and Wednesday cards were removed because both sections meet on the same days and cover the same material.
+- Update Nov 29, 2026 (her feedback): back to the full scrolling home page (the one-screen version was dropped). The rings now draw in as gold outlines, then fill with color: navy, terra-dark #A0522D, navy, maroon, with white labels on every band (white on navy 18.04:1, on terra-dark 5.62:1, on maroon 7.66:1, all AA). The gold stays as the thin edge between bands, since white text on gold would only reach 2.90:1. The round nucleus is white with a gold nucleolus.
