@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Learning Guide · BIO 004 Human Anatomy · Spring 2027</title>
-<meta name="description" content="Your BIO 004 study path in four steps: prepare for class, practice recall, practice lab ID, prepare for the exam. Then choose the extras that help you.">
+<meta name="description" content="Your BIO 004 study path: prepare for class, practice recall, practice lab ID, prepare for the exam, study on paper and get help.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;700&family=Plus+Jakarta+Sans:wght@300;500;600&display=swap" rel="stylesheet">
@@ -82,7 +82,7 @@ b,strong{font-weight:700}
 .rowl.then{margin-top:26px}
 
 /* do these first: bigger circles, numbered */
-ul.do{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(205px,1fr));gap:20px 24px}
+ul.do{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:18px 20px}
 ul.do a{display:flex;gap:12px;align-items:flex-start;text-decoration:none;min-height:44px}
 ul.do .c{width:58px;height:58px;flex:none}
 ul.do .c svg{width:26px;height:26px}
@@ -134,6 +134,22 @@ ul.ls a:hover .tx{text-decoration:underline;text-decoration-color:var(--terra-da
 footer{margin-top:56px;border-top:1px solid var(--rule);padding-top:16px;font-size:14px;color:var(--gray);text-align:center}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}a:hover .c,a:focus-visible .c{transform:none}html{scroll-behavior:auto}}
 @media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+/* one short list per step: icon, name, what it is */
+ul.rows{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:0 28px}
+@media (max-width:640px){ul.rows{grid-template-columns:1fr}}
+ul.rows li{border-bottom:1px solid var(--rule)}
+ul.rows a{display:flex;align-items:center;gap:14px;padding:10px 0;min-height:56px;text-decoration:none}
+ul.rows .c{width:38px;height:38px;flex:none}
+ul.rows .c svg{width:19px;height:19px}
+ul.rows .tx{flex:1;font-size:15px;font-weight:700;line-height:1.25}
+ul.rows .hint{display:block;font-size:13px;font-weight:400;color:var(--gray);margin-top:2px}
+ul.rows .ar{color:var(--terra-dark)}
+.cols2{grid-template-columns:repeat(2,1fr)}
+@media (max-width:860px){.cols2{grid-template-columns:1fr}}
+.grps{display:grid;gap:22px}
+.gh{display:flex;align-items:center;gap:10px;font-family:var(--jak);font-weight:600;font-size:17px;margin:0}
+.gl{display:grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--navy);color:#fff;font-size:12px;font-weight:700}
+.gw{margin:4px 0 6px;font-size:14px;color:var(--gray)}
 </style>
 </head>
 <body>
@@ -142,7 +158,7 @@ footer{margin-top:56px;border-top:1px solid var(--rule);padding-top:16px;font-si
 <header class="hero">
   <div class="mark" aria-hidden="true"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5a2 2 0 0 1 2-2h12v16H6a2 2 0 0 0-2 2z"/><path d="M4 21V5M8 7h6M8 11h6"/></svg></div>
   <h1>Learning Guide</h1>
-  <p class="tagline">Do <b>step 1</b>, then <b>step 2</b>. Then <b>choose</b> what helps.</p>
+  <p class="tagline">Start at <b>1</b>. Work your way down.</p>
   <p class="meta">BIO 004 Human Anatomy · Spring 2027, Monday and Wednesday · Dr. Sharilyn Rennie</p>
   <a class="cta" href="course-map.html" target="_top">Open this week <span aria-hidden="true">&rsaquo;</span></a>
   <hr>
@@ -152,25 +168,11 @@ footer{margin-top:56px;border-top:1px solid var(--rule);padding-top:16px;font-si
 <h2 class="sr">Today at a glance</h2>
 <ul class="glance" id="glance" aria-live="polite"></ul>
 
-<nav class="path" aria-labelledby="pathH">
-  <h2 id="pathH">Your study path, every week</h2>
-  <p class="how">Work through the steps <b>in order</b>. In each step, do the <b>numbered items first</b>. Everything under <b>Then choose</b> is extra help.</p>
-  <ol>
-    <li><a href="#s1"><span class="pn" aria-hidden="true">1</span><span class="pl"><span class="sr">Step 1: </span>Prepare for class<span class="pw">Before class</span></span></a></li>
-    <li><a href="#s2"><span class="pn" aria-hidden="true">2</span><span class="pl"><span class="sr">Step 2: </span>Practice recall<span class="pw">After class</span></span></a></li>
-    <li><a href="#s3"><span class="pn" aria-hidden="true">3</span><span class="pl"><span class="sr">Step 3: </span>Practice lab ID<span class="pw">Before lab</span></span></a></li>
-    <li><a href="#s4"><span class="pn" aria-hidden="true">4</span><span class="pl"><span class="sr">Step 4: </span>Prepare for the exam<span class="pw">Before each exam</span></span></a></li>
-  </ol>
-</nav>
-
-<ul class="key" aria-label="Circle colors by type of resource"><li class="k-vid">Videos</li><li class="k-rd">Notes and packets</li><li class="k-cls">This week's class page</li><li class="k-rec">Recall practice</li><li class="k-lab">Lab ID</li><li class="k-exm">Exam prep</li><li class="k-hlp">Help</li></ul>
-
 <div class="steps" id="steps"></div>
 
 <section class="any" aria-labelledby="anyH">
-  <h2 id="anyH">Anytime</h2>
-  <p>Not a step. Use these whenever you need them.</p>
-  <div class="cols" id="cols"></div>
+  <h2 id="anyH" class="sr">More links</h2>
+  <div class="cols cols2" id="cols"></div>
 </section>
 </main>
 
@@ -244,29 +246,14 @@ footer{margin-top:56px;border-top:1px solid var(--rule);padding-top:16px;font-si
   function tgt(href, external){ return external ? ' target="_blank" rel="noopener"' : (/^mailto:/.test(href) ? '' : ' target="_top"'); }
   var EXT = '<span class="sr"> (opens in a new tab)</span>';
 
-  // o: {h: href, n: name, t: type, i: icon, hint, isNew, ext}
-  function DO(list){
-    return '<ul class="do">' + list.map(function(o, i){
-      return '<li class="k-'+o.t+'"><a href="'+url(o.h)+'"'+tgt(o.h,o.ext)+'><span class="c">'+svg(o.i)+'</span><span class="tx"><span class="ord">'+(i+1)+' of '+list.length+'</span>'+o.n+(o.isNew?'<span class="new">New</span>':'')+(o.hint?'<span class="hint">'+o.hint+'</span>':'')+(o.ext?EXT:'')+'</span></a></li>';
+  function ROWS(list){
+    return '<ul class="rows">' + list.map(function(o){
+      return '<li class="k-'+o.t+'"><a href="'+url(o.h)+'"'+tgt(o.h,o.ext)+'><span class="c">'+svg(o.i)+'</span><span class="tx">'+o.n+(o.isNew?'<span class="new">New</span>':'')+(o.hint?'<span class="hint">'+o.hint+'</span>':'')+(o.ext?EXT:'')+'</span><span class="ar" aria-hidden="true">'+(o.ext?'&#8599;':'&#8594;')+'</span></a></li>';
     }).join('') + '</ul>';
   }
-  function PICK(list){
-    return '<ul class="pick">' + list.map(function(o){
-      return '<li class="k-'+o.t+'"><a href="'+url(o.h)+'"'+tgt(o.h,o.ext)+'><span class="c">'+svg(o.i)+'</span><span class="tx">'+o.n+(o.isNew?'<span class="new">New</span>':'')+(o.hint?'<span class="hint">'+o.hint+'</span>':'')+(o.ext?EXT:'')+'</span></a></li>';
-    }).join('') + '</ul>';
-  }
-  function M(label, t, fn, curN, pre, nm){
-    var h = '<div class="mods k-'+t+'" role="group" aria-label="'+label+'"><span class="ml" aria-hidden="true">'+label+'</span>';
-    for (var n=1; n<=5; n++){
-      var lab = pre==='P' ? ROM[n-1] : n;
-      h += '<a href="'+url(fn(n))+'" target="_top"'+(n===curN?' aria-current="true"':'')+'><span aria-hidden="true">'+n+'</span><span class="sr">'+nm+' '+lab+(n===curN?', current':'')+'</span></a>';
-    }
-    return h + '</div>';
-  }
-  function STEP(n, eb, title, why, when, dos, picks, extra){
-    return '<section class="step" id="s'+n+'" aria-labelledby="h'+n+'"><div><div class="shd"><span class="sn" aria-hidden="true">'+n+'</span><div><span class="eb">Step '+n+'</span><h2 id="h'+n+'">'+title+'</h2></div></div><p class="why">'+why+'</p><span class="when">'+when+'</span></div>'
-      + '<div><p class="rowl">Do these, in order</p>'+DO(dos)
-      + '<p class="rowl then">Then choose what helps</p>'+PICK(picks)+(extra||'')+'</div></section>';
+  function STEP(n, eb, title, why, list){
+    var right = list[0] && list[0].group ? '<div class="grps">'+list.map(function(g, i){ return '<div class="grp"><h3 class="gh"><span class="gl">'+String.fromCharCode(97+i)+'</span>'+g.group+'</h3><p class="gw">'+g.why+'</p>'+ROWS(g.items)+'</div>'; }).join('')+'</div>' : ROWS(list);
+    return '<section class="step" id="s'+n+'" aria-labelledby="h'+n+'"><div><div class="shd"><span class="sn" aria-hidden="true">'+n+'</span><div><span class="eb">'+eb+'</span><h2 id="h'+n+'">'+title+'</h2></div></div><p class="why">'+why+'</p></div>'+right+'</section>';
   }
 
   // at a glance
@@ -277,74 +264,45 @@ footer{margin-top:56px;border-top:1px solid var(--rule);padding-top:16px;font-si
   document.getElementById('glance').innerHTML = g;
 
   var LP = 'SP:lab-packets/practical-'+ROM[PRAC-1].toLowerCase()+'.html';
-  var SL = 'SP:lab-packets/BIO004-Lab-Structure-List-All-Practicals.pdf';
 
   document.getElementById('steps').innerHTML =
-    STEP(1, 'Step 1', 'Prepare for class', 'Learn the material <b>before</b> lecture or lab so you are ready to <b>take part</b>.', 'Before class',
-      (wday ? [{h:'SP:'+wday.wp, n:'Walkthrough page, '+wd(wday.date)+' '+md(wday.date), t:'cls', i:'cal', hint:'Slides and worksheet for class', isNew:true}] : [])
-      .concat([
-        {h:'bio004-videos.html', n:'Lecture videos', t:'vid', i:'play', hint:'Watch before class'},
-        {h:'SP:packets/BIO004-Unit'+UNIT+'-Lecture-Notes-Packet.pdf', n:'Lecture notes, Unit '+UNIT, t:'rd', i:'doc', hint:'Follow along as you watch', isNew:true}
-      ]),
-      [ {h:'bio004-quick-access.html?cat=prework', n:'Pre-work', t:'rd', i:'task'},
-        {h:'bio004-notes.html', n:'Course notes', t:'rd', i:'book', hint:'Online version'},
-        {h:'bio004-walkthrough-videos.html', n:'Walkthrough videos', t:'vid', i:'play', hint:'Missed class?'},
-        {h:'bio004-bluelink-videos.html', n:'Cadaver videos', t:'vid', i:'cam'} ])
-  + STEP(2, 'Step 2', 'Practice recall', 'See what you can remember <b>without looking</b>. Pulling it <b>from memory</b> is what makes it stick.', 'After class, a little each day',
-      [ {h:'mastery-os-fall-2026.html#s-dumps', n:'Brain dumps', t:'rec', i:'pen', hint:'Write it all down, then check'},
-        {h:'mastery-os-fall-2026.html#s-recall', n:'Recall cards', t:'rec', i:'cards', hint:'Answer before you flip'} ],
-      [ {h:'bio004-mastery-check.html', n:'Mastery Check', t:'rec', i:'check'},
-        {h:'mastery-os-fall-2026.html', n:'Mastery OS', t:'rec', i:'grid'},
-        {h:'kahoots.html', n:'Kahoots', t:'rec', i:'quiz'},
-        {h:'games.html', n:'Anatomy games', t:'rec', i:'game'},
-        {h:'mastery-canvas.html', n:'Draw it from memory', t:'rec', i:'pen'} ])
-  + STEP(3, 'Step 3', 'Practice lab ID', '<b>Name the structure</b> before you check the answer.', 'Before lab and each practical',
-      [ {h:LP, n:'Lab packet, Practical '+ROM[PRAC-1], t:'lab', i:'clip', hint:'What you will ID next', isNew:true},
-        {h:SL, n:'Structure list', t:'lab', i:'list', hint:'All five practicals', isNew:true} ],
-      [ {h:'lab-sprints.html', n:'Lab sprints', t:'lab', i:'target'},
-        {h:'bio004-tissue-chart-practice.html', n:'Tissue chart practice', t:'lab', i:'table'},
-        {h:'https://drsrennie-stack.github.io/new-digital-atlas/', n:'Digital Atlas', t:'lab', i:'map', ext:true},
-        {h:'mastery-os-fall-2026.html#s-loops', n:'Loops', t:'lab', i:'loop'},
-        {h:'histology-help.html', n:'Histology help', t:'lab', i:'lens'},
-        {h:'https://www.medmasterscollaborative.com/muscle-charts-i-o-a-inn', n:'Muscle charts: I, O, A', t:'lab', i:'table', ext:true},
-        {h:'https://drsrennie-stack.github.io/Rounds/index.html', n:'Rounds', t:'lab', i:'pulse', isNew:true, ext:true},
-        {h:'bio004-bluelink-videos.html', n:'Cadaver videos', t:'vid', i:'cam'} ],
-      M('Lab packets, by practical', 'lab', function(n){ return 'SP:lab-packets/practical-'+ROM[n-1].toLowerCase()+'.html'; }, PRAC, 'P', 'Practical')
-      + M('Fall structure lists, by module', 'lab', function(n){ return 'module-'+n+'-structure-list.html'; }, MOD, 'M', 'Module'))
-  + STEP(4, 'Step 4', 'Prepare for the exam', 'Find your <b>gaps</b> and spend your study time where you <b>need it most</b>.', 'Before each midterm and the final',
-      [ {h:'bio004-competency-packet.html', n:'Competency list', t:'exm', i:'list', hint:'Can you explain each one?'},
-        {h:'practice-lecture-exam.html', n:'Practice exam', t:'exm', i:'clip', hint:'Take it closed-book'} ],
-      [ {h:'mastery-os-fall-2026.html#s-weak', n:'My weak areas', t:'exm', i:'bars'},
-        {h:'bio004-study-process.html', n:'How to study', t:'exm', i:'steps'},
-        {h:'grade-calculator.html', n:'Grade calculator', t:'exm', i:'calc'} ]);
+    STEP(1, 'Want to', 'Prepare for class?', 'Each class has <b>a paper packet</b> and <b>something to watch</b>. Print the packet first, then fill it in as you watch.',
+      [ {group:'Lecture', why:'<b>Lecture notes</b> go with the <b>lecture videos</b>.', items:[
+          {h:'SP:packets/BIO004-Unit'+UNIT+'-Lecture-Notes-Packet.pdf', n:'Print: Lecture notes, Unit '+UNIT, t:'rd', i:'print', hint:'First, print this'},
+          {h:'bio004-videos.html', n:'Watch: Lecture videos', t:'vid', i:'play', hint:'Then fill in your notes as you watch'} ]},
+        {group:'Walkthrough', why:'<b>Note sheets</b> go with the <b>walkthrough</b>.', items:[
+          {h:'SP:packets/BIO004-Unit'+UNIT+'-Note-Sheet-Packet.pdf', n:'Print: Note sheets, Unit '+UNIT, t:'rd', i:'print', hint:'First, print this and bring it to class'} ]
+          .concat(wday ? [{h:'SP:'+wday.wp, n:'Walkthrough page, '+wd(wday.date)+' '+md(wday.date), t:'cls', i:'cal', hint:'The slides we work through in class', isNew:true}] : [])
+          .concat([{h:'bio004-walkthrough-videos.html', n:'Watch: Walkthrough videos', t:'vid', i:'play', hint:'Missed class? Fill in your note sheets here'}]) } ])
+  + STEP(2, 'Want to', 'Practice recall?', 'See what you can remember <b>without looking</b>. Pulling it <b>from memory</b> is what makes it stick.',
+      [ {h:'mastery-os-fall-2026.html#s-recall', n:'Recall cards', t:'rec', i:'cards', hint:'Answer first, then flip to check'},
+        {h:'mastery-os-fall-2026.html#s-dumps', n:'Brain dumps', t:'rec', i:'pen', hint:'Write all you remember, then check'},
+        {h:'bio004-mastery-check.html', n:'Mastery Check', t:'rec', i:'check', hint:'See which topics you have down'} ])
+  + STEP(3, 'Want to practice', 'Lab ID?', '<b>Name the structure</b> before you check the answer.',
+      [ {h:'SP:lab-packets/BIO004-Practical-'+ROM[PRAC-1]+'-Lab-Packet.pdf', n:'Print: Lab packet, Practical '+ROM[PRAC-1], t:'rd', i:'print', hint:'First, print this and bring it to lab', isNew:true},
+        {h:'SP:lab-packets/BIO004-Lab-Structure-List-All-Practicals.pdf', n:'Structure list', t:'lab', i:'list', hint:'Every structure you need to name'},
+        {h:'bio004-bluelink-videos.html', n:'Cadaver videos', t:'vid', i:'cam', hint:'See the real structures'},
+        {h:'https://drsrennie-stack.github.io/new-digital-atlas/', n:'Digital Atlas', t:'lab', i:'map', hint:'Labeled images to study from', ext:true},
+        {h:'histology-help.html', n:'Histology help', t:'lab', i:'lens', hint:'Tissues under the microscope'},
+        {h:'https://www.medmasterscollaborative.com/muscle-charts-i-o-a-inn', n:'Muscle charts: I, O, A', t:'lab', i:'table', hint:'Insertion, origin and action', ext:true} ])
+  + STEP(4, 'Want to prepare for', 'The exam?', 'Find your <b>gaps</b> and spend your study time where you <b>need it most</b>.',
+      [ {h:'bio004-competency-packet.html', n:'Competency list', t:'exm', i:'list', hint:'Everything the exam can ask. Print the packet if you lose yours.'},
+        {h:'practice-lecture-exam.html', n:'Practice exam', t:'exm', i:'clip', hint:'Try it closed-book first'},
+        {h:'mastery-os-fall-2026.html#s-weak', n:'My weak areas', t:'exm', i:'bars', hint:'What to review next'},
+        {h:'bio004-study-process.html', n:'How to study', t:'exm', i:'steps', hint:'A step-by-step study plan'} ])
+  + STEP(5, 'Need', 'Help with something?', '<b>Office hours</b> are listed in your syllabus. Tutoring and study sessions are below.',
+      [ {h:'mailto:srennie@solano.edu', n:'Email Dr. Rennie', t:'hlp', i:'mail', hint:'srennie@solano.edu'},
+        {h:'study-session-signup.html', n:'Study With Me', t:'hlp', i:'people', hint:'Join or host a study session'},
+        {h:'https://solano.edu/centers/astc/index.php', n:'Free tutoring', t:'hlp', i:'help', hint:'Free, in person or on Zoom', ext:true} ]);
 
-  // anytime columns
+  // quick links and modules
   function LS(href, name, ext){ return '<li><a href="'+url(href)+'"'+tgt(href,ext)+'><span class="tx">'+name+(ext?EXT:'')+'</span><span class="ar" aria-hidden="true">'+(ext?'&#8599;':'&#8594;')+'</span></a></li>'; }
   var mods = ''; for (var n=1;n<=5;n++) mods += '<li><a href="'+B+'course-materials.html#mod-'+n+'" target="_top"><span class="tx">Module '+n+(n===MOD?'<span class="now">Now</span>':'')+'</span><span class="ar" aria-hidden="true">&#8594;</span></a></li>';
   document.getElementById('cols').innerHTML =
-    '<section class="col" aria-labelledby="c1"><h3 id="c1">Print a copy</h3><p class="why">You get a <b>paper copy</b> of each of these in class. Lost it? Print it again here.</p>'
-      + PICK([
-        {h:'BIO004-Fall2026-Competency-Packet.pdf', n:'Competency packet', t:'rd', i:'print'},
-        {h:'SP:packets/BIO004-Unit'+UNIT+'-Note-Sheet-Packet.pdf', n:'Note sheets, Unit '+UNIT, t:'rd', i:'print', isNew:true},
-        {h:'SP:lab-packets/BIO004-Practical-'+ROM[PRAC-1]+'-Lab-Packet.pdf', n:'Lab packet, Practical '+ROM[PRAC-1], t:'rd', i:'print', isNew:true},
-        {h:'lecture-sheets.html?m='+MOD, n:'Lecture sheets, Module '+MOD, t:'rd', i:'print'} ])
-      + M('Lecture notes, by unit', 'rd', function(n){ return 'SP:packets/BIO004-Unit'+n+'-Lecture-Notes-Packet.pdf'; }, UNIT, 'U', 'Lecture notes, Unit')
-      + M('Note sheets, by unit', 'rd', function(n){ return 'SP:packets/BIO004-Unit'+n+'-Note-Sheet-Packet.pdf'; }, UNIT, 'U', 'Note sheets, Unit')
-      + M('Lab packets, by practical', 'rd', function(n){ return 'SP:lab-packets/BIO004-Practical-'+ROM[n-1]+'-Lab-Packet.pdf'; }, PRAC, 'P', 'Lab packet, Practical')
-      + M('Lecture sheets, by module', 'rd', function(n){ return 'lecture-sheets.html?m='+n; }, MOD, 'M', 'Lecture sheets, Module')
-    + '</section>'
-    + '<section class="col t" aria-labelledby="c2"><h3 id="c2">Get help</h3><p class="why"><b>Office hours</b> are in your syllabus. Tutoring and study sessions are below.</p>'
-      + PICK([
-        {h:'mailto:srennie@solano.edu', n:'Email Dr. Rennie', t:'hlp', i:'mail'},
-        {h:'study-session-signup.html', n:'Study With Me', t:'hlp', i:'people'},
-        {h:'virtual-office.html', n:'Virtual Office', t:'hlp', i:'screen'},
-        {h:'https://solano.edu/centers/astc/index.php', n:'Free tutoring', t:'hlp', i:'help', ext:true} ])
-    + '</section>'
-    + '<section class="col g" aria-labelledby="c3"><h3 id="c3">Quick links</h3><ul class="ls">'
+    '<section class="col" aria-labelledby="c1"><h3 id="c1">Quick links</h3><ul class="ls">'
       + LS('SP:course-map.html','This week (course map)') + LS('today.html','Today: the one thing to do now') + LS('bio004-day-review.html','What I got done today')
-      + LS('course-materials.html','All course materials') + LS('bio004-blog.html','Short reads from Dr. Rennie') + LS('about-this-course.html','About this course')
-      + LS('https://openstax.org/details/books/anatomy-and-physiology-2e','OpenStax reference',true) + LS('digital-device-policy-agreement.html','Device policy')
-      + '</ul><h3 style="margin-top:22px">Modules</h3><ul class="ls">'+mods+'</ul></section>';
+      + LS('course-materials.html','All course materials') + LS('https://openstax.org/details/books/anatomy-and-physiology-2e','OpenStax reference',true) + '</ul></section>'
+    + '<section class="col t" aria-labelledby="c2"><h3 id="c2">Modules</h3><ul class="ls">'+mods+'</ul></section>';
 })();
 </script>
 <script>
