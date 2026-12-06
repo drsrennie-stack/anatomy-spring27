@@ -49,6 +49,38 @@ def glossify(text, used):
             t = t[:m.start()] + f'<span class="term"><button type="button" class="term-btn" aria-expanded="false" aria-controls="{tid}">{m.group(1)}</button><span class="term-def" id="{tid}" role="note">{E(GLOSS[term])}</span></span>' + t[m.end():]
     return t
 
+
+EXTRA_BOLD = {1: ["chemical", "cellular", "tissue", "organ", "organ system", "organism"], 2: ["erect", "palms face forward", "patient's right and left"],
+  3: ["sagittal plane", "frontal plane", "transverse plane", "oblique plane", "cross section"], 4: ["superior", "inferior", "anterior", "posterior", "medial", "lateral", "superficial", "deep", "cranial", "caudal"],
+  5: ["axial region", "appendicular region"], 6: ["dorsal cavity", "ventral cavity", "cranial cavity", "vertebral cavity", "thoracic cavity", "abdominopelvic cavity", "pelvic cavity", "abdominal cavity", "pleural cavities", "pericardial cavity"],
+  7: ["parietal layer", "visceral layer", "serous cavity", "serous fluid", "pleura", "pericardium", "peritoneum", "peritonitis", "pleurisy", "pericarditis"],
+  8: ["superior mediastinum", "inferior mediastinum", "anterior mediastinum", "middle mediastinum", "posterior mediastinum", "four compartments"],
+  9: ["sad pucker", "intraperitoneal organs"], 10: ["four quadrants", "nine regions", "median plane", "umbilicus", "midclavicular planes", "subcostal plane"]}
+
+def bold_terms(c):
+    t = set(x.lower() for x in EXTRA_BOLD.get(c["n"], []))
+    for v, _ in c["teach"]:
+        if v[0] == "points":
+            for l in v[2]:
+                if "|" in l and len(l.split("|")[0]) > 2: t.add(re.sub(r"\s*\(.*?\)", "", l.split("|")[0]).strip().lower())
+    return sorted(t, key=len, reverse=True)
+
+def bolden(h, terms, used):
+    for term in terms:
+        if term in used: continue
+        parts = re.split(r"(<[^>]+>)", h); depth = 0; done = False
+        for i, p in enumerate(parts):
+            if p.startswith("<"):
+                if re.match(r"<(button|strong)\b", p) or p.startswith('<span class="term-def'): depth += 1
+                elif re.match(r"</(button|strong)>", p) or (p == "</span>" and depth): depth = max(0, depth - 1)
+                continue
+            if depth or done: continue
+            m = re.search(r"\b(" + re.escape(term) + r")\b", p, re.I)
+            if m:
+                parts[i] = p[:m.start()] + "<strong>" + m.group(1) + "</strong>" + p[m.end():]; done = True; used.add(term)
+        h = "".join(parts)
+    return h
+
 def termline(s):
     if "|" in s:
         a, b = s.split("|", 1); return f"<strong>{E(a)}</strong>: {E(b)}"
@@ -77,10 +109,10 @@ secs, nav = [], []
 for c in content.C:
     n = c["n"]; sid = f"c{n}"
     nav.append(f'<li><a href="#{sid}" target="_top"><span class="nn">#{n}</span> {E(c["name"])}</a></li>')
-    used = set(); body = ""
+    used = set(); body = ""; bterms = bold_terms(c); bused = set()
     for ti, (v, sents) in enumerate(c["teach"]):
         if v[0] != "state": body += visual(v)
-        body += "<p>" + " ".join(glossify(s, used) for s in sents) + "</p>"
+        body += "<p>" + bolden(" ".join(glossify(s, used) for s in sents), bterms, bused) + "</p>"
         if n in DIAGRAMS and DIAGRAMS[n][0] == ti: body += DIAGRAMS[n][1]
     m = meta.get(str(n))
     base = m["base"] if m else f"BIO004-L01-C{n:02d}"
@@ -144,7 +176,7 @@ thead th{{background:var(--navy);color:#fff}} tbody th{{color:var(--maroon)}}
 .g9{{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(3,1fr);border:2px solid var(--navy)}}
 .g9 li{{border:1px solid var(--maroon);padding:8px;text-align:center;font-size:14px;line-height:1.3}} .g9 span{{display:block;color:var(--gray)}}
 .term{{position:relative;display:inline}}
-.term-btn{{font:inherit;color:inherit;background:none;border:0;padding:0;border-bottom:2px dotted var(--maroon);cursor:help}}
+.term-btn{{font:inherit;font-weight:700;color:inherit;background:none;border:0;padding:0;border-bottom:2px dotted var(--maroon);cursor:help}}
 .term-def{{display:none;position:absolute;left:0;top:1.6em;z-index:5;width:min(300px,70vw);background:var(--navy);color:#fff;font-size:15px;line-height:1.45;padding:10px 12px;border-radius:8px;box-shadow:0 8px 16px rgba(0,0,0,.10)}}
 .term:hover .term-def,.term-btn:focus+.term-def,.term-btn[aria-expanded="true"]+.term-def{{display:block}}
 .q{{border:1px solid var(--line);border-radius:10px;padding:20px 22px;margin:16px 0}}
