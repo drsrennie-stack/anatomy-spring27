@@ -4,106 +4,145 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Learning Guide · BIO 004 Human Anatomy · Spring 2027</title>
-<meta name="description" content="Every BIO 004 learning resource on one page: prepare for class, practice recall, practice lab ID, prepare for the exam, study on paper and get help.">
+<meta name="description" content="Your BIO 004 study path in four steps: prepare for class, practice recall, practice lab ID, prepare for the exam. Then choose the extras that help you.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;700&family=Plus+Jakarta+Sans:wght@300;500;600&display=swap" rel="stylesheet">
 <style>
 :root{
   --navy:#0B1530; --gold:#B8924A; --maroon:#8B3A2E; --maroon-hover:#6E2D24; --terra-dark:#A0522D;
-  --white:#FFFFFF; --offwhite:#FAFAF9; --gray:#4A5A63; --rule:#D5D8DE;
+  --white:#FFFFFF; --offwhite:#FAFAF9; --gray:#3F4D56; --rule:#D5D8DE;
   --jak:'Plus Jakarta Sans',system-ui,-apple-system,'Segoe UI',sans-serif;
   color-scheme:light;
 }
 *{box-sizing:border-box}
-body{margin:0;background:var(--offwhite);color:var(--navy);font-family:'DM Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+body{margin:0;background:var(--offwhite);color:var(--navy);font-family:'DM Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased}
 .skip{position:absolute;left:-9999px;top:8px;background:var(--navy);color:var(--white);padding:10px 16px;border-radius:4px;font-weight:700;z-index:50}
 .skip:focus{left:16px}
-:focus-visible{outline:3px solid var(--terra-dark);outline-offset:3px;border-radius:2px}
+:focus-visible{outline:3px solid var(--terra-dark);outline-offset:3px;border-radius:4px}
 a{color:var(--navy);text-decoration-color:var(--terra-dark);text-underline-offset:3px}
-a:hover{color:var(--terra-dark)}
-.wrap{max-width:1080px;margin:0 auto;padding:48px 16px 72px}
+a:hover{color:var(--maroon)}
+b,strong{font-weight:700}
+.wrap{max-width:1080px;margin:0 auto;padding:48px 16px 64px}
 .sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
 /* hero */
-.hero{text-align:center;margin:0 auto 48px;max-width:760px}
+.hero{text-align:center;margin:0 auto 44px;max-width:760px}
 .mark{width:84px;height:84px;margin:0 auto 28px;background:var(--navy);border-radius:6px;display:grid;place-items:center}
 .hero h1{font-family:var(--jak);font-weight:300;font-size:clamp(44px,8vw,84px);line-height:1;letter-spacing:-.02em;margin:0 0 14px}
-.hero .tagline{font-size:clamp(18px,2.4vw,24px);margin:0 0 8px}
-.hero .tagline b{color:var(--terra-dark);font-weight:400}
-.hero .meta{font-size:15px;color:var(--gray);margin:0}
-.cta{display:inline-flex;align-items:center;gap:12px;margin-top:32px;font-family:var(--jak);font-size:19px;font-weight:500;color:var(--white);background:var(--maroon);border-radius:4px;padding:14px 30px;text-decoration:none;box-shadow:0 2px 6px rgba(0,0,0,.12)}
+.hero .tagline{font-size:clamp(18px,2.4vw,23px);margin:0 0 8px}
+.hero .meta{font-size:14.5px;color:var(--gray);margin:0}
+.cta{display:inline-flex;align-items:center;gap:12px;margin-top:30px;font-family:var(--jak);font-size:18px;font-weight:500;color:var(--white);background:var(--maroon);border-radius:4px;padding:13px 28px;text-decoration:none;box-shadow:0 2px 6px rgba(0,0,0,.12)}
 .cta:hover{background:var(--maroon-hover);color:var(--white)}
-.hero hr{width:min(400px,60%);border:0;border-top:3px solid var(--navy);margin:36px auto 0}
+.hero hr{width:min(400px,60%);border:0;border-top:3px solid var(--navy);margin:34px auto 0}
+
 /* at a glance */
-.glance{display:grid;grid-template-columns:repeat(4,1fr);gap:28px;list-style:none;margin:0 0 64px;padding:0}
-@media (max-width:780px){.glance{grid-template-columns:1fr 1fr;gap:24px}}
-.glance li{border-top:1px solid var(--rule);padding-top:14px}
+.glance{display:grid;grid-template-columns:repeat(4,1fr);gap:28px;list-style:none;margin:0 0 56px;padding:0}
+@media (max-width:780px){.glance{grid-template-columns:1fr 1fr;gap:22px}}
+.glance li{border-top:1px solid var(--rule);padding-top:12px}
 .glance .k{display:block;font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--terra-dark);margin:0 0 4px}
-.glance .v{display:block;font-family:var(--jak);font-weight:300;font-size:clamp(24px,3vw,32px);line-height:1.15}
-.glance .s{display:block;font-size:15px;color:var(--gray);margin-top:4px}
-/* six questions */
-.layout{display:grid;grid-template-columns:minmax(0,1fr) 260px;gap:56px;align-items:start;margin:0 0 72px}
-@media (max-width:900px){.layout{grid-template-columns:1fr;gap:56px}}
-.qs{display:grid;grid-template-columns:1fr;gap:44px;min-width:0}
-.q{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.7fr);gap:8px 28px}
-.q .qhd{grid-column:1}.q .why{grid-column:1;grid-row:2}.q ul.ls{grid-column:2;grid-row:1 / span 3}
-@media (max-width:640px){.q{grid-template-columns:1fr}.q ul.ls{grid-column:1;grid-row:auto}}
-.q{border-top:2px solid var(--navy);padding-top:18px}
-.q.t{border-top-color:var(--terra-dark)}.q.g{border-top-color:var(--gold)}.q.m{border-top-color:var(--maroon)}
-.qhd{display:flex;gap:14px;align-items:flex-start;margin:0 0 8px}
-.qn{font-family:var(--jak);font-weight:300;font-size:44px;line-height:.9;color:var(--navy)}
-.want{display:block;font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--gray);margin:2px 0 2px}
-.q h2{font-family:var(--jak);font-weight:500;font-size:22px;line-height:1.2;margin:0}
-.why{margin:0 0 14px;font-weight:300;font-size:15.5px}
-ul.ls{list-style:none;margin:0;padding:0}
-ul.ls .c{display:none}
-.key{list-style:none;margin:0 0 28px;padding:0;display:flex;flex-wrap:wrap;gap:8px 20px;font-size:13px;color:var(--gray)}
+.glance .v{display:block;font-family:var(--jak);font-weight:300;font-size:clamp(24px,3vw,30px);line-height:1.15}
+.glance .s{display:block;font-size:14px;color:var(--gray);margin-top:4px}
+
+/* the path: 1 then 2 then 3 then 4 */
+.path{margin:0 0 20px}
+.path h2{font-family:var(--jak);font-weight:500;font-size:24px;margin:0 0 4px;text-align:center}
+.path .how{text-align:center;color:var(--gray);margin:0 0 22px;font-size:15px}
+.path ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:0;counter-reset:p}
+.path li{position:relative;text-align:center}
+.path li:not(:last-child)::after{content:"";position:absolute;top:22px;left:calc(50% + 30px);right:calc(-50% + 30px);border-top:2px solid var(--rule)}
+.path a{display:flex;flex-direction:column;align-items:center;gap:8px;text-decoration:none;padding:0 6px 6px;min-height:44px}
+.path .pn{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;border:2px solid var(--navy);font-family:var(--jak);font-weight:600;font-size:18px;background:var(--white);transition:background 200ms ease,color 200ms ease}
+.path a:hover .pn,.path a:focus-visible .pn{background:var(--navy);color:var(--white)}
+.path .pl{font-size:14.5px;font-weight:500;line-height:1.3}
+.path .pw{display:block;font-size:12.5px;font-weight:400;color:var(--gray)}
+@media (max-width:640px){.path ol{grid-template-columns:1fr 1fr;row-gap:18px}.path li:nth-child(2)::after{display:none}}
+
+/* key */
+.key{list-style:none;margin:34px 0 8px;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:8px 20px;font-size:13px;color:var(--gray)}
 .key li{display:flex;align-items:center;gap:7px}
 .key li::before{content:"";width:14px;height:14px;border-radius:50%;background:var(--k)}
-/* round buttons inside the six sections */
-.q ul.ls{display:flex;flex-wrap:wrap;gap:16px 6px;align-content:flex-start}
-.q ul.ls li{border:0;width:84px}
-.q ul.ls a{flex-direction:column;justify-content:flex-start;gap:7px;padding:0;min-height:0;text-align:center}
-.k-vid{--k:#0B1530}.k-rd{--k:#8B3A2E}.k-cls{--k:#A0522D}.k-rec{--k:#7A5B22}.k-lab{--k:#2F4A78}.k-exm{--k:#5B3557}.k-hlp{--k:#374151}
-.q ul.ls li.k-hlp .c{background:#fff;color:#374151;box-shadow:0 0 0 2px #374151}
 .key li.k-hlp::before{background:#fff;box-shadow:inset 0 0 0 2px #374151}
-.q ul.ls .c{display:grid;place-items:center;position:relative;width:60px;height:60px;border-radius:50%;background:var(--k);border:0;box-shadow:0 0 0 3px #fff,0 0 0 4px var(--k);font-family:var(--jak);font-weight:600;font-size:16px;letter-spacing:.02em;color:#fff;transition:background 200ms ease,color 200ms ease,transform 200ms ease}
-.q ul.ls a:hover .c,.q ul.ls a:focus-visible .c{filter:brightness(.82);transform:translateY(-2px)}
-.q ul.ls .tx{font-size:12.5px;line-height:1.3}
-.q ul.ls .tx .new{display:block;margin:2px 0 0;font-size:9.5px}
-.q ul.ls .ar{display:none}
-.q ul.ls .dot{position:absolute;top:1px;right:1px;width:11px;height:11px;border-radius:50%;background:var(--gold);border:2px solid #fff}
-.q.t{--qc:var(--terra-dark)}.q.g{--qc:var(--gold)}.q.m{--qc:var(--maroon)}
-.q ul.ls li.mods{width:100%;border:0;padding:4px 0 0;gap:6px 8px}
-.q ul.ls .mods a{display:inline-grid;place-items:center;justify-content:center;align-items:center;padding:0;line-height:1;width:38px;height:38px;border-radius:50%;border:1.5px solid var(--k);text-decoration:none;font-size:12.5px;color:var(--k);font-weight:600}
-.q ul.ls .mods a[aria-current]{background:var(--k);border-color:var(--k);color:#fff}
-.q ul.ls .mods a:hover{background:var(--k);color:#fff}
-@media (prefers-reduced-motion:reduce){.q ul.ls .c{transition:none}.q ul.ls a:hover .c{transform:none}}
+
+/* circle colors by type of resource */
+.k-vid{--k:#0B1530;--i:#fff}.k-rd{--k:#8B3A2E;--i:#fff}.k-cls{--k:#B8924A;--i:#0B1530}.k-rec{--k:#7A5B22;--i:#fff}
+.k-lab{--k:#3A5F8F;--i:#fff}.k-exm{--k:#5B3557;--i:#fff}.k-hlp{--k:#374151;--i:#374151}
+
+/* steps */
+.steps{display:grid;gap:0}
+.step{display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,1.9fr);gap:10px 36px;border-top:1px solid var(--rule);padding:30px 0 34px;scroll-margin-top:16px}
+@media (max-width:760px){.step{grid-template-columns:1fr}}
+.shd{display:flex;gap:14px;align-items:flex-start}
+.sn{font-family:var(--jak);font-weight:300;font-size:52px;line-height:.85;color:var(--maroon);min-width:34px}
+.eb{display:block;font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--terra-dark);margin:2px 0 2px}
+.step h2{font-family:var(--jak);font-weight:500;font-size:23px;line-height:1.2;margin:0}
+.why{margin:12px 0 0;font-size:15px;color:var(--navy)}
+.when{display:inline-block;margin-top:12px;font-size:12.5px;font-weight:700;letter-spacing:.06em;color:var(--maroon)}
+.rowl{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--gray);margin:0 0 12px}
+.rowl.then{margin-top:26px}
+
+/* do these first: bigger circles, numbered */
+ul.do{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(205px,1fr));gap:20px 24px}
+ul.do a{display:flex;gap:12px;align-items:flex-start;text-decoration:none;min-height:44px}
+ul.do .c{width:58px;height:58px;flex:none}
+ul.do .c svg{width:26px;height:26px}
+ul.do .tx{font-size:14.5px;font-weight:700;line-height:1.3;padding-top:3px}
+ul.do .ord{display:block;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--gray);margin-bottom:2px}
+ul.do .hint{display:block;font-size:13px;font-weight:400;color:var(--gray);margin-top:3px}
+
+/* then choose: smaller circles */
+ul.pick{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:16px 4px}
+ul.pick li{width:92px}
+ul.pick a{display:flex;flex-direction:column;align-items:center;gap:7px;text-align:center;text-decoration:none;min-height:44px}
+ul.pick .c{width:46px;height:46px}
+ul.pick .c svg{width:21px;height:21px}
+ul.pick .tx{font-size:12.5px;line-height:1.3}
+ul.pick .hint{display:block;font-size:11.5px;color:var(--gray);margin-top:2px}
+
+.c{display:grid;place-items:center;border-radius:50%;background:var(--k);box-shadow:0 0 0 3px var(--offwhite),0 0 0 4px var(--k);color:var(--i);transition:transform 200ms ease,filter 200ms ease}
+.k-hlp .c{background:#fff;box-shadow:0 0 0 2px #374151}
+.c svg{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+a:hover .c,a:focus-visible .c{transform:translateY(-2px);filter:brightness(.85)}
+a:hover .tx{text-decoration:underline;text-decoration-color:var(--terra-dark)}
+.new{display:inline-block;margin-left:6px;font-size:10.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--maroon)}
+ul.pick .new{display:block;margin:2px 0 0}
+
+/* module, unit and practical pickers */
+.mods{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:18px 0 0}
+.mods .ml{width:100%;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--gray)}
+.mods a{display:inline-grid;place-items:center;width:40px;height:40px;border-radius:50%;border:1.5px solid var(--k);text-decoration:none;font-size:12.5px;font-weight:600;color:var(--k)}
+.mods a[aria-current]{background:var(--k);color:#fff}
+.mods a:hover{background:var(--k);color:#fff}
+
+/* anytime: three columns under thin colored top rules */
+.any{margin:18px 0 0}
+.any > h2{font-family:var(--jak);font-weight:500;font-size:24px;text-align:center;margin:0 0 4px}
+.any > p{text-align:center;color:var(--gray);margin:0 0 28px;font-size:15px}
+.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:36px}
+@media (max-width:860px){.cols{grid-template-columns:1fr}}
+.col{border-top:2px solid var(--navy);padding-top:14px}
+.col.t{border-top-color:var(--maroon)}.col.g{border-top-color:var(--gold)}
+.col h3{font-family:var(--jak);font-weight:500;font-size:19px;margin:0 0 4px}
+.col .why{margin:0 0 14px;font-size:14.5px}
+ul.ls{list-style:none;margin:0;padding:0}
 ul.ls li{border-bottom:1px solid var(--rule)}
-ul.ls a{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 0;min-height:44px;text-decoration:none;font-weight:400}
-ul.ls a:hover .tx{text-decoration:underline;text-decoration-color:var(--terra-dark)}
+ul.ls a{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:9px 0;min-height:44px;text-decoration:none;font-size:15px}
 ul.ls .ar{color:var(--terra-dark)}
-.new{font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--maroon);margin-left:8px}
-.mods{display:flex;flex-wrap:wrap;align-items:center;gap:4px 14px;padding:10px 0;border-bottom:1px solid var(--rule);font-size:14px}
-.mods .ml{color:var(--gray);font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;width:100%}
-.mods a{display:inline-block;min-width:32px;min-height:32px;line-height:32px;text-align:center;text-decoration:none;font-weight:500}
-.mods a[aria-current]{border-bottom:2px solid var(--maroon);color:var(--maroon)}
-/* footer columns */
-.foot{display:grid;grid-template-columns:1fr;gap:32px;margin:0;position:sticky;top:24px}
-@media (max-width:900px){.foot{position:static}}
-.foot h2{font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--terra-dark);margin:0 0 4px;padding-bottom:8px;border-bottom:1px solid var(--navy)}
-.foot .now{font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--maroon)}
+ul.ls a:hover .tx{text-decoration:underline;text-decoration-color:var(--terra-dark)}
+.now{font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--maroon);margin-left:6px}
+
 footer{margin-top:56px;border-top:1px solid var(--rule);padding-top:16px;font-size:14px;color:var(--gray);text-align:center}
-@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}a:hover .c,a:focus-visible .c{transform:none}html{scroll-behavior:auto}}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
 </style>
 </head>
 <body>
-<a class="skip" href="#main">Skip to the learning resources</a>
+<a class="skip" href="#main">Skip to your study path</a>
 <div class="wrap">
 <header class="hero">
   <div class="mark" aria-hidden="true"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5a2 2 0 0 1 2-2h12v16H6a2 2 0 0 0-2 2z"/><path d="M4 21V5M8 7h6M8 11h6"/></svg></div>
   <h1>Learning Guide</h1>
-  <p class="tagline">Prepare <b>·</b> Recall <b>·</b> Identify <b>·</b> Check <b>·</b> Master</p>
+  <p class="tagline">Do <b>step 1</b>, then <b>step 2</b>. Then <b>choose</b> what helps.</p>
   <p class="meta">BIO 004 Human Anatomy · Spring 2027, Monday and Wednesday · Dr. Sharilyn Rennie</p>
   <a class="cta" href="course-map.html" target="_top">Open this week <span aria-hidden="true">&rsaquo;</span></a>
   <hr>
@@ -113,13 +152,26 @@ footer{margin-top:56px;border-top:1px solid var(--rule);padding-top:16px;font-si
 <h2 class="sr">Today at a glance</h2>
 <ul class="glance" id="glance" aria-live="polite"></ul>
 
-<ul class="key" aria-label="Circle colors by type of resource"><li class="k-vid">Videos</li><li class="k-rd">Notes and packets</li><li class="k-cls">Class pages</li><li class="k-rec">Recall practice</li><li class="k-lab">Lab ID</li><li class="k-exm">Exam prep</li><li class="k-hlp">Help</li></ul>
-<div class="layout">
-<div class="qs" id="qs"></div>
-<nav class="foot" id="foot" aria-label="Quick links, modules and more help"></nav>
-</div>
+<nav class="path" aria-labelledby="pathH">
+  <h2 id="pathH">Your study path, every week</h2>
+  <p class="how">Work through the steps <b>in order</b>. In each step, do the <b>numbered items first</b>. Everything under <b>Then choose</b> is extra help.</p>
+  <ol>
+    <li><a href="#s1"><span class="pn" aria-hidden="true">1</span><span class="pl"><span class="sr">Step 1: </span>Prepare for class<span class="pw">Before class</span></span></a></li>
+    <li><a href="#s2"><span class="pn" aria-hidden="true">2</span><span class="pl"><span class="sr">Step 2: </span>Practice recall<span class="pw">After class</span></span></a></li>
+    <li><a href="#s3"><span class="pn" aria-hidden="true">3</span><span class="pl"><span class="sr">Step 3: </span>Practice lab ID<span class="pw">Before lab</span></span></a></li>
+    <li><a href="#s4"><span class="pn" aria-hidden="true">4</span><span class="pl"><span class="sr">Step 4: </span>Prepare for the exam<span class="pw">Before each exam</span></span></a></li>
+  </ol>
+</nav>
 
+<ul class="key" aria-label="Circle colors by type of resource"><li class="k-vid">Videos</li><li class="k-rd">Notes and packets</li><li class="k-cls">This week's class page</li><li class="k-rec">Recall practice</li><li class="k-lab">Lab ID</li><li class="k-exm">Exam prep</li><li class="k-hlp">Help</li></ul>
 
+<div class="steps" id="steps"></div>
+
+<section class="any" aria-labelledby="anyH">
+  <h2 id="anyH">Anytime</h2>
+  <p>Not a step. Use these whenever you need them.</p>
+  <div class="cols" id="cols"></div>
+</section>
 </main>
 
 <footer>
@@ -138,6 +190,7 @@ footer{margin-top:56px;border-top:1px solid var(--rule);padding-top:16px;font-si
   var MON = ['January','February','March','April','May','June','July','August','September','October','November','December'];
   var DAY = ['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
   function md(s){ var x=new Date(s+'T12:00:00'); return MON[x.getMonth()].slice(0,3)+' '+x.getDate(); }
+  function wd(s){ return DAY[new Date(s+'T12:00:00').getDay()].slice(0,3); }
 
   // where we are: the next scheduled day, and the module of the next lesson
   var cur = days.filter(function(d){ return d.date >= today; })[0] || days[days.length-1];
@@ -154,92 +207,144 @@ footer{margin-top:56px;border-top:1px solid var(--rule);padding-top:16px;font-si
   var PRAC = np ? ROM.indexOf(np.name.replace('Practical Exam ','')) + 1 : 5;
   var wday = days.filter(function(d){ return d.date >= today && d.wp; })[0];
 
-  function A(href, name, isNew, external){
-    var url = /^(https?:|mailto:)/.test(href) ? href : (href.indexOf('SP:')===0 ? href.slice(3) : B + href);
-    var tgt = external ? ' target="_blank" rel="noopener"' : (/^mailto:/.test(url) ? '' : ' target="_top"');
-    return '<li class="k-'+kind(name)+'"><a href="'+url+'"'+tgt+'><span class="c" aria-hidden="true">'+ab(name)+(isNew?'<i class="dot"></i>':'')+'</span><span class="tx">'+name+(isNew?'<span class="new">New</span>':'')+'</span><span class="ar" aria-hidden="true">'+(external?'&#8599;':'&#8594;')+'</span>'+(external?'<span class="sr"> (opens in a new tab)</span>':'')+'</a></li>';
+  // simple line icons, one per resource (24 x 24)
+  var IC = {
+    play:'<circle cx="12" cy="12" r="9"/><path d="M10 8.5v7l5.5-3.5z"/>',
+    doc:'<path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/>',
+    book:'<path d="M4 5a2 2 0 0 1 2-2h13v15H6a2 2 0 0 0-2 2z"/><path d="M4 20a2 2 0 0 0 2 1h13v-3"/>',
+    cal:'<rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4M8 14h3"/>',
+    task:'<path d="M9 11l2 2 4-4"/><rect x="4" y="4" width="16" height="16" rx="2"/>',
+    cards:'<rect x="3" y="7" width="13" height="13" rx="2"/><path d="M8 4h11a2 2 0 0 1 2 2v11"/>',
+    pen:'<path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13 7l4 4"/>',
+    check:'<circle cx="12" cy="12" r="9"/><path d="M8 12.5l3 3 5-6"/>',
+    grid:'<rect x="4" y="4" width="7" height="7" rx="1"/><rect x="13" y="4" width="7" height="7" rx="1"/><rect x="4" y="13" width="7" height="7" rx="1"/><rect x="13" y="13" width="7" height="7" rx="1"/>',
+    quiz:'<circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .8-1 1.5v.7M12 17h.01"/>',
+    game:'<rect x="3" y="8" width="18" height="10" rx="4"/><path d="M8 11v4M6 13h4M15.5 12h.01M18 14h.01"/>',
+    list:'<path d="M9 6h11M9 12h11M9 18h11M4.5 6h.01M4.5 12h.01M4.5 18h.01"/>',
+    target:'<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/>',
+    lens:'<circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5"/>',
+    map:'<path d="M9 4L3 6v14l6-2 6 2 6-2V4l-6 2z"/><path d="M9 4v14M15 6v14"/>',
+    loop:'<path d="M4 12a8 8 0 0 1 14-5.3L20 9M20 4v5h-5M20 12a8 8 0 0 1-14 5.3L4 15M4 20v-5h5"/>',
+    table:'<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M9 10v10"/>',
+    pulse:'<path d="M3 12h4l2-5 4 10 2-5h6"/>',
+    cam:'<rect x="3" y="7" width="13" height="11" rx="2"/><path d="M16 11l5-3v9l-5-3z"/>',
+    clip:'<rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V3h6v1M9 11h6M9 15h4"/>',
+    bars:'<path d="M5 20V10M12 20V4M19 20v-7"/>',
+    calc:'<rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8 12h.01M12 12h.01M16 12h.01M8 16h.01M12 16h.01M16 16h.01"/>',
+    steps:'<path d="M4 20h5v-5h5v-5h6"/>',
+    mail:'<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/>',
+    people:'<circle cx="9" cy="8" r="3"/><path d="M3 20a6 6 0 0 1 12 0M16 4a3 3 0 0 1 0 6M21 20a6 6 0 0 0-3.5-5.4"/>',
+    screen:'<rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/>',
+    help:'<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><path d="M5.6 5.6l3.6 3.6M14.8 14.8l3.6 3.6M18.4 5.6l-3.6 3.6M9.2 14.8l-3.6 3.6"/>',
+    print:'<path d="M7 9V3h10v6M7 17H5a2 2 0 0 1-2-2v-4a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-2"/><rect x="7" y="14" width="10" height="7"/>'
+  };
+  function svg(k){ return '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">'+(IC[k]||IC.doc)+'</svg>'; }
+
+  function url(href){ return /^(https?:|mailto:)/.test(href) ? href : (href.indexOf('SP:')===0 ? href.slice(3) : B + href); }
+  function tgt(href, external){ return external ? ' target="_blank" rel="noopener"' : (/^mailto:/.test(href) ? '' : ' target="_top"'); }
+  var EXT = '<span class="sr"> (opens in a new tab)</span>';
+
+  // o: {h: href, n: name, t: type, i: icon, hint, isNew, ext}
+  function DO(list){
+    return '<ul class="do">' + list.map(function(o, i){
+      return '<li class="k-'+o.t+'"><a href="'+url(o.h)+'"'+tgt(o.h,o.ext)+'><span class="c">'+svg(o.i)+'</span><span class="tx"><span class="ord">'+(i+1)+' of '+list.length+'</span>'+o.n+(o.isNew?'<span class="new">New</span>':'')+(o.hint?'<span class="hint">'+o.hint+'</span>':'')+(o.ext?EXT:'')+'</span></a></li>';
+    }).join('') + '</ul>';
   }
-  // two-letter mark for the round buttons, from the first two words of the name
-  var AB = {'Rounds':'Ro','Loops':'Lo','Kahoots':'Ka','Pre-work':'PW','Mastery OS':'OS','Mastery Check':'MC','Muscle charts: I, O, A':'IOA','Email Dr. Rennie':'@','Free tutoring':'FT','Virtual Office':'VO','Study With Me':'SW','How to study':'HS','My weak areas':'WA','Practice exam':'PE','Grade calculator':'GC','Competency list':'CL','Competency packet':'CP','Cadaver videos':'CV','Histology help':'HH','Brain dumps':'BD','Recall cards':'RC'};
-  function ab(n){ if (AB[n]) return AB[n]; var w = n.replace(/[,:].*$/,'').split(/\s+/).filter(function(x){ return !/^(the|a|of|and|to|it|from)$/i.test(x); }); return ((w[0]||'')[0]+((w[1]||'')[0]||'')).toUpperCase(); }
-  // resource type decides the circle color (key shown above the sections)
-  function kind(n){
-    if (/videos/i.test(n)) return 'vid';
-    if (/^Walkthrough page|^Today/i.test(n)) return 'cls';
-    if (/Recall|Brain dumps|Mastery|Kahoots|games|Draw it/i.test(n)) return 'rec';
-    if (/Structure list|Lab sprints|Tissue chart|Atlas|Loops|Histology|Muscle charts|Rounds/i.test(n)) return 'lab';
-    if (/Competency|Practice exam|Grade|weak areas|How to study/i.test(n)) return 'exm';
-    if (/notes|packet|sheets|Pre-work/i.test(n)) return 'rd';
-    return 'hlp';
+  function PICK(list){
+    return '<ul class="pick">' + list.map(function(o){
+      return '<li class="k-'+o.t+'"><a href="'+url(o.h)+'"'+tgt(o.h,o.ext)+'><span class="c">'+svg(o.i)+'</span><span class="tx">'+o.n+(o.isNew?'<span class="new">New</span>':'')+(o.hint?'<span class="hint">'+o.hint+'</span>':'')+(o.ext?EXT:'')+'</span></a></li>';
+    }).join('') + '</ul>';
   }
-  function M(label, fn, from){
-    var h = '<li class="mods k-'+kind(label)+'" role="group" aria-label="'+label+', by module"><span class="ml">'+label+'</span>';
-    var cur = arguments[3] || MOD, pre = arguments[4] || 'M', nm = arguments[5] || 'module';
-    for (var n=(from||1); n<=5; n++){ var u = fn(n); u = u.indexOf('SP:')===0 ? u.slice(3) : B + u;
-      h += '<a href="'+u+'" target="_top"'+(n===cur?' aria-current="true"':'')+'>'+pre+(pre==='P'?['I','II','III','IV','V'][n-1]:n)+'<span class="sr">'+(n===cur?', current '+nm:'')+'</span></a>'; }
-    return h + '</li>';
+  function M(label, t, fn, curN, pre, nm){
+    var h = '<div class="mods k-'+t+'" role="group" aria-label="'+label+'"><span class="ml" aria-hidden="true">'+label+'</span>';
+    for (var n=1; n<=5; n++){
+      var lab = pre==='P' ? ROM[n-1] : n;
+      h += '<a href="'+url(fn(n))+'" target="_top"'+(n===curN?' aria-current="true"':'')+'><span aria-hidden="true">'+pre+lab+'</span><span class="sr">'+nm+' '+lab+(n===curN?', current':'')+'</span></a>';
+    }
+    return h + '</div>';
   }
-  function Q(n, cls, want, title, why, links){
-    return '<section class="q '+cls+'" aria-labelledby="q'+n+'"><div class="qhd"><span class="qn" aria-hidden="true">'+n+'</span><div><span class="want">'+want+'</span><h2 id="q'+n+'">'+title+'</h2></div></div><p class="why">'+why+'</p><ul class="ls">'+links+'</ul></section>';
+  function STEP(n, eb, title, why, when, dos, picks, extra){
+    return '<section class="step" id="s'+n+'" aria-labelledby="h'+n+'"><div><div class="shd"><span class="sn" aria-hidden="true">'+n+'</span><div><span class="eb">Step '+n+'</span><h2 id="h'+n+'">'+title+'</h2></div></div><p class="why">'+why+'</p><span class="when">'+when+'</span></div>'
+      + '<div><p class="rowl">Do these, in order</p>'+DO(dos)
+      + '<p class="rowl then">Then choose what helps</p>'+PICK(picks)+(extra||'')+'</div></section>';
   }
 
   // at a glance
   var g = '<li><span class="k">Today</span><span class="v">'+md(today)+'</span><span class="s">'+DAY[new Date(today+'T12:00:00').getDay()]+'</span></li>';
   g += '<li><span class="k">This week</span><span class="v">'+(before?'Starts Jan 18':after?'Term over':(cur.week==null?'Spring break':'Week '+cur.week))+'</span><span class="s"><a href="course-map.html" target="_top">Open the course map</a></span></li>';
-  g += '<li><span class="k">We are on</span><span class="v">Module '+MOD+'</span><span class="s">Materials below open to Module '+MOD+'</span></li>';
+  g += '<li><span class="k">We are on</span><span class="v">Module '+MOD+'</span><span class="s">Links below open to Module '+MOD+'</span></li>';
   if (ne){ var dd = gap(today, ne.date); g += '<li><span class="k">Next exam</span><span class="v">'+(dd===0?'Today':dd+(dd===1?' day':' days'))+'</span><span class="s">'+ne.name+', '+md(ne.date)+'</span></li>'; }
   document.getElementById('glance').innerHTML = g;
 
-  document.getElementById('qs').innerHTML =
-    Q(1,'', 'Want to', 'Prepare for class?', 'Learn the material before lecture or lab so you are ready to take part.',
-      (wday ? A('SP:'+wday.wp,'Walkthrough page, '+md(wday.date),true) : '') + A('bio004-videos.html','Lecture videos') + A('bio004-walkthrough-videos.html','Walkthrough videos') + A('bio004-notes.html','Course notes')
-      + A('SP:packets/BIO004-Unit'+UNIT+'-Lecture-Notes-Packet.pdf','Lecture notes packet, Unit '+UNIT,true)
-      + A('bio004-quick-access.html?cat=prework','Pre-work') + A('bio004-bluelink-videos.html','Cadaver videos'))
-  + Q(2,'t', 'Want to', 'Practice recall?', 'See what you can remember without looking. Pulling it from memory is what makes it stick.',
-      A('mastery-os-fall-2026.html#s-recall','Recall cards') + A('mastery-os-fall-2026.html#s-dumps','Brain dumps')
-      + A('bio004-mastery-check.html','Mastery Check') + A('mastery-os-fall-2026.html','Mastery OS')
-      + A('kahoots.html','Kahoots') + A('games.html','Anatomy games') + A('mastery-canvas.html','Draw it from memory'))
-  + Q(3,'g', 'Want to practice', 'Lab ID?', 'Name the structure before you check the answer.',
-      A('SP:lab-packets/practical-'+ROM[PRAC-1].toLowerCase()+'.html','Lab packet, Practical '+ROM[PRAC-1],true)
-      + A('SP:lab-packets/BIO004-Lab-Structure-List-All-Practicals.pdf','Structure list, all five practicals',true)
-      + A('lab-sprints.html','Lab sprints') + A('bio004-tissue-chart-practice.html','Tissue chart practice')
-      + A('https://drsrennie-stack.github.io/new-digital-atlas/','Digital Atlas',false,true)
-      + A('mastery-os-fall-2026.html#s-loops','Loops') + A('histology-help.html','Histology help')
-      + A('https://www.medmasterscollaborative.com/muscle-charts-i-o-a-inn','Muscle charts: I, O, A',false,true)
-      + A('https://drsrennie-stack.github.io/Rounds/index.html','Rounds',true,true)
-      + A('bio004-bluelink-videos.html','Cadaver videos')
-      + M('Lab packets, every practical', function(n){ return 'SP:lab-packets/practical-'+ROM[n-1].toLowerCase()+'.html'; }, 1, PRAC, 'P', 'practical')
-      + M('Fall structure lists, by module', function(n){ return 'module-'+n+'-structure-list.html'; }))
-  + Q(4,'m', 'Want to prepare for', 'The exam?', 'Find your gaps and spend your study time where you need it most.',
-      A('bio004-competency-packet.html','Competency list') + A('practice-lecture-exam.html','Practice exam') + A('grade-calculator.html','Grade calculator')
-      + A('mastery-os-fall-2026.html#s-weak','My weak areas') + A('bio004-study-process.html','How to study'))
-  + Q(5,'g', 'Want to study', 'On paper?', 'You get a paper copy of each of these in class. If you need another, print it again here.',
-      A('BIO004-Fall2026-Competency-Packet.pdf','Competency packet')
-      + A('SP:packets/BIO004-Unit'+UNIT+'-Lecture-Notes-Packet.pdf','Lecture notes, Unit '+UNIT,true)
-      + A('SP:packets/BIO004-Unit'+UNIT+'-Note-Sheet-Packet.pdf','Note sheets, Unit '+UNIT,true)
-      + A('SP:lab-packets/BIO004-Practical-'+ROM[PRAC-1]+'-Lab-Packet.pdf','Lab packet, Practical '+ROM[PRAC-1],true)
-      + A('SP:lab-packets/BIO004-Lab-Structure-List-All-Practicals.pdf','Structure list, all five practicals',true)
-      + A('lecture-sheets.html?m='+MOD,'Lecture sheets, Module '+MOD)
-      + M('Lecture notes', function(n){ return 'SP:packets/BIO004-Unit'+n+'-Lecture-Notes-Packet.pdf'; }, 1, UNIT, 'U', 'unit')
-      + M('Note sheets', function(n){ return 'SP:packets/BIO004-Unit'+n+'-Note-Sheet-Packet.pdf'; }, 1, UNIT, 'U', 'unit')
-      + M('Lab packets', function(n){ return 'SP:lab-packets/BIO004-Practical-'+ROM[n-1]+'-Lab-Packet.pdf'; }, 1, PRAC, 'P', 'practical')
-      + M('Lecture sheets', function(n){ return 'lecture-sheets.html?m='+n; }))
-  + Q(6,'t', 'Need', 'Help with something?', 'Office hours are listed in your syllabus. Open lab and tutoring are below.',
-      A('mailto:srennie@solano.edu','Email Dr. Rennie') + A('study-session-signup.html','Study With Me')
-      + A('virtual-office.html','Virtual Office') + A('https://solano.edu/centers/astc/index.php','Free tutoring',false,true));
+  var LP = 'SP:lab-packets/practical-'+ROM[PRAC-1].toLowerCase()+'.html';
+  var SL = 'SP:lab-packets/BIO004-Lab-Structure-List-All-Practicals.pdf';
 
-  var mods = ''; for (var n=1;n<=5;n++) mods += '<li><a href="'+B+'course-materials.html#mod-'+n+'" target="_top"><span class="tx">Module '+n+(n===MOD?' <span class="now">Now</span>':'')+'</span><span class="ar" aria-hidden="true">&#8594;</span></a></li>';
-  document.getElementById('foot').innerHTML =
-    '<section aria-labelledby="f1"><h2 id="f1">Quick links</h2><ul class="ls">'
-      + '<li><a href="course-map.html" target="_top"><span class="tx">This week (course map)</span><span class="ar" aria-hidden="true">&#8594;</span></a></li>'
-      + A('today.html','Today: the one thing to do now') + A('bio004-day-review.html','What I got done today')
-      + A('mailto:srennie@solano.edu','Contact Dr. Rennie') + '</ul></section>'
-    + '<section aria-labelledby="f2"><h2 id="f2">Modules</h2><ul class="ls">'+mods+'</ul></section>'
-    + '<section aria-labelledby="f3"><h2 id="f3">More help</h2><ul class="ls">'
-      + A('bio004-study-process.html','How to study, step by step') + A('course-materials.html','All course materials')
-      + A('bio004-blog.html','Short reads from Dr. Rennie') + A('about-this-course.html','About this course')
-      + A('https://openstax.org/details/books/anatomy-and-physiology-2e','OpenStax reference',false,true)
-      + A('digital-device-policy-agreement.html','Device policy') + '</ul></section>';
+  document.getElementById('steps').innerHTML =
+    STEP(1, 'Step 1', 'Prepare for class', 'Learn the material <b>before</b> lecture or lab so you are ready to <b>take part</b>.', 'Before class',
+      (wday ? [{h:'SP:'+wday.wp, n:'Walkthrough page, '+wd(wday.date)+' '+md(wday.date), t:'cls', i:'cal', hint:'Slides and worksheet for class', isNew:true}] : [])
+      .concat([
+        {h:'bio004-videos.html', n:'Lecture videos', t:'vid', i:'play', hint:'Watch before class'},
+        {h:'SP:packets/BIO004-Unit'+UNIT+'-Lecture-Notes-Packet.pdf', n:'Lecture notes, Unit '+UNIT, t:'rd', i:'doc', hint:'Follow along as you watch', isNew:true}
+      ]),
+      [ {h:'bio004-quick-access.html?cat=prework', n:'Pre-work', t:'rd', i:'task'},
+        {h:'bio004-notes.html', n:'Course notes', t:'rd', i:'book', hint:'Online version'},
+        {h:'bio004-walkthrough-videos.html', n:'Walkthrough videos', t:'vid', i:'play', hint:'Missed class?'},
+        {h:'bio004-bluelink-videos.html', n:'Cadaver videos', t:'vid', i:'cam'} ])
+  + STEP(2, 'Step 2', 'Practice recall', 'See what you can remember <b>without looking</b>. Pulling it <b>from memory</b> is what makes it stick.', 'After class, a little each day',
+      [ {h:'mastery-os-fall-2026.html#s-dumps', n:'Brain dumps', t:'rec', i:'pen', hint:'Write it all down, then check'},
+        {h:'mastery-os-fall-2026.html#s-recall', n:'Recall cards', t:'rec', i:'cards', hint:'Answer before you flip'} ],
+      [ {h:'bio004-mastery-check.html', n:'Mastery Check', t:'rec', i:'check'},
+        {h:'mastery-os-fall-2026.html', n:'Mastery OS', t:'rec', i:'grid'},
+        {h:'kahoots.html', n:'Kahoots', t:'rec', i:'quiz'},
+        {h:'games.html', n:'Anatomy games', t:'rec', i:'game'},
+        {h:'mastery-canvas.html', n:'Draw it from memory', t:'rec', i:'pen'} ])
+  + STEP(3, 'Step 3', 'Practice lab ID', '<b>Name the structure</b> before you check the answer.', 'Before lab and each practical',
+      [ {h:LP, n:'Lab packet, Practical '+ROM[PRAC-1], t:'lab', i:'clip', hint:'What you will ID next', isNew:true},
+        {h:SL, n:'Structure list', t:'lab', i:'list', hint:'All five practicals', isNew:true} ],
+      [ {h:'lab-sprints.html', n:'Lab sprints', t:'lab', i:'target'},
+        {h:'bio004-tissue-chart-practice.html', n:'Tissue chart practice', t:'lab', i:'table'},
+        {h:'https://drsrennie-stack.github.io/new-digital-atlas/', n:'Digital Atlas', t:'lab', i:'map', ext:true},
+        {h:'mastery-os-fall-2026.html#s-loops', n:'Loops', t:'lab', i:'loop'},
+        {h:'histology-help.html', n:'Histology help', t:'lab', i:'lens'},
+        {h:'https://www.medmasterscollaborative.com/muscle-charts-i-o-a-inn', n:'Muscle charts: I, O, A', t:'lab', i:'table', ext:true},
+        {h:'https://drsrennie-stack.github.io/Rounds/index.html', n:'Rounds', t:'lab', i:'pulse', isNew:true, ext:true},
+        {h:'bio004-bluelink-videos.html', n:'Cadaver videos', t:'vid', i:'cam'} ],
+      M('Lab packet for any practical', 'lab', function(n){ return 'SP:lab-packets/practical-'+ROM[n-1].toLowerCase()+'.html'; }, PRAC, 'P', 'Practical')
+      + M('Fall structure lists, by module', 'lab', function(n){ return 'module-'+n+'-structure-list.html'; }, MOD, 'M', 'Module'))
+  + STEP(4, 'Step 4', 'Prepare for the exam', 'Find your <b>gaps</b> and spend your study time where you <b>need it most</b>.', 'Before each midterm and the final',
+      [ {h:'bio004-competency-packet.html', n:'Competency list', t:'exm', i:'list', hint:'Can you explain each one?'},
+        {h:'practice-lecture-exam.html', n:'Practice exam', t:'exm', i:'clip', hint:'Take it closed-book'} ],
+      [ {h:'mastery-os-fall-2026.html#s-weak', n:'My weak areas', t:'exm', i:'bars'},
+        {h:'bio004-study-process.html', n:'How to study', t:'exm', i:'steps'},
+        {h:'grade-calculator.html', n:'Grade calculator', t:'exm', i:'calc'} ]);
+
+  // anytime columns
+  function LS(href, name, ext){ return '<li><a href="'+url(href)+'"'+tgt(href,ext)+'><span class="tx">'+name+(ext?EXT:'')+'</span><span class="ar" aria-hidden="true">'+(ext?'&#8599;':'&#8594;')+'</span></a></li>'; }
+  var mods = ''; for (var n=1;n<=5;n++) mods += '<li><a href="'+B+'course-materials.html#mod-'+n+'" target="_top"><span class="tx">Module '+n+(n===MOD?'<span class="now">Now</span>':'')+'</span><span class="ar" aria-hidden="true">&#8594;</span></a></li>';
+  document.getElementById('cols').innerHTML =
+    '<section class="col" aria-labelledby="c1"><h3 id="c1">Print a copy</h3><p class="why">You get a <b>paper copy</b> of each of these in class. Lost it? Print it again here.</p>'
+      + PICK([
+        {h:'BIO004-Fall2026-Competency-Packet.pdf', n:'Competency packet', t:'rd', i:'print'},
+        {h:'SP:packets/BIO004-Unit'+UNIT+'-Note-Sheet-Packet.pdf', n:'Note sheets, Unit '+UNIT, t:'rd', i:'print', isNew:true},
+        {h:'SP:lab-packets/BIO004-Practical-'+ROM[PRAC-1]+'-Lab-Packet.pdf', n:'Lab packet, Practical '+ROM[PRAC-1], t:'rd', i:'print', isNew:true},
+        {h:'lecture-sheets.html?m='+MOD, n:'Lecture sheets, Module '+MOD, t:'rd', i:'print'} ])
+      + M('Lecture notes', 'rd', function(n){ return 'SP:packets/BIO004-Unit'+n+'-Lecture-Notes-Packet.pdf'; }, UNIT, 'U', 'Lecture notes, Unit')
+      + M('Note sheets', 'rd', function(n){ return 'SP:packets/BIO004-Unit'+n+'-Note-Sheet-Packet.pdf'; }, UNIT, 'U', 'Note sheets, Unit')
+      + M('Lab packets', 'rd', function(n){ return 'SP:lab-packets/BIO004-Practical-'+ROM[n-1]+'-Lab-Packet.pdf'; }, PRAC, 'P', 'Lab packet, Practical')
+      + M('Lecture sheets', 'rd', function(n){ return 'lecture-sheets.html?m='+n; }, MOD, 'M', 'Lecture sheets, Module')
+    + '</section>'
+    + '<section class="col t" aria-labelledby="c2"><h3 id="c2">Get help</h3><p class="why"><b>Office hours</b> are in your syllabus. Tutoring and study sessions are below.</p>'
+      + PICK([
+        {h:'mailto:srennie@solano.edu', n:'Email Dr. Rennie', t:'hlp', i:'mail'},
+        {h:'study-session-signup.html', n:'Study With Me', t:'hlp', i:'people'},
+        {h:'virtual-office.html', n:'Virtual Office', t:'hlp', i:'screen'},
+        {h:'https://solano.edu/centers/astc/index.php', n:'Free tutoring', t:'hlp', i:'help', ext:true} ])
+    + '</section>'
+    + '<section class="col g" aria-labelledby="c3"><h3 id="c3">Quick links</h3><ul class="ls">'
+      + LS('SP:course-map.html','This week (course map)') + LS('today.html','Today: the one thing to do now') + LS('bio004-day-review.html','What I got done today')
+      + LS('course-materials.html','All course materials') + LS('bio004-blog.html','Short reads from Dr. Rennie') + LS('about-this-course.html','About this course')
+      + LS('https://openstax.org/details/books/anatomy-and-physiology-2e','OpenStax reference',true) + LS('digital-device-policy-agreement.html','Device policy')
+      + '</ul><h3 style="margin-top:22px">Modules</h3><ul class="ls">'+mods+'</ul></section>';
 })();
 </script>
 <script>
