@@ -24,7 +24,7 @@ IPA = {
  "peritoneum": "pˌɛɹɪtənˈiːəm", "peritoneal": "pˌɛɹɪtənˈiːəl", "suprarenal": "sˌuːpɹəɹˈiːnəl",
  "phalangeal": "fəlˈændʒiəl", "occipital": "ɑːksˈɪpɪɾəl", "organismal": "ˌɔːɹɡənˈɪzməl",
  "coronal": "kəɹˈoʊnəl", "meninges": "mənˈɪndʒiːz", "epithelial": "ˌɛpɪθˈiːliəl", "serous": "sˈɪɹəs",
- "mediastinal": "mˌiːdiəstˈaɪnəl", "hypogastric": "hˌaɪpəɡˈæstɹɪk", "phlebotomist": "flɪbˈɑːɾəmɪst",
+ "mediastinal": "mˌiːdiəstˈaɪnəl", "hypogastric": "hˌaɪpəɡˈæstɹɪk", "phlebotomist": "flɪbˈɑːɾəmɪst", "biopsy": "bˈaɪɑːpsi",
 }
 WORD = re.compile(r"[A-Za-z]+")
 
