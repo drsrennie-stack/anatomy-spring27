@@ -12,13 +12,55 @@ h1{font-weight:300;font-size:100px;line-height:1;margin:14px 0 26px;letter-spaci
 .sub{font-size:28px;font-weight:600;color:#ECEFF4}
 .sub span{color:#B8924A}
 </style></head><body><div class="c"><svg id="s" width="1200" height="668"></svg>
-<div class="t"><div class="sq"></div><div class="eb">BIO 004 · Solano</div><h1>Human<br>Anatomy</h1><div class="rule"></div><div class="sub">Spring 2027 <span>·</span> Section <span id="sec"></span></div></div></div>
+<div class="t"><div class="sq"></div><div class="eb" id="eb">BIO 004 · Solano</div><h1 id="h1">Human<br>Anatomy</h1><div class="rule"></div><div class="sub">Spring 2027 <span>·</span> Section <span id="sec"></span></div></div></div>
 <script>
-const q=new URLSearchParams(location.search),motif=q.get('m'),sec=q.get('sec');document.getElementById('sec').textContent=sec;
+const q=new URLSearchParams(location.search),motif=q.get('m'),sec=q.get('sec');document.getElementById('sec').textContent=sec;if(q.get('eb'))document.getElementById('eb').textContent=q.get('eb');if(q.get('t'))document.getElementById('h1').innerHTML=q.get('t');if(q.get('secLabel'))document.querySelector('.sub').innerHTML='Spring 2027 <span>·</span> '+q.get('secLabel');
 const S=document.getElementById('s'),NS='http://www.w3.org/2000/svg';
 function el(t,a){const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);S.appendChild(e);return e}
 let seed=7;function rnd(){seed=(seed*16807)%2147483647;return seed/2147483647}
-if(motif==='osteon'){
+if(motif==='ecg'){
+ const base=360;let d='M640 '+base;const beat=[[0,0],[30,0],[40,-18],[52,0],[70,0],[78,14],[90,-190],[102,60],[112,0],[150,0],[175,-40],[205,0],[240,0]];
+ for(let x0=640;x0<1200;x0+=240){beat.forEach(([dx,dy])=>{d+=' L'+(x0+dx)+' '+(base+dy)})}
+ for(let gx=640;gx<1200;gx+=40)el('line',{x1:gx,y1:0,x2:gx,y2:668,stroke:'#ECEFF4','stroke-opacity':.05});for(let gy=0;gy<668;gy+=40)el('line',{x1:640,y1:gy,x2:1200,y2:gy,stroke:'#ECEFF4','stroke-opacity':.05});
+ el('path',{d,fill:'none',stroke:'#C2734D','stroke-width':10,'stroke-opacity':.25,'stroke-linejoin':'round'});el('path',{d,fill:'none',stroke:'#B8924A','stroke-width':3.5,'stroke-linejoin':'round'});
+ // action potential, small, lower right
+ let ap='M760 600';[[0,0],[40,0],[55,-10],[70,-150],[85,-140],[110,15],[140,8],[200,0]].forEach(([dx,dy])=>ap+=' L'+(760+dx)+' '+(600+dy));el('path',{d:ap,fill:'none',stroke:'#ECEFF4','stroke-opacity':.35,'stroke-width':2});
+} else if(motif==='scalpel'){
+ const G=document.createElementNS(NS,'g');G.setAttribute('transform','translate(900 334) rotate(-32)');S.appendChild(G);
+ const add=(t,a)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);G.appendChild(e);return e};
+ // soft glow line (incision) under the blade
+ el('path',{d:'M640 600 C 760 560, 860 540, 980 520',stroke:'#C2734D','stroke-width':2,'stroke-opacity':.45,fill:'none','stroke-dasharray':'2 10','stroke-linecap':'round'});
+ // handle
+ add('rect',{x:-40,y:-18,width:360,height:36,rx:10,fill:'#0B1530',stroke:'#B8924A','stroke-width':3});
+ add('rect',{x:-30,y:-8,width:250,height:16,rx:6,fill:'none',stroke:'#B8924A','stroke-opacity':.5,'stroke-width':1.5});
+ for(let x=-20;x<210;x+=12)add('line',{x1:x,y1:-6,x2:x+6,y2:6,stroke:'#B8924A','stroke-opacity':.55,'stroke-width':1.5});
+ add('text',{x:250,y:6,fill:'#B8924A','font-family':'DM Sans','font-size':14,'font-weight':700,'letter-spacing':'2'}).textContent='No. 4';
+ // blade fitting
+ add('path',{d:'M-40 -12 L-70 -10 L-70 10 L-40 12 Z',fill:'#0B1530',stroke:'#B8924A','stroke-width':2.5});
+ // blade (#22 style, curved belly)
+ add('path',{d:'M-70 -10 L-300 -8 L-348 4 C -320 30, -240 44, -170 34 C -130 28, -95 18, -70 10 Z',fill:'#ECEFF4','fill-opacity':.10,stroke:'#ECEFF4','stroke-width':3,'stroke-linejoin':'round'});
+ add('path',{d:'M-344 7 C -318 30, -240 42, -170 32',stroke:'#C2734D','stroke-width':3,fill:'none'});
+ add('path',{d:'M-90 -4 L-150 -5',stroke:'#ECEFF4','stroke-opacity':.5,'stroke-width':2,'stroke-linecap':'round'});
+ // sparkle at tip
+ for(const [dx,dy,r] of [[-358,4,3],[-376,-12,1.6],[-372,20,1.6]])add('circle',{cx:dx,cy:dy,r,fill:'#B8924A'});
+ for(let i=0;i<30;i++)el('circle',{cx:600+rnd()*600,cy:rnd()*668,r:1+rnd()*1.8,fill:'#ECEFF4','fill-opacity':.12});
+} else if(motif==='cards'){
+ const v=q.get('v')==='b';
+ const cards=v?[[930,300,-14],[960,320,-4],[990,330,8]]:[[900,330,10],[940,320,-2],[985,300,-12]];
+ cards.forEach(([x,y,r],i)=>{const g=document.createElementNS(NS,'g');g.setAttribute('transform',`translate(${x} ${y}) rotate(${r})`);S.appendChild(g);
+  const a=(t,o)=>{const e=document.createElementNS(NS,t);for(const k in o)e.setAttribute(k,o[k]);g.appendChild(e);return e};
+  a('rect',{x:-150,y:-95,width:300,height:190,rx:14,fill:'#0B1530',stroke:i===2?'#B8924A':'#C2734D','stroke-width':i===2?3:2,'stroke-opacity':i===2?1:.6});
+  if(i===2){a('rect',{x:-120,y:-60,width:120,height:10,rx:5,fill:'#B8924A'});a('rect',{x:-120,y:-30,width:200,height:6,rx:3,fill:'#ECEFF4','fill-opacity':.4});a('rect',{x:-120,y:-14,width:170,height:6,rx:3,fill:'#ECEFF4','fill-opacity':.4});a('rect',{x:-120,y:2,width:185,height:6,rx:3,fill:'#ECEFF4','fill-opacity':.4});
+   a('circle',{cx:105,cy:55,r:18,fill:'none',stroke:'#C2734D','stroke-width':3});a('path',{d:'M96 55 L103 62 L115 48',stroke:'#C2734D','stroke-width':3,fill:'none','stroke-linecap':'round'});}});
+ // spaced-recall timeline: growing gaps
+ const xs=v?[640,680,750,860,1040]:[640,690,770,890,1080];el('line',{x1:620,y1:560,x2:1180,y2:560,stroke:'#ECEFF4','stroke-opacity':.2,'stroke-width':2});
+ xs.forEach((x,i)=>{el('circle',{cx:x,cy:560,r:9-i,fill:i===xs.length-1?'#C2734D':'#B8924A'});if(i)el('path',{d:`M${xs[i-1]} 545 Q ${(xs[i-1]+x)/2} ${520-i*6} ${x} 545`,stroke:'#B8924A','stroke-opacity':.5,'stroke-width':1.5,fill:'none'})});
+ for(let i=0;i<30;i++)el('circle',{cx:600+rnd()*600,cy:rnd()*668,r:1+rnd()*1.8,fill:'#ECEFF4','fill-opacity':.12});
+} else if(motif==='lung'){
+ function br(x,y,a,len,w,dp){if(dp<0||len<6)return;const x2=x+len*Math.cos(a),y2=y+len*Math.sin(a);el('line',{x1:x,y1:y,x2,y2,stroke:dp>4?'#C2734D':'#B8924A','stroke-opacity':.4+.1*dp,'stroke-width':w,'stroke-linecap':'round'});if(dp===0){el('circle',{cx:x2,cy:y2,r:4,fill:'#C2734D','fill-opacity':.7})}br(x2,y2,a+.42+rnd()*.15,len*.74,w*.7,dp-1);br(x2,y2,a-.42-rnd()*.15,len*.74,w*.7,dp-1)}
+ el('line',{x1:940,y1:0,x2:940,y2:200,stroke:'#C2734D','stroke-width':22,'stroke-linecap':'round','stroke-opacity':.9});for(let y=20;y<190;y+=24)el('line',{x1:926,y1:y,x2:954,y2:y,stroke:'#0B1530','stroke-width':4});
+ br(940,200,2.0,105,16,7);br(940,200,1.14,105,16,7);
+} else if(motif==='osteon'){
  // cluster of osteons on the right
  const os=[[880,330,230],[1150,90,150],[1130,600,170],[690,620,120],[700,40,100]];
  os.forEach(([cx,cy,R],i)=>{
