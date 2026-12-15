@@ -7,15 +7,15 @@
 <meta name="description" content="Home for BIO 004 Human Anatomy at Solano Community College, Spring 2027. Five units, eighteen weeks, one body. Start at the Learning Guide or this week's course map.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;700&family=Lora:ital@1&family=Plus+Jakarta+Sans:wght@200;300;500;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Plus+Jakarta+Sans:wght@200;300;400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 :root{
-  --navy:#0B1530; --navy-deep:#060A18; --navy-tint:#ECEFF4;
-  --maroon:#8B3A2E; --maroon-hover:#6E2D24;
-  --terra:#C2734D; --terra-dark:#A0522D; --gold:#B8924A;
-  --white:#FFFFFF; --gray:#4A5A63; --rule:#E1E4E9;
+  --navy:#1B1B1D; --navy-deep:#1B1B1D; --navy-tint:#F4F4F5;
+  --maroon:#8B3A2E; --maroon-hover:#6F2D23;
+  --terra:#AD4D3F; --terra-dark:#8B3A2E; --gold:#C9A14A;
+  --white:#FFFFFF; --gray:#4A4A4F; --rule:#E5E5E7;
   --jak:'Plus Jakarta Sans',system-ui,-apple-system,'Segoe UI',sans-serif;
-  --dm:'DM Sans',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --dm:'Plus Jakarta Sans',system-ui,-apple-system,'Segoe UI',sans-serif;
   --ease:cubic-bezier(.2,.7,.1,1);
   color-scheme:light;
 }
@@ -42,7 +42,7 @@ a:hover{color:var(--maroon)}
 /* ---------- HERO (plays like an opening title) ---------- */
 .hero{position:relative;min-height:min(100vh,940px);display:grid;place-items:center;text-align:center;padding:64px 0 40px}
 .rings{width:min(260px,62vw);height:auto;display:block;margin:0 auto 28px;overflow:visible}
-.rings circle.r{stroke:#B8924A;stroke-width:2.5;transform-origin:150px 150px;transform:rotate(-90deg)}
+.rings circle.r{stroke:#C9A14A;stroke-width:2.5;transform-origin:150px 150px;transform:rotate(-90deg)}
 .rings .lbl{font:700 10.5px var(--dm);letter-spacing:.2em;text-transform:uppercase}
 .rings .core{transform-origin:150px 150px}
 .hero h1{font-family:var(--jak);font-weight:200;font-size:clamp(48px,10vw,124px);line-height:.98;letter-spacing:-.035em;margin:0}
@@ -145,7 +145,7 @@ a:hover{color:var(--maroon)}
 .day ol{margin:0;padding:0;list-style:none;counter-reset:s}
 .day li{counter-increment:s;display:flex;gap:14px;padding:10px 0;border-top:1px solid var(--rule);font-weight:300}
 .day li::before{content:counter(s,decimal-leading-zero);font-family:var(--jak);font-weight:500;font-size:14px;color:var(--c);min-width:22px;padding-top:2px}
-.note{text-align:center;font-family:'Lora',Georgia,serif;font-style:italic;color:var(--gray);margin:28px 0 0}
+.note{text-align:center;font-family:'Cormorant Garamond',Georgia,serif;font-style:normal;color:var(--gray);margin:28px 0 0}
 
 /* drawing scene */
 .draw{display:grid;grid-template-columns:1.1fr 1fr;gap:56px;align-items:center}
@@ -225,7 +225,79 @@ footer p{margin:4px 0}
   .track span[aria-hidden]{display:none}
   .ticker{-webkit-mask-image:none;mask-image:none}
 }
+
+/* ===== Launch Studio brand, minimal (Spring 2027 restyle) ===== */
+:root{--ink:#1B1B1D;--ox:#8B3A2E;--ox-dk:#6F2D23;--gold:#C9A14A;--champ:#D9BC82;--line:#E5E5E7;--grey:#4A4A4F;
+  --serif:'Cormorant Garamond',Georgia,'Times New Roman',serif}
+body{font-family:var(--jak);font-size:16px;color:var(--ink)}
+.eyebrow{font-family:var(--jak);letter-spacing:.28em;color:var(--ox)}
+.hero h1{font-weight:800;letter-spacing:-.035em;font-size:clamp(46px,8.4vw,104px)}
+.hero h1 b{font-family:var(--serif);font-weight:500;letter-spacing:0;font-size:1.1em;color:var(--ox)}
+.tagline{font-weight:600;font-size:clamp(18px,2.2vw,24px)}
+.tagline .d,.tagline .n{color:var(--ink);font-weight:600}
+.tagline .k{font-family:var(--serif);font-weight:500;font-size:1.2em;color:var(--ox)}
+.rule{width:48px;height:1px;border:0;background:var(--gold);margin:26px auto}
+.ctas{gap:16px;margin-top:8px}
+.cta,.link{width:auto;height:auto;min-height:48px;border-radius:0;padding:14px 26px;flex-direction:row;gap:10px;
+  font:700 13px/1.2 var(--jak);letter-spacing:.16em;text-transform:uppercase;text-decoration:none;transition:background 200ms ease,color 200ms ease}
+.cta{background:var(--ox);color:#fff;border:1px solid var(--ox)}
+.cta::before,.cta .arr{display:none}
+.cta br{display:none}
+.cta:hover{background:var(--ox-dk);transform:none;box-shadow:none}
+.link{color:var(--ink);border:1px solid var(--ink)}
+.link span{color:var(--ox)}
+.link:hover{background:var(--ink);color:#fff}
+.link:hover span{color:var(--champ)}
+.now{border-color:var(--line)}
+.now .k{color:var(--ox);letter-spacing:.24em}
+.now .v{font-weight:600}
+.now .c{font-family:var(--serif);font-weight:500;font-size:20px;color:var(--ox)}
+.statement{font-weight:800;letter-spacing:-.025em;font-size:clamp(38px,6.4vw,84px)}
+.statement .t,.statement .g{color:var(--ink);font-weight:800}
+.statement .m{font-family:var(--serif);font-weight:500;letter-spacing:0;font-size:1.1em;color:var(--ox)}
+.lede{font-weight:400;font-size:17px;color:var(--grey)}
+.stats li,.stats li:nth-child(n){border-top:1px solid var(--line)}
+.stats .num{font-weight:800;color:var(--ox);font-size:clamp(48px,6.4vw,80px)}
+.stats .lab{color:var(--grey)}
+.ticker{border-color:var(--line)}
+.track span{font-weight:800;letter-spacing:-.03em}
+.track span:nth-child(n){color:var(--ink);font-weight:800}
+.track span:nth-child(4n+3){font-family:var(--serif);font-weight:500;letter-spacing:0;color:var(--ox)}
+.track i{color:var(--gold)}
+.h2{font-weight:800;letter-spacing:-.03em;font-size:clamp(32px,4.4vw,52px)}
+.h2 b{font-family:var(--serif);font-weight:500;letter-spacing:0;font-size:1.1em;color:var(--ox)}
+.sub{color:var(--grey)}
+.tl-line{height:1px;top:10px;background:var(--line)}
+.tl-line i{background:var(--gold)}
+.unit .dot{border-width:1px;border-color:var(--ox);background:#fff}
+.unit.here .dot{background:var(--ox)}
+.unit.here .dot::after{border-color:var(--ox)}
+.unit .no{font-weight:800;color:var(--ox);font-size:48px}
+.unit h3{font-weight:700;font-size:18px}
+.unit p{font-weight:400;color:var(--grey)}
+.unit .ex{color:var(--ox)}
+.unit .tag{border-radius:0;background:var(--ox)}
+.pracs{border-color:var(--line)}
+.pracs .pl{color:var(--ox);letter-spacing:.24em}
+.pracs b{font-weight:800;color:var(--ox)}
+.door a{border:0;border-top:1px solid var(--line);border-radius:0;padding:28px 0 0;box-shadow:none;background:transparent}
+.door a:hover{transform:none;box-shadow:none}
+.door a:hover h3{color:var(--ox)}
+.door .ix{font-weight:800;color:var(--ox)}
+.door h3{font-weight:700;font-size:21px;transition:color 200ms ease}
+.door p{font-weight:400;color:var(--grey);font-size:15px}
+.door .go{font-weight:700;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--ox)}
+.affirm .qm{color:var(--gold);font-family:var(--serif);font-weight:600}
+.affirm .ak{color:var(--ox);letter-spacing:.28em}
+.affirm blockquote{font-family:var(--serif);font-weight:500;font-size:clamp(24px,3vw,34px);letter-spacing:0;line-height:1.25}
+.affirm blockquote::after{width:48px;height:1px;background:var(--gold)}
+.affirm button,.affirm-on{font-family:var(--jak);color:var(--ox)}
+.motion-toggle{border-color:var(--line);color:var(--ink)}
+.motion-toggle:hover{background:var(--ink);border-color:var(--ink)}
+:focus-visible{outline-color:var(--ox)}
+footer{border-color:var(--line)}
 </style>
+<style id="ls-brand">/* Launch Studio brand: bold headlines, upright serif accent, no italics anywhere */em,cite,dfn,address,var{font-style:normal}em{font-weight:600}h1{font-weight:800!important;letter-spacing:-.03em!important}h2{font-weight:700!important;letter-spacing:-.02em}.ls-acc{font-family:"Cormorant Garamond",Georgia,"Times New Roman",serif;font-weight:500;letter-spacing:0;font-size:1.1em;color:#8B3A2E}</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to main content</a>
@@ -247,14 +319,14 @@ footer p{margin:4px 0}
       </div>
     </section>
     <svg class="rings" viewBox="0 0 300 300" role="img" aria-labelledby="ringsT">
-      <title id="ringsT">Four filled rings in navy, terra cotta, navy and maroon, edged in gold, one inside the next around a round nucleus, like a colored cell: cell, tissue, organ and organ system, the levels of structural organization that build a whole body.</title>
-      <circle class="r" cx="150" cy="150" r="140" fill="#0B1530" style="--len:880;--d:.15s"/>
-      <circle class="r" cx="150" cy="150" r="108" fill="#A0522D" style="--len:679;--d:.35s"/>
-      <circle class="r" cx="150" cy="150" r="76"  fill="#0B1530" style="--len:478;--d:.55s"/>
-      <circle class="r" cx="150" cy="150" r="44"  fill="#8B3A2E" style="--len:277;--d:.75s"/>
+      <title id="ringsT">Four filled rings in charcoal and oxblood, edged in gold, one inside the next around a round nucleus, like a colored cell: cell, tissue, organ and organ system, the levels of structural organization that build a whole body.</title>
+      <circle class="r" cx="150" cy="150" r="140" fill="#1B1B1D" style="--len:880;--d:.15s"/>
+      <circle class="r" cx="150" cy="150" r="108" fill="#8B3A2E" style="--len:679;--d:.35s"/>
+      <circle class="r" cx="150" cy="150" r="76"  fill="#3A3A3E" style="--len:478;--d:.55s"/>
+      <circle class="r" cx="150" cy="150" r="44"  fill="#6F2D23" style="--len:277;--d:.75s"/>
       <g class="core" style="--d:2.1s">
         <circle cx="150" cy="150" r="19" fill="#FFFFFF"/>
-        <circle cx="155" cy="146" r="6" fill="#B8924A"/>
+        <circle cx="155" cy="146" r="6" fill="#C9A14A"/>
       </g>
       <text class="lbl" x="150" y="28"  text-anchor="middle" fill="#FFFFFF" style="--d:2.3s">System</text>
       <text class="lbl" x="150" y="60"  text-anchor="middle" fill="#FFFFFF" style="--d:2.4s">Organ</text>
@@ -265,8 +337,9 @@ footer p{margin:4px 0}
     <h1><span class="w seq" style="--d:.55s">The</span> <span class="w seq" style="--d:.7s">human</span> <b class="w seq" style="--d:.85s">body.</b></h1>
     <p class="tagline seq" style="--d:1.35s"><span class="d">See it.</span> <span class="n">Draw it.</span> <span class="k">Know it.</span></p>
     <p class="byline seq" style="--d:1.6s">Solano Community College · Dr. Sharilyn Rennie</p>
+    <hr class="rule seq" style="--d:1.7s" aria-hidden="true">
     <div class="ctas seq" style="--d:1.9s">
-      <a class="cta" href="learning-guide.html" target="_top"><span>Open the<br>Learning Guide</span><span class="arr" aria-hidden="true">&rarr;</span></a>
+      <a class="cta" href="learning-guide.html" target="_top"><span>Open the Learning Guide</span></a>
       <a class="link" href="course-map.html" target="_top">This week's course map <span aria-hidden="true">&rarr;</span></a>
     </div>
     <span class="scrollcue" aria-hidden="true"></span>
@@ -282,7 +355,7 @@ footer p{margin:4px 0}
   <!-- Scene 1: the numbers -->
   <section class="scene" aria-labelledby="s1">
     <div class="wrap">
-      <h2 class="statement rv" id="s1"><span class="t">Eighteen weeks.</span><br><span class="m">Five units.</span><br><span class="g">One body.</span></h2>
+      <h2 class="statement rv" id="s1"><span class="t">Eighteen weeks.</span><br><span class="t">Five units.</span><br><span class="m">One body.</span></h2>
       <p class="lede rv" style="--d:.15s">You will learn the structure of the human body from the smallest cell to whole organ systems, one unit at a time, with a lab practical and a lecture exam to close each one.</p>
       <ul class="stats">
         <li class="rv" style="--d:0s"><span class="num" data-n="18">18</span><span class="lab">weeks, January 20 to May 26</span></li>
@@ -329,23 +402,23 @@ footer p{margin:4px 0}
     <div class="wrap draw">
       <div>
         <p class="eyebrow rv">How you will learn</p>
-        <h2 class="statement rv" id="s4"><span class="g">Given,</span><br><span class="m">not Googled.</span></h2>
-        <p class="lede rv" style="--d:.15s">Anatomy sticks when you build it yourself. You will sketch and label structures on drawing sheets, then pull it all back from memory in a brain dump at the end of class. If you can draw it, you know it.</p>
+        <h2 class="statement rv" id="s4"><span class="g">If you can draw it,</span><br><span class="m">you know it.</span></h2>
+        <p class="lede rv" style="--d:.15s">Anatomy sticks when you build it yourself. You will sketch and label structures on drawing sheets, then pull it all back from memory in a brain dump at the end of class. That is how it moves from the page into your long-term memory.</p>
       </div>
       <svg class="sketch" id="sketch" viewBox="-80 0 560 400" role="img" aria-labelledby="skT">
         <title id="skT">A hand-drawn style sketch of a simple cell: an outer membrane, a nucleus with a nucleolus, and a few organelles, each with a label line, the kind of drawing students make on a drawing sheet.</title>
-        <path class="ln" d="M200 40 C300 40 360 110 360 200 C360 300 290 360 200 360 C105 360 40 295 40 200 C40 110 100 40 200 40 Z" stroke="#0B1530" stroke-width="3" style="--len:1020;--d:0s"/>
+        <path class="ln" d="M200 40 C300 40 360 110 360 200 C360 300 290 360 200 360 C105 360 40 295 40 200 C40 110 100 40 200 40 Z" stroke="#1B1B1D" stroke-width="3" style="--len:1020;--d:0s"/>
         <path class="ln" d="M200 140 C240 140 262 170 262 200 C262 236 236 262 200 262 C162 262 138 236 138 200 C138 166 162 140 200 140 Z" stroke="#8B3A2E" stroke-width="3" style="--len:390;--d:.8s"/>
         <circle class="ln" cx="212" cy="190" r="16" stroke="#8B3A2E" stroke-width="2.5" style="--len:101;--d:1.3s"/>
-        <path class="ln" d="M90 210 C100 190 130 190 140 215 C130 235 100 232 90 210 Z" stroke="#C2734D" stroke-width="2.5" style="--len:150;--d:1.5s"/>
-        <path class="ln" d="M100 211 C108 203 114 220 122 211 C128 204 132 216 136 212" stroke="#C2734D" stroke-width="1.8" style="--len:60;--d:1.8s"/>
-        <path class="ln" d="M265 280 C285 268 312 278 310 300 C296 318 268 312 265 280 Z" stroke="#B8924A" stroke-width="2.5" style="--len:140;--d:1.7s"/>
-        <path class="ln" d="M150 92 C175 86 200 100 225 92 C248 86 268 98 290 92" stroke="#B8924A" stroke-width="2.5" style="--len:150;--d:1.9s"/>
-        <path class="ln" d="M150 104 C175 98 200 112 225 104 C248 98 268 110 290 104" stroke="#B8924A" stroke-width="2.5" style="--len:150;--d:2s"/>
-        <line class="ln" x1="350" y1="150" x2="470" y2="118" stroke="#4A5A63" stroke-width="1.5" style="--len:125;--d:2.3s"/>
-        <line class="ln" x1="262" y1="200" x2="470" y2="220" stroke="#4A5A63" stroke-width="1.5" style="--len:210;--d:2.4s"/>
-        <line class="ln" x1="92" y1="212" x2="-70" y2="282" stroke="#4A5A63" stroke-width="1.5" style="--len:177;--d:2.5s"/>
-        <g font-family="DM Sans, sans-serif" font-size="12" font-weight="700" fill="#0B1530" letter-spacing=".08em">
+        <path class="ln" d="M90 210 C100 190 130 190 140 215 C130 235 100 232 90 210 Z" stroke="#AD4D3F" stroke-width="2.5" style="--len:150;--d:1.5s"/>
+        <path class="ln" d="M100 211 C108 203 114 220 122 211 C128 204 132 216 136 212" stroke="#AD4D3F" stroke-width="1.8" style="--len:60;--d:1.8s"/>
+        <path class="ln" d="M265 280 C285 268 312 278 310 300 C296 318 268 312 265 280 Z" stroke="#C9A14A" stroke-width="2.5" style="--len:140;--d:1.7s"/>
+        <path class="ln" d="M150 92 C175 86 200 100 225 92 C248 86 268 98 290 92" stroke="#C9A14A" stroke-width="2.5" style="--len:150;--d:1.9s"/>
+        <path class="ln" d="M150 104 C175 98 200 112 225 104 C248 98 268 110 290 104" stroke="#C9A14A" stroke-width="2.5" style="--len:150;--d:2s"/>
+        <line class="ln" x1="350" y1="150" x2="470" y2="118" stroke="#4A4A4F" stroke-width="1.5" style="--len:125;--d:2.3s"/>
+        <line class="ln" x1="262" y1="200" x2="470" y2="220" stroke="#4A4A4F" stroke-width="1.5" style="--len:210;--d:2.4s"/>
+        <line class="ln" x1="92" y1="212" x2="-70" y2="282" stroke="#4A4A4F" stroke-width="1.5" style="--len:177;--d:2.5s"/>
+        <g font-family="Plus Jakarta Sans, sans-serif" font-size="12" font-weight="700" fill="#1B1B1D" letter-spacing=".08em">
           <text class="lab" x="478" y="108" text-anchor="end" style="--d:2.6s">MEMBRANE</text>
           <text class="lab" x="478" y="242" text-anchor="end" style="--d:2.7s">NUCLEUS</text>
           <text class="lab" x="-78" y="302" style="--d:2.8s">MITOCHONDRION</text>

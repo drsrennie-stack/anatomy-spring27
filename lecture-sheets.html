@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Lecture sheets · BIO 004</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Plus+Jakarta+Sans:wght@200;300;400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--navy:#060A18;--rust:#8B3A2E;--gold:#DCB45C;--gold-deep:#B8924A;--offwhite:#FAFAF9;--rule:rgba(11,21,48,0.14)}
+:root{--navy:#1B1B1D;--rust:#8B3A2E;--gold:#D9BC82;--gold-deep:#C9A14A;--offwhite:#FAFAF9;--rule:rgba(27,27,29,0.14)}
 *{box-sizing:border-box}html,body{margin:0}
 body{font-family:"Plus Jakarta Sans",system-ui,sans-serif;background:var(--offwhite);color:var(--navy);font-size:16px;line-height:1.5}
 .skip{position:absolute;left:-9999px}.skip:focus{left:16px;top:16px;position:fixed;background:var(--navy);color:#fff;padding:10px 14px;border-radius:4px;z-index:80}
@@ -20,32 +20,33 @@ h1 span{color:var(--gold)}
 nav.tabs{display:flex;gap:8px;flex-wrap:wrap;padding:14px max(16px,4vw);background:#fff;border-bottom:1px solid var(--rule)}
 nav.tabs a{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;color:var(--navy);border:1px solid var(--navy);border-radius:999px;padding:7px 14px}
 nav.tabs a[aria-current="true"]{background:var(--navy);color:#fff}
-nav.tabs a:hover{background:#EAEEF4}nav.tabs a[aria-current="true"]:hover{background:#16213d}
+nav.tabs a:hover{background:#F4F4F5}nav.tabs a[aria-current="true"]:hover{background:#1B1B1D}
 main{max-width:1100px;margin:0 auto;padding:24px max(16px,4vw) 48px}
 section.mod{display:none}section.mod.on{display:block}
 .modhd{display:flex;align-items:baseline;gap:14px;margin:10px 0 14px}
 .modhd .num{font-size:44px;font-weight:800;color:var(--rust);line-height:1}
 .modhd h2{font-size:clamp(20px,2.6vw,28px);font-weight:800;margin:0}
-.modhd p{margin:0;color:#414B5C;font-size:14px}
-.all{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;background:#fff;border-radius:12px;padding:16px 20px;box-shadow:0 1px 3px rgba(11,21,48,.08),0 8px 20px rgba(11,21,48,.06);margin-bottom:16px}
-.all b{font-size:17px}.all small{display:block;font-size:13px;color:#414B5C;font-weight:500}
+.modhd p{margin:0;color:#4A4A4F;font-size:14px}
+.all{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;background:#fff;border-radius:12px;padding:16px 20px;box-shadow:0 1px 3px rgba(27,27,29,.08),0 8px 20px rgba(27,27,29,.06);margin-bottom:16px}
+.all b{font-size:17px}.all small{display:block;font-size:13px;color:#4A4A4F;font-weight:500}
 .btn{font-weight:700;font-size:13px;letter-spacing:.06em;text-transform:uppercase;border:1px solid var(--navy);background:var(--navy);color:#fff;padding:11px 18px;border-radius:6px;text-decoration:none;white-space:nowrap}
-.btn:hover{background:#16213d}.btn.ghost{background:transparent;color:var(--navy)}.btn.ghost:hover{background:#EAEEF4}
+.btn:hover{background:#1B1B1D}.btn.ghost{background:transparent;color:var(--navy)}.btn.ghost:hover{background:#F4F4F5}
 .list{display:grid;gap:10px}
-.row{display:grid;grid-template-columns:44px 1fr auto;gap:14px;align-items:center;background:#fff;border-radius:10px;padding:12px 16px;box-shadow:0 1px 3px rgba(11,21,48,.08)}
+.row{display:grid;grid-template-columns:44px 1fr auto;gap:14px;align-items:center;background:#fff;border-radius:10px;padding:12px 16px;box-shadow:0 1px 3px rgba(27,27,29,.08)}
 .row .ic{width:44px;height:44px;border-radius:10px;background:var(--gold-deep);display:flex;align-items:center;justify-content:center}
 .row .ic svg{width:22px;height:22px;fill:none;stroke:#fff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .row h3{margin:0;font-size:16px;font-weight:800}
-.row p{margin:2px 0 0;font-size:13px;color:#414B5C}
+.row p{margin:2px 0 0;font-size:13px;color:#4A4A4F}
 .row .pages{font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--rust)}
 .row.soon{opacity:.6}
-.how{margin-top:22px;font-size:14px;color:#414B5C}
+.how{margin-top:22px;font-size:14px;color:#4A4A4F}
 .how h3{font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--rust);margin:0 0 8px}
 .how ul{margin:0;padding-left:20px}.how li{margin:3px 0}
-footer{font-size:12px;color:#6E7688;border-top:1px solid var(--rule);margin:30px max(16px,4vw) 0;padding:12px 0 30px}
+footer{font-size:12px;color:#6E6E73;border-top:1px solid var(--rule);margin:30px max(16px,4vw) 0;padding:12px 0 30px}
 @media (max-width:600px){.row{grid-template-columns:1fr;gap:8px}.row .ic{display:none}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
+<style id="ls-brand">/* Launch Studio brand: bold headlines, upright serif accent, no italics anywhere */em,cite,dfn,address,var{font-style:normal}em{font-weight:600}h1{font-weight:800!important;letter-spacing:-.03em!important}h2{font-weight:700!important;letter-spacing:-.02em}.ls-acc{font-family:"Cormorant Garamond",Georgia,"Times New Roman",serif;font-weight:500;letter-spacing:0;font-size:1.1em;color:#8B3A2E}</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>

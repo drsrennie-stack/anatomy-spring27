@@ -243,9 +243,11 @@ def page(PR):
 <meta name="description" content="Unit {UNIT} study guide for BIO 004 Human Anatomy: every competency on {EXAM}, with drawing prompts, questions to answer and charts to complete.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Plus+Jakarta+Sans:wght@500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Plus+Jakarta+Sans:wght@200;300;400;500;600;700;800&display=swap" rel="stylesheet">
 <style>{CSS}</style>
 <link rel="stylesheet" href="s27-student.css">
+
+
 </head>
 <body class="s27 f-guide">
 <a class="skip" href="#main">Skip to the study guide</a>
