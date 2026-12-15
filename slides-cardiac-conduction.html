@@ -6,9 +6,9 @@
 <title>Introduction to Cardiac Conduction &middot; Structures and Function</title>
 <style>
 :root{
-  --navy:#060A18; --navy-mid:#16213d; --rust:#8B3A2E; --rust-bright:#A0452F; --gold:#C9A14A; --gold-bright:#DCB45C; --gold-deep:#6E5018;
-  --offwhite:#FAFAF9; --rule:rgba(11,21,48,0.14); --completed-bg:#EAEEF4; --completed-bd:#0B1530;
-  --mon-bg:#060A18; --mon-grid:#1d3b2e; --mon-grid-soft:#13241c; --ecg-trace:#33E08A; --pleth-trace:#5BC8D6; --abp-color:#E59575; --rr-color:#E5B45C;
+  --navy:#1B1B1D; --navy-mid:#1B1B1D; --rust:#8B3A2E; --rust-bright:#AD4D3F; --gold:#C9A14A; --gold-bright:#D9BC82; --gold-deep:#6E5018;
+  --offwhite:#FAFAF9; --rule:rgba(27,27,29,0.14); --completed-bg:#F4F4F5; --completed-bd:#1B1B1D;
+  --mon-bg:#1B1B1D; --mon-grid:#1d3b2e; --mon-grid-soft:#13241c; --ecg-trace:#33E08A; --pleth-trace:#5BC8D6; --abp-color:#E59575; --rr-color:#E5B45C;
 }
 *{box-sizing:border-box} html,body{margin:0;padding:0}
 body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,Roboto,Arial,sans-serif;background:var(--offwhite);color:var(--navy);font-size:16px;line-height:1.5}
@@ -21,10 +21,10 @@ a{color:var(--rust)} :focus-visible{outline:3px solid var(--rust);outline-offset
 .site-header h1{font-size:18px;font-weight:800;margin:0}
 .hero-actions{display:flex;gap:10px;flex-wrap:wrap}
 .btn{font-weight:700;font-size:13px;letter-spacing:.04em;border:1px solid var(--navy);background:var(--navy);color:#fff;padding:10px 16px;border-radius:6px;cursor:pointer}
-.btn:hover{background:var(--navy-mid)} .btn.ghost{background:transparent;color:var(--navy)} .btn.ghost:hover{background:#EAEEF4}
+.btn:hover{background:var(--navy-mid)} .btn.ghost{background:transparent;color:var(--navy)} .btn.ghost:hover{background:#F4F4F5}
 
 .deck{max-width:1180px;margin:0 auto;padding:24px max(16px,3vw) 40px}
-.slide{background:#fff;border:1px solid var(--rule);border-radius:12px;box-shadow:0 1px 3px rgba(11,21,48,.06);margin-bottom:22px;overflow:hidden}
+.slide{background:#fff;border:1px solid var(--rule);border-radius:12px;box-shadow:0 1px 3px rgba(27,27,29,.06);margin-bottom:22px;overflow:hidden}
 .slide-header{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:16px;padding:15px 20px;background:var(--offwhite);border-bottom:1px solid var(--rule)}
 .slide-num{font-size:28px;font-weight:800;color:var(--rust);min-width:46px}
 .slide-eyebrow{font-size:10px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--navy);opacity:.6;margin:0 0 3px}
@@ -64,7 +64,7 @@ a{color:var(--rust)} :focus-visible{outline:3px solid var(--rust);outline-offset
 
 /* monitor */
 .monitor{width:100%;background:var(--mon-bg);border:1px solid #0f1822;border-radius:8px;overflow:hidden;display:flex;flex-direction:column}
-.mon-top{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:9px 12px;background:#0b121b;border-bottom:1px solid #142231;color:#aebccd;font-size:12px;font-weight:600}
+.mon-top{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:9px 12px;background:#0b121b;border-bottom:1px solid #1B1B1D;color:#aebccd;font-size:12px;font-weight:600}
 .mon-top .id{color:#dfe8f1;font-weight:700}.mon-top .clock{margin-left:auto;color:#dfe8f1;font-variant-numeric:tabular-nums}
 .alarm{display:inline-flex;align-items:center;gap:6px;background:rgba(220,180,92,.14);border:1px solid var(--gold);color:var(--gold-bright);padding:3px 9px;border-radius:99px;font-size:11px;font-weight:700;letter-spacing:.05em;text-transform:uppercase}
 .alarm .dot{width:8px;height:8px;border-radius:99px;background:var(--gold-bright)}
@@ -78,7 +78,7 @@ a{color:var(--rust)} :focus-visible{outline:3px solid var(--rust);outline-offset
 canvas.scope{position:absolute;inset:0;width:100%;height:100%}
 .lead-tag{position:absolute;left:10px;top:8px;color:var(--ecg-trace);font-weight:700;font-size:13px}
 .pleth-tag{position:absolute;left:10px;bottom:8px;color:var(--pleth-trace);font-weight:700;font-size:12px}
-.vitals{background:#080d14;border-left:1px solid #142231;display:flex;flex-direction:column}
+.vitals{background:#080d14;border-left:1px solid #1B1B1D;display:flex;flex-direction:column}
 .vital{padding:8px 11px;border-bottom:1px solid #101a26}.vital:last-child{border-bottom:0;flex:1}
 .vital .vlab{font-weight:700;font-size:11px;letter-spacing:.05em;text-transform:uppercase;opacity:.85}
 .vital .vrow{display:flex;align-items:baseline;gap:5px}
@@ -87,9 +87,9 @@ canvas.scope{position:absolute;inset:0;width:100%;height:100%}
 .v-abp .vlab,.v-abp .vnum{color:var(--abp-color)}.v-rr .vlab,.v-rr .vnum{color:var(--rr-color)}
 .v-hr{transition:background .12s ease}.v-hr.beat{background:rgba(51,224,138,.16)}
 .v-abp .sub{font-size:11px;color:#9fb0c2;margin-top:2px}
-.mon-foot{display:flex;gap:10px;align-items:center;padding:9px 12px;background:#0b121b;border-top:1px solid #142231}
+.mon-foot{display:flex;gap:10px;align-items:center;padding:9px 12px;background:#0b121b;border-top:1px solid #1B1B1D}
 .mon-foot .freeze{font-weight:700;font-size:14px;border-radius:4px;cursor:pointer;border:1px solid #2a3b4f;background:transparent;color:#cdd9e5;padding:8px 16px}
-.mon-foot .freeze:hover{background:#142231}.mon-foot .hint{color:#7f93a6;font-size:12px;margin-left:auto}
+.mon-foot .freeze:hover{background:#1B1B1D}.mon-foot .hint{color:#7f93a6;font-size:12px;margin-left:auto}
 
 /* normal ECG */
 .ecgcard{border:1px solid var(--rule);border-radius:8px;background:#fff;overflow:hidden}
@@ -125,10 +125,10 @@ body.present .deck{max-width:none;margin:0;padding:0}
 body.present .slide{display:none}
 body.present .slide.is-current{display:flex;flex-direction:column;position:fixed;inset:0;margin:0;border:0;border-radius:0;box-shadow:none;overflow:auto;background:#fff}
 body.present .slide.is-current .slide-body{flex:1}
-.present-bar{position:fixed;z-index:70;left:50%;bottom:18px;transform:translateX(-50%);display:none;align-items:center;gap:10px;background:rgba(11,21,48,.92);color:#fff;padding:8px 12px;border-radius:999px;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+.present-bar{position:fixed;z-index:70;left:50%;bottom:18px;transform:translateX(-50%);display:none;align-items:center;gap:10px;background:rgba(27,27,29,.92);color:#fff;padding:8px 12px;border-radius:999px;box-shadow:0 6px 18px rgba(0,0,0,.25)}
 body.present .present-bar{display:flex}
 .present-bar button{font-weight:700;font-size:16px;border:0;border-radius:999px;background:var(--rust);color:#fff;width:42px;height:42px;cursor:pointer}
-.present-bar button:hover{background:var(--rust-bright)} .present-bar button:disabled{background:#3a4357}
+.present-bar button:hover{background:var(--rust-bright)} .present-bar button:disabled{background:#4A4A4F}
 .present-bar .count{font-size:13px;font-weight:700;min-width:62px;text-align:center}
 .present-bar .exit{width:auto;padding:0 14px;background:transparent;border:1px solid rgba(255,255,255,.4)}
 .present-exit-top{display:none;position:fixed;z-index:90;top:14px;right:16px;background:var(--rust);color:#fff;border:0;border-radius:8px;padding:11px 18px;font-weight:800;font-size:15px;cursor:pointer;box-shadow:0 4px 12px rgba(0,0,0,.3)}
@@ -170,10 +170,10 @@ body.present .split{gap:3vw}
 /* title page */
 .title-page .slide-header{display:none}
 .title-page .slide-body{padding:0}
-.titlehero{position:relative;min-height:64vh;background:#060A18 url('slides-cardiac-conduction-img/fig-01.jpg') center/cover no-repeat;display:flex;align-items:flex-end}
-.titlehero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,10,24,.22),rgba(6,10,24,.9))}
+.titlehero{position:relative;min-height:64vh;background:#1B1B1D url('slides-cardiac-conduction-img/fig-01.jpg') center/cover no-repeat;display:flex;align-items:flex-end}
+.titlehero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(27,27,29,.22),rgba(27,27,29,.9))}
 .titletext{position:relative;z-index:2;color:#fff;padding:5vw 5vw 4vw;max-width:980px}
-.titletext .th-eyebrow{color:#DCB45C;font-weight:700;letter-spacing:.24em;text-transform:uppercase;font-size:13px;margin:0 0 10px}
+.titletext .th-eyebrow{color:#D9BC82;font-weight:700;letter-spacing:.24em;text-transform:uppercase;font-size:13px;margin:0 0 10px}
 .titletext .th-title{font-size:clamp(28px,4.6vw,56px);font-weight:800;margin:0 0 8px;line-height:1.05}
 .titletext .th-sub{font-size:clamp(16px,2vw,26px);font-weight:600;opacity:.92;margin:0 0 14px}
 .titletext .th-lead{font-size:clamp(14px,1.5vw,19px);opacity:.9;margin:0 0 14px;max-width:60ch}
@@ -182,16 +182,16 @@ body.present .title-page .slide-body{padding:0;justify-content:stretch}
 body.present .titlehero{min-height:100vh}
 .qrcard{position:absolute;z-index:3;right:4vw;bottom:4vw;background:#fff;border-radius:10px;padding:10px 10px 8px;text-align:center;box-shadow:0 6px 18px rgba(0,0,0,.35)}
 .qrcard img{width:118px;height:118px;display:block}
-.qrcard span{display:block;font-size:11px;font-weight:800;color:#0B1530;margin-top:6px;letter-spacing:.05em;text-transform:uppercase}
+.qrcard span{display:block;font-size:11px;font-weight:800;color:#1B1B1D;margin-top:6px;letter-spacing:.05em;text-transform:uppercase}
 body.present .qrcard img{width:168px;height:168px}
 
 /* click-to-zoom lightbox */
 .slidefig{cursor:zoom-in}
-.lightbox{position:fixed;inset:0;z-index:200;background:rgba(6,10,24,.93);display:flex;align-items:center;justify-content:center;padding:3vh 3vw}
+.lightbox{position:fixed;inset:0;z-index:200;background:rgba(27,27,29,.93);display:flex;align-items:center;justify-content:center;padding:3vh 3vw}
 .lightbox[hidden]{display:none}
 .lightbox .lb-img{max-width:96vw;max-height:92vh;width:auto;height:auto;border-radius:6px;background:#fff;box-shadow:0 12px 44px rgba(0,0,0,.55);cursor:default}
 .lightbox .lb-close{position:fixed;top:18px;right:22px;width:50px;height:50px;border-radius:999px;border:0;background:#8B3A2E;color:#fff;font-size:24px;font-weight:800;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.45)}
-.lightbox .lb-close:hover{background:#A0452F}
+.lightbox .lb-close:hover{background:#AD4D3F}
 .lightbox .lb-hint{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);color:#fff;opacity:.7;font-size:12px}
 .figbox{font-size:13.5px;line-height:1.5;background:var(--offwhite);border:1px solid var(--rule);border-left:3px solid var(--rust);border-radius:8px;padding:12px 14px;max-width:560px;margin-top:12px}
 .figbox strong{color:var(--rust)}
@@ -219,7 +219,7 @@ body.present .trat .opts{font-size:clamp(15px,1.5vw,21px)}
 /* closing dual-QR slide */
 .qr-close .slide-body{align-items:center;justify-content:center}
 .qr-grid{display:flex;gap:clamp(20px,4vw,56px);flex-wrap:wrap;justify-content:center;align-items:stretch}
-.qr-card{background:#fff;border:none;border-radius:16px;padding:20px 22px 22px;text-align:center;max-width:340px;box-shadow:0 14px 30px rgba(11,21,48,.14),0 2px 6px rgba(11,21,48,.07)}
+.qr-card{background:#fff;border:none;border-radius:16px;padding:20px 22px 22px;text-align:center;max-width:340px;box-shadow:0 14px 30px rgba(27,27,29,.14),0 2px 6px rgba(27,27,29,.07)}
 
 
 .qr-card .qr-ey{font-family:inherit;font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--rust);margin:0 0 4px}
@@ -239,7 +239,7 @@ body.present .trat .opts{font-size:clamp(15px,1.5vw,21px)}
 
 /* kahoot join slide */
 .kahoot-join .slide-body{align-items:center;justify-content:center}
-.kahoot-card{background:#fff;border:none;border-radius:16px;padding:24px 28px;text-align:center;max-width:560px;box-shadow:0 14px 30px rgba(11,21,48,.14),0 2px 6px rgba(11,21,48,.07)}
+.kahoot-card{background:#fff;border:none;border-radius:16px;padding:24px 28px;text-align:center;max-width:560px;box-shadow:0 14px 30px rgba(27,27,29,.14),0 2px 6px rgba(27,27,29,.07)}
 .kahoot-card .kj-ey{font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--rust);margin:0 0 4px}
 .kahoot-card h3{font-size:clamp(20px,2.4vw,30px);font-weight:800;color:var(--navy);margin:0 0 16px}
 .kj-steps{text-align:left;margin:0 auto;max-width:430px;padding-left:22px;font-size:clamp(15px,1.7vw,20px);color:var(--navy)}
@@ -251,7 +251,7 @@ body.present .trat .opts{font-size:clamp(15px,1.5vw,21px)}
 
 /* kahoot join + checkpoints */
 .kahoot-join .slide-body,.cp .slide-body{align-items:center;justify-content:center}
-.kahoot-card{background:#fff;border:none;border-radius:16px;padding:24px 28px;text-align:center;max-width:560px;box-shadow:0 14px 30px rgba(11,21,48,.14),0 2px 6px rgba(11,21,48,.07)}
+.kahoot-card{background:#fff;border:none;border-radius:16px;padding:24px 28px;text-align:center;max-width:560px;box-shadow:0 14px 30px rgba(27,27,29,.14),0 2px 6px rgba(27,27,29,.07)}
 .kahoot-card .kj-ey{font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--rust);margin:0 0 4px}
 .kahoot-card h3{font-size:clamp(20px,2.4vw,30px);font-weight:800;color:var(--navy);margin:0 0 16px}
 .kj-steps{text-align:left;margin:0 auto;max-width:440px;padding-left:22px;font-size:clamp(15px,1.7vw,20px);color:var(--navy)}
@@ -259,7 +259,7 @@ body.present .trat .opts{font-size:clamp(15px,1.5vw,21px)}
 .kj-note{margin:16px 0 0;font-size:14px;color:var(--navy);opacity:.7}
 .kj-cue{margin:10px 0 0;font-size:12px;font-weight:700;letter-spacing:.04em;color:var(--rust);opacity:.85}
 .kj-url{margin:12px 0 0;font-size:13.5px;color:var(--navy);opacity:.85}
-.cp-card{background:#fff;border:none;border-radius:16px;padding:26px 30px;text-align:center;max-width:520px;box-shadow:0 14px 30px rgba(11,21,48,.14),0 2px 6px rgba(11,21,48,.07)}
+.cp-card{background:#fff;border:none;border-radius:16px;padding:26px 30px;text-align:center;max-width:520px;box-shadow:0 14px 30px rgba(27,27,29,.14),0 2px 6px rgba(27,27,29,.07)}
 .cp-card .cp-ey{font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--rust);margin:0 0 6px}
 .cp-card .cp-q{font-size:clamp(30px,5vw,58px);font-weight:800;color:var(--navy);line-height:1;margin:0 0 10px}
 .cp-card .cp-sub{font-size:clamp(16px,1.8vw,22px);font-weight:700;color:var(--navy);margin:0}
@@ -275,6 +275,7 @@ body.present .trat .opts{font-size:clamp(15px,1.5vw,21px)}
 .cp-ans{font-size:14px;font-weight:800;color:var(--rust)}
 </style>
 <link rel="stylesheet" href="bio004-minimal.css">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Plus+Jakarta+Sans:wght@200;300;400;500;600;700;800&display=swap" rel="stylesheet"><style id="ls-brand">/* Launch Studio brand: bold headlines, upright serif accent, no italics anywhere */em,cite,dfn,address,var{font-style:normal}em{font-weight:600}h1{font-weight:800!important;letter-spacing:-.03em!important}h2{font-weight:700!important;letter-spacing:-.02em}.ls-acc{font-family:"Cormorant Garamond",Georgia,"Times New Roman",serif;font-weight:500;letter-spacing:0;font-size:1.1em;color:#8B3A2E}</style>
 </head>
 <body>
 <a class="skip" href="#deck">Skip to slides</a>
@@ -288,25 +289,25 @@ body.present .trat .opts{font-size:clamp(15px,1.5vw,21px)}
 <style>
   .atl-wrap{max-width:900px;margin:22px auto;padding:0 26px}
   .atl-tile{display:grid;grid-template-columns:52px 1fr 124px;gap:18px;align-items:center;
-    background:#0B1530;border-radius:16px;padding:16px 20px;text-decoration:none;color:#fff;
+    background:#1B1B1D;border-radius:16px;padding:16px 20px;text-decoration:none;color:#fff;
     box-shadow:0 0 0 2px #C9A14A,0 8px 18px -12px rgba(8,16,31,.4);
     transition:transform .2s ease,box-shadow .2s ease}
   .atl-tile:hover{transform:translateY(-2px);box-shadow:0 0 0 2px #C9A14A,0 12px 22px -12px rgba(8,16,31,.55)}
   .atl-tile:focus-visible{outline:3px solid #C9A14A;outline-offset:3px}
   .atl-ic{width:52px;height:52px;border-radius:14px;display:grid;place-items:center;
-    background:linear-gradient(145deg,#5C7FA8,#2F4C7D);box-shadow:inset 0 1px 0 rgba(255,255,255,.45)}
-  .atl-ic svg{width:26px;height:26px;stroke:#0B1530;fill:none;stroke-width:2.1;
+    background:linear-gradient(145deg,#4A4A4F,#1B1B1D);box-shadow:inset 0 1px 0 rgba(255,255,255,.45)}
+  .atl-ic svg{width:26px;height:26px;stroke:#1B1B1D;fill:none;stroke-width:2.1;
     stroke-linecap:round;stroke-linejoin:round}
-  .atl-tag{font-family:'DM Sans',system-ui,sans-serif;font-size:10.5px;font-weight:800;
-    letter-spacing:.14em;text-transform:uppercase;color:#E8C97E;margin:0}
+  .atl-tag{font-family:'Plus Jakarta Sans',system-ui,sans-serif;font-size:10.5px;font-weight:800;
+    letter-spacing:.14em;text-transform:uppercase;color:#D9BC82;margin:0}
   .atl-h{font-family:'Plus Jakarta Sans',system-ui,sans-serif;font-size:19px;font-weight:800;
-    letter-spacing:-.015em;color:#EBCE86;margin:2px 0 0;line-height:1.2}
-  .atl-d{font-size:12.5px;color:#E9EDF3;margin:3px 0 0;line-height:1.4}
+    letter-spacing:-.015em;color:#D9BC82;margin:2px 0 0;line-height:1.2}
+  .atl-d{font-size:12.5px;color:#F4F4F5;margin:3px 0 0;line-height:1.4}
   /* 124px, not 92. At 92 a phone camera has under three pixels per module and
      hunts for the code. */
   .atl-qr{width:124px;height:124px;background:#fff;border-radius:11px;padding:6px}
   .atl-qr-svg{width:100%;height:100%;display:block;shape-rendering:crispEdges}
-  .atl-qr-line{stroke:#0B1530}
+  .atl-qr-line{stroke:#1B1B1D}
   @media (prefers-reduced-motion:reduce){.atl-tile:hover{transform:none}}
   @media (max-width:640px){
     .atl-tile{grid-template-columns:1fr;justify-items:center;text-align:center;gap:12px}
@@ -333,7 +334,7 @@ body.present .trat .opts{font-size:clamp(15px,1.5vw,21px)}
       <span class="atl-h" style="display:block">Digital Atlas</span>
       <span class="atl-d" style="display:block">Turn the structures around while you read. Click here, or scan the code with your phone, and it opens in a second window.</span>
     </span>
-    <span class="atl-qr"><svg viewBox="0 0 35 35" preserveAspectRatio="xMidYMid meet" class="atl-qr-svg" aria-hidden="true" focusable="false"><path class="atl-qr-line" stroke="#08101f" d="M1 1.5h7m1 0h6m2 0h1m1 0h1m4 0h2m1 0h7m-33 1h1m5 0h1m3 0h1m1 0h3m1 0h1m1 0h3m1 0h1m3 0h1m5 0h1m-33 1h1m1 0h3m1 0h1m2 0h1m1 0h2m1 0h1m2 0h2m1 0h2m1 0h2m1 0h1m1 0h3m1 0h1m-33 1h1m1 0h3m1 0h1m1 0h2m6 0h2m1 0h1m1 0h1m1 0h2m1 0h1m1 0h3m1 0h1m-33 1h1m1 0h3m1 0h1m1 0h3m2 0h1m2 0h1m2 0h1m1 0h3m2 0h1m1 0h3m1 0h1m-33 1h1m5 0h1m1 0h1m1 0h4m1 0h1m2 0h1m1 0h3m1 0h1m1 0h1m5 0h1m-33 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-25 1h2m4 0h1m2 0h7m-24 1h1m3 0h1m1 0h3m1 0h1m1 0h2m1 0h1m1 0h1m2 0h10m2 0h1m-31 1h1m6 0h2m1 0h1m1 0h2m1 0h1m5 0h1m1 0h1m3 0h3m-32 1h1m1 0h1m3 0h1m1 0h2m3 0h3m2 0h1m1 0h2m1 0h1m1 0h2m2 0h1m1 0h1m-27 1h1m4 0h2m1 0h1m1 0h1m4 0h2m3 0h1m5 0h1m-32 1h3m2 0h2m4 0h3m1 0h2m2 0h2m1 0h1m3 0h1m1 0h2m2 0h1m-33 1h1m2 0h1m4 0h1m1 0h1m3 0h1m3 0h3m1 0h1m3 0h2m1 0h2m-31 1h2m2 0h1m1 0h1m5 0h1m1 0h2m1 0h2m2 0h3m1 0h4m2 0h1m-31 1h1m2 0h1m2 0h11m3 0h1m2 0h3m1 0h2m-28 1h2m1 0h3m3 0h1m1 0h1m3 0h1m1 0h1m1 0h3m2 0h1m1 0h2m1 0h1m-31 1h2m1 0h1m4 0h2m1 0h1m1 0h3m1 0h1m3 0h2m5 0h4m-33 1h4m1 0h2m2 0h1m3 0h1m1 0h1m1 0h1m2 0h2m1 0h3m1 0h1m1 0h1m1 0h1m-29 1h1m3 0h1m2 0h1m1 0h3m2 0h3m1 0h3m3 0h1m-28 1h3m1 0h1m1 0h2m1 0h1m3 0h3m2 0h3m1 0h1m1 0h1m1 0h1m2 0h1m1 0h1m-32 1h3m1 0h2m4 0h2m1 0h2m1 0h1m2 0h2m2 0h1m1 0h3m2 0h2m-30 1h6m2 0h2m4 0h3m3 0h2m3 0h1m2 0h2m-30 1h1m4 0h1m1 0h4m1 0h1m2 0h3m1 0h6m1 0h1m3 0h1m-33 1h4m2 0h1m1 0h3m1 0h4m1 0h6m1 0h6m1 0h2m-25 1h5m1 0h5m3 0h1m1 0h1m3 0h1m1 0h3m-33 1h7m1 0h2m4 0h2m2 0h1m1 0h2m2 0h1m1 0h1m1 0h2m1 0h1m-32 1h1m5 0h1m3 0h4m2 0h1m4 0h1m2 0h1m3 0h1m2 0h2m-33 1h1m1 0h3m1 0h1m1 0h1m2 0h1m4 0h1m4 0h1m2 0h6m-30 1h1m1 0h3m1 0h1m2 0h1m1 0h3m3 0h2m1 0h1m1 0h1m1 0h1m1 0h3m1 0h1m-31 1h1m1 0h3m1 0h1m2 0h1m2 0h4m2 0h1m2 0h1m1 0h2m1 0h4m-30 1h1m5 0h1m2 0h1m2 0h2m1 0h3m3 0h2m1 0h1m4 0h1m-30 1h7m1 0h3m1 0h1m4 0h1m1 0h4m1 0h1m4 0h1m2 0h1"/></svg></span>
+    <span class="atl-qr"><svg viewBox="0 0 35 35" preserveAspectRatio="xMidYMid meet" class="atl-qr-svg" aria-hidden="true" focusable="false"><path class="atl-qr-line" stroke="#141416" d="M1 1.5h7m1 0h6m2 0h1m1 0h1m4 0h2m1 0h7m-33 1h1m5 0h1m3 0h1m1 0h3m1 0h1m1 0h3m1 0h1m3 0h1m5 0h1m-33 1h1m1 0h3m1 0h1m2 0h1m1 0h2m1 0h1m2 0h2m1 0h2m1 0h2m1 0h1m1 0h3m1 0h1m-33 1h1m1 0h3m1 0h1m1 0h2m6 0h2m1 0h1m1 0h1m1 0h2m1 0h1m1 0h3m1 0h1m-33 1h1m1 0h3m1 0h1m1 0h3m2 0h1m2 0h1m2 0h1m1 0h3m2 0h1m1 0h3m1 0h1m-33 1h1m5 0h1m1 0h1m1 0h4m1 0h1m2 0h1m1 0h3m1 0h1m1 0h1m5 0h1m-33 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-25 1h2m4 0h1m2 0h7m-24 1h1m3 0h1m1 0h3m1 0h1m1 0h2m1 0h1m1 0h1m2 0h10m2 0h1m-31 1h1m6 0h2m1 0h1m1 0h2m1 0h1m5 0h1m1 0h1m3 0h3m-32 1h1m1 0h1m3 0h1m1 0h2m3 0h3m2 0h1m1 0h2m1 0h1m1 0h2m2 0h1m1 0h1m-27 1h1m4 0h2m1 0h1m1 0h1m4 0h2m3 0h1m5 0h1m-32 1h3m2 0h2m4 0h3m1 0h2m2 0h2m1 0h1m3 0h1m1 0h2m2 0h1m-33 1h1m2 0h1m4 0h1m1 0h1m3 0h1m3 0h3m1 0h1m3 0h2m1 0h2m-31 1h2m2 0h1m1 0h1m5 0h1m1 0h2m1 0h2m2 0h3m1 0h4m2 0h1m-31 1h1m2 0h1m2 0h11m3 0h1m2 0h3m1 0h2m-28 1h2m1 0h3m3 0h1m1 0h1m3 0h1m1 0h1m1 0h3m2 0h1m1 0h2m1 0h1m-31 1h2m1 0h1m4 0h2m1 0h1m1 0h3m1 0h1m3 0h2m5 0h4m-33 1h4m1 0h2m2 0h1m3 0h1m1 0h1m1 0h1m2 0h2m1 0h3m1 0h1m1 0h1m1 0h1m-29 1h1m3 0h1m2 0h1m1 0h3m2 0h3m1 0h3m3 0h1m-28 1h3m1 0h1m1 0h2m1 0h1m3 0h3m2 0h3m1 0h1m1 0h1m1 0h1m2 0h1m1 0h1m-32 1h3m1 0h2m4 0h2m1 0h2m1 0h1m2 0h2m2 0h1m1 0h3m2 0h2m-30 1h6m2 0h2m4 0h3m3 0h2m3 0h1m2 0h2m-30 1h1m4 0h1m1 0h4m1 0h1m2 0h3m1 0h6m1 0h1m3 0h1m-33 1h4m2 0h1m1 0h3m1 0h4m1 0h6m1 0h6m1 0h2m-25 1h5m1 0h5m3 0h1m1 0h1m3 0h1m1 0h3m-33 1h7m1 0h2m4 0h2m2 0h1m1 0h2m2 0h1m1 0h1m1 0h2m1 0h1m-32 1h1m5 0h1m3 0h4m2 0h1m4 0h1m2 0h1m3 0h1m2 0h2m-33 1h1m1 0h3m1 0h1m1 0h1m2 0h1m4 0h1m4 0h1m2 0h6m-30 1h1m1 0h3m1 0h1m2 0h1m1 0h3m3 0h2m1 0h1m1 0h1m1 0h1m1 0h3m1 0h1m-31 1h1m1 0h3m1 0h1m2 0h1m2 0h4m2 0h1m2 0h1m1 0h2m1 0h4m-30 1h1m5 0h1m2 0h1m2 0h2m1 0h3m3 0h2m1 0h1m4 0h1m-30 1h7m1 0h3m1 0h1m4 0h1m1 0h4m1 0h1m4 0h1m2 0h1"/></svg></span>
   </a>
 </div>
 
@@ -381,7 +382,7 @@ body.present .trat .opts{font-size:clamp(15px,1.5vw,21px)}
   <article class="slide">
     <header class="slide-header"><span class="slide-num">04</span><div><p class="slide-eyebrow">Bridge</p><h2 class="slide-title">First, Review Normal Conduction</h2></div><span class="slide-meta">Set the stage</span></header>
     <div class="slide-body slide-content">
-      <p class="lead-in">First, we review <strong style="color:#A0522D">how the heart normally conducts an impulse</strong>.</p>
+      <p class="lead-in">First, we review <strong style="color:#8B3A2E">how the heart normally conducts an impulse</strong>.</p>
       <ul>
         <li>Build the <strong>normal</strong> system, structure by structure, top to apex</li>
         <li>See what each part does and how fast it can fire</li>
@@ -394,7 +395,7 @@ body.present .trat .opts{font-size:clamp(15px,1.5vw,21px)}
     <header class="slide-header"><span class="slide-num">05</span><div><p class="slide-eyebrow">Why it exists</p><h2 class="slide-title">Purpose of the Conduction System</h2></div><span class="slide-meta">Big picture</span></header>
     <div class="slide-body slide-content">
       <h3>The job, top to bottom</h3>
-      <p class="lead-in">Ultimate goal: generate the <strong style="color:#A0522D">blood pressure</strong> and <strong style="color:#A0522D">cardiac output</strong> that deliver <strong style="color:#A0522D">oxygen-rich blood</strong> to the organs.</p>
+      <p class="lead-in">Ultimate goal: generate the <strong style="color:#8B3A2E">blood pressure</strong> and <strong style="color:#8B3A2E">cardiac output</strong> that deliver <strong style="color:#8B3A2E">oxygen-rich blood</strong> to the organs.</p>
       <ul>
         <li>The chambers of the heart are <strong>pumps</strong></li>
         <li>The conduction system generates the <strong>electrical impulses</strong> that make myocardial cells contract, and so the chambers pump</li>
@@ -512,12 +513,12 @@ body.present .trat .opts{font-size:clamp(15px,1.5vw,21px)}
                 <pattern id="bg" width="50" height="50" patternUnits="userSpaceOnUse"><rect width="50" height="50" fill="url(#sm)"/><path d="M50 0H0V50" fill="none" stroke="#e0a0a0" stroke-width="1.4"/></pattern>
               </defs>
               <rect width="600" height="300" fill="#fff"/><rect width="600" height="300" fill="url(#bg)"/>
-              <path d="M20,190 H70 Q92,158 114,190 H150 L158,202 L170,72 L182,212 L190,190 H222 Q250,150 278,190 H300 H320 Q342,158 364,190 H400 L408,202 L420,72 L432,212 L440,190 H472 Q500,150 528,190 H580" fill="none" stroke="#16223a" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+              <path d="M20,190 H70 Q92,158 114,190 H150 L158,202 L170,72 L182,212 L190,190 H222 Q250,150 278,190 H300 H320 Q342,158 364,190 H400 L408,202 L420,72 L432,212 L440,190 H472 Q500,150 528,190 H580" fill="none" stroke="#1B1B1D" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
               <text x="92" y="142" text-anchor="middle" font-size="15" font-weight="800" fill="#8B3A2E">P</text>
-              <text x="170" y="58" text-anchor="middle" font-size="15" font-weight="800" fill="#16223a">QRS</text>
+              <text x="170" y="58" text-anchor="middle" font-size="15" font-weight="800" fill="#1B1B1D">QRS</text>
               <text x="250" y="138" text-anchor="middle" font-size="15" font-weight="800" fill="#C98A1F">T</text>
-              <g stroke="#16223a" stroke-width="1.4" opacity="0.8"><line x1="92" y1="228" x2="158" y2="228"/><line x1="92" y1="222" x2="92" y2="234"/><line x1="158" y1="222" x2="158" y2="234"/></g>
-              <text x="125" y="252" text-anchor="middle" font-size="12.5" font-weight="700" fill="#16223a">PR interval</text>
+              <g stroke="#1B1B1D" stroke-width="1.4" opacity="0.8"><line x1="92" y1="228" x2="158" y2="228"/><line x1="92" y1="222" x2="92" y2="234"/><line x1="158" y1="222" x2="158" y2="234"/></g>
+              <text x="125" y="252" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1B1B1D">PR interval</text>
             </svg>
           </div>
         </div>

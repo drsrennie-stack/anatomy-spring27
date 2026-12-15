@@ -20,16 +20,16 @@ PAGE = r"""<!doctype html>
 <meta name="description" content="Every BIO 004 learning resource on one page: prepare for class, practice recall, practice lab ID, prepare for the exam, study on paper and get help.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;700&family=Plus+Jakarta+Sans:wght@300;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Plus+Jakarta+Sans:wght@200;300;400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 :root{
-  --navy:#0B1530; --gold:#B8924A; --maroon:#8B3A2E; --maroon-hover:#6E2D24; --terra-dark:#A0522D;
-  --white:#FFFFFF; --offwhite:#FAFAF9; --gray:#4A5A63; --rule:#D5D8DE;
+  --navy:#1B1B1D; --gold:#C9A14A; --maroon:#8B3A2E; --maroon-hover:#6F2D23; --terra-dark:#8B3A2E;
+  --white:#FFFFFF; --offwhite:#FAFAF9; --gray:#4A4A4F; --rule:#D4D4D8;
   --jak:'Plus Jakarta Sans',system-ui,-apple-system,'Segoe UI',sans-serif;
   color-scheme:light;
 }
 *{box-sizing:border-box}
-body{margin:0;background:var(--offwhite);color:var(--navy);font-family:'DM Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+body{margin:0;background:var(--offwhite);color:var(--navy);font-family:'Plus Jakarta Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
 .skip{position:absolute;left:-9999px;top:8px;background:var(--navy);color:var(--white);padding:10px 16px;border-radius:4px;font-weight:700;z-index:50}
 .skip:focus{left:16px}
 :focus-visible{outline:3px solid var(--terra-dark);outline-offset:3px;border-radius:2px}
@@ -86,6 +86,8 @@ ul.ls .ar{color:var(--terra-dark)}
 footer{margin-top:56px;border-top:1px solid var(--rule);padding-top:16px;font-size:14px;color:var(--gray);text-align:center}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
+
+
 </head>
 <body>
 <a class="skip" href="#main">Skip to the learning resources</a>
