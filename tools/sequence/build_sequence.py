@@ -81,6 +81,40 @@ summary .now{font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:
 .tag.built{background:var(--ox);color:#fff}
 .tag.gap{border-color:var(--gray);color:var(--gray)}
 .legend{font-size:14px;color:var(--gray)}
+.legend2{display:flex;flex-wrap:wrap;gap:10px 22px;margin:0 0 18px;font-size:15px}
+.legend2 span{display:inline-flex;align-items:center;gap:8px}
+.legend2 i{width:22px;height:22px;display:inline-block}
+.week{border-top:1px solid var(--line);padding:16px 0 18px}
+.week h3.wkh{font-size:18px;margin:0 0 12px;display:flex;flex-wrap:wrap;gap:4px 12px;align-items:baseline}
+.week h3.wkh .dates{font-size:14px;font-weight:600;color:var(--gray);font-family:'Atkinson Hyperlegible',system-ui,sans-serif}
+.flow{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;align-items:stretch;row-gap:14px}
+.flow li{display:flex;align-items:center}
+.flow li+li::before{content:'';width:18px;height:2px;background:#9A9AA0;flex:none}
+.dayrow{display:grid;grid-template-columns:70px minmax(0,1fr);gap:12px;align-items:center;margin:0 0 12px}
+.dlabel{font-family:'Plus Jakarta Sans',system-ui,sans-serif;font-weight:800;font-size:14px;color:var(--ox);text-transform:uppercase;letter-spacing:.06em}
+.dlabel b{display:block;color:var(--ink);text-transform:none;letter-spacing:0;font-size:15px}
+.flow{flex-wrap:nowrap}
+.node{font:inherit;text-align:left;cursor:pointer;border:2px solid transparent;padding:8px 12px;min-height:64px;width:210px;display:flex;flex-direction:column;justify-content:center;gap:2px}
+.node .k{font-family:'Plus Jakarta Sans',system-ui,sans-serif;font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase}
+.node .t{font-size:14px;line-height:1.25}
+.node.prep{background:#C9A14A;color:#1B1B1D}
+.node.lec{background:#8B3A2E;color:#fff}
+.node.lab{background:#1B1B1D;color:#fff}
+.node.exam{background:#fff;color:#8B3A2E;border-color:#8B3A2E}
+.node.off{background:#fff;color:#4A4A4F;border:2px dashed #B5B5BA;cursor:default}
+.node[aria-expanded="true"]{outline:3px solid #C9A14A;outline-offset:3px}
+.node.prep[aria-expanded="true"]{outline-color:#1B1B1D}
+.node:hover:not(.off){filter:brightness(1.08)}
+.panel{margin-top:14px;border-left:4px solid var(--ox);padding:4px 0 4px 16px}
+.panel.prep{border-left-color:#C9A14A}.panel.lab{border-left-color:#1B1B1D}
+.panel h4{margin:0 0 6px;font-size:17px;font-family:'Plus Jakarta Sans',system-ui,sans-serif}
+.panel dl{margin:0;display:grid;grid-template-columns:minmax(0,max-content) minmax(0,1fr);gap:4px 12px;font-size:15px}
+.panel dt{font-weight:700;color:var(--ox)}
+.panel dd{margin:0}.panel ol{margin:0;padding-left:20px}
+.hint{font-size:14px;color:var(--gray);margin:10px 0 0}
+.nowtag{font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#fff;background:var(--ox);padding:2px 8px}
+@media(max-width:760px){.dayrow{grid-template-columns:minmax(0,1fr)}.flow{flex-direction:column;align-items:stretch}.flow li{flex-direction:column;align-items:stretch}.flow li+li::before{width:2px;height:12px;margin-left:20px}.node{width:100%}}
+
 .morebtn{font:inherit;font-weight:700;font-size:15px;min-height:44px;padding:10px 18px;margin-top:14px;background:#fff;color:var(--ox);border:1px solid var(--ox);cursor:pointer}
 .morebtn:hover{background:var(--tint)}
 .links{margin-top:28px;padding-top:12px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:8px 22px}
@@ -208,6 +242,85 @@ def week_summary(days):
     return " · ".join(parts)
 
 
+def short(t, n=46):
+    t = t.split(";")[0].strip()
+    return t if len(t) <= n else t[:n - 1].rsplit(" ", 1)[0] + "…"
+
+
+def nodes_for_day(r, instructor, uid):
+    """Return [(cls, kicker, text, panel_html)] for one class day: prep, lecture, lab."""
+    d = dt.date.fromisoformat(r["Date"])
+    day = d.strftime("%a")
+    k = kind(r)
+    out = []
+    if k == "Off":
+        return [("off", f"{day} {d.strftime('%b')} {d.day}", "No class", "")]
+    if k in ("TBL", "Walkthrough"):
+        prep = [p.strip() for p in r["Before class"].split(";") if p.strip()]
+        prep.append(BEFORE_STUDENT[k])
+        panel = "<dl><dt>Do before " + fmt(d) + "</dt><dd><ol>" + "".join(f"<li>{esc(p)}</li>" for p in prep) + "</ol></dd></dl>"
+        out.append(("prep", "Pre-work", short(prep[0], 40) + (f" + {len(prep) - 2} more" if len(prep) > 2 else ""), panel))
+        dl = [("In class", "<ol>" + "".join(f"<li>{esc(p)}</li>" for p in IN_CLASS[k]) + "</ol>")]
+        if k == "Walkthrough" and r["Lesson"] in BUILT and not instructor:
+            dl.append(("Walkthrough", f'<a href="{BUILT[r["Lesson"]]}" target="_top">Open the image walkthrough</a>'))
+        if instructor:
+            dl += [("Lesson", f'{esc(r["Lesson"])} · Chapter {esc(r["Chapter"])} · {esc(r["Lecture exam block"])}'),
+                   ("Competencies", esc(r["Lecture competencies"])), ("Run it", esc(INST_RUN[k]))]
+            if k == "Walkthrough":
+                st, src, gap = WALK.get(r["Lesson"], ("Planned", "", ""))
+                dl += [("Status", esc(st)), ("Images", esc(src))]
+                if gap:
+                    dl.append(("Still need", esc(gap)))
+                dl.append(("Build", "Image walkthrough page + printable note packet (same numbers)"))
+            else:
+                dl.append(("Build", "iRAT and tRAT, appeals form, 4S application problems"))
+        label = r["Lecture format"] if k == "TBL" else "Walkthrough"
+        panel = f"<h4>{esc(r['Lecture'])}</h4><dl>" + "".join(f"<dt>{a}</dt><dd>{b}</dd>" for a, b in dl) + "</dl>"
+        out.append(("lec", f"Lecture · {label}", short(r["Lecture"]), panel))
+    elif k == "Exam":
+        name = r["Lecture"].split("(")[0].strip().title().replace("Iv", "IV").replace("Iii", "III").replace("Ii", "II")
+        covers = r["Lecture"][r["Lecture"].find("("):] if "(" in r["Lecture"] else ""
+        out.append(("exam", "Lecture · Exam", name, f"<h4>{esc(name)}</h4><p>{esc(covers.strip('()'))}</p>"))
+    else:
+        out.append(("lec", "Lecture", short(r["Lecture"]), f"<h4>{esc(r['Lecture'])}</h4>"))
+    if r["Lab"]:
+        lab_is_exam = "EXAM" in r["Lab"].upper()
+        dl = [("Lab", esc(r["Lab"]))]
+        if r["Test"]:
+            dl.append(("Due or tested", esc(r["Test"])))
+        if instructor and r["Lab competencies"]:
+            dl.append(("Lab competencies", esc(r["Lab competencies"])))
+        out.append(("exam" if lab_is_exam else "lab", "Lab" + (" · Exam" if lab_is_exam else ""),
+                     short(r["Lab"].title() if lab_is_exam else r["Lab"]),
+                     f"<h4>{esc(r['Lab'])}</h4><dl>" + "".join(f"<dt>{a}</dt><dd>{b}</dd>" for a, b in dl) + "</dl>"))
+    return out
+
+
+def week_html(key, days, instructor):
+    d0 = dt.date.fromisoformat(days[0]["Date"])
+    d1 = dt.date.fromisoformat(days[-1]["Date"])
+    name = "Spring break" if key == "Break" else f"Week {key}"
+    dates = f"{fmt(d0)} to {fmt(d1)}" if d0 != d1 else fmt(d0)
+    wid = "wk-" + key.lower()
+    items, panels = [], []
+    for di, r in enumerate(days):
+        d = dt.date.fromisoformat(r["Date"])
+        row = []
+        for ni, (cls, kick, text, panel) in enumerate(nodes_for_day(r, instructor, wid)):
+            nid = f"{wid}-{di}-{ni}"
+            if cls == "off":
+                row.append(f'<li><div class="node off"><span class="k">No class</span><span class="t">{esc(r["Lecture"].split(".")[0].replace("Holiday: ", ""))}</span></div></li>')
+                continue
+            row.append(f'<li><button type="button" class="node {cls}" aria-expanded="false" aria-controls="p-{nid}">'
+                       f'<span class="k">{esc(kick)}</span><span class="t">{esc(text)}</span></button></li>')
+            panels.append(f'<div class="panel {cls}" id="p-{nid}" hidden>{panel}</div>')
+        items.append(f'<div class="dayrow"><span class="dlabel">{d.strftime("%a")}<b>{d.strftime("%b")} {d.day}</b></span><ol class="flow">{"".join(row)}</ol></div>')
+    return (f'<section class="week" id="{wid}" data-start="{d0.isoformat()}" data-end="{(d1 + dt.timedelta(days=4)).isoformat()}" aria-labelledby="{wid}-h">'
+            f'<h3 class="wkh" id="{wid}-h">{name} <span class="dates">{dates}</span></h3>'
+            f'{"".join(items)}{"".join(panels)}'
+            f'<p class="hint optional">Select a box to see what to do.</p></section>')
+
+
 def build(instructor):
     data = rows()
     weeks = []
@@ -216,21 +329,12 @@ def build(instructor):
         if not weeks or weeks[-1][0] != key:
             weeks.append((key, []))
         weeks[-1][1].append(r)
-    out = []
-    for key, days in weeks:
-        d0 = dt.date.fromisoformat(days[0]["Date"])
-        d1 = dt.date.fromisoformat(days[-1]["Date"])
-        name = "Spring break" if key == "Break" else f"Week {key}"
-        dates = f"{fmt(d0)} to {fmt(d1)}" if d0 != d1 else fmt(d0)
-        out.append(f'<details data-start="{d0.isoformat()}" data-end="{(d1 + dt.timedelta(days=4)).isoformat()}">'
-                   f'<summary><span class="wk">{name}</span><span class="dates">{dates}</span>'
-                   f'<span class="what">{esc(week_summary(days))}</span></summary>'
-                   + "".join(day_html(r, instructor) for r in days) + "</details>")
+    out = [week_html(key, days, instructor) for key, days in weeks]
     who = "Instructor" if instructor else "Student"
     title = "Course sequence" + (" (instructor)" if instructor else "")
     intro = ("The same sequence students see, plus what to build and how to run each day. Tags show the walkthrough build status. "
              "Gray tags mark walkthroughs that still need images.") if instructor else \
-        ("The whole semester in one place. Open a week to see what to do before class, what happens in class, and what is tested. "
+        ("Each class day runs left to right: pre-work, then lecture, then lab. Select any box to see exactly what to do. "
          "Only this week shows. The button under it opens the whole semester.")
     page = f"""<!DOCTYPE html>
 <html lang="en">
@@ -255,7 +359,7 @@ def build(instructor):
 <div><b>Lab</b><h3>Work time</h3><p>Hands on the models and specimens. Lab is for practice, so come having watched the videos.</p></div>
 </div>
 <h2 id="weeks">Week by week</h2>
-<p class="legend optional">Holidays and exam days are listed in their week.</p>
+<div class="legend2" aria-label="Color key"><span><i style="background:#C9A14A"></i>Pre-work</span><span><i style="background:#8B3A2E"></i>Lecture (TBL or walkthrough)</span><span><i style="background:#1B1B1D"></i>Lab</span><span><i style="background:#fff;border:2px solid #8B3A2E"></i>Exam</span></div>
 {''.join(out)}
 <p><button type="button" class="morebtn" id="allweeks" aria-expanded="false" hidden>Show the whole semester</button></p>
 <nav class="links" aria-label="Related pages"><a href="learning-guide.html" target="_top">Learning Guide</a><a href="course-map.html" target="_top">Course map</a><a href="syllabus.html" target="_top">Syllabus</a></nav>
@@ -263,10 +367,13 @@ def build(instructor):
 </div>
 <script>
 {{const t=new Date(),pad=n=>String(n).padStart(2,'0'),today=`${{t.getFullYear()}}-${{pad(t.getMonth()+1)}}-${{pad(t.getDate())}}`;
-const ds=[...document.querySelectorAll('details')];let hit=ds.find(d=>today>=d.dataset.start&&today<=d.dataset.end);
-if(!hit&&today<ds[0].dataset.start)hit=ds[0];
-if(document.body.dataset.view==='student'){{const btn=document.getElementById('allweeks');ds.forEach(d=>{{if(d!==hit)d.hidden=true;}});btn.hidden=false;btn.addEventListener('click',()=>{{const show=btn.getAttribute('aria-expanded')!=='true';ds.forEach(d=>{{if(d!==hit)d.hidden=!show;}});btn.setAttribute('aria-expanded',String(show));btn.textContent=show?'Show this week only':'Show the whole semester';}});}}
-if(hit){{hit.open=true;const s=hit.querySelector('summary');const n=document.createElement('span');n.className='now';n.textContent=today<ds[0].dataset.start?'First week':'This week';s.appendChild(n);}}}}
+const ws=[...document.querySelectorAll('section.week')];let hit=ws.find(w=>today>=w.dataset.start&&today<=w.dataset.end);
+const before=today<ws[0].dataset.start;if(!hit&&before)hit=ws[0];
+if(hit){{const n=document.createElement('span');n.className='nowtag';n.textContent=before?'First week':'This week';hit.querySelector('h3').appendChild(n);}}
+if(document.body.dataset.view==='student'&&hit){{const btn=document.getElementById('allweeks');ws.forEach(w=>{{if(w!==hit)w.hidden=true;}});btn.hidden=false;btn.addEventListener('click',()=>{{const show=btn.getAttribute('aria-expanded')!=='true';ws.forEach(w=>{{if(w!==hit)w.hidden=!show;}});btn.setAttribute('aria-expanded',String(show));btn.textContent=show?'Show this week only':'Show the whole semester';}});}}
+document.addEventListener('click',e=>{{const b=e.target.closest('button.node');if(!b)return;const wk=b.closest('section.week'),open=b.getAttribute('aria-expanded')!=='true';
+wk.querySelectorAll('button.node').forEach(x=>x.setAttribute('aria-expanded','false'));wk.querySelectorAll('.panel').forEach(p=>p.hidden=true);
+if(open){{b.setAttribute('aria-expanded','true');document.getElementById(b.getAttribute('aria-controls')).hidden=false;}}}});}}
 </script>
 <script>
 {{const k='bio004-calm',c=document.getElementById('calm');let on=false;try{{on=localStorage.getItem(k)==='1';}}catch(e){{}}

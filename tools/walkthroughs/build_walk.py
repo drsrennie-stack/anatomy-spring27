@@ -60,8 +60,11 @@ nav.route button:hover{color:var(--ink)}
 nav.route button[aria-current="step"]{color:var(--ox);border-bottom-color:var(--ox)}
 nav.route button.done{color:var(--ink)}
 nav.route .k{font-weight:800;margin-right:6px}
-main{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:22px;align-items:start}
-@media(max-width:900px){main{grid-template-columns:minmax(0,1fr)}}
+main{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(300px,1fr);gap:22px;align-items:start}
+.imgcol{position:sticky;top:10px}
+.side{position:sticky;top:10px;display:flex;flex-direction:column}
+.side .card{flex:1 1 auto;overflow-y:auto;padding-right:6px}
+@media(max-width:700px){main{grid-template-columns:minmax(0,1fr);gap:12px}.imgcol{top:0;z-index:5;background:#fff;padding-top:4px}.side{position:static;max-height:none;min-height:0}.side .card{overflow:visible}.controls{position:sticky;bottom:0;background:#fff;padding:8px 0;border-top:1px solid var(--line)}}
 .stage{position:relative;aspect-ratio:16/10;background:#fff;border:1px solid var(--line);overflow:hidden}
 .frame{position:absolute;transform-origin:0 0;transition:transform .7s ease,opacity .35s ease}
 .frame img{display:block;width:100%;height:100%}
@@ -81,10 +84,15 @@ main{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:22px;a
 .card ul{margin:0 0 12px;padding-left:20px}.card li{margin:4px 0}
 .write{margin:14px 0 0;padding:10px 0 0;border-top:1px solid var(--line);font-weight:600}
 .reveal{font:inherit;font-weight:700;font-size:15px;background:#fff;color:var(--ox);border:1px solid var(--ox);padding:10px 14px;min-height:44px;cursor:pointer}
+.chk{border:0;margin:0 0 14px;padding:0}
+.chk legend{font-family:'Plus Jakarta Sans',system-ui,sans-serif;font-weight:800;color:var(--ox);padding:0;margin-bottom:4px}
+.chk label{display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid var(--line);cursor:pointer;font-size:15px;min-height:44px}
+.chk input{flex:none;width:20px;height:20px;margin-top:2px;accent-color:var(--ox)}
 .tnote{display:none;margin:14px 0 0;padding:10px 12px;background:var(--tint);font-size:14.5px}
 .tnote b{color:var(--ox)}
 body.teach .tnote{display:block}
-.controls{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:14px;grid-column:1/-1}
+.controls{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:12px;flex:none}
+.controls .btn{padding:10px 18px}
 .btn{font:inherit;font-weight:700;font-size:16px;min-height:48px;padding:10px 22px;border:1px solid var(--ox);cursor:pointer}
 .btn.primary{background:var(--ox);color:#fff}.btn.primary:hover{background:var(--oxd)}
 .btn.ghost{background:#fff;color:var(--ox)}.btn.ghost:hover{background:var(--tint)}
@@ -119,7 +127,10 @@ const stopIdx=id=>D.stops.findIndex(s=>s.id===id);
 $('route').innerHTML=D.stops.map((s,k)=>`<li><button type="button" data-stop="${esc(s.id)}"><span class="k">${k}</span>${esc(s.name)}</button></li>`).join('');
 $('route').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const k=D.steps.findIndex(s=>s.stop===b.dataset.stop);if(k>-1)go(k,true);});
 
-function fit(){ // size the frame to the image inside the fixed stage
+function sideFit(){const sd=document.querySelector('.side');if(innerWidth<=700){sd.style.height='';return;}
+  const top=sd.getBoundingClientRect().top+scrollY;sd.style.height=Math.max(380,innerHeight-Math.max(10,top-scrollY)-14)+'px';}
+addEventListener('scroll',sideFit,{passive:true});addEventListener('resize',sideFit);
+function fit(){ sideFit(); // size the frame to the image inside the fixed stage
   const s=D.steps[i],im=D.images[s.img],W=stage.clientWidth,H=stage.clientHeight;
   const ar=im[1]/im[2];let w=W,h=W/ar;if(h>H){h=H;w=H*ar;}
   frame.style.width=w+'px';frame.style.height=h+'px';
@@ -131,6 +142,7 @@ function fit(){ // size the frame to the image inside the fixed stage
   // overlays in frame space
   if(s.ring){ring.hidden=false;const r=s.ring.r/100*w*2;Object.assign(ring.style,{left:s.ring.x+'%',top:s.ring.y+'%',width:r+'px',height:r+'px'});}else ring.hidden=true;
   if(s.band){band.hidden=false;Object.assign(band.style,{left:s.band.x+'%',top:s.band.y+'%',width:s.band.w+'%',height:s.band.h+'%'});}else band.hidden=true;
+  const ms=$('marks');ms.innerHTML=(s.marks||[]).map(m=>{const mx=Math.min(100-1500/w,Math.max(1500/w,m.x)),my=Math.min(100-1500/h,Math.max(1500/h,m.y));return `<span class="mark" style="left:${mx}%;top:${my}%">${m.n}</span>`;}).join('');
   if(s.mark&&s.n){mark.hidden=false;mark.textContent=s.n;
     const mx=Math.min(100-1500/w,Math.max(1500/w,s.mark.x)),my=Math.min(100-1500/h,Math.max(1500/h,s.mark.y));
     mark.style.left=mx+'%';mark.style.top=my+'%';}else mark.hidden=true;
@@ -146,12 +158,15 @@ function card(){
   else{
     if(s.lead)h+=`<p class="lead">${md(s.lead)}</p>`;
     if(s.list)h+='<ul>'+s.list.map(x=>`<li>${md(x)}</li>`).join('')+'</ul>';
+    if(s.checks)h+=s.checks.map((g,gi)=>`<fieldset class="chk"><legend>${esc(g[0])}</legend>`+g[1].map((c,ci)=>`<label for="c${gi}-${ci}"><input type="checkbox" id="c${gi}-${ci}"><span>${md(c)}</span></label>`).join('')+'</fieldset>').join('')+'<p class="write" id="chkcount" aria-live="polite"></p>';
+    if(s.marks)h+='<dl>'+s.marks.map(m=>`<dt>${m.n}</dt><dd>${$('practice').checked?'Name it':esc(m.name)}</dd>`).join('')+'</dl>';
     if(s.rows)h+='<dl>'+s.rows.map(r=>`<dt>${md(r[0])}</dt><dd>${md(r[1])}</dd>`).join('')+'</dl>';
     if(s.n)h+=`<p class="write">Write it in packet box ${s.n}.</p>`;
     if(s.write)h+=`<p class="write">${md(s.write)}</p>`;
   }
   if(s.note)h+=`<p class="tnote"><b>Teaching note.</b> ${md(s.note)}</p>`;
   $('card').innerHTML=h;
+  if(s.checks){const all=[...document.querySelectorAll('.chk input')],upd=()=>{const n=all.filter(x=>x.checked).length;$('chkcount').textContent=`${n} of ${all.length} checked.`+(n===all.length?' Nice work.':' Add anything missing in a second color.');};all.forEach(x=>x.addEventListener('change',upd));upd();}
   const rv=$('reveal');if(rv)rv.addEventListener('click',()=>{revealed=true;card();$('cardtitle').focus();});
 }
 
@@ -189,9 +204,31 @@ go(h>0&&h<=D.steps.length?h-1:0);
 """
 
 
+def with_overviews(steps):
+    """Before each run of 2+ numbered steps on the same image, add one step that shows them all."""
+    out, k = [], 0
+    while k < len(steps):
+        s = steps[k]
+        if s.get("n"):
+            j = k
+            while j < len(steps) and steps[j].get("n") and steps[j]["img"] == s["img"] and steps[j]["stop"] == s["stop"]:
+                j += 1
+            group = steps[k:j]
+            if len(group) >= 2:
+                out.append({"stop": s["stop"], "kind": "overview", "img": s["img"],
+                            "name": "On this image", "marks": [{"n": g["n"], "x": g["mark"]["x"], "y": g["mark"]["y"], "name": g["name"]} for g in group],
+                            "lead": "Here is everything we will name on this image. Find each number in your packet, then we take them one at a time."})
+            out.extend(group)
+            k = j
+        else:
+            out.append(s)
+            k += 1
+    return out
+
+
 def build_walk(sp):
     L = sp.LESSON
-    data = {"dir": "../" + L["img_dir"], "images": sp.IMAGES, "stops": sp.STOPS, "steps": sp.STEPS}
+    data = {"dir": "../" + L["img_dir"], "images": sp.IMAGES, "stops": sp.STOPS, "steps": with_overviews(sp.STEPS)}
     title = f'{L["title"]} {L["accent"]}'
     packet = L["file"] + "-packet.html"
     links = [
@@ -226,18 +263,20 @@ def build_walk(sp):
 </header>
 <nav class="route" aria-label="Walkthrough route"><ol id="route"></ol></nav>
 <main>
-  <div>
+  <div class="imgcol">
     <div class="stage" id="stage">
       <div class="frame" id="frame"><img id="img" alt="">
-        <div class="band" id="band" hidden></div><div class="ring" id="ring" hidden></div><span class="mark" id="mark" aria-hidden="true" hidden></span>
+        <div class="band" id="band" hidden></div><div class="ring" id="ring" hidden></div><span class="mark" id="mark" aria-hidden="true" hidden></span><div id="marks" aria-hidden="true"></div>
       </div>
     </div>
   </div>
+  <div class="side">
   <section class="card" id="card" aria-live="polite" tabindex="-1"></section>
   <div class="controls">
     <button type="button" class="btn ghost" id="back">Back</button>
     <div style="flex:1;max-width:320px"><div class="count" id="count"></div><div class="bar" aria-hidden="true"><i id="barfill"></i></div></div>
     <button type="button" class="btn primary" id="next">Next</button>
+  </div>
   </div>
 </main>
 <p class="keys optional">Keyboard: right and left arrow keys move through the steps.</p>
@@ -323,8 +362,13 @@ def build_packet(sp):
         secs.append(f'<section><h2>Stop {sp.STOPS.index(stop)} · {html.escape(stop["name"])}</h2>{"".join(figs)}'
                     f'<div class="boxes">{"".join(boxes)}</div><div class="notes"><b>My notes</b></div></section>')
     end = next(s for s in sp.STEPS if s.get("kind") == "outro")
-    draws = "".join(f'<div class="draw"><b>{html.escape(x.split(":")[0])}</b><div style="font-size:12.5px">{html.escape(x.split(":",1)[1].strip())}</div></div>' for x in end["list"])
-    secs.append(f'<section><h2>Draw it from memory</h2><p class="how">{md(end["lead"])}</p>{draws}</section>')
+    draws = "".join(f'<div class="draw"><b>{html.escape(x.split(":")[0])}</b><div style="font-size:12.5px">{html.escape(x.split(":",1)[1].strip()[:1].upper() + x.split(":",1)[1].strip()[1:])}</div></div>' for x in end["list"])
+    chk = next((s for s in sp.STEPS if s.get("kind") == "check"), None)
+    chk_html = ""
+    if chk:
+        chk_html = "".join(f'<div class="box"><b>{html.escape(g[0])}</b>' + "".join(f'<div class="line" style="align-items:flex-start"><b style="font-size:15px">&#9744;</b><div style="font-size:12.5px">{md(c)}</div></div>' for c in g[1]) + '</div>' for g in chk["checks"])
+        chk_html = f'<h2 style="margin-top:14px">Check your drawings</h2><p class="how">{md(chk["lead"])}</p><div class="boxes">{chk_html}</div>'
+    secs.append(f'<section><h2>Draw it from memory</h2><p class="how">{md(end["lead"])}</p>{draws}{chk_html}</section>')
     title = f'{L["title"]} {L["accent"]}'
     out = f"""<!DOCTYPE html>
 <html lang="en">

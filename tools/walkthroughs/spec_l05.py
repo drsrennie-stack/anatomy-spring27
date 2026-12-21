@@ -236,4 +236,24 @@ STEPS = [
               "Drawing 2: one hair follicle with its oil gland and arrector pili. Add one eccrine and one apocrine gland and show where each duct opens."],
      "write": "Before you leave: every numbered box in your packet, 1 to 24, has a name and at least one fact.",
      "note": "Nails (part of competency 25) are not in today's images. Cover them from the notes, or send a nail model image to add a stop."},
+
+    {"stop": "end", "kind": "check", "img": "layers", "name": "Check your drawings",
+     "lead": "Tick each box only if it is in your drawing **and** in the right place.",
+     "checks": [
+        ["Drawing 1: thick skin", [
+            "Did you draw three layers: **epidermis**, **dermis**, **hypodermis**?",
+            "Did you show the hypodermis as **not part of the skin**?",
+            "Did you draw the five strata in order, deep to superficial: **basale, spinosum, granulosum, lucidum, corneum**?",
+            "Did you label the epidermis **keratinized stratified squamous epithelium**?",
+            "Did you split the dermis into **papillary** (areolar) and **reticular** (dense irregular) layers?",
+            "Did you draw **dermal papillae** pushing up into the epidermis, with **epidermal ridges** between them?",
+            "Did you label the hypodermis **areolar and adipose** tissue?"]],
+        ["Drawing 2: hair follicle and glands", [
+            "Did you draw the **hair shaft** above the surface and the **hair root** below it?",
+            "Did you draw the **hair bulb** with the **papilla of the hair** at its base?",
+            "Did you attach a **sebaceous gland** with its duct opening into the follicle?",
+            "Did you attach the **arrector pili** (smooth muscle) to the follicle?",
+            "Did you draw an **eccrine** gland with its duct opening onto the **skin surface**?",
+            "Did you draw an **apocrine** gland with its duct opening into a **hair follicle**?"]]],
+     "note": "Have students trade drawings and check a partner's with this list."},
 ]
