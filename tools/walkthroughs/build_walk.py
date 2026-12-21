@@ -97,6 +97,11 @@ body.teach .tnote{display:block}
 .links a:hover{text-decoration:underline}
 .keys{font-size:13px;color:var(--gray);margin-top:8px}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+body.calm{line-height:1.85;letter-spacing:.01em;word-spacing:.04em}
+body.calm *{transition:none!important;animation:none!important}
+body.calm .optional{display:none!important}
+.calmsw{display:inline-flex;align-items:center;gap:8px;min-height:44px;cursor:pointer;font-size:14px;color:#4A4A4F}
+.calmsw input{width:20px;height:20px;accent-color:#8B3A2E}
 """
 
 WALK_JS = r"""
@@ -105,7 +110,7 @@ const D=JSON.parse(document.getElementById('walk-data').textContent);
 const $=id=>document.getElementById(id);
 const stage=$('stage'),frame=$('frame'),img=$('img'),ring=$('ring'),band=$('band'),mark=$('mark');
 let i=0,revealed=false,curImg=null,zoomed=null;
-const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const reduce=()=>matchMedia('(prefers-reduced-motion: reduce)').matches||document.body.classList.contains('calm');
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const md=s=>esc(s).replace(/\*\*(.+?)\*\*/g,'<strong>$1</strong>');
 const stopIdx=id=>D.stops.findIndex(s=>s.id===id);
@@ -155,7 +160,7 @@ function go(k,focusCard){
   const prev=D.steps[i];i=k;revealed=false;const s=D.steps[i],im=D.images[s.img];
   if(curImg!==s.img){
     const swap=()=>{img.src=D.dir+'/'+im[0];img.alt=im[3];curImg=s.img;fit();frame.style.opacity=1;};
-    if(curImg&&!reduce){frame.style.opacity=0;setTimeout(swap,300);}else swap();
+    if(curImg&&!reduce()){frame.style.opacity=0;setTimeout(swap,300);}else swap();
   } else fit();
   card();
   $('back').disabled=i===0;$('next').textContent=i===D.steps.length-1?'Back to start':'Next';
@@ -214,6 +219,7 @@ def build_walk(sp):
     <h1>{html.escape(L["title"])} <span class="acc">{html.escape(L["accent"])}</span></h1>
   </div>
   <div class="toggles">
+    <label class="calmsw" for="calm"><input type="checkbox" id="calm"> Calm mode</label>
     <label for="practice"><input type="checkbox" id="practice"> Practice: hide the names</label>
     <label for="teach"><input type="checkbox" id="teach"> Teaching notes</label>
   </div>
@@ -234,11 +240,15 @@ def build_walk(sp):
     <button type="button" class="btn primary" id="next">Next</button>
   </div>
 </main>
-<p class="keys">Keyboard: right and left arrow keys move through the steps.</p>
-<nav class="links" aria-label="Related pages">{''.join(f'<a href="{h}" target="_top">{html.escape(t)}</a>' for h, t in links)}</nav>
+<p class="keys optional">Keyboard: right and left arrow keys move through the steps.</p>
+<nav class="links optional" aria-label="Related pages">{''.join(f'<a href="{h}" target="_top">{html.escape(t)}</a>' for h, t in links)}</nav>
 </div>
 <script type="application/json" id="walk-data">{json.dumps(data, ensure_ascii=False)}</script>
 <script>{WALK_JS}</script>
+<script>
+{{const k='bio004-calm',c=document.getElementById('calm');let on=false;try{{on=localStorage.getItem(k)==='1';}}catch(e){{}}
+const set=v=>{{document.body.classList.toggle('calm',v);c.checked=v;try{{localStorage.setItem(k,v?'1':'0');}}catch(e){{}}}};set(on);c.addEventListener('change',()=>set(c.checked));}}
+</script>
 {HEIGHT_SENDER % L["file"]}
 </body>
 </html>

@@ -81,11 +81,18 @@ summary .now{font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:
 .tag.built{background:var(--ox);color:#fff}
 .tag.gap{border-color:var(--gray);color:var(--gray)}
 .legend{font-size:14px;color:var(--gray)}
+.morebtn{font:inherit;font-weight:700;font-size:15px;min-height:44px;padding:10px 18px;margin-top:14px;background:#fff;color:var(--ox);border:1px solid var(--ox);cursor:pointer}
+.morebtn:hover{background:var(--tint)}
 .links{margin-top:28px;padding-top:12px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:8px 22px}
 .links a{font-weight:700;text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
 :focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 @media print{details{break-inside:avoid}.links,.skip{display:none}}
+body.calm{line-height:1.85;letter-spacing:.01em;word-spacing:.04em}
+body.calm *{transition:none!important;animation:none!important}
+body.calm .optional{display:none!important}
+.calmsw{display:inline-flex;align-items:center;gap:8px;min-height:44px;cursor:pointer;font-size:14px;color:#4A4A4F}
+.calmsw input{width:20px;height:20px;accent-color:#8B3A2E}
 """
 
 FONTS = ("<link rel=\"preconnect\" href=\"https://fonts.googleapis.com\">\n"
@@ -224,7 +231,7 @@ def build(instructor):
     intro = ("The same sequence students see, plus what to build and how to run each day. Tags show the walkthrough build status. "
              "Gray tags mark walkthroughs that still need images.") if instructor else \
         ("The whole semester in one place. Open a week to see what to do before class, what happens in class, and what is tested. "
-         "This week opens on its own.")
+         "Only this week shows. The button under it opens the whole semester.")
     page = f"""<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -235,21 +242,22 @@ def build(instructor):
 {FONTS}
 <style>{CSS}</style>
 </head>
-<body>
+<body data-view="{'instructor' if instructor else 'student'}">
 <a class="skip" href="#weeks">Skip to the weeks</a>
 <div class="wrap">
-<p class="eyebrow">BIO 004 Human Anatomy · Spring 2027 · {who}</p>
+<div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px"><p class="eyebrow">BIO 004 Human Anatomy · Spring 2027 · {who}</p><label class="calmsw" for="calm"><input type="checkbox" id="calm"> Calm mode</label></div>
 <h1>Course <span class="acc">sequence</span></h1>
 <p class="intro">{intro}</p>
 <div class="rule" aria-hidden="true"></div>
-<div class="rhythm">
+<div class="rhythm optional">
 <div><b>Monday</b><h3>TBL day</h3><p>Prep first: worksheet, slides and lecture videos. In class: quiz alone, quiz with your team, then team problems.</p></div>
 <div><b>Wednesday</b><h3>Walkthrough day</h3><p>Model, cadaver and slide images, one structure at a time. You fill your note packet as each number lights up.</p></div>
 <div><b>Lab</b><h3>Work time</h3><p>Hands on the models and specimens. Lab is for practice, so come having watched the videos.</p></div>
 </div>
 <h2 id="weeks">Week by week</h2>
-<p class="legend">Holidays and exam days are listed in their week.</p>
+<p class="legend optional">Holidays and exam days are listed in their week.</p>
 {''.join(out)}
+<p><button type="button" class="morebtn" id="allweeks" aria-expanded="false" hidden>Show the whole semester</button></p>
 <nav class="links" aria-label="Related pages"><a href="learning-guide.html" target="_top">Learning Guide</a><a href="course-map.html" target="_top">Course map</a><a href="syllabus.html" target="_top">Syllabus</a></nav>
 <p class="legend">Dr. Sharilyn Rennie · BIO 004 Human Anatomy · Solano Community College</p>
 </div>
@@ -257,7 +265,12 @@ def build(instructor):
 {{const t=new Date(),pad=n=>String(n).padStart(2,'0'),today=`${{t.getFullYear()}}-${{pad(t.getMonth()+1)}}-${{pad(t.getDate())}}`;
 const ds=[...document.querySelectorAll('details')];let hit=ds.find(d=>today>=d.dataset.start&&today<=d.dataset.end);
 if(!hit&&today<ds[0].dataset.start)hit=ds[0];
+if(document.body.dataset.view==='student'){{const btn=document.getElementById('allweeks');ds.forEach(d=>{{if(d!==hit)d.hidden=true;}});btn.hidden=false;btn.addEventListener('click',()=>{{const show=btn.getAttribute('aria-expanded')!=='true';ds.forEach(d=>{{if(d!==hit)d.hidden=!show;}});btn.setAttribute('aria-expanded',String(show));btn.textContent=show?'Show this week only':'Show the whole semester';}});}}
 if(hit){{hit.open=true;const s=hit.querySelector('summary');const n=document.createElement('span');n.className='now';n.textContent=today<ds[0].dataset.start?'First week':'This week';s.appendChild(n);}}}}
+</script>
+<script>
+{{const k='bio004-calm',c=document.getElementById('calm');let on=false;try{{on=localStorage.getItem(k)==='1';}}catch(e){{}}
+const set=v=>{{document.body.classList.toggle('calm',v);c.checked=v;try{{localStorage.setItem(k,v?'1':'0');}}catch(e){{}}}};set(on);c.addEventListener('change',()=>set(c.checked));}}
 </script>
 <script>
 (function(){{var ID='{"instructor-sequence" if instructor else "course-sequence"}';function s(){{try{{parent.postMessage({{type:'resize',id:ID,height:document.documentElement.scrollHeight}},'*');}}catch(e){{}}}}
