@@ -384,7 +384,7 @@ def build_packet(sp):
 <div class="toolbar"><button type="button" id="print">Print this packet</button><a href="{L["file"]}.html" target="_top">Open the walkthrough</a></div>
 <main class="page">
 <div class="top"><div><p class="eyebrow">{html.escape(L["eyebrow"].replace("Walkthrough", "Walkthrough note packet"))}</p><h1>{html.escape(title)}</h1></div><div class="name">Name ____________________</div></div>
-<div class="how"><b>How to use this packet.</b><ol><li>Bring it to class on paper.</li><li>When a number lights up on the screen, find the same number here.</li><li>Write the name, then fill each line in your own words.</li></ol></div>
+<div class="how"><b>How to use this packet.</b><ol><li>You get this packet on paper in class.</li><li>When a number lights up on the screen, find the same number here.</li><li>Write the name, then fill each line in your own words.</li></ol></div>
 {''.join(secs)}
 <p style="font-size:12px;margin-top:20px">Dr. Sharilyn Rennie · BIO 004 Human Anatomy · Spring 2027 · Competencies {L["competencies"]} · {L["exam"]}</p>
 </main>

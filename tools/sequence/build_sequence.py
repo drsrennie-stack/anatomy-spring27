@@ -138,15 +138,15 @@ FONTS = ("<link rel=\"preconnect\" href=\"https://fonts.googleapis.com\">\n"
 IN_CLASS = {
     "TBL": ["Quiz on the prep (iRAT), on your own", "Same quiz with your team (tRAT)", "Appeals", "Team application problems"],
     "Walkthrough": ["Entry ticket: finished worksheet and drawing packet on your desk", "Warm-up: a short drawing from memory",
-                    "Image walkthrough: fill your note packet as each number lights up", "Close: draw it from memory, then check it"],
+                    "Pick up your note packet (handed out in class)", "Image walkthrough: fill your note packet as each number lights up", "Close: draw it from memory, then check it"],
 }
 BEFORE_STUDENT = {
     "TBL": "Come ready for the quiz. Your prep is the whole quiz.",
-    "Walkthrough": "Print the walkthrough note packet and bring it.",
+    "Walkthrough": "",
 }
 INST_RUN = {
     "TBL": "Phones on backpacks at the front. Late = no TBL credit. iRAT (70% needed for the team boost), tRAT, appeals, 4S application.",
-    "Walkthrough": "Check entry tickets for completion points. 3-minute draw-from-memory warm-up. Run the walkthrough page in teaching-notes mode. End with the two draw-from-memory prompts.",
+    "Walkthrough": "Hand out the printed note packets. Check entry tickets for completion points. 3-minute draw-from-memory warm-up. Run the walkthrough page in teaching-notes mode. End with the two draw-from-memory prompts.",
 }
 
 
@@ -196,7 +196,7 @@ def day_html(r, instructor):
     dl = []
     if k in ("TBL", "Walkthrough"):
         prep = [p.strip() for p in r["Before class"].split(";") if p.strip()]
-        prep.append(BEFORE_STUDENT[k])
+        if BEFORE_STUDENT[k]: prep.append(BEFORE_STUDENT[k])
         dl.append(("Before class", "<ol>" + "".join(f"<li>{esc(p)}</li>" for p in prep) + "</ol>"))
         dl.append(("In class", "<ol>" + "".join(f"<li>{esc(p)}</li>" for p in IN_CLASS[k]) + "</ol>"))
         if k == "Walkthrough" and r["Lesson"] in BUILT and not instructor:
@@ -260,7 +260,7 @@ def nodes_for_day(r, instructor, uid):
         return [("off", f"{day} {d.strftime('%b')} {d.day}", "No class", "")]
     if k in ("TBL", "Walkthrough"):
         prep = [p.strip() for p in r["Before class"].split(";") if p.strip()]
-        prep.append(BEFORE_STUDENT[k])
+        if BEFORE_STUDENT[k]: prep.append(BEFORE_STUDENT[k])
         panel = "<dl><dt>Do before " + fmt(d) + "</dt><dd><ol>" + "".join(f"<li>{esc(p)}</li>" for p in prep) + "</ol></dd></dl>"
         out.append(("prep", "Pre-work", short(prep[0], 40) + (f" + {len(prep) - 2} more" if len(prep) > 2 else ""), panel))
         dl = [("In class", "<ol>" + "".join(f"<li>{esc(p)}</li>" for p in IN_CLASS[k]) + "</ol>")]
