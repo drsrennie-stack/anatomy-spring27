@@ -101,7 +101,9 @@ summary .now{font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:
 .node.prep{--sw:#C9A14A;border-color:#C9A14A}
 .node.lec{--sw:#8B3A2E;border-color:#8B3A2E}
 .node.lab{--sw:#1B1B1D;border-color:#1B1B1D}
-.node.exam{--sw:#fff;border-color:#8B3A2E}.node.exam .k::before{border:1px solid #8B3A2E}
+.node.exam{--sw:#fff;background:#8B3A2E;border-color:#8B3A2E;color:#fff}.node.exam .k{color:#fff}.node.exam:hover{background:#6F2D23}
+.node.prac{--sw:#1B1B1D;background:#C9A14A;border-color:#C9A14A;color:#1B1B1D}.node.prac .k{color:#1B1B1D}.node.prac:hover{background:#D9BC82}
+.node.exam[aria-expanded="true"],.node.prac[aria-expanded="true"]{box-shadow:0 0 0 2px #fff,0 0 0 4px var(--ink)}
 .node.off{color:#4A4A4F;border:1px dashed #B5B5BA;cursor:default}.node.off .k::before{display:none}
 .node[aria-expanded="true"]{box-shadow:inset 0 0 0 2px var(--sw),0 0 0 2px #fff,0 0 0 3px var(--ink)}
 
@@ -291,8 +293,8 @@ def nodes_for_day(r, instructor, uid):
             dl.append(("Due or tested", esc(r["Test"])))
         if instructor and r["Lab competencies"]:
             dl.append(("Lab competencies", esc(r["Lab competencies"])))
-        out.append(("exam" if lab_is_exam else "lab", "Lab" + (" · Exam" if lab_is_exam else ""),
-                     short(r["Lab"].title() if lab_is_exam else r["Lab"]),
+        out.append(("prac" if lab_is_exam else "lab", "Lab" + (" · Practical" if lab_is_exam else ""),
+                     short(re.sub(r"\b(Iii|Ii|Iv|Vi)\b", lambda m: m.group(1).upper(), r["Lab"].title()) if lab_is_exam else r["Lab"]),
                      f"<h4>{esc(r['Lab'])}</h4><dl>" + "".join(f"<dt>{a}</dt><dd>{b}</dd>" for a, b in dl) + "</dl>"))
     return out
 
@@ -360,7 +362,7 @@ def build(instructor):
 <div><b>Lab</b><h3>Work time</h3><p>Hands on the models and specimens. Lab is for practice, so come having watched the videos.</p></div>
 </div>
 <h2 id="weeks">Week by week</h2>
-<div class="legend2" aria-label="Color key"><span><i style="background:#C9A14A"></i>Pre-work</span><span><i style="background:#8B3A2E"></i>Lecture (TBL or walkthrough)</span><span><i style="background:#1B1B1D"></i>Lab</span><span><i style="background:#fff;border:1px solid #8B3A2E"></i>Exam</span></div>
+<div class="legend2" aria-label="Color key"><span><i style="background:#C9A14A"></i>Pre-work</span><span><i style="background:#8B3A2E"></i>Lecture (TBL or walkthrough)</span><span><i style="background:#1B1B1D"></i>Lab</span><span><i style="background:#8B3A2E;width:14px;height:14px"></i>Midterm or final</span><span><i style="background:#C9A14A;width:14px;height:14px"></i>Lab practical</span></div>
 {''.join(out)}
 <p><button type="button" class="morebtn" id="allweeks" aria-expanded="false" hidden>Show the whole semester</button></p>
 <nav class="links" aria-label="Related pages"><a href="learning-guide.html" target="_top">Learning Guide</a><a href="course-map.html" target="_top">Course map</a><a href="syllabus.html" target="_top">Syllabus</a></nav>
