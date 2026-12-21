@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The language of anatomy · Image walkthrough · BIO 004</title>
+<meta name="claude:search" content="An image walkthrough for a human anatomy class. Students step through model and microscope images one structure at a time, with a spotlight on each structure, short facts, and a numbered box to fill in a printed note packet. White page with dark red accents and thin gold lines.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Outfit:wght@200&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap">
+<style>
+:root{color-scheme:light;--ink:#1B1B1D;--ox:#8B3A2E;--oxd:#6F2D23;--gold:#C9A14A;--gray:#4A4A4F;--line:#E5E5E7;--tint:#F4F4F5}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html{background:#fff}
+body{margin:0;background:#fff;color:var(--ink);font:16px/1.55 'Atkinson Hyperlegible',system-ui,sans-serif;font-style:normal}
+em,i{font-style:normal;font-weight:600}
+h1,h2,h3,.eyebrow,.stopname,.num,.mark,.btn,.count,summary,.wk,.tag,.rhythm b,.bn,.m{font-family:'Plus Jakarta Sans',system-ui,sans-serif}
+a{color:var(--ox)}
+.skip{position:absolute;left:-999px;top:8px}.skip:focus{left:12px;background:var(--ink);color:#fff;padding:10px 14px;z-index:60}
+.wrap{max-width:1240px;margin:0 auto;padding:18px max(16px,3vw) 40px}
+header{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:10px 24px;padding-bottom:14px;border-bottom:1px solid var(--gold)}
+.eyebrow{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--ox);margin:0 0 4px}
+h1{font-size:clamp(26px,3.4vw,38px);line-height:1.05;font-weight:800;letter-spacing:-.02em;margin:0}
+h1 .acc{font-family:'Outfit',system-ui,sans-serif;font-weight:200;color:var(--ox);font-style:normal;letter-spacing:0}
+.toggles{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;color:var(--gray)}
+.toggles label{display:inline-flex;align-items:center;gap:8px;min-height:44px;cursor:pointer}
+.toggles input{width:20px;height:20px;accent-color:var(--ox)}
+nav.route{margin:12px 0 14px}
+nav.route ol{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:4px 2px}
+nav.route button{font:inherit;font-size:14px;font-weight:600;color:var(--gray);background:none;border:0;border-bottom:2px solid transparent;padding:8px 10px;min-height:44px;cursor:pointer}
+nav.route button:hover{color:var(--ink)}
+nav.route button[aria-current="step"]{color:var(--ox);border-bottom-color:var(--ox)}
+nav.route button.done{color:var(--ink)}
+nav.route .k{font-weight:800;margin-right:6px}
+main{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(300px,1fr);gap:22px;align-items:start}
+.imgcol{position:sticky;top:10px}
+.side{position:sticky;top:10px;display:flex;flex-direction:column}
+.side .card{flex:1 1 auto;overflow-y:auto;padding-right:6px}
+@media(max-width:700px){main{grid-template-columns:minmax(0,1fr);gap:12px}.imgcol{top:0;z-index:5;background:#fff;padding-top:4px}.side{position:static;max-height:none;min-height:0}.side .card{overflow:visible}.controls{position:sticky;bottom:0;background:#fff;padding:8px 0;border-top:1px solid var(--line)}}
+.stage{position:relative;aspect-ratio:16/10;background:#fff;border:1px solid var(--line);overflow:hidden}
+.frame{position:absolute;transform-origin:0 0;transition:transform .7s ease,opacity .35s ease}
+.frame img{display:block;width:100%;height:100%}
+.ring{position:absolute;border-radius:50%;border:3px solid var(--gold);box-shadow:0 0 0 2px #fff,0 0 0 9999px rgba(27,27,29,.38);transform:translate(-50%,-50%);transition:all .45s ease;pointer-events:none}
+.band{position:absolute;border:3px solid var(--gold);box-shadow:0 0 0 2px #fff,0 0 0 9999px rgba(27,27,29,.38);transition:all .45s ease;pointer-events:none}
+.mark{position:absolute;transform:translate(-50%,-50%);background:var(--ox);color:#fff;font-weight:800;font-size:15px;min-width:30px;height:30px;padding:0 6px;display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 2px #fff}
+.card{border-top:1px solid var(--gold);padding-top:12px}
+.card .stopname{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--ox);margin:0 0 8px}
+.card .head{display:flex;align-items:center;gap:12px;margin:0 0 10px}
+.card .num{flex:none;background:var(--ox);color:#fff;font-weight:800;font-size:18px;min-width:38px;height:38px;display:flex;align-items:center;justify-content:center}
+.card h2{font-size:clamp(22px,2.4vw,28px);line-height:1.15;font-weight:800;margin:0;letter-spacing:-.01em}
+.card .lead{margin:0 0 12px}
+.card dl{margin:0;display:grid;grid-template-columns:minmax(0,max-content) minmax(0,1fr);gap:0 14px}
+.card dt{font-weight:700;color:var(--ox);padding:9px 0;border-bottom:1px solid var(--line);font-size:15px}
+.card dd{margin:0;padding:9px 0;border-bottom:1px solid var(--line);font-size:15.5px}
+@media(max-width:480px){.card dl{grid-template-columns:minmax(0,1fr)}.card dt{border-bottom:0;padding-bottom:0}}
+.card ul{margin:0 0 12px;padding-left:20px}.card li{margin:4px 0}
+.write{margin:14px 0 0;padding:10px 0 0;border-top:1px solid var(--line);font-weight:600}
+.reveal{font:inherit;font-weight:700;font-size:15px;background:#fff;color:var(--ox);border:1px solid var(--ox);padding:10px 14px;min-height:44px;cursor:pointer}
+.chk{border:0;margin:0 0 14px;padding:0}
+.chk legend{font-family:'Plus Jakarta Sans',system-ui,sans-serif;font-weight:800;color:var(--ox);padding:0;margin-bottom:4px}
+.chk label{display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid var(--line);cursor:pointer;font-size:15px;min-height:44px}
+.chk input{flex:none;width:20px;height:20px;margin-top:2px;accent-color:var(--ox)}
+.tnote{display:none;margin:14px 0 0;padding:10px 12px;background:var(--tint);font-size:14.5px}
+.tnote b{color:var(--ox)}
+body.teach .tnote{display:block}
+.controls{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:12px;flex:none}
+.controls .btn{padding:10px 18px}
+.btn{font:inherit;font-weight:700;font-size:16px;min-height:48px;padding:10px 22px;border:1px solid var(--ox);cursor:pointer}
+.btn.primary{background:var(--ox);color:#fff}.btn.primary:hover{background:var(--oxd)}
+.btn.ghost{background:#fff;color:var(--ox)}.btn.ghost:hover{background:var(--tint)}
+.btn:disabled{opacity:.4;cursor:default}
+.count{font-size:14px;color:var(--gray);text-align:center}
+.bar{height:3px;background:var(--line);margin-top:6px}.bar i{display:block;height:100%;background:var(--ox);transition:width .3s ease}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.links{margin-top:28px;padding-top:12px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:8px 22px;font-size:15px}
+.links a{font-weight:700;text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
+.links a:hover{text-decoration:underline}
+.keys{font-size:13px;color:var(--gray);margin-top:8px}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+body.calm{line-height:1.85;letter-spacing:.01em;word-spacing:.04em}
+body.calm *{transition:none!important;animation:none!important}
+body.calm .optional{display:none!important}
+.calmsw{display:inline-flex;align-items:center;gap:8px;min-height:44px;cursor:pointer;font-size:14px;color:#4A4A4F}
+.calmsw input{width:20px;height:20px;accent-color:#8B3A2E}
+</style>
+</head>
+<body>
+<a class="skip" href="#card">Skip to the current step</a>
+<div class="wrap">
+<header>
+  <div>
+    <p class="eyebrow">BIO 004 · Walkthrough · Wed Jan 20</p>
+    <h1>The language of <span class="acc">anatomy</span></h1>
+  </div>
+  <div class="toggles">
+    <label class="calmsw" for="calm"><input type="checkbox" id="calm"> Calm mode</label>
+    <label for="practice"><input type="checkbox" id="practice"> Practice: hide the names</label>
+    <label for="teach"><input type="checkbox" id="teach"> Teaching notes</label>
+  </div>
+</header>
+<nav class="route" aria-label="Walkthrough route"><ol id="route"></ol></nav>
+<main>
+  <div class="imgcol">
+    <div class="stage" id="stage">
+      <div class="frame" id="frame"><img id="img" alt="">
+        <div class="band" id="band" hidden></div><div class="ring" id="ring" hidden></div><span class="mark" id="mark" aria-hidden="true" hidden></span><div id="marks" aria-hidden="true"></div>
+      </div>
+    </div>
+  </div>
+  <div class="side">
+  <section class="card" id="card" aria-live="polite" tabindex="-1"></section>
+  <div class="controls">
+    <button type="button" class="btn ghost" id="back">Back</button>
+    <div style="flex:1;max-width:320px"><div class="count" id="count"></div><div class="bar" aria-hidden="true"><i id="barfill"></i></div></div>
+    <button type="button" class="btn primary" id="next">Next</button>
+  </div>
+  </div>
+</main>
+<p class="keys optional">Keyboard: right and left arrow keys move through the steps.</p>
+<nav class="links optional" aria-label="Related pages"><a href="walk-l01-introduction-packet.html" target="_top">Note packet (print this)</a><a href="l01-introduction-the-language-of-anatomy-str.html" target="_top">This class day</a><a href="../learning-guide.html" target="_top">Learning Guide</a><a href="../course-map.html" target="_top">Course map</a></nav>
+</div>
+<script type="application/json" id="walk-data">{"dir": "../img/walk/l01", "images": {"front": ["regions-front.jpg", 1500, 948, "Anterior view of the body and a close-up of the head and chest, with arrows at the regional terms"], "lower": ["regions-lower.jpg", 1386, 1080, "Anterior view of the pelvis and lower limb with arrows at the regional terms"], "back": ["regions-back.jpg", 1336, 1055, "Posterior and side views of the body with arrows at the regional terms"], "planes": ["planes.jpg", 770, 1080, "Figure in anatomical position with the body planes drawn through it"], "dirs": ["directions.jpg", 1060, 1080, "Front and side outline figures with paired directional arrows"], "serous": ["serous.jpg", 1500, 854, "Diagram of a serous membrane around an organ, with the lung and pleura as the example"], "perit": ["peritoneal.jpg", 806, 550, "Transverse section of the abdomen showing the peritoneal cavity and the retroperitoneal space"], "quad": ["quadrants.jpg", 1250, 1080, "Anterior abdomen divided into four quadrants"]}, "stops": [{"id": "start", "name": "Start"}, {"id": "front", "name": "Front: head to hand"}, {"id": "lower", "name": "Front: pelvis to toes"}, {"id": "back", "name": "Back"}, {"id": "planes", "name": "Planes"}, {"id": "dirs", "name": "Directions"}, {"id": "serous", "name": "Serous membranes"}, {"id": "perit", "name": "Abdomen"}, {"id": "end", "name": "Draw it"}], "steps": [{"stop": "start", "kind": "intro", "img": "front", "name": "Learn the map before the trip", "lead": "Anatomy has its own language. Today you learn the words for **where** things are, so every lesson after this one makes sense.", "list": ["Regional terms, front and back, and whether each is **axial** or **appendicular**", "The body planes and the sections they make", "Directional terms, in pairs", "Serous membranes: **parietal** with the wall, **visceral** with the organ", "The abdomen: peritoneal spaces and the four quadrants"], "write": "Your note packet is handed out in class. Every number on the screen matches a numbered box in the packet.", "note": "First day: no entry ticket and no warm-up. Hand out the packets, then start."}, {"stop": "front", "kind": "overview", "img": "front", "name": "On this image", "marks": [{"n": 1, "x": 7.2, "y": 9.7, "name": "Cranial (cephalic) region"}, {"n": 2, "x": 59.9, "y": 17.5, "name": "Frontal region"}, {"n": 3, "x": 59.7, "y": 21.7, "name": "Orbital (ocular) region"}, {"n": 4, "x": 59.3, "y": 24.7, "name": "Nasal region"}, {"n": 5, "x": 60.4, "y": 28.5, "name": "Buccal region"}, {"n": 6, "x": 61.4, "y": 31.5, "name": "Oral region"}, {"n": 7, "x": 59.0, "y": 35.6, "name": "Mental region"}, {"n": 8, "x": 60.8, "y": 40.9, "name": "Cervical region"}, {"n": 9, "x": 7.5, "y": 22.0, "name": "Acromial region"}, {"n": 9, "x": 49.5, "y": 45.7, "name": "Acromial region"}, {"n": 10, "x": 5.3, "y": 25.7, "name": "Deltoid region"}, {"n": 10, "x": 50.8, "y": 50.9, "name": "Deltoid region"}, {"n": 11, "x": 6.9, "y": 29.1, "name": "Axillary region"}, {"n": 11, "x": 47.9, "y": 62.8, "name": "Axillary region"}, {"n": 12, "x": 50.8, "y": 71.9, "name": "Sternal region"}, {"n": 13, "x": 49.0, "y": 59.5, "name": "Mammary region"}, {"n": 14, "x": 4.5, "y": 33.6, "name": "Brachial region"}, {"n": 15, "x": 4.4, "y": 37.7, "name": "Antecubital region"}, {"n": 16, "x": 3.3, "y": 45.6, "name": "Antebrachial region"}, {"n": 17, "x": 3.0, "y": 51.1, "name": "Carpal region"}, {"n": 18, "x": 2.6, "y": 55.2, "name": "Digital (phalangeal) region"}, {"n": 19, "x": 50.2, "y": 79.2, "name": "Abdominal region"}, {"n": 20, "x": 3.9, "y": 41.7, "name": "Umbilical region"}, {"n": 20, "x": 48.6, "y": 91.7, "name": "Umbilical region"}], "lead": "Here is everything we will name on this image. Find each number in your packet, then we take them one at a time."}, {"stop": "front", "n": 1, "img": "front", "name": "Cranial (cephalic) region", "mark": {"x": 7.2, "y": 9.7}, "rows": [["Means:", "Skull, head"], ["Axial or appendicular:", "Axial"]], "note": "Start from the head and work down. Students call out the region before you click."}, {"stop": "front", "n": 2, "img": "front", "name": "Frontal region", "mark": {"x": 59.9, "y": 17.5}, "rows": [["Means:", "Forehead"], ["Axial or appendicular:", "Axial"]], "zoom": {"x": 75, "y": 30, "s": 1.8}}, {"stop": "front", "n": 3, "img": "front", "name": "Orbital (ocular) region", "mark": {"x": 59.7, "y": 21.7}, "rows": [["Means:", "Eye region"], ["Axial or appendicular:", "Axial"]], "zoom": {"x": 75, "y": 30, "s": 1.8}}, {"stop": "front", "n": 4, "img": "front", "name": "Nasal region", "mark": {"x": 59.3, "y": 24.7}, "rows": [["Means:", "Nose"], ["Axial or appendicular:", "Axial"]], "zoom": {"x": 75, "y": 30, "s": 1.8}}, {"stop": "front", "n": 5, "img": "front", "name": "Buccal region", "mark": {"x": 60.4, "y": 28.5}, "rows": [["Means:", "Cheek"], ["Axial or appendicular:", "Axial"]], "zoom": {"x": 75, "y": 30, "s": 1.8}}, {"stop": "front", "n": 6, "img": "front", "name": "Oral region", "mark": {"x": 61.4, "y": 31.5}, "rows": [["Means:", "Mouth region"], ["Axial or appendicular:", "Axial"]], "zoom": {"x": 75, "y": 30, "s": 1.8}}, {"stop": "front", "n": 7, "img": "front", "name": "Mental region", "mark": {"x": 59.0, "y": 35.6}, "rows": [["Means:", "Chin"], ["Axial or appendicular:", "Axial"]], "zoom": {"x": 75, "y": 30, "s": 1.8}}, {"stop": "front", "n": 8, "img": "front", "name": "Cervical region", "mark": {"x": 60.8, "y": 40.9}, "rows": [["Means:", "Neck"], ["Axial or appendicular:", "Axial"]], "zoom": {"x": 75, "y": 30, "s": 1.8}}, {"stop": "front", "n": 9, "img": "front", "name": "Acromial region", "mark": {"x": 7.5, "y": 22.0}, "rows": [["Means:", "Point of the shoulder"], ["Axial or appendicular:", "Appendicular"]], "more": [{"x": 49.5, "y": 45.7}]}, {"stop": "front", "n": 10, "img": "front", "name": "Deltoid region", "mark": {"x": 5.3, "y": 25.7}, "rows": [["Means:", "Curve of the shoulder, over the deltoid muscle"], ["Axial or appendicular:", "Appendicular"]], "more": [{"x": 50.8, "y": 50.9}]}, {"stop": "front", "n": 11, "img": "front", "name": "Axillary region", "mark": {"x": 6.9, "y": 29.1}, "rows": [["Means:", "Armpit"], ["Axial or appendicular:", "Appendicular"]], "more": [{"x": 47.9, "y": 62.8}]}, {"stop": "front", "n": 12, "img": "front", "name": "Sternal region", "mark": {"x": 50.8, "y": 71.9}, "rows": [["Means:", "Breastbone, midline of the chest"], ["Axial or appendicular:", "Axial"]]}, {"stop": "front", "n": 13, "img": "front", "name": "Mammary region", "mark": {"x": 49.0, "y": 59.5}, "rows": [["Means:", "Breast"], ["Axial or appendicular:", "Axial"]]}, {"stop": "front", "n": 14, "img": "front", "name": "Brachial region", "mark": {"x": 4.5, "y": 33.6}, "rows": [["Means:", "Upper arm, shoulder to elbow"], ["Axial or appendicular:", "Appendicular"]]}, {"stop": "front", "n": 15, "img": "front", "name": "Antecubital region", "mark": {"x": 4.4, "y": 37.7}, "rows": [["Means:", "Front of the elbow"], ["Axial or appendicular:", "Appendicular"]]}, {"stop": "front", "n": 16, "img": "front", "name": "Antebrachial region", "mark": {"x": 3.3, "y": 45.6}, "rows": [["Means:", "Forearm"], ["Axial or appendicular:", "Appendicular"]]}, {"stop": "front", "n": 17, "img": "front", "name": "Carpal region", "mark": {"x": 3.0, "y": 51.1}, "rows": [["Means:", "Wrist"], ["Axial or appendicular:", "Appendicular"]]}, {"stop": "front", "n": 18, "img": "front", "name": "Digital (phalangeal) region", "mark": {"x": 2.6, "y": 55.2}, "rows": [["Means:", "Fingers"], ["Axial or appendicular:", "Appendicular"]]}, {"stop": "front", "n": 19, "img": "front", "name": "Abdominal region", "mark": {"x": 50.2, "y": 79.2}, "rows": [["Means:", "Below the chest, above the pelvis"], ["Axial or appendicular:", "Axial"]]}, {"stop": "front", "n": 20, "img": "front", "name": "Umbilical region", "mark": {"x": 3.9, "y": 41.7}, "rows": [["Means:", "Navel"], ["Axial or appendicular:", "Axial"]], "more": [{"x": 48.6, "y": 91.7}]}, {"stop": "lower", "kind": "overview", "img": "lower", "name": "On this image", "marks": [{"n": 21, "x": 49.7, "y": 13.5, "name": "Pelvic region"}, {"n": 22, "x": 58.9, "y": 18.0, "name": "Inguinal region"}, {"n": 23, "x": 56.8, "y": 21.6, "name": "Pubic region"}, {"n": 24, "x": 53.6, "y": 28.1, "name": "Pollex region"}, {"n": 25, "x": 96.5, "y": 29.8, "name": "Coxal region"}, {"n": 25, "x": 32.3, "y": 48.7, "name": "Coxal region"}, {"n": 26, "x": 53.4, "y": 40.4, "name": "Femoral region"}, {"n": 26, "x": 4.0, "y": 60.6, "name": "Femoral region"}, {"n": 27, "x": 57.9, "y": 52.1, "name": "Patellar region"}, {"n": 27, "x": 3.8, "y": 67.1, "name": "Patellar region"}, {"n": 28, "x": 52.6, "y": 67.1, "name": "Crural region"}, {"n": 28, "x": 3.2, "y": 78.6, "name": "Crural region"}, {"n": 29, "x": 60.6, "y": 62.6, "name": "Fibular (peroneal) region"}, {"n": 30, "x": 3.8, "y": 89.2, "name": "Tarsal region"}, {"n": 31, "x": 55.8, "y": 90.1, "name": "Digital (toes) region"}, {"n": 32, "x": 6.5, "y": 93.6, "name": "Hallux region"}, {"n": 32, "x": 58.7, "y": 96.8, "name": "Hallux region"}], "lead": "Here is everything we will name on this image. Find each number in your packet, then we take them one at a time."}, {"stop": "lower", "n": 21, "img": "lower", "name": "Pelvic region", "mark": {"x": 49.7, "y": 13.5}, "rows": [["Means:", "Lower abdomen, hip area"], ["Axial or appendicular:", "Axial"]], "note": "Same rule as the front: trunk and head are axial, limbs are appendicular."}, {"stop": "lower", "n": 22, "img": "lower", "name": "Inguinal region", "mark": {"x": 58.9, "y": 18.0}, "rows": [["Means:", "Groin, where the thigh meets the trunk"], ["Axial or appendicular:", "Axial"]]}, {"stop": "lower", "n": 23, "img": "lower", "name": "Pubic region", "mark": {"x": 56.8, "y": 21.6}, "rows": [["Means:", "Area near the genital region"], ["Axial or appendicular:", "Axial"]]}, {"stop": "lower", "n": 24, "img": "lower", "name": "Pollex region", "mark": {"x": 53.6, "y": 28.1}, "rows": [["Means:", "Thumb"], ["Axial or appendicular:", "Appendicular"]]}, {"stop": "lower", "n": 25, "img": "lower", "name": "Coxal region", "mark": {"x": 96.5, "y": 29.8}, "rows": [["Means:", "Hip"], ["Axial or appendicular:", "Appendicular"]], "more": [{"x": 32.3, "y": 48.7}]}, {"stop": "lower", "n": 26, "img": "lower", "name": "Femoral region", "mark": {"x": 53.4, "y": 40.4}, "rows": [["Means:", "Thigh"], ["Axial or appendicular:", "Appendicular"]], "more": [{"x": 4.0, "y": 60.6}]}, {"stop": "lower", "n": 27, "img": "lower", "name": "Patellar region", "mark": {"x": 57.9, "y": 52.1}, "rows": [["Means:", "Kneecap, front of the knee"], ["Axial or appendicular:", "Appendicular"]], "more": [{"x": 3.8, "y": 67.1}]}, {"stop": "lower", "n": 28, "img": "lower", "name": "Crural region", "mark": {"x": 52.6, "y": 67.1}, "rows": [["Means:", "Leg, the shin area between knee and ankle"], ["Axial or appendicular:", "Appendicular"]], "more": [{"x": 3.2, "y": 78.6}]}, {"stop": "lower", "n": 29, "img": "lower", "name": "Fibular (peroneal) region", "mark": {"x": 60.6, "y": 62.6}, "rows": [["Means:", "Lateral side of the leg"], ["Axial or appendicular:", "Appendicular"]]}, {"stop": "lower", "n": 30, "img": "lower", "name": "Tarsal region", "mark": {"x": 3.8, "y": 89.2}, "rows": [["Means:", "Ankle"], ["Axial or appendicular:", "Appendicular"]]}, {"stop": "lower", "n": 31, "img": "lower", "name": "Digital (toes) region", "mark": {"x": 55.8, "y": 90.1}, "rows": [["Means:", "Toes"], ["Axial or appendicular:", "Appendicular"]]}, {"stop": "lower", "n": 32, "img": "lower", "name": "Hallux region", "mark": {"x": 6.5, "y": 93.6}, "rows": [["Means:", "Big toe"], ["Axial or appendicular:", "Appendicular"]], "more": [{"x": 58.7, "y": 96.8}]}, {"stop": "back", "kind": "overview", "img": "back", "name": "On this image", "marks": [{"n": 33, "x": 8.2, "y": 8.0, "name": "Occipital region"}, {"n": 33, "x": 96.7, "y": 26.6, "name": "Occipital region"}, {"n": 34, "x": 31.1, "y": 8.6, "name": "Cephalic region"}, {"n": 35, "x": 61.6, "y": 26.6, "name": "Otic region"}, {"n": 36, "x": 6.6, "y": 16.0, "name": "Cervical region"}, {"n": 36, "x": 63.3, "y": 46.8, "name": "Cervical region"}, {"n": 37, "x": 3.4, "y": 24.1, "name": "Scapular region"}, {"n": 38, "x": 7.3, "y": 30.1, "name": "Vertebral region"}, {"n": 39, "x": 4.5, "y": 37.4, "name": "Lumbar region"}, {"n": 40, "x": 5.8, "y": 44.8, "name": "Sacral region"}, {"n": 41, "x": 4.0, "y": 52.6, "name": "Gluteal region"}, {"n": 42, "x": 6.4, "y": 58.7, "name": "Femoral region"}, {"n": 43, "x": 6.7, "y": 69.7, "name": "Popliteal region"}, {"n": 44, "x": 3.3, "y": 76.8, "name": "Sural region"}, {"n": 45, "x": 3.6, "y": 90.3, "name": "Tarsal region"}, {"n": 46, "x": 7.0, "y": 96.2, "name": "Calcaneal region"}], "lead": "Here is everything we will name on this image. Find each number in your packet, then we take them one at a time."}, {"stop": "back", "n": 33, "img": "back", "name": "Occipital region", "mark": {"x": 8.2, "y": 8.0}, "rows": [["Means:", "Back of the head"], ["Axial or appendicular:", "Axial"]], "more": [{"x": 96.7, "y": 26.6}], "note": "Point out that cervical, femoral and tarsal show up on both views."}, {"stop": "back", "n": 34, "img": "back", "name": "Cephalic region", "mark": {"x": 31.1, "y": 8.6}, "rows": [["Means:", "Head"], ["Axial or appendicular:", "Axial"]]}, {"stop": "back", "n": 35, "img": "back", "name": "Otic region", "mark": {"x": 61.6, "y": 26.6}, "rows": [["Means:", "Ear"], ["Axial or appendicular:", "Axial"]]}, {"stop": "back", "n": 36, "img": "back", "name": "Cervical region", "mark": {"x": 6.6, "y": 16.0}, "rows": [["Means:", "Neck"], ["Axial or appendicular:", "Axial"]], "more": [{"x": 63.3, "y": 46.8}]}, {"stop": "back", "n": 37, "img": "back", "name": "Scapular region", "mark": {"x": 3.4, "y": 24.1}, "rows": [["Means:", "Shoulder blade"], ["Axial or appendicular:", "Axial"]]}, {"stop": "back", "n": 38, "img": "back", "name": "Vertebral region", "mark": {"x": 7.3, "y": 30.1}, "rows": [["Means:", "Spine, midline of the back"], ["Axial or appendicular:", "Axial"]]}, {"stop": "back", "n": 39, "img": "back", "name": "Lumbar region", "mark": {"x": 4.5, "y": 37.4}, "rows": [["Means:", "Lower back, loin"], ["Axial or appendicular:", "Axial"]]}, {"stop": "back", "n": 40, "img": "back", "name": "Sacral region", "mark": {"x": 5.8, "y": 44.8}, "rows": [["Means:", "Between the hips"], ["Axial or appendicular:", "Axial"]]}, {"stop": "back", "n": 41, "img": "back", "name": "Gluteal region", "mark": {"x": 4.0, "y": 52.6}, "rows": [["Means:", "Buttock"], ["Axial or appendicular:", "Appendicular"]]}, {"stop": "back", "n": 42, "img": "back", "name": "Femoral region", "mark": {"x": 6.4, "y": 58.7}, "rows": [["Means:", "Thigh"], ["Axial or appendicular:", "Appendicular"]]}, {"stop": "back", "n": 43, "img": "back", "name": "Popliteal region", "mark": {"x": 6.7, "y": 69.7}, "rows": [["Means:", "Back of the knee"], ["Axial or appendicular:", "Appendicular"]]}, {"stop": "back", "n": 44, "img": "back", "name": "Sural region", "mark": {"x": 3.3, "y": 76.8}, "rows": [["Means:", "Calf"], ["Axial or appendicular:", "Appendicular"]]}, {"stop": "back", "n": 45, "img": "back", "name": "Tarsal region", "mark": {"x": 3.6, "y": 90.3}, "rows": [["Means:", "Ankle"], ["Axial or appendicular:", "Appendicular"]]}, {"stop": "back", "n": 46, "img": "back", "name": "Calcaneal region", "mark": {"x": 7.0, "y": 96.2}, "rows": [["Means:", "Heel"], ["Axial or appendicular:", "Appendicular"]]}, {"stop": "planes", "kind": "overview", "img": "planes", "name": "On this image", "marks": [{"n": 47, "x": 89.4, "y": 6.9, "name": "Frontal (coronal) plane"}, {"n": 48, "x": 94.3, "y": 34.3, "name": "Transverse (horizontal) plane"}, {"n": 49, "x": 5.7, "y": 67.3, "name": "Oblique plane"}, {"n": 50, "x": 85.1, "y": 79.3, "name": "Midsagittal (median) plane"}, {"n": 50, "x": 72.7, "y": 96.8, "name": "Midsagittal (median) plane"}, {"n": 51, "x": 85.6, "y": 89.3, "name": "Parasagittal plane"}], "lead": "Here is everything we will name on this image. Find each number in your packet, then we take them one at a time."}, {"stop": "planes", "n": 47, "img": "planes", "name": "Frontal (coronal) plane", "mark": {"x": 89.4, "y": 6.9}, "rows": [["Orientation:", "Vertical"], ["Divides the body into:", "Anterior and posterior portions"]], "note": "Have students stand and face the screen in anatomical position before the planes."}, {"stop": "planes", "n": 48, "img": "planes", "name": "Transverse (horizontal) plane", "mark": {"x": 94.3, "y": 34.3}, "rows": [["Orientation:", "Horizontal"], ["Divides the body into:", "Superior and inferior portions; the cut is a cross section"]]}, {"stop": "planes", "n": 49, "img": "planes", "name": "Oblique plane", "mark": {"x": 5.7, "y": 67.3}, "rows": [["Orientation:", "At an angle other than 90 degrees"], ["Divides the body into:", "Angled portions, between horizontal and vertical"]]}, {"stop": "planes", "n": 50, "img": "planes", "name": "Midsagittal (median) plane", "mark": {"x": 85.1, "y": 79.3}, "rows": [["Orientation:", "Vertical, on the midline"], ["Divides the body into:", "Equal left and right halves"]], "more": [{"x": 72.7, "y": 96.8}]}, {"stop": "planes", "n": 51, "img": "planes", "name": "Parasagittal plane", "mark": {"x": 85.6, "y": 89.3}, "rows": [["Orientation:", "Vertical, off the midline"], ["Divides the body into:", "Unequal left and right parts"]]}, {"stop": "dirs", "kind": "overview", "img": "dirs", "name": "On this image", "marks": [{"n": 52, "x": 28.9, "y": 3.4, "name": "Superior"}, {"n": 52, "x": 79.6, "y": 4.2, "name": "Superior"}, {"n": 53, "x": 28.3, "y": 96.9, "name": "Inferior"}, {"n": 53, "x": 78.3, "y": 96.0, "name": "Inferior"}, {"n": 54, "x": 79.5, "y": 8.5, "name": "Cephalic"}, {"n": 55, "x": 79.5, "y": 49.9, "name": "Caudal"}, {"n": 56, "x": 60.8, "y": 38.5, "name": "Anterior (ventral)"}, {"n": 57, "x": 95.8, "y": 38.5, "name": "Posterior (dorsal)"}, {"n": 58, "x": 32.6, "y": 36.9, "name": "Medial"}, {"n": 59, "x": 4.2, "y": 36.9, "name": "Lateral"}, {"n": 60, "x": 37.7, "y": 20.4, "name": "Proximal"}, {"n": 60, "x": 25.2, "y": 49.4, "name": "Proximal"}, {"n": 61, "x": 45.4, "y": 57.4, "name": "Distal"}, {"n": 61, "x": 25.0, "y": 92.2, "name": "Distal"}], "lead": "Here is everything we will name on this image. Find each number in your packet, then we take them one at a time."}, {"stop": "dirs", "n": 52, "img": "dirs", "name": "Superior", "mark": {"x": 28.9, "y": 3.4}, "rows": [["Means:", "Toward the head, or above"], ["Opposite:", "Inferior"]], "more": [{"x": 79.6, "y": 4.2}], "note": "Ask students to point superior, then inferior, from their own seats."}, {"stop": "dirs", "n": 53, "img": "dirs", "name": "Inferior", "mark": {"x": 28.3, "y": 96.9}, "rows": [["Means:", "Away from the head, or below"], ["Opposite:", "Superior"]], "more": [{"x": 78.3, "y": 96.0}]}, {"stop": "dirs", "n": 54, "img": "dirs", "name": "Cephalic", "mark": {"x": 79.5, "y": 8.5}, "rows": [["Means:", "Toward the head"], ["Pairs with:", "Caudal"]]}, {"stop": "dirs", "n": 55, "img": "dirs", "name": "Caudal", "mark": {"x": 79.5, "y": 49.9}, "rows": [["Means:", "Toward the tail end"], ["Pairs with:", "Cephalic"]]}, {"stop": "dirs", "n": 56, "img": "dirs", "name": "Anterior (ventral)", "mark": {"x": 60.8, "y": 38.5}, "rows": [["Means:", "Toward the front of the body"], ["Opposite:", "Posterior (dorsal)"]]}, {"stop": "dirs", "n": 57, "img": "dirs", "name": "Posterior (dorsal)", "mark": {"x": 95.8, "y": 38.5}, "rows": [["Means:", "Toward the back of the body"], ["Opposite:", "Anterior (ventral)"]]}, {"stop": "dirs", "n": 58, "img": "dirs", "name": "Medial", "mark": {"x": 32.6, "y": 36.9}, "rows": [["Means:", "Toward the midline"], ["Opposite:", "Lateral"], ["Between the two:", "Intermediate"]]}, {"stop": "dirs", "n": 59, "img": "dirs", "name": "Lateral", "mark": {"x": 4.2, "y": 36.9}, "rows": [["Means:", "Away from the midline"], ["Opposite:", "Medial"]]}, {"stop": "dirs", "n": 60, "img": "dirs", "name": "Proximal", "mark": {"x": 37.7, "y": 20.4}, "rows": [["Means:", "Closer to the point of attachment to the trunk"], ["Rule:", "Limbs only"], ["Opposite:", "Distal"]], "more": [{"x": 25.2, "y": 49.4}]}, {"stop": "dirs", "n": 61, "img": "dirs", "name": "Distal", "mark": {"x": 45.4, "y": 57.4}, "rows": [["Means:", "Farther from the point of attachment to the trunk"], ["Rule:", "Limbs only"], ["Opposite:", "Proximal"]], "more": [{"x": 25.0, "y": 92.2}]}, {"stop": "serous", "kind": "overview", "img": "serous", "name": "On this image", "marks": [{"n": 62, "x": 2.5, "y": 45.2, "name": "Parietal layer"}, {"n": 63, "x": 19.5, "y": 45.2, "name": "Visceral layer"}, {"n": 64, "x": 7.8, "y": 53.1, "name": "Serous cavity (fluid-filled)"}, {"n": 65, "x": 74.7, "y": 62.6, "name": "Pleural cavity"}, {"n": 66, "x": 69.4, "y": 73.3, "name": "Parietal pleura"}, {"n": 67, "x": 80.8, "y": 72.3, "name": "Visceral pleura"}], "lead": "Here is everything we will name on this image. Find each number in your packet, then we take them one at a time."}, {"stop": "serous", "n": 62, "img": "serous", "name": "Parietal layer", "mark": {"x": 2.5, "y": 45.2}, "rows": [["Lines:", "The inner body wall"], ["Rule:", "Parietal goes with the wall, in every cavity"]], "note": "Use a fist pushed into a balloon: the fist is the organ, the balloon wall touching it is visceral, the outer wall is parietal."}, {"stop": "serous", "n": 63, "img": "serous", "name": "Visceral layer", "mark": {"x": 19.5, "y": 45.2}, "rows": [["Covers:", "The surface of the organ"], ["Rule:", "Visceral goes with the organ, in every cavity"]]}, {"stop": "serous", "n": 64, "img": "serous", "name": "Serous cavity (fluid-filled)", "mark": {"x": 7.8, "y": 53.1}, "rows": [["What:", "The space between the two layers"], ["Holds:", "Serous fluid, which cuts friction so the organ slides against the wall without damage"], ["Clinical:", "A closed space: whatever gets in has nowhere to drain"]]}, {"stop": "serous", "n": 65, "img": "serous", "name": "Pleural cavity", "mark": {"x": 74.7, "y": 62.6}, "rows": [["Where:", "Between the parietal and visceral pleura, around each lung"], ["Holds:", "Pleural fluid"], ["Clinical:", "Puncture it and air gets in, the negative pressure is lost, and the lung collapses"]]}, {"stop": "serous", "n": 66, "img": "serous", "name": "Parietal pleura", "mark": {"x": 69.4, "y": 73.3}, "rows": [["Lines:", "The inside of the chest wall"], ["Clinical:", "Pleurisy: inflamed pleura, sharp chest pain and a dry cough"]]}, {"stop": "serous", "n": 67, "img": "serous", "name": "Visceral pleura", "mark": {"x": 80.8, "y": 72.3}, "rows": [["Covers:", "The surface of the lung"]]}, {"stop": "perit", "kind": "overview", "img": "perit", "name": "On this image", "marks": [{"n": 68, "x": 5.5, "y": 19.1, "name": "Peritoneal cavity"}, {"n": 68, "x": 53.6, "y": 30.2, "name": "Peritoneal cavity"}, {"n": 69, "x": 6.9, "y": 59.1, "name": "Retroperitoneal space"}], "lead": "Here is everything we will name on this image. Find each number in your packet, then we take them one at a time."}, {"stop": "perit", "n": 68, "img": "perit", "name": "Peritoneal cavity", "mark": {"x": 5.5, "y": 19.1}, "rows": [["What:", "The serous space between parietal and visceral peritoneum"], ["Intraperitoneal organs:", "Fully wrapped in visceral peritoneum and suspended inside it"], ["Clinical:", "A ruptured appendix spills into it and the result is peritonitis across the whole abdomen"]], "more": [{"x": 53.6, "y": 30.2}], "note": "SAD PUCKER is a memory aid only; students should still name each organ."}, {"stop": "perit", "n": 69, "img": "perit", "name": "Retroperitoneal space", "mark": {"x": 6.9, "y": 59.1}, "rows": [["Where:", "Behind the peritoneum, in front of the spine"], ["Organs there:", "SAD PUCKER: suprarenal glands, aorta and IVC, duodenum, pancreas, ureters, colon (ascending and descending), kidneys, esophagus, rectum"], ["Why it matters:", "Sets the surgical approach and how an infection or bleed spreads"]]}, {"stop": "perit", "kind": "overview", "img": "quad", "name": "On this image", "marks": [{"n": 70, "x": 3.5, "y": 47.3, "name": "Right upper quadrant (RUQ)"}, {"n": 71, "x": 89.6, "y": 45.3, "name": "Left upper quadrant (LUQ)"}, {"n": 72, "x": 4.0, "y": 68.4, "name": "Right lower quadrant (RLQ)"}, {"n": 73, "x": 96.5, "y": 69.7, "name": "Left lower quadrant (LLQ)"}], "lead": "Here is everything we will name on this image. Find each number in your packet, then we take them one at a time."}, {"stop": "perit", "n": 70, "img": "quad", "name": "Right upper quadrant (RUQ)", "mark": {"x": 3.5, "y": 47.3}, "rows": [["Key organs:", "Liver, gallbladder"]], "note": "Quadrants are named for the patient's right and left, not the viewer's."}, {"stop": "perit", "n": 71, "img": "quad", "name": "Left upper quadrant (LUQ)", "mark": {"x": 89.6, "y": 45.3}, "rows": [["Key organs:", "Stomach, spleen"]]}, {"stop": "perit", "n": 72, "img": "quad", "name": "Right lower quadrant (RLQ)", "mark": {"x": 4.0, "y": 68.4}, "rows": [["Key organs:", "Appendix, cecum"]]}, {"stop": "perit", "n": 73, "img": "quad", "name": "Left lower quadrant (LLQ)", "mark": {"x": 96.5, "y": 69.7}, "rows": [["Key organs:", "Descending colon"]]}, {"stop": "end", "kind": "outro", "img": "dirs", "name": "Draw it from memory", "lead": "Close your packet. Two drawings, two minutes each, then check them against your packet in a second color.", "list": ["Drawing 1: a stick figure in **anatomical position**, front view. Label 10 regional terms and mark each one **axial** or **appendicular**.", "Drawing 2: a square organ pushed into a balloon. Label the **parietal** layer, the **visceral** layer and the **serous cavity**. Then draw a belly with the four quadrants and write one organ in each."], "write": "Before you leave: every numbered box in your packet, 1 to 73, has a name and at least one fact.", "note": "Competencies 1, 2, 6 and 8 (structural hierarchy, anatomical position, body cavities, the mediastinum) have no pinned images in the deck. Cover them from the notes, or send images to add stops."}, {"stop": "end", "kind": "check", "img": "dirs", "name": "Check your drawings", "lead": "Tick each box only if it is in your drawing **and** in the right place.", "checks": [["Drawing 1: regional terms", ["Did you draw the figure **facing forward, palms forward, feet flat**?", "Did you label at least **10** regional terms?", "Did you label the head and trunk terms **axial**?", "Did you label the limb terms **appendicular**?", "Did you put each label on the **right body part** (for example, antebrachial on the forearm, crural on the leg)?"]], ["Drawing 2: membranes and quadrants", ["Did you draw the **parietal** layer against the wall?", "Did you draw the **visceral** layer on the organ surface?", "Did you show the **serous cavity** as the thin space between them?", "Did you draw the quadrants from the **patient's** right and left?", "Did you put the **liver** in the RUQ, the **stomach** in the LUQ, the **appendix** in the RLQ and the **descending colon** in the LLQ?"]]], "note": "Have students trade drawings and check a partner's with this list."}]}</script>
+<script>
+{
+const D=JSON.parse(document.getElementById('walk-data').textContent);
+const $=id=>document.getElementById(id);
+const stage=$('stage'),frame=$('frame'),img=$('img'),ring=$('ring'),band=$('band'),mark=$('mark');
+let i=0,revealed=false,curImg=null,zoomed=null;
+const reduce=()=>matchMedia('(prefers-reduced-motion: reduce)').matches||document.body.classList.contains('calm');
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const md=s=>esc(s).replace(/\*\*(.+?)\*\*/g,'<strong>$1</strong>');
+const stopIdx=id=>D.stops.findIndex(s=>s.id===id);
+
+// route
+$('route').innerHTML=D.stops.map((s,k)=>`<li><button type="button" data-stop="${esc(s.id)}"><span class="k">${k}</span>${esc(s.name)}</button></li>`).join('');
+$('route').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const k=D.steps.findIndex(s=>s.stop===b.dataset.stop);if(k>-1)go(k,true);});
+
+function sideFit(){const sd=document.querySelector('.side');if(innerWidth<=700){sd.style.height='';return;}
+  const top=sd.getBoundingClientRect().top+scrollY;sd.style.height=Math.max(380,innerHeight-Math.max(10,top-scrollY)-14)+'px';}
+addEventListener('scroll',sideFit,{passive:true});addEventListener('resize',sideFit);
+function fit(){ sideFit(); // size the frame to the image inside the fixed stage
+  const s=D.steps[i],im=D.images[s.img],W=stage.clientWidth,H=stage.clientHeight;
+  const ar=im[1]/im[2];let w=W,h=W/ar;if(h>H){h=H;w=H*ar;}
+  frame.style.width=w+'px';frame.style.height=h+'px';
+  const ox=(W-w)/2,oy=(H-h)/2,z=s.zoom;
+  if(z){const sc=z.s;let tx=W/2-sc*(z.x/100)*w,ty=H/2-sc*(z.y/100)*h;
+    tx=Math.min(0,Math.max(W-sc*w,tx));ty=Math.min(0,Math.max(H-sc*h,ty));
+    frame.style.transform=`translate(${tx}px,${ty}px) scale(${sc})`;}
+  else frame.style.transform=`translate(${ox}px,${oy}px)`;
+  // overlays in frame space
+  if(s.ring){ring.hidden=false;const r=s.ring.r/100*w*2;Object.assign(ring.style,{left:s.ring.x+'%',top:s.ring.y+'%',width:r+'px',height:r+'px'});}else ring.hidden=true;
+  if(s.band){band.hidden=false;Object.assign(band.style,{left:s.band.x+'%',top:s.band.y+'%',width:s.band.w+'%',height:s.band.h+'%'});}else band.hidden=true;
+  const ms=$('marks');ms.innerHTML=(s.marks||[]).concat(s.n?(s.more||[]).map(m=>({n:s.n,x:m.x,y:m.y})):[]).map(m=>{const mx=Math.min(100-1500/w,Math.max(1500/w,m.x)),my=Math.min(100-1500/h,Math.max(1500/h,m.y));return `<span class="mark" style="left:${mx}%;top:${my}%">${m.n}</span>`;}).join('');
+  if(s.mark&&s.n){mark.hidden=false;mark.textContent=s.n;
+    const mx=Math.min(100-1500/w,Math.max(1500/w,s.mark.x)),my=Math.min(100-1500/h,Math.max(1500/h,s.mark.y));
+    mark.style.left=mx+'%';mark.style.top=my+'%';}else mark.hidden=true;
+}
+
+function card(){
+  const s=D.steps[i],st=D.stops[stopIdx(s.stop)],hide=$('practice').checked&&s.n&&!revealed;
+  let h=`<p class="stopname">Stop ${stopIdx(s.stop)} &middot; ${esc(st.name)}</p><div class="head">`;
+  if(s.n)h+=`<span class="num" aria-label="Packet box ${s.n}">${s.n}</span>`;
+  h+= hide?`<h2 id="cardtitle">Name number ${s.n}</h2>`:`<h2 id="cardtitle">${esc(s.name)}</h2>`;
+  h+='</div>';
+  if(hide){h+=`<p class="lead">Say it or write it first, then check.</p><button type="button" class="reveal" id="reveal">Show the name and facts</button>`;}
+  else{
+    if(s.lead)h+=`<p class="lead">${md(s.lead)}</p>`;
+    if(s.list)h+='<ul>'+s.list.map(x=>`<li>${md(x)}</li>`).join('')+'</ul>';
+    if(s.checks)h+=s.checks.map((g,gi)=>`<fieldset class="chk"><legend>${esc(g[0])}</legend>`+g[1].map((c,ci)=>`<label for="c${gi}-${ci}"><input type="checkbox" id="c${gi}-${ci}"><span>${md(c)}</span></label>`).join('')+'</fieldset>').join('')+'<p class="write" id="chkcount" aria-live="polite"></p>';
+    if(s.marks)h+='<dl>'+s.marks.filter((m,k,a)=>a.findIndex(x=>x.n===m.n)===k).map(m=>`<dt>${m.n}</dt><dd>${$('practice').checked?'Name it':esc(m.name)}</dd>`).join('')+'</dl>';
+    if(s.rows)h+='<dl>'+s.rows.map(r=>`<dt>${md(r[0])}</dt><dd>${md(r[1])}</dd>`).join('')+'</dl>';
+    if(s.n)h+=`<p class="write">Write it in packet box ${s.n}.</p>`;
+    if(s.write)h+=`<p class="write">${md(s.write)}</p>`;
+  }
+  if(s.note)h+=`<p class="tnote"><b>Teaching note.</b> ${md(s.note)}</p>`;
+  $('card').innerHTML=h;
+  if(s.checks){const all=[...document.querySelectorAll('.chk input')],upd=()=>{const n=all.filter(x=>x.checked).length;$('chkcount').textContent=`${n} of ${all.length} checked.`+(n===all.length?' Nice work.':' Add anything missing in a second color.');};all.forEach(x=>x.addEventListener('change',upd));upd();}
+  const rv=$('reveal');if(rv)rv.addEventListener('click',()=>{revealed=true;card();$('cardtitle').focus();});
+}
+
+function go(k,focusCard){
+  if(k<0||k>=D.steps.length)return;
+  const prev=D.steps[i];i=k;revealed=false;const s=D.steps[i],im=D.images[s.img];
+  if(curImg!==s.img){
+    const swap=()=>{img.src=D.dir+'/'+im[0];img.alt=im[3];curImg=s.img;fit();frame.style.opacity=1;};
+    if(curImg&&!reduce()){frame.style.opacity=0;setTimeout(swap,300);}else swap();
+  } else fit();
+  card();
+  $('back').disabled=i===0;$('next').textContent=i===D.steps.length-1?'Back to start':'Next';
+  $('count').textContent=`Step ${i+1} of ${D.steps.length}`;
+  $('barfill').style.width=((i+1)/D.steps.length*100)+'%';
+  const cur=stopIdx(s.stop);
+  document.querySelectorAll('#route button').forEach((b,k2)=>{if(k2===cur)b.setAttribute('aria-current','step');else b.removeAttribute('aria-current');b.classList.toggle('done',k2<cur);});
+  if(location.hash!=='#'+(i+1))history.replaceState(null,'','#'+(i+1));
+  if(focusCard)$('cardtitle').focus();
+}
+
+$('next').addEventListener('click',()=>go(i===D.steps.length-1?0:i+1));
+$('back').addEventListener('click',()=>go(i-1));
+$('practice').addEventListener('change',()=>{revealed=false;card();});
+$('teach').addEventListener('change',e=>document.body.classList.toggle('teach',e.target.checked));
+document.addEventListener('keydown',e=>{
+  if(e.target.matches('input,textarea,select'))return;
+  if(e.key==='ArrowRight'||e.key==='PageDown'){e.preventDefault();go(i+1);}
+  else if(e.key==='ArrowLeft'||e.key==='PageUp'){e.preventDefault();go(i-1);}
+});
+new ResizeObserver(()=>fit()).observe(stage);
+addEventListener('hashchange',()=>{const n=parseInt(location.hash.slice(1),10);if(n>0&&n<=D.steps.length&&n-1!==i)go(n-1);});
+const h=parseInt(location.hash.slice(1),10);
+go(h>0&&h<=D.steps.length?h-1:0);
+}
+</script>
+<script>
+{const k='bio004-calm',c=document.getElementById('calm');let on=false;try{on=localStorage.getItem(k)==='1';}catch(e){}
+const set=v=>{document.body.classList.toggle('calm',v);c.checked=v;try{localStorage.setItem(k,v?'1':'0');}catch(e){}};set(on);c.addEventListener('change',()=>set(c.checked));}
+</script>
+<script>
+(function(){var ID='walk-l01-introduction';function s(){try{parent.postMessage({type:'resize',id:ID,height:document.documentElement.scrollHeight},'*');}catch(e){}}
+window.addEventListener('load',s);window.addEventListener('resize',s);if(window.ResizeObserver)new ResizeObserver(s).observe(document.body);})();
+</script>
+</body>
+</html>
