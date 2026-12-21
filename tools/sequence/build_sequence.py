@@ -89,7 +89,7 @@ summary .now{font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:
 .legend{font-size:14px;color:var(--gray)}
 .legend2{display:flex;flex-wrap:wrap;gap:10px 22px;margin:0 0 18px;font-size:15px}
 .legend2 span{display:inline-flex;align-items:center;gap:8px}
-.legend2 i{width:10px;height:10px;display:inline-block}
+.legend2 i{width:12px;height:12px;display:inline-block;border-radius:50%}
 .week{border-top:1px solid var(--line);padding:16px 0 18px}
 .week h3.wkh{font-size:clamp(30px,4.4vw,42px);font-weight:300!important;line-height:1.05;letter-spacing:-.01em;margin:0 0 12px;display:flex;flex-wrap:wrap;gap:4px 12px;align-items:baseline}
 .week h3.wkh .dates{font-size:17px;font-weight:400;color:var(--gray);font-family:'Atkinson Hyperlegible',system-ui,sans-serif}
@@ -102,7 +102,7 @@ summary .now{font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:
 .flow{flex-wrap:nowrap}
 .node{font:inherit;text-align:left;cursor:pointer;background:#fff;color:var(--ink);border:1px solid var(--line);padding:8px 12px;min-height:60px;width:210px;display:flex;flex-direction:column;justify-content:center;gap:2px}
 .node .k{font-family:'Plus Jakarta Sans',system-ui,sans-serif;font-size:11.5px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--gray);display:flex;align-items:center;gap:8px}
-.node .k::before{content:'';width:10px;height:10px;flex:none;background:var(--sw)}
+.node .k::before{content:'';width:12px;height:12px;flex:none;border-radius:50%;background:var(--sw)}
 .node .t{font-size:14px;line-height:1.25}
 .node.prep{--sw:#C9A14A;border-color:#C9A14A}
 .node.lec{--sw:#8B3A2E;border-color:#8B3A2E}
@@ -392,7 +392,7 @@ def build(instructor):
 <div><b>Lab</b><h3>Work time</h3><p>Hands on the models and specimens. Lab is for practice, so come having watched the videos.</p></div>
 </div>
 <h2 id="weeks">Week by week</h2>
-<div class="legend2" aria-label="Color key"><span><i style="background:#C9A14A"></i>Pre-work</span><span><i style="background:#8B3A2E"></i>Lecture (TBL or walkthrough)</span><span><i style="background:#1B1B1D"></i>Lab</span><span><i style="background:#8B3A2E;width:14px;height:14px"></i>Midterm or final</span><span><i style="background:#C9A14A;width:14px;height:14px"></i>Lab practical</span></div>
+<div class="legend2" aria-label="Color key"><span><i style="background:#C9A14A"></i>Pre-work</span><span><i style="background:#8B3A2E"></i>Lecture (TBL or walkthrough)</span><span><i style="background:#1B1B1D"></i>Lab</span><span><i style="background:#8B3A2E;width:14px;height:14px;border-radius:2px"></i>Midterm or final</span><span><i style="background:#C9A14A;width:14px;height:14px;border-radius:2px"></i>Lab practical</span></div>
 {''.join(out)}
 <p><button type="button" class="morebtn" id="allweeks" aria-expanded="false" hidden>Show the whole semester</button></p>
 <nav class="links" aria-label="Related pages"><a href="learning-guide.html" target="_top">Learning Guide</a><a href="course-map.html" target="_top">Course map</a><a href="syllabus.html" target="_top">Syllabus</a></nav>
