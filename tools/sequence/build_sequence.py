@@ -91,8 +91,8 @@ summary .now{font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:
 .legend2 span{display:inline-flex;align-items:center;gap:8px}
 .legend2 i{width:12px;height:12px;display:inline-block;border-radius:50%}
 .week{border-top:1px solid var(--line);padding:16px 0 18px}
-.week h3.wkh{font-size:clamp(30px,4.4vw,42px);font-weight:300!important;line-height:1.05;letter-spacing:-.01em;margin:0 0 12px;display:flex;flex-wrap:wrap;gap:4px 12px;align-items:baseline}
-.week h3.wkh .dates{font-size:17px;font-weight:400;color:var(--gray);font-family:'Atkinson Hyperlegible',system-ui,sans-serif}
+.week h3.wkh{font-family:'Atkinson Hyperlegible',Verdana,system-ui,sans-serif!important;font-size:clamp(34px,5vw,48px);font-weight:300!important;line-height:1;letter-spacing:normal;margin:0 0 12px;display:flex;flex-wrap:wrap;gap:4px 12px;align-items:baseline}
+.week h3.wkh .dates{font-size:17px;letter-spacing:normal;font-weight:400;color:var(--gray);font-family:'Atkinson Hyperlegible',system-ui,sans-serif}
 .flow{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;align-items:stretch;row-gap:14px}
 .flow li{display:flex;align-items:center}
 .flow li+li::before{content:'';width:24px;height:1px;background:#C8C8CC;flex:none}
@@ -327,7 +327,8 @@ def week_html(key, days, instructor):
     d0 = dt.date.fromisoformat(days[0]["Date"])
     d1 = dt.date.fromisoformat(days[-1]["Date"])
     name = "Spring break" if key == "Break" else f"Week {key}"
-    dates = f"{fmt(d0)} to {fmt(d1)}" if d0 != d1 else fmt(d0)
+    # same wording as course-map.html: "January 18 to 20"
+    dates = (f"{d0:%B} {d0.day} to {d1.day}" if d0.month == d1.month else f"{d0:%B} {d0.day} to {d1:%B} {d1.day}") if d0 != d1 else f"{d0:%B} {d0.day}"
     wid = "wk-" + key.lower()
     items, panels = [], []
     for di, r in enumerate(days):
