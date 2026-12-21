@@ -22,6 +22,7 @@
   var other = cur === 'map' ? 'seq' : 'map';
   var saved = null;
   try { saved = localStorage.getItem(KEY); } catch (e) {}
+  if (/[?&]choose\b/.test(location.search)) saved = null; // ?choose shows the chooser again
   function save(v) { try { localStorage.setItem(KEY, v); } catch (e) {} }
   function go(v) { save(v); if (v !== cur) location.href = V[v].url + location.hash; }
 
@@ -34,7 +35,8 @@
     '#vc-bar .vc-l{font-weight:700;color:#1B1B1D}' +
     '#vc-bar [role=group]{display:inline-flex;border:1px solid #1B1B1D}' +
     '#vc-bar button{font:inherit;font-weight:700;min-height:40px;padding:6px 14px;border:0;background:#fff;color:#1B1B1D;cursor:pointer}' +
-    '#vc-bar button+button{border-left:1px solid #1B1B1D}' +
+    '#vc-bar [role=group] button+button{border-left:1px solid #1B1B1D}' +
+    '#vc-bar .vc-cmp{background:none;border:0;text-decoration:underline;color:#8B3A2E;font-weight:400;padding:6px 4px}' +
     '#vc-bar button[aria-pressed=true]{background:#1B1B1D;color:#fff}' +
     '#vc-bar button:hover:not([aria-pressed=true]){background:#F4F4F5}' +
     '#vc-bar button:focus-visible,#vc-dlg button:focus-visible{outline:3px solid #8B3A2E;outline-offset:3px}' +
@@ -61,8 +63,9 @@
     b.innerHTML = '<span class="vc-l" id="vc-lab">Week view</span><div role="group" aria-labelledby="vc-lab">' +
       ['map', 'seq'].map(function (v) {
         return '<button type="button" data-v="' + v + '" aria-pressed="' + (v === cur) + '">' + V[v].name + '</button>';
-      }).join('') + '</div>';
+      }).join('') + '</div><button type="button" class="vc-cmp">Compare the two</button>';
     b.addEventListener('click', function (e) {
+      if (e.target.closest('.vc-cmp')) { dialog(); return; }
       var t = e.target.closest('button[data-v]');
       if (t) go(t.getAttribute('data-v'));
     });
@@ -73,6 +76,8 @@
 
   function dialog() {
     if (typeof HTMLDialogElement !== 'function') { save(cur); return; }
+    var old = document.getElementById('vc-dlg');
+    if (old) { old.showModal(); var f = old.querySelector('.vc-pick'); if (f) f.focus(); return; }
     var d = document.createElement('dialog');
     d.id = 'vc-dlg';
     d.setAttribute('aria-labelledby', 'vc-h');
