@@ -44,18 +44,18 @@ h1,h2,h3,.eyebrow,.stopname,.num,.mark,.btn,.count,summary,.wk,.tag,.rhythm b,.b
 a{color:var(--ox)}
 .skip{position:absolute;left:-999px;top:8px}.skip:focus{left:12px;background:var(--ink);color:#fff;padding:10px 14px;z-index:9}
 .wrap{max-width:980px;margin:0 auto;padding:22px max(16px,3vw) 48px}
-.eyebrow{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--ox);margin:0 0 4px}
-h1{font-size:clamp(28px,4vw,40px);line-height:1.05;font-weight:800;letter-spacing:-.02em;margin:0 0 10px}
+.eyebrow{font-size:12px;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:var(--ox);margin:0 0 4px}
+h1{font-size:clamp(32px,4.4vw,46px);line-height:1.05;font-weight:300;letter-spacing:-.03em;margin:0 0 12px}
 h1 .acc{font-family:'Outfit',system-ui,sans-serif;font-weight:200;color:var(--ox);letter-spacing:0}
 .intro{max-width:680px;margin:0 0 16px;color:var(--gray)}
-.rule{height:1px;background:var(--gold);margin:16px 0 18px}
+.rule{width:48px;height:1px;background:var(--gold);margin:18px 0 26px}
 .rhythm{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:0 0 22px}
 @media(max-width:700px){.rhythm{grid-template-columns:minmax(0,1fr)}}
-.rhythm div{border-top:1px solid var(--gold);padding-top:10px}
-.rhythm b{display:block;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--ox)}
-.rhythm h3{margin:2px 0 4px;font-size:19px}
+.rhythm div{border-top:1px solid var(--line);padding-top:10px}
+.rhythm b{display:block;font-weight:500;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--ox)}
+.rhythm h3{margin:2px 0 4px;font-size:19px;font-weight:400}
 .rhythm p{margin:0;font-size:14.5px;color:var(--gray)}
-h2{font-size:22px;font-weight:800;margin:26px 0 8px}
+h2{font-size:22px;font-weight:500;margin:30px 0 10px}
 details{border-top:1px solid var(--line)}
 details:last-of-type{border-bottom:1px solid var(--line)}
 summary{cursor:pointer;list-style:none;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px;padding:12px 4px;min-height:48px}
@@ -83,42 +83,43 @@ summary .now{font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:
 .legend{font-size:14px;color:var(--gray)}
 .legend2{display:flex;flex-wrap:wrap;gap:10px 22px;margin:0 0 18px;font-size:15px}
 .legend2 span{display:inline-flex;align-items:center;gap:8px}
-.legend2 i{width:22px;height:22px;display:inline-block}
+.legend2 i{width:10px;height:10px;display:inline-block}
 .week{border-top:1px solid var(--line);padding:16px 0 18px}
-.week h3.wkh{font-size:18px;margin:0 0 12px;display:flex;flex-wrap:wrap;gap:4px 12px;align-items:baseline}
-.week h3.wkh .dates{font-size:14px;font-weight:600;color:var(--gray);font-family:'Atkinson Hyperlegible',system-ui,sans-serif}
+.week h3.wkh{font-size:19px;font-weight:400;margin:0 0 12px;display:flex;flex-wrap:wrap;gap:4px 12px;align-items:baseline}
+.week h3.wkh .dates{font-size:14px;font-weight:400;color:var(--gray);font-family:'Atkinson Hyperlegible',system-ui,sans-serif}
 .flow{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;align-items:stretch;row-gap:14px}
 .flow li{display:flex;align-items:center}
-.flow li+li::before{content:'';width:18px;height:2px;background:#9A9AA0;flex:none}
+.flow li+li::before{content:'';width:24px;height:1px;background:#C8C8CC;flex:none}
 .dayrow{display:grid;grid-template-columns:70px minmax(0,1fr);gap:12px;align-items:center;margin:0 0 12px}
-.dlabel{font-family:'Plus Jakarta Sans',system-ui,sans-serif;font-weight:800;font-size:14px;color:var(--ox);text-transform:uppercase;letter-spacing:.06em}
-.dlabel b{display:block;color:var(--ink);text-transform:none;letter-spacing:0;font-size:15px}
+.dlabel{font-family:'Plus Jakarta Sans',system-ui,sans-serif;font-weight:500;font-size:12px;color:var(--ox);text-transform:uppercase;letter-spacing:.06em}
+.dlabel b{display:block;color:var(--ink);text-transform:none;letter-spacing:0;font-size:15px;font-weight:400}
 .flow{flex-wrap:nowrap}
-.node{font:inherit;text-align:left;cursor:pointer;border:2px solid transparent;padding:8px 12px;min-height:64px;width:210px;display:flex;flex-direction:column;justify-content:center;gap:2px}
-.node .k{font-family:'Plus Jakarta Sans',system-ui,sans-serif;font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase}
+.node{font:inherit;text-align:left;cursor:pointer;background:#fff;color:var(--ink);border:1px solid var(--line);padding:8px 12px;min-height:60px;width:210px;display:flex;flex-direction:column;justify-content:center;gap:2px}
+.node .k{font-family:'Plus Jakarta Sans',system-ui,sans-serif;font-size:11.5px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--gray);display:flex;align-items:center;gap:8px}
+.node .k::before{content:'';width:10px;height:10px;flex:none;background:var(--sw)}
 .node .t{font-size:14px;line-height:1.25}
-.node.prep{background:#C9A14A;color:#1B1B1D}
-.node.lec{background:#8B3A2E;color:#fff}
-.node.lab{background:#1B1B1D;color:#fff}
-.node.exam{background:#fff;color:#8B3A2E;border-color:#8B3A2E}
-.node.off{background:#fff;color:#4A4A4F;border:2px dashed #B5B5BA;cursor:default}
-.node[aria-expanded="true"]{outline:3px solid #C9A14A;outline-offset:3px}
-.node.prep[aria-expanded="true"]{outline-color:#1B1B1D}
-.node:hover:not(.off){filter:brightness(1.08)}
-.panel{margin-top:14px;border-left:4px solid var(--ox);padding:4px 0 4px 16px}
+.node.prep{--sw:#C9A14A;border-color:#C9A14A}
+.node.lec{--sw:#8B3A2E;border-color:#8B3A2E}
+.node.lab{--sw:#1B1B1D;border-color:#1B1B1D}
+.node.exam{--sw:#fff;border-color:#8B3A2E}.node.exam .k::before{border:1px solid #8B3A2E}
+.node.off{color:#4A4A4F;border:1px dashed #B5B5BA;cursor:default}.node.off .k::before{display:none}
+.node[aria-expanded="true"]{box-shadow:inset 0 0 0 2px var(--sw),0 0 0 2px #fff,0 0 0 3px var(--ink)}
+
+.node:hover:not(.off){background:var(--tint)}
+.panel{margin:4px 0 0 82px;border-left:1px solid var(--ox);padding:4px 0 4px 16px}
 .panel.prep{border-left-color:#C9A14A}.panel.lab{border-left-color:#1B1B1D}
-.panel h4{margin:0 0 6px;font-size:17px;font-family:'Plus Jakarta Sans',system-ui,sans-serif}
+.panel h4{margin:0 0 6px;font-size:17px;font-weight:500;font-family:'Plus Jakarta Sans',system-ui,sans-serif}
 .panel dl{margin:0;display:grid;grid-template-columns:minmax(0,max-content) minmax(0,1fr);gap:4px 12px;font-size:15px}
-.panel dt{font-weight:700;color:var(--ox)}
+.panel dt{font-weight:400;color:var(--ox)}
 .panel dd{margin:0}.panel ol{margin:0;padding-left:20px}
 .hint{font-size:14px;color:var(--gray);margin:10px 0 0}
-.nowtag{font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#fff;background:var(--ox);padding:2px 8px}
-@media(max-width:760px){.dayrow{grid-template-columns:minmax(0,1fr)}.flow{flex-direction:column;align-items:stretch}.flow li{flex-direction:column;align-items:stretch}.flow li+li::before{width:2px;height:12px;margin-left:20px}.node{width:100%}}
+.nowtag{font-size:11.5px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--ox);border:1px solid var(--ox);padding:1px 8px;font-family:'Plus Jakarta Sans',system-ui,sans-serif}
+@media(max-width:760px){.panel{margin-left:0}.dayrow{grid-template-columns:minmax(0,1fr)}.flow{flex-direction:column;align-items:stretch}.flow li{flex-direction:column;align-items:stretch}.flow li+li::before{width:2px;height:12px;margin-left:20px}.node{width:100%}}
 
-.morebtn{font:inherit;font-weight:700;font-size:15px;min-height:44px;padding:10px 18px;margin-top:14px;background:#fff;color:var(--ox);border:1px solid var(--ox);cursor:pointer}
+.morebtn{font:inherit;font-weight:400;font-size:15px;min-height:44px;padding:10px 18px;margin-top:14px;background:#fff;color:var(--ox);border:1px solid var(--ox);cursor:pointer}
 .morebtn:hover{background:var(--tint)}
 .links{margin-top:28px;padding-top:12px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:8px 22px}
-.links a{font-weight:700;text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
+.links a{font-weight:400;text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
 :focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 @media print{details{break-inside:avoid}.links,.skip{display:none}}
@@ -130,7 +131,7 @@ body.calm .optional{display:none!important}
 """
 
 FONTS = ("<link rel=\"preconnect\" href=\"https://fonts.googleapis.com\">\n"
-         "<link rel=\"stylesheet\" href=\"https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Outfit:wght@200&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap\">")
+         "<link rel=\"stylesheet\" href=\"https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Outfit:wght@200&family=Plus+Jakarta+Sans:wght@200;300;400;500;600&display=swap\">")
 
 IN_CLASS = {
     "TBL": ["Quiz on the prep (iRAT), on your own", "Same quiz with your team (tRAT)", "Appeals", "Team application problems"],
@@ -359,7 +360,7 @@ def build(instructor):
 <div><b>Lab</b><h3>Work time</h3><p>Hands on the models and specimens. Lab is for practice, so come having watched the videos.</p></div>
 </div>
 <h2 id="weeks">Week by week</h2>
-<div class="legend2" aria-label="Color key"><span><i style="background:#C9A14A"></i>Pre-work</span><span><i style="background:#8B3A2E"></i>Lecture (TBL or walkthrough)</span><span><i style="background:#1B1B1D"></i>Lab</span><span><i style="background:#fff;border:2px solid #8B3A2E"></i>Exam</span></div>
+<div class="legend2" aria-label="Color key"><span><i style="background:#C9A14A"></i>Pre-work</span><span><i style="background:#8B3A2E"></i>Lecture (TBL or walkthrough)</span><span><i style="background:#1B1B1D"></i>Lab</span><span><i style="background:#fff;border:1px solid #8B3A2E"></i>Exam</span></div>
 {''.join(out)}
 <p><button type="button" class="morebtn" id="allweeks" aria-expanded="false" hidden>Show the whole semester</button></p>
 <nav class="links" aria-label="Related pages"><a href="learning-guide.html" target="_top">Learning Guide</a><a href="course-map.html" target="_top">Course map</a><a href="syllabus.html" target="_top">Syllabus</a></nav>
