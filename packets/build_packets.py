@@ -26,20 +26,22 @@ UNITS = [
 ]
 CSS = """@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;700&family=Plus+Jakarta+Sans:wght@300;500;600&display=swap');
 @page{size:letter;margin:0.75in 0.8in}
-body{font-family:'DM Sans',sans-serif;color:#0B1530;font-size:10.5px;line-height:1.5}
-.k{font-size:8px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:#A0522D;margin:0 0 10px}
-.mark{width:40px;height:40px;background:#0B1530;border-radius:4px;margin:0.5in 0 18px}
+body{font-family:'Plus Jakarta Sans',sans-serif;color:#1B1B1D;font-size:10.5px;line-height:1.5}
+.k{font-size:8px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:#8B3A2E;margin:0 0 10px}
+.mark{width:40px;height:40px;background:#1B1B1D;border-radius:4px;margin:0.5in 0 18px}
 h1{font-family:'Plus Jakarta Sans',sans-serif;font-weight:300;font-size:46px;line-height:1.02;letter-spacing:-.02em;margin:0 0 12px}
-.tag{font-size:15px;margin:0 0 6px}.sub{font-size:10px;color:#4A5A63;margin:0}
-hr{width:150px;border:0;border-top:3px solid #0B1530;margin:26px 0}
-ol{margin:0;padding:0;list-style:none}li{display:flex;justify-content:space-between;gap:12px;padding:5px 0;border-bottom:.6px solid #D5D8DE}
-li b{font-weight:500}li span{color:#4A5A63}
-.how{border-top:1.5px solid #A0522D;padding-top:8px;margin-top:22px}.how p{margin:0 0 6px;font-weight:300}
-.foot{position:absolute;bottom:0;left:0;right:0;display:flex;justify-content:space-between;font-size:8.5px;color:#4A5A63;border-top:.6px solid #D5D8DE;padding-top:6px}"""
+.tag{font-size:15px;margin:0 0 6px}.sub{font-size:10px;color:#4A4A4F;margin:0}
+hr{width:150px;border:0;border-top:3px solid #1B1B1D;margin:26px 0}
+ol{margin:0;padding:0;list-style:none}li{display:flex;justify-content:space-between;gap:12px;padding:5px 0;border-bottom:.6px solid #D4D4D8}
+li b{font-weight:500}li span{color:#4A4A4F}
+.how{border-top:1.5px solid #8B3A2E;padding-top:8px;margin-top:22px}.how p{margin:0 0 6px;font-weight:300}
+.foot{position:absolute;bottom:0;left:0;right:0;display:flex;justify-content:space-between;font-size:8.5px;color:#4A4A4F;border-top:.6px solid #D4D4D8;padding-top:6px}"""
 def cover(kind, u, label, items, how):
     n, exam, topics, _ = u
     lis = "".join(f"<li><b>{a}</b><span>{b}</span></li>" for a, b in items)
-    h = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Unit {n} {kind} · BIO 004 Spring 2027</title><style>{CSS}</style></head><body>
+    h = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Unit {n} {kind} · BIO 004 Spring 2027</title><style>{CSS}</style>
+
+</head><body>
 <div class="mark"></div><p class="k">BIO 004 · Human Anatomy · Spring 2027 · Unit {n}</p><h1>Unit {n}<br>{kind}</h1>
 <p class="tag">{topics}</p><p class="sub">{label}. {exam}, {EX[exam]['nice']}.</p><hr>
 <ol>{lis}</ol><div class="how">{how}</div>

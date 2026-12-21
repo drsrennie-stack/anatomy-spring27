@@ -265,9 +265,9 @@ def q_cards(src, picks, prac):
     return out
 
 CSS = """@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;700&family=Plus+Jakarta+Sans:wght@300;500;600&display=swap');
-:root{--navy:#0B1530;--gray:#4A5A63;--rule:#D5D8DE;--terra:#A0522D;--gold:#B8924A;--maroon:#8B3A2E}
+:root{--navy:#1B1B1D;--gray:#4A4A4F;--rule:#D4D4D8;--terra:#8B3A2E;--gold:#C9A14A;--maroon:#8B3A2E}
 html{background:#FAFAF9}
-body{font-family:'DM Sans',system-ui,sans-serif;color:var(--navy);font-size:15px;line-height:1.55;margin:0;-webkit-font-smoothing:antialiased}
+body{font-family:'Plus Jakarta Sans',system-ui,sans-serif;color:var(--navy);font-size:15px;line-height:1.55;margin:0;-webkit-font-smoothing:antialiased}
 .skip{position:absolute;left:-9999px}.skip:focus{left:16px;top:16px;background:#fff;padding:8px 12px;border:2px solid var(--navy);z-index:5}
 main{max-width:980px;margin:0 auto;padding:56px 24px 72px}
 a{color:var(--navy);text-decoration-color:var(--terra);text-underline-offset:3px}
@@ -286,7 +286,7 @@ hr.thick{width:150px;border:0;border-top:3px solid var(--navy);margin:30px 0}
 .parts p{margin:0;font-weight:300}
 .btns{margin:26px 0 0;display:flex;gap:10px;flex-wrap:wrap}
 .btn{display:inline-block;padding:10px 18px;border-radius:4px;background:var(--maroon);color:#fff;text-decoration:none;font-weight:500;border:1px solid var(--maroon)}
-.btn:hover{background:#6E2D24}.btn.ghost{background:transparent;color:var(--navy);border-color:var(--navy)}.btn.ghost:hover{background:var(--navy);color:#fff}
+.btn:hover{background:#6F2D23}.btn.ghost{background:transparent;color:var(--navy);border-color:var(--navy)}.btn.ghost:hover{background:var(--navy);color:#fff}
 .part{margin:64px 0 0}
 .part > .kick{margin-bottom:6px}
 h2.ph{font-family:'Plus Jakarta Sans',sans-serif;font-weight:300;font-size:34px;letter-spacing:-.02em;margin:0 0 6px;padding-bottom:12px;border-bottom:3px solid var(--navy)}
@@ -325,8 +325,8 @@ dl.terms{margin:0}dl.terms dt{font-weight:600;margin-top:6px}dl.terms dd{margin:
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 @media print{
  @page{size:letter;margin:0.5in 0.5in 0.6in;
-  @bottom-left{content:"BIO 004 · Spring 2027 · Practical Exam %(R)s lab packet";font:300 7pt 'DM Sans',sans-serif;color:#4A5A63}
-  @bottom-right{content:counter(page) " / " counter(pages);font:300 7pt 'DM Sans',sans-serif;color:#4A5A63}}
+  @bottom-left{content:"BIO 004 · Spring 2027 · Practical Exam %(R)s lab packet";font:300 7pt 'Plus Jakarta Sans',sans-serif;color:#4A4A4F}
+  @bottom-right{content:counter(page) " / " counter(pages);font:300 7pt 'Plus Jakarta Sans',sans-serif;color:#4A4A4F}}
  :root{--navy:#111;--gray:#555;--rule:#BBB;--terra:#444;--gold:#999;--maroon:#111}
  html,body{background:#fff}
  body{font-size:8.8pt;line-height:1.4;color:#111}
@@ -428,7 +428,9 @@ __HOW__<div class="btns"><a class="btn" href="BIO004-Practical-%s-Lab-Packet.pdf
     html = """<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Practical Exam %s Lab Packet · BIO 004 Human Anatomy · Spring 2027</title>
 <meta name="description" content="BIO 004 Human Anatomy, Spring 2027, Practical Exam %s lab packet: the lab structure list by lab day, charts, and the questions you could be asked at each station.">
-<style>%s</style></head><body>
+<style>%s</style>
+
+</head><body>
 <a class="skip" href="#main" target="_top">Skip to the packet</a>
 <main id="main">%s%s%s%s%s</main>
 %s</body></html>""" % (R, R, CSS.replace("%(R)s", R), cover, "".join(A), "".join(B), "".join(C), foot, HS % R)
@@ -440,9 +442,9 @@ __HOW__<div class="btns"><a class="btn" href="BIO004-Practical-%s-Lab-Packet.pdf
 
 COMPACT = """@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;700&family=Plus+Jakarta+Sans:wght@300;500;600&display=swap');
 @page{size:letter;margin:0.4in 0.4in 0.5in;
- @bottom-left{content:"BIO 004 · Spring 2027 · Lab structure list, all five practicals";font:300 6.5pt 'DM Sans',sans-serif;color:#555}
- @bottom-right{content:counter(page) " / " counter(pages);font:300 6.5pt 'DM Sans',sans-serif;color:#555}}
-body{font-family:'DM Sans',sans-serif;font-size:7pt;line-height:1.28;color:#111;margin:0}
+ @bottom-left{content:"BIO 004 · Spring 2027 · Lab structure list, all five practicals";font:300 6.5pt 'Plus Jakarta Sans',sans-serif;color:#555}
+ @bottom-right{content:counter(page) " / " counter(pages);font:300 6.5pt 'Plus Jakarta Sans',sans-serif;color:#555}}
+body{font-family:'Plus Jakarta Sans',sans-serif;font-size:7pt;line-height:1.28;color:#111;margin:0}
 .kick{font-size:6pt;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#444;margin:0 0 3pt}
 h1{font-family:'Plus Jakarta Sans',sans-serif;font-weight:300;font-size:22pt;letter-spacing:-.02em;margin:0 0 3pt}
 .lede{font-weight:300;margin:0 0 6pt;font-size:7.5pt}
