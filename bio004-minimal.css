@@ -102,4 +102,4 @@ body a:not(.btn):not(.skip):not(.skip-link):not(.site-logo):not(.atl-tile){text-
 
 /* ===== Launch Studio brand (Spring 2027): bold headlines + one upright serif accent ===== */
 body h1,body .hero-headline,body .dv-title{font-weight:800!important;letter-spacing:-.03em!important}
-body h1 .ls-acc{font-family:"Cormorant Garamond",Georgia,"Times New Roman",serif!important;font-weight:500!important;letter-spacing:0!important;color:#8B3A2E!important;font-size:1.1em}
+body h1 .ls-acc{font-family:"Outfit",system-ui,sans-serif!important;font-weight:200!important;letter-spacing:0!important;color:#8B3A2E!important;font-size:1.04em}

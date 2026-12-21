@@ -140,4 +140,4 @@
 @media (max-width:900px){.f-notes .shell{grid-template-columns:minmax(0,1fr)!important}.f-notes main#topic{min-width:0!important}}
 
 /* ===== Launch Studio brand (Spring 2027): upright serif accent stays oxblood ===== */
-.s27 h1 .ls-acc{font-family:"Cormorant Garamond",Georgia,"Times New Roman",serif!important;font-weight:500!important;letter-spacing:0!important;color:#8B3A2E!important}
+.s27 h1 .ls-acc{font-family:"Outfit",system-ui,sans-serif!important;font-weight:200!important;letter-spacing:0!important;color:#8B3A2E!important}
