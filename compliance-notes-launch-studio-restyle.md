@@ -34,3 +34,10 @@
    - The Fall site (new-build-bio4-solano) pages that Spring links to still use the old skin there; bio004-minimal.css in this repo has the new rules for when that skin is copied over.
 
 7. **Reviewer:** Claude (automated checks), for review by Dr. Sharilyn Rennie.
+
+## Update, Dec 21, 2026: brand picks 1C 2B 3A 4A 5A
+
+- **Body text** is Atkinson Hyperlegible (Braille Institute), which keeps I, l, 1 and O, 0 distinct. Headlines stay Plus Jakarta Sans 800; the one accent word is Outfit 200 in oxblood (7.7:1, used only at 30px and up).
+- **Pages are white**; off-white #FAFAF9 was replaced with #FFFFFF.
+- **Calm mode** (WCAG 2.2.2, 2.3.3 and cognitive-load support): a real `button` with `aria-pressed`, placed right after the skip link on every page, 40px tall, visible focus ring. On: all animation and transitions stop, autoplay video pauses, line height 1.9 with extra letter and word spacing, and items marked optional are hidden. The choice is stored in the student's own browser (localStorage key `ls-calm`), no account or tracking. Hidden from print.
+- **Learning Guide** now shows the must-dos first (1 Prepare for class, with lecture, walkthrough and lab; 2 Help), and steps 3 to 5 sit behind one "More practice" button (`aria-expanded`, `aria-controls`). The course map's "Coming up" and weekly pattern sections are hidden in Calm mode.
