@@ -151,6 +151,15 @@ ul.rows .ar{color:var(--terra-dark)}
 .gl{display:grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--navy);color:#fff;font-size:12px;font-weight:700}
 .gw{margin:4px 0 6px;font-size:14px;color:var(--gray)}
 .more-wrap{text-align:center;margin:28px 0 8px}.more-btn{min-height:48px;padding:12px 26px;background:#FFFFFF;color:#8B3A2E;border:1px solid #8B3A2E;border-radius:0;font-weight:700;font-size:15px;cursor:pointer}.more-btn:hover{background:#8B3A2E;color:#FFFFFF}.more-btn:focus-visible{outline:3px solid #8B3A2E;outline-offset:3px}.more-note{color:#4A4A4F;font-size:14px;margin:8px 0 0}
+
+/* group label column, items stacked */
+.grp{display:grid;grid-template-columns:minmax(150px,200px) 1fr;gap:0 28px;align-items:start;padding-top:16px;border-top:1px solid var(--rule)}
+.grp:first-child{border-top:0;padding-top:0}
+.grp ul.rows{grid-template-columns:1fr}
+.gwhen{margin:0 0 6px;font-family:var(--jak);font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:#4A4A4F;display:flex;align-items:center;gap:8px}
+.gwhen::before{content:"";width:10px;height:10px;flex:none}
+.gwhen.wp::before{background:#C9A14A}.gwhen.wc::before{background:#8B3A2E}.gwhen.wl::before{background:#1B1B1D}
+@media (max-width:640px){.grp{grid-template-columns:1fr}}
 </style>
 
 
@@ -258,7 +267,7 @@ ul.rows .ar{color:var(--terra-dark)}
     }).join('') + '</ul>';
   }
   function STEP(n, eb, title, why, list){
-    var right = list[0] && list[0].group ? '<div class="grps">'+list.map(function(g, i){ return '<div class="grp"><h3 class="gh"><span class="gl">'+String.fromCharCode(97+i)+'</span>'+g.group+'</h3><p class="gw">'+g.why+'</p>'+ROWS(g.items)+'</div>'; }).join('')+'</div>' : ROWS(list);
+    var right = list[0] && list[0].group ? '<div class="grps">'+list.map(function(g, i){ return '<div class="grp"><div class="glab">'+(g.when?'<p class="gwhen '+g.wc+'">'+g.when+'</p>':'')+'<h3 class="gh"><span class="gl">'+String.fromCharCode(97+i)+'</span>'+g.group+'</h3><p class="gw">'+g.why+'</p></div>'+ROWS(g.items)+'</div>'; }).join('')+'</div>' : ROWS(list);
     return '<section class="step" id="s'+n+'" aria-labelledby="h'+n+'"><div><div class="shd"><span class="sn" aria-hidden="true">'+n+'</span><div><span class="eb">'+eb+'</span><h2 id="h'+n+'">'+title+'</h2></div></div><p class="why">'+why+'</p></div>'+right+'</section>';
   }
 
@@ -273,14 +282,14 @@ ul.rows .ar{color:var(--terra-dark)}
 
   document.getElementById('steps').innerHTML =
     STEP(1, 'Want to', 'Prepare for class?', 'Each class has <b>a packet</b> and <b>something to watch</b>. You get a <b>printed copy</b> of each packet in class. Fill it in as you watch.',
-      [ {group:'Lecture', why:'<b>Lecture notes</b> go with the <b>lecture videos</b>.', items:[
+      [ {group:'Lecture pre-work', when:'Before class', wc:'wp', why:'<b>Lecture notes</b> go with the <b>lecture videos</b>.', items:[
           {h:'SP:packets/BIO004-Unit'+UNIT+'-Lecture-Notes-Packet.pdf', n:'Lecture notes, Unit '+UNIT, t:'rd', i:'doc', hint:'Printed copy given in class'},
           {h:'bio004-videos.html', n:'Lecture videos', t:'vid', i:'play', hint:'Fill in your notes as you watch'} ]},
-        {group:'Walkthrough', why:'<b>Note sheets</b> go with the <b>walkthrough</b>.', items:[
+        {group:'Walkthrough', when:'In class', wc:'wc', why:'<b>Note sheets</b> go with the <b>walkthrough</b>.', items:[
           {h:'SP:packets/BIO004-Unit'+UNIT+'-Note-Sheet-Packet.pdf', n:'Note sheets, Unit '+UNIT, t:'rd', i:'doc', hint:'Printed copy given in class. Want color? Print your own.'} ]
           .concat(wday ? [{h:'SP:'+wday.wp, n:'Walkthrough page, '+wd(wday.date)+' '+md(wday.date), t:'cls', i:'cal', hint:'The slides we work through in class', isNew:true}] : [])
           .concat([{h:'bio004-walkthrough-videos.html', n:'Walkthrough videos', t:'vid', i:'play', hint:'Missed class? Fill in your note sheets here'}]) },
-        {group:'Lab', why:'The <b>lab packet</b> goes with <b>lab</b>.', items:[
+        {group:'Lab', when:'In lab', wc:'wl', why:'The <b>lab packet</b> goes with <b>lab</b>.', items:[
           {h:'SP:lab-packets/BIO004-Practical-'+ROM[PRAC-1]+'-Lab-Packet.pdf', n:'Lab packet, Practical '+ROM[PRAC-1], t:'rd', i:'doc', hint:'Bring it to lab', isNew:true} ]} ])
   + STEP(2, 'Need', 'Help with something?', '<b>Office hours</b> are listed in your syllabus. Tutoring and study sessions are below.',
       [ {h:'mailto:srennie@solano.edu', n:'Email Dr. Rennie', t:'hlp', i:'mail', hint:'srennie@solano.edu'},
