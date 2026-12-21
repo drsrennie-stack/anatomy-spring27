@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Epithelial and connective tissues · Image walkthrough · BIO 004</title>
+<meta name="claude:search" content="An image walkthrough for a human anatomy class. Students step through model and microscope images one structure at a time, with a spotlight on each structure, short facts, and a numbered box to fill in a printed note packet. White page with dark red accents and thin gold lines.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Outfit:wght@200&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap">
+<style>
+:root{color-scheme:light;--ink:#1B1B1D;--ox:#8B3A2E;--oxd:#6F2D23;--gold:#C9A14A;--gray:#4A4A4F;--line:#E5E5E7;--tint:#F4F4F5}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html{background:#fff}
+body{margin:0;background:#fff;color:var(--ink);font:16px/1.55 'Atkinson Hyperlegible',system-ui,sans-serif;font-style:normal}
+em,i{font-style:normal;font-weight:600}
+h1,h2,h3,.eyebrow,.stopname,.num,.mark,.btn,.count,summary,.wk,.tag,.rhythm b,.bn,.m{font-family:'Plus Jakarta Sans',system-ui,sans-serif}
+a{color:var(--ox)}
+.skip{position:absolute;left:-999px;top:8px}.skip:focus{left:12px;background:var(--ink);color:#fff;padding:10px 14px;z-index:60}
+.wrap{max-width:1240px;margin:0 auto;padding:18px max(16px,3vw) 40px}
+header{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:10px 24px;padding-bottom:14px;border-bottom:1px solid var(--gold)}
+.eyebrow{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--ox);margin:0 0 4px}
+h1{font-size:clamp(26px,3.4vw,38px);line-height:1.05;font-weight:800;letter-spacing:-.02em;margin:0}
+h1 .acc{font-family:'Outfit',system-ui,sans-serif;font-weight:200;color:var(--ox);font-style:normal;letter-spacing:0}
+.toggles{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;color:var(--gray)}
+.toggles label{display:inline-flex;align-items:center;gap:8px;min-height:44px;cursor:pointer}
+.toggles input{width:20px;height:20px;accent-color:var(--ox)}
+nav.route{margin:12px 0 14px}
+nav.route ol{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:4px 2px}
+nav.route button{font:inherit;font-size:14px;font-weight:600;color:var(--gray);background:none;border:0;border-bottom:2px solid transparent;padding:8px 10px;min-height:44px;cursor:pointer}
+nav.route button:hover{color:var(--ink)}
+nav.route button[aria-current="step"]{color:var(--ox);border-bottom-color:var(--ox)}
+nav.route button.done{color:var(--ink)}
+nav.route .k{font-weight:800;margin-right:6px}
+main{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(300px,1fr);gap:22px;align-items:start}
+.imgcol{position:sticky;top:10px}
+.side{position:sticky;top:10px;display:flex;flex-direction:column}
+.side .card{flex:1 1 auto;overflow-y:auto;padding-right:6px}
+@media(max-width:700px){main{grid-template-columns:minmax(0,1fr);gap:12px}.imgcol{top:0;z-index:5;background:#fff;padding-top:4px}.side{position:static;max-height:none;min-height:0}.side .card{overflow:visible}.controls{position:sticky;bottom:0;background:#fff;padding:8px 0;border-top:1px solid var(--line)}}
+.stage{position:relative;aspect-ratio:16/10;background:#fff;border:1px solid var(--line);overflow:hidden}
+.frame{position:absolute;transform-origin:0 0;transition:transform .7s ease,opacity .35s ease}
+.frame img{display:block;width:100%;height:100%}
+.ring{position:absolute;border-radius:50%;border:3px solid var(--gold);box-shadow:0 0 0 2px #fff,0 0 0 9999px rgba(27,27,29,.38);transform:translate(-50%,-50%);transition:all .45s ease;pointer-events:none}
+.band{position:absolute;border:3px solid var(--gold);box-shadow:0 0 0 2px #fff,0 0 0 9999px rgba(27,27,29,.38);transition:all .45s ease;pointer-events:none}
+.mark{position:absolute;transform:translate(-50%,-50%);background:var(--ox);color:#fff;font-weight:800;font-size:15px;min-width:30px;height:30px;padding:0 6px;display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 2px #fff}
+.card{border-top:1px solid var(--gold);padding-top:12px}
+.card .stopname{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--ox);margin:0 0 8px}
+.card .head{display:flex;align-items:center;gap:12px;margin:0 0 10px}
+.card .num{flex:none;background:var(--ox);color:#fff;font-weight:800;font-size:18px;min-width:38px;height:38px;display:flex;align-items:center;justify-content:center}
+.card h2{font-size:clamp(22px,2.4vw,28px);line-height:1.15;font-weight:800;margin:0;letter-spacing:-.01em}
+.card .lead{margin:0 0 12px}
+.card dl{margin:0;display:grid;grid-template-columns:minmax(0,max-content) minmax(0,1fr);gap:0 14px}
+.card dt{font-weight:700;color:var(--ox);padding:9px 0;border-bottom:1px solid var(--line);font-size:15px}
+.card dd{margin:0;padding:9px 0;border-bottom:1px solid var(--line);font-size:15.5px}
+@media(max-width:480px){.card dl{grid-template-columns:minmax(0,1fr)}.card dt{border-bottom:0;padding-bottom:0}}
+.card ul{margin:0 0 12px;padding-left:20px}.card li{margin:4px 0}
+.write{margin:14px 0 0;padding:10px 0 0;border-top:1px solid var(--line);font-weight:600}
+.reveal{font:inherit;font-weight:700;font-size:15px;background:#fff;color:var(--ox);border:1px solid var(--ox);padding:10px 14px;min-height:44px;cursor:pointer}
+.chk{border:0;margin:0 0 14px;padding:0}
+.chk legend{font-family:'Plus Jakarta Sans',system-ui,sans-serif;font-weight:800;color:var(--ox);padding:0;margin-bottom:4px}
+.chk label{display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid var(--line);cursor:pointer;font-size:15px;min-height:44px}
+.chk input{flex:none;width:20px;height:20px;margin-top:2px;accent-color:var(--ox)}
+.tnote{display:none;margin:14px 0 0;padding:10px 12px;background:var(--tint);font-size:14.5px}
+.tnote b{color:var(--ox)}
+body.teach .tnote{display:block}
+.controls{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:12px;flex:none}
+.controls .btn{padding:10px 18px}
+.btn{font:inherit;font-weight:700;font-size:16px;min-height:48px;padding:10px 22px;border:1px solid var(--ox);cursor:pointer}
+.btn.primary{background:var(--ox);color:#fff}.btn.primary:hover{background:var(--oxd)}
+.btn.ghost{background:#fff;color:var(--ox)}.btn.ghost:hover{background:var(--tint)}
+.btn:disabled{opacity:.4;cursor:default}
+.count{font-size:14px;color:var(--gray);text-align:center}
+.bar{height:3px;background:var(--line);margin-top:6px}.bar i{display:block;height:100%;background:var(--ox);transition:width .3s ease}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.links{margin-top:28px;padding-top:12px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:8px 22px;font-size:15px}
+.links a{font-weight:700;text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
+.links a:hover{text-decoration:underline}
+.keys{font-size:13px;color:var(--gray);margin-top:8px}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+body.calm{line-height:1.85;letter-spacing:.01em;word-spacing:.04em}
+body.calm *{transition:none!important;animation:none!important}
+body.calm .optional{display:none!important}
+.calmsw{display:inline-flex;align-items:center;gap:8px;min-height:44px;cursor:pointer;font-size:14px;color:#4A4A4F}
+.calmsw input{width:20px;height:20px;accent-color:#8B3A2E}
+</style>
+</head>
+<body>
+<a class="skip" href="#card">Skip to the current step</a>
+<div class="wrap">
+<header>
+  <div>
+    <p class="eyebrow">BIO 004 · Walkthrough · Wed Jan 27</p>
+    <h1>Epithelial and connective <span class="acc">tissues</span></h1>
+  </div>
+  <div class="toggles">
+    <label class="calmsw" for="calm"><input type="checkbox" id="calm"> Calm mode</label>
+    <label for="practice"><input type="checkbox" id="practice"> Practice: hide the names</label>
+    <label for="teach"><input type="checkbox" id="teach"> Teaching notes</label>
+  </div>
+</header>
+<nav class="route" aria-label="Walkthrough route"><ol id="route"></ol></nav>
+<main>
+  <div class="imgcol">
+    <div class="stage" id="stage">
+      <div class="frame" id="frame"><img id="img" alt="">
+        <div class="band" id="band" hidden></div><div class="ring" id="ring" hidden></div><span class="mark" id="mark" aria-hidden="true" hidden></span><div id="marks" aria-hidden="true"></div>
+      </div>
+    </div>
+  </div>
+  <div class="side">
+  <section class="card" id="card" aria-live="polite" tabindex="-1"></section>
+  <div class="controls">
+    <button type="button" class="btn ghost" id="back">Back</button>
+    <div style="flex:1;max-width:320px"><div class="count" id="count"></div><div class="bar" aria-hidden="true"><i id="barfill"></i></div></div>
+    <button type="button" class="btn primary" id="next">Next</button>
+  </div>
+  </div>
+</main>
+<p class="keys optional">Keyboard: right and left arrow keys move through the steps.</p>
+<nav class="links optional" aria-label="Related pages"><a href="walk-l03-tissues-packet.html" target="_top">Note packet (print this)</a><a href="l03-epithelial-tissues-and-connective-tissue.html" target="_top">This class day</a><a href="../learning-guide.html" target="_top">Learning Guide</a><a href="../course-map.html" target="_top">Course map</a></nav>
+</div>
+<script type="application/json" id="walk-data">{"dir": "../img/walk/l03", "images": {"simple": ["simple.jpg", 1500, 844, "Four micrographs: simple squamous, simple cuboidal, simple columnar and pseudostratified ciliated columnar epithelium"], "strat": ["strat.jpg", 1500, 844, "Six micrographs: keratinized and non-keratinized stratified squamous, stratified cuboidal, stratified columnar, transitional epithelium and a glomerular capsule"], "ctp": ["ctp.jpg", 1500, 844, "Four micrographs: areolar, reticular, mesenchyme and mucous connective tissue"], "cart": ["cart.jpg", 1500, 844, "Micrographs of hyaline cartilage, elastic cartilage, fibrocartilage and compact bone"]}, "stops": [{"id": "start", "name": "Start"}, {"id": "simple", "name": "Simple epithelia"}, {"id": "strat", "name": "Stratified epithelia"}, {"id": "ctp", "name": "Connective tissue proper"}, {"id": "cart", "name": "Cartilage and bone"}, {"id": "end", "name": "Draw it"}], "steps": [{"stop": "start", "kind": "intro", "img": "simple", "name": "Name a tissue by what you see", "lead": "Every tissue gets the same three questions: **What does it look like? What is its job? Where is it?** The look explains the job.", "list": ["Epithelium: count the **layers** (simple or stratified), then name the **shape** of the top cells", "Connective tissue proper: look at the **fibers** and how tightly they pack", "Cartilage and bone: look at the **matrix** and the cells in their **lacunae**"], "write": "Your note packet is handed out in class. Every number on the screen matches a numbered box in the packet."}, {"stop": "simple", "kind": "overview", "img": "simple", "name": "On this image", "marks": [{"n": 1, "x": 9.1, "y": 6.5, "name": "Simple squamous epithelium"}, {"n": 2, "x": 59.6, "y": 6.5, "name": "Simple cuboidal epithelium"}, {"n": 3, "x": 3.6, "y": 54.9, "name": "Simple columnar epithelium"}, {"n": 4, "x": 58.2, "y": 54.6, "name": "Pseudostratified ciliated columnar epithelium"}, {"n": 5, "x": 71.2, "y": 68.1, "name": "Goblet cell"}, {"n": 6, "x": 83.4, "y": 61.8, "name": "Cilia"}], "lead": "Here is everything we will name on this image. Find each number in your packet, then we take them one at a time."}, {"stop": "simple", "n": 1, "img": "simple", "name": "Simple squamous epithelium", "mark": {"x": 9.1, "y": 6.5}, "zoom": {"x": 26, "y": 24, "s": 2.0}, "rows": [["Look:", "One layer of flat, thin cells; nuclei flat as a pancake"], ["Job:", "Diffusion, filtration, osmosis, secretion"], ["Where:", "Alveoli, glomeruli, lining of blood vessels, serous membranes"], ["Why one flat layer:", "The thinnest barrier there is, so gases and fluid cross fast; it cannot stand abrasion"]], "note": "Ask: why is the lining of an alveolus one flat layer? (The thinnest barrier for diffusion.)"}, {"stop": "simple", "n": 2, "img": "simple", "name": "Simple cuboidal epithelium", "mark": {"x": 59.6, "y": 6.5}, "zoom": {"x": 75, "y": 24, "s": 2.0}, "rows": [["Look:", "One layer of cube-shaped cells, round central nuclei"], ["Job:", "Secretion and absorption"], ["Where:", "Kidney tubules, small glands, surface of the ovary"]]}, {"stop": "simple", "n": 3, "img": "simple", "name": "Simple columnar epithelium", "mark": {"x": 3.6, "y": 54.9}, "zoom": {"x": 24, "y": 75, "s": 2.0}, "rows": [["Look:", "One layer of tall cells, oval nuclei near the base"], ["Special:", "Microvilli for absorption; goblet cells secrete mucus"], ["Job:", "Absorption and secretion of mucus and enzymes"], ["Where:", "Digestive tract from stomach to rectum, gallbladder"]]}, {"stop": "simple", "n": 4, "img": "simple", "name": "Pseudostratified ciliated columnar epithelium", "mark": {"x": 58.2, "y": 54.6}, "zoom": {"x": 75, "y": 75, "s": 2.0}, "rows": [["Look:", "Looks layered because the nuclei sit at different heights, but every cell touches the basement membrane"], ["Special:", "Cilia on top and goblet cells"], ["Job:", "Secretes mucus and sweeps it along with the cilia"], ["Where:", "Trachea and bronchi, sperm ducts"], ["Clinical:", "A cell that cannot clear mucus has a ciliary problem: recurrent respiratory infection"]], "note": "Have students find the basement membrane (BM) and see that every cell touches it."}, {"stop": "simple", "n": 5, "img": "simple", "name": "Goblet cell", "mark": {"x": 71.2, "y": 68.1}, "zoom": {"x": 75, "y": 75, "s": 2.0}, "rows": [["What:", "A one-celled gland in the epithelium"], ["Secretes:", "Mucus"]]}, {"stop": "simple", "n": 6, "img": "simple", "name": "Cilia", "mark": {"x": 83.4, "y": 61.8}, "zoom": {"x": 75, "y": 75, "s": 2.0}, "rows": [["What:", "Short projections, 9 plus 2 microtubules"], ["Job:", "Move mucus across the surface"]]}, {"stop": "strat", "kind": "overview", "img": "strat", "name": "On this image", "marks": [{"n": 7, "x": 3.6, "y": 9.7, "name": "Stratified squamous epithelium, keratinized"}, {"n": 8, "x": 36.3, "y": 9.9, "name": "Stratified squamous epithelium, non-keratinized"}, {"n": 9, "x": 69.2, "y": 6.5, "name": "Stratified cuboidal epithelium"}, {"n": 10, "x": 3.6, "y": 57.3, "name": "Stratified columnar epithelium"}, {"n": 11, "x": 36.3, "y": 55.6, "name": "Transitional epithelium"}, {"n": 12, "x": 18.4, "y": 15.3, "name": "Keratin layer"}, {"n": 13, "x": 68.9, "y": 57.9, "name": "Simple squamous epithelium (glomerular capsule)"}], "lead": "Here is everything we will name on this image. Find each number in your packet, then we take them one at a time."}, {"stop": "strat", "n": 7, "img": "strat", "name": "Stratified squamous epithelium, keratinized", "mark": {"x": 3.6, "y": 9.7}, "zoom": {"x": 24, "y": 21, "s": 2.6}, "rows": [["Look:", "Many layers; the top layers are flat, dead and packed with keratin"], ["Job:", "Protection against abrasion, water loss and microbes"], ["Where:", "Skin"], ["Why it works:", "It survives abrasion because it sheds its top layer; simple squamous cannot"]], "note": "Compare with step 1: one flat layer for diffusion versus many layers for abrasion."}, {"stop": "strat", "n": 8, "img": "strat", "name": "Stratified squamous epithelium, non-keratinized", "mark": {"x": 36.3, "y": 9.9}, "zoom": {"x": 57, "y": 20, "s": 2.6}, "rows": [["Look:", "Many layers, flat cells at the surface that keep their nuclei"], ["Job:", "Protection on wet surfaces"], ["Where:", "Mouth, esophagus, vagina"]]}, {"stop": "strat", "n": 9, "img": "strat", "name": "Stratified cuboidal epithelium", "mark": {"x": 69.2, "y": 6.5}, "zoom": {"x": 89, "y": 22, "s": 2.6}, "rows": [["Look:", "Two or more layers of cube-shaped cells; uncommon"], ["Job:", "Protection and limited secretion"], ["Where:", "Ducts of sweat glands, mammary and salivary glands"]]}, {"stop": "strat", "n": 10, "img": "strat", "name": "Stratified columnar epithelium", "mark": {"x": 3.6, "y": 57.3}, "zoom": {"x": 24, "y": 74, "s": 2.6}, "rows": [["Look:", "Several layers with columnar cells at the surface; uncommon"], ["Job:", "Protection and secretion"], ["Where:", "Male urethra, large ducts of some glands"]]}, {"stop": "strat", "n": 11, "img": "strat", "name": "Transitional epithelium", "mark": {"x": 36.3, "y": 55.6}, "zoom": {"x": 57, "y": 74, "s": 2.6}, "rows": [["Look:", "Several layers; the surface cells are dome-shaped when relaxed and flatten when stretched"], ["Job:", "Stretch and recoil without tearing"], ["Where:", "Urinary bladder, ureters, part of the urethra"]], "note": "Transitional epithelium is the stretch tissue; connect it to a filling bladder."}, {"stop": "strat", "n": 12, "img": "strat", "name": "Keratin layer", "mark": {"x": 18.4, "y": 15.3}, "zoom": {"x": 24, "y": 21, "s": 2.6}, "rows": [["What:", "The dead, keratin-filled surface layers"], ["Job:", "Waterproof, abrasion-resistant barrier"]]}, {"stop": "strat", "n": 13, "img": "strat", "name": "Simple squamous epithelium (glomerular capsule)", "mark": {"x": 68.9, "y": 57.9}, "zoom": {"x": 89, "y": 75, "s": 2.6}, "rows": [["Look:", "Flat cells lining the capsule and the tubules nearby"], ["Job:", "Filtration in the kidney"]]}, {"stop": "ctp", "kind": "overview", "img": "ctp", "name": "On this image", "marks": [{"n": 14, "x": 13.2, "y": 6.5, "name": "Areolar connective tissue"}, {"n": 15, "x": 64.6, "y": 6.5, "name": "Reticular connective tissue"}, {"n": 16, "x": 17.2, "y": 54.6, "name": "Mesenchyme (embryonic)"}, {"n": 17, "x": 58.9, "y": 54.6, "name": "Mucous connective tissue (Wharton's jelly)"}], "lead": "Here is everything we will name on this image. Find each number in your packet, then we take them one at a time."}, {"stop": "ctp", "n": 14, "img": "ctp", "name": "Areolar connective tissue", "mark": {"x": 13.2, "y": 6.5}, "zoom": {"x": 26, "y": 24, "s": 2.0}, "rows": [["Look:", "Loose, open weave of collagen, elastic and reticular fibers with scattered cells"], ["Cells:", "Fibroblasts, macrophages, mast cells"], ["Job:", "Strength, elasticity, support; wraps and cushions organs, holds tissue fluid"], ["Where:", "Under epithelia, around organs and vessels"]], "note": "Areolar is the reference tissue: every other connective tissue is a variation on it."}, {"stop": "ctp", "n": 15, "img": "ctp", "name": "Reticular connective tissue", "mark": {"x": 64.6, "y": 6.5}, "zoom": {"x": 70, "y": 24, "s": 2.0}, "rows": [["Look:", "Fine, branching network of reticular fibers in a soft ground substance"], ["Job:", "Forms the stroma, the soft internal skeleton that holds white blood cells and other cells"], ["Where:", "Lymph nodes, spleen, bone marrow"]]}, {"stop": "ctp", "n": 16, "img": "ctp", "name": "Mesenchyme (embryonic)", "mark": {"x": 17.2, "y": 54.6}, "zoom": {"x": 26, "y": 76, "s": 2.0}, "rows": [["Look:", "Irregular cells in a semifluid matrix with delicate reticular fibers"], ["Job:", "Stem tissue that gives rise to every other connective tissue"], ["Where:", "The embryo, under the skin and along the bones"]]}, {"stop": "ctp", "n": 17, "img": "ctp", "name": "Mucous connective tissue (Wharton's jelly)", "mark": {"x": 58.9, "y": 54.6}, "zoom": {"x": 75, "y": 76, "s": 2.0}, "rows": [["Look:", "Widely scattered fibroblasts in a jelly-like matrix"], ["Job:", "Supports the vessels of the umbilical cord"], ["Where:", "Umbilical cord"]]}, {"stop": "cart", "kind": "overview", "img": "cart", "name": "On this image", "marks": [{"n": 18, "x": 4.1, "y": 6.5, "name": "Hyaline cartilage"}, {"n": 19, "x": 54.3, "y": 6.5, "name": "Elastic cartilage"}, {"n": 20, "x": 8.3, "y": 54.6, "name": "Fibrocartilage"}, {"n": 21, "x": 55.6, "y": 54.6, "name": "Compact bone"}, {"n": 22, "x": 25.8, "y": 12.8, "name": "Perichondrium"}, {"n": 23, "x": 39.6, "y": 19.3, "name": "Lacuna with a chondrocyte"}, {"n": 24, "x": 93.3, "y": 13.9, "name": "Elastic fibers"}, {"n": 25, "x": 43.2, "y": 76.0, "name": "Collagen fibers"}, {"n": 26, "x": 57.1, "y": 58.7, "name": "Osteon"}, {"n": 27, "x": 76.0, "y": 93.1, "name": "Central (Haversian) canal"}, {"n": 28, "x": 89.7, "y": 94.5, "name": "Lacuna with an osteocyte"}], "lead": "Here is everything we will name on this image. Find each number in your packet, then we take them one at a time."}, {"stop": "cart", "n": 18, "img": "cart", "name": "Hyaline cartilage", "mark": {"x": 4.1, "y": 6.5}, "zoom": {"x": 25, "y": 22, "s": 2.0}, "rows": [["Look:", "Glassy matrix, fine collagen not visible, chondrocytes in lacunae"], ["Job:", "Smooth surface for joints, flexible support"], ["Where:", "Ends of long bones, costal cartilage, nose, trachea, larynx"], ["Clinical:", "Avascular, so it heals slowly"]], "note": "Hyaline cartilage is avascular, so it heals slowly. Ask where its nutrients come from (the perichondrium)."}, {"stop": "cart", "n": 19, "img": "cart", "name": "Elastic cartilage", "mark": {"x": 54.3, "y": 6.5}, "zoom": {"x": 73, "y": 22, "s": 2.0}, "rows": [["Look:", "Like hyaline but with dark elastic fibers through the matrix"], ["Job:", "Keeps its shape and springs back"], ["Where:", "External ear, epiglottis"]]}, {"stop": "cart", "n": 20, "img": "cart", "name": "Fibrocartilage", "mark": {"x": 8.3, "y": 54.6}, "zoom": {"x": 25, "y": 76, "s": 2.0}, "rows": [["Look:", "Thick collagen fibers dominate, chondrocytes in rows"], ["Job:", "Resists compression, absorbs shock"], ["Where:", "Intervertebral discs, pubic symphysis, knee menisci"], ["Clinical:", "A torn meniscus heals slowly: nearly no blood supply"]]}, {"stop": "cart", "n": 21, "img": "cart", "name": "Compact bone", "mark": {"x": 55.6, "y": 54.6}, "zoom": {"x": 73, "y": 76, "s": 2.0}, "rows": [["Look:", "Hard calcified matrix in rings around a central canal; osteocytes in lacunae"], ["Job:", "Supports, protects, stores calcium, houses blood formation"], ["Where:", "The shaft and outer shell of every bone"]]}, {"stop": "cart", "n": 22, "img": "cart", "name": "Perichondrium", "mark": {"x": 25.8, "y": 12.8}, "zoom": {"x": 25, "y": 22, "s": 2.0}, "rows": [["What:", "Dense connective tissue sheath around the cartilage"], ["Job:", "Carries the vessels that feed the avascular cartilage by diffusion"]]}, {"stop": "cart", "n": 23, "img": "cart", "name": "Lacuna with a chondrocyte", "mark": {"x": 39.6, "y": 19.3}, "zoom": {"x": 25, "y": 22, "s": 2.0}, "rows": [["What:", "The small space in the matrix that holds the cartilage cell"], ["Blast or cyte:", "Chondroblasts build the matrix; chondrocytes maintain it"]]}, {"stop": "cart", "n": 24, "img": "cart", "name": "Elastic fibers", "mark": {"x": 93.3, "y": 13.9}, "zoom": {"x": 73, "y": 22, "s": 2.0}, "rows": [["What:", "Elastin fibers that stretch and recoil; dark in the stain"]]}, {"stop": "cart", "n": 25, "img": "cart", "name": "Collagen fibers", "mark": {"x": 43.2, "y": 76.0}, "zoom": {"x": 25, "y": 76, "s": 2.0}, "rows": [["What:", "The strongest, most abundant protein in the body; resists tension"]], "note": "Osteons look like tree rings; the central canal holds vessels and nerves."}, {"stop": "cart", "n": 26, "img": "cart", "name": "Osteon", "mark": {"x": 57.1, "y": 58.7}, "zoom": {"x": 73, "y": 76, "s": 2.0}, "rows": [["What:", "The unit of compact bone: rings of matrix around one central canal"]]}, {"stop": "cart", "n": 27, "img": "cart", "name": "Central (Haversian) canal", "mark": {"x": 76.0, "y": 93.1}, "zoom": {"x": 73, "y": 76, "s": 2.0}, "rows": [["What:", "The channel at the center of the osteon"], ["Holds:", "Blood vessels and nerves"]]}, {"stop": "cart", "n": 28, "img": "cart", "name": "Lacuna with an osteocyte", "mark": {"x": 89.7, "y": 94.5}, "zoom": {"x": 73, "y": 76, "s": 2.0}, "rows": [["What:", "Space holding the mature bone cell"], ["Connected by:", "Canaliculi, the tiny channels between lacunae"]]}, {"stop": "end", "kind": "outro", "img": "strat", "name": "Draw it from memory", "lead": "Close your packet. Two drawings, two minutes each, then check them against your packet in a second color.", "list": ["Drawing 1: side by side, draw **simple squamous** and **keratinized stratified squamous** epithelium on a basement membrane. Write one job and one place for each.", "Drawing 2: draw **hyaline cartilage** and **compact bone** as you see them under the microscope. Label the cells in their lacunae, and the osteon and central canal."], "write": "Before you leave: every numbered box in your packet, 1 to 28, has a name and at least one fact.", "note": "Not in today's images: dense regular and dense irregular connective tissue, adipose tissue, and blood (competency 18). Cover them from the notes, or send images to add a stop."}, {"stop": "end", "kind": "check", "img": "strat", "name": "Check your drawings", "lead": "Tick each box only if it is in your drawing **and** in the right place.", "checks": [["Drawing 1: two epithelia", ["Did you draw simple squamous as **one layer of flat cells** with flat nuclei?", "Did you draw stratified squamous with **many layers** and **flat cells on top**?", "Did you add the **keratin layer** on the surface of the keratinized one?", "Did you draw both sitting on a **basement membrane**?", "Did you write **diffusion and filtration** (alveoli, vessels) for simple squamous and **protection** (skin) for keratinized?"]], ["Drawing 2: cartilage and bone", ["Did you draw hyaline cartilage with a **glassy matrix** and **chondrocytes in lacunae**?", "Did you add the **perichondrium** around the cartilage?", "Did you draw an **osteon** as rings of matrix around a **central canal**?", "Did you draw **osteocytes in lacunae** between the rings, linked by **canaliculi**?", "Did you label what the central canal holds: **blood vessels and nerves**?"]]], "note": "Have students trade drawings and check a partner's with this list."}]}</script>
+<script>
+{
+const D=JSON.parse(document.getElementById('walk-data').textContent);
+const $=id=>document.getElementById(id);
+const stage=$('stage'),frame=$('frame'),img=$('img'),ring=$('ring'),band=$('band'),mark=$('mark');
+let i=0,revealed=false,curImg=null,zoomed=null;
+const reduce=()=>matchMedia('(prefers-reduced-motion: reduce)').matches||document.body.classList.contains('calm');
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const md=s=>esc(s).replace(/\*\*(.+?)\*\*/g,'<strong>$1</strong>');
+const stopIdx=id=>D.stops.findIndex(s=>s.id===id);
+
+// route
+$('route').innerHTML=D.stops.map((s,k)=>`<li><button type="button" data-stop="${esc(s.id)}"><span class="k">${k}</span>${esc(s.name)}</button></li>`).join('');
+$('route').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const k=D.steps.findIndex(s=>s.stop===b.dataset.stop);if(k>-1)go(k,true);});
+
+function sideFit(){const sd=document.querySelector('.side');if(innerWidth<=700){sd.style.height='';return;}
+  const top=sd.getBoundingClientRect().top+scrollY;sd.style.height=Math.max(380,innerHeight-Math.max(10,top-scrollY)-14)+'px';}
+addEventListener('scroll',sideFit,{passive:true});addEventListener('resize',sideFit);
+function fit(){ sideFit(); // size the frame to the image inside the fixed stage
+  const s=D.steps[i],im=D.images[s.img],W=stage.clientWidth,H=stage.clientHeight;
+  const ar=im[1]/im[2];let w=W,h=W/ar;if(h>H){h=H;w=H*ar;}
+  frame.style.width=w+'px';frame.style.height=h+'px';
+  const ox=(W-w)/2,oy=(H-h)/2,z=s.zoom;
+  if(z){const sc=z.s;let tx=W/2-sc*(z.x/100)*w,ty=H/2-sc*(z.y/100)*h;
+    tx=Math.min(0,Math.max(W-sc*w,tx));ty=Math.min(0,Math.max(H-sc*h,ty));
+    frame.style.transform=`translate(${tx}px,${ty}px) scale(${sc})`;}
+  else frame.style.transform=`translate(${ox}px,${oy}px)`;
+  // overlays in frame space
+  if(s.ring){ring.hidden=false;const r=s.ring.r/100*w*2;Object.assign(ring.style,{left:s.ring.x+'%',top:s.ring.y+'%',width:r+'px',height:r+'px'});}else ring.hidden=true;
+  if(s.band){band.hidden=false;Object.assign(band.style,{left:s.band.x+'%',top:s.band.y+'%',width:s.band.w+'%',height:s.band.h+'%'});}else band.hidden=true;
+  const ms=$('marks');ms.innerHTML=(s.marks||[]).concat(s.n?(s.more||[]).map(m=>({n:s.n,x:m.x,y:m.y})):[]).map(m=>{const mx=Math.min(100-1500/w,Math.max(1500/w,m.x)),my=Math.min(100-1500/h,Math.max(1500/h,m.y));return `<span class="mark" style="left:${mx}%;top:${my}%">${m.n}</span>`;}).join('');
+  if(s.mark&&s.n){mark.hidden=false;mark.textContent=s.n;
+    const mx=Math.min(100-1500/w,Math.max(1500/w,s.mark.x)),my=Math.min(100-1500/h,Math.max(1500/h,s.mark.y));
+    mark.style.left=mx+'%';mark.style.top=my+'%';}else mark.hidden=true;
+}
+
+function card(){
+  const s=D.steps[i],st=D.stops[stopIdx(s.stop)],hide=$('practice').checked&&s.n&&!revealed;
+  let h=`<p class="stopname">Stop ${stopIdx(s.stop)} &middot; ${esc(st.name)}</p><div class="head">`;
+  if(s.n)h+=`<span class="num" aria-label="Packet box ${s.n}">${s.n}</span>`;
+  h+= hide?`<h2 id="cardtitle">Name number ${s.n}</h2>`:`<h2 id="cardtitle">${esc(s.name)}</h2>`;
+  h+='</div>';
+  if(hide){h+=`<p class="lead">Say it or write it first, then check.</p><button type="button" class="reveal" id="reveal">Show the name and facts</button>`;}
+  else{
+    if(s.lead)h+=`<p class="lead">${md(s.lead)}</p>`;
+    if(s.list)h+='<ul>'+s.list.map(x=>`<li>${md(x)}</li>`).join('')+'</ul>';
+    if(s.checks)h+=s.checks.map((g,gi)=>`<fieldset class="chk"><legend>${esc(g[0])}</legend>`+g[1].map((c,ci)=>`<label for="c${gi}-${ci}"><input type="checkbox" id="c${gi}-${ci}"><span>${md(c)}</span></label>`).join('')+'</fieldset>').join('')+'<p class="write" id="chkcount" aria-live="polite"></p>';
+    if(s.marks)h+='<dl>'+s.marks.filter((m,k,a)=>a.findIndex(x=>x.n===m.n)===k).map(m=>`<dt>${m.n}</dt><dd>${$('practice').checked?'Name it':esc(m.name)}</dd>`).join('')+'</dl>';
+    if(s.rows)h+='<dl>'+s.rows.map(r=>`<dt>${md(r[0])}</dt><dd>${md(r[1])}</dd>`).join('')+'</dl>';
+    if(s.n)h+=`<p class="write">Write it in packet box ${s.n}.</p>`;
+    if(s.write)h+=`<p class="write">${md(s.write)}</p>`;
+  }
+  if(s.note)h+=`<p class="tnote"><b>Teaching note.</b> ${md(s.note)}</p>`;
+  $('card').innerHTML=h;
+  if(s.checks){const all=[...document.querySelectorAll('.chk input')],upd=()=>{const n=all.filter(x=>x.checked).length;$('chkcount').textContent=`${n} of ${all.length} checked.`+(n===all.length?' Nice work.':' Add anything missing in a second color.');};all.forEach(x=>x.addEventListener('change',upd));upd();}
+  const rv=$('reveal');if(rv)rv.addEventListener('click',()=>{revealed=true;card();$('cardtitle').focus();});
+}
+
+function go(k,focusCard){
+  if(k<0||k>=D.steps.length)return;
+  const prev=D.steps[i];i=k;revealed=false;const s=D.steps[i],im=D.images[s.img];
+  if(curImg!==s.img){
+    const swap=()=>{img.src=D.dir+'/'+im[0];img.alt=im[3];curImg=s.img;fit();frame.style.opacity=1;};
+    if(curImg&&!reduce()){frame.style.opacity=0;setTimeout(swap,300);}else swap();
+  } else fit();
+  card();
+  $('back').disabled=i===0;$('next').textContent=i===D.steps.length-1?'Back to start':'Next';
+  $('count').textContent=`Step ${i+1} of ${D.steps.length}`;
+  $('barfill').style.width=((i+1)/D.steps.length*100)+'%';
+  const cur=stopIdx(s.stop);
+  document.querySelectorAll('#route button').forEach((b,k2)=>{if(k2===cur)b.setAttribute('aria-current','step');else b.removeAttribute('aria-current');b.classList.toggle('done',k2<cur);});
+  if(location.hash!=='#'+(i+1))history.replaceState(null,'','#'+(i+1));
+  if(focusCard)$('cardtitle').focus();
+}
+
+$('next').addEventListener('click',()=>go(i===D.steps.length-1?0:i+1));
+$('back').addEventListener('click',()=>go(i-1));
+$('practice').addEventListener('change',()=>{revealed=false;card();});
+$('teach').addEventListener('change',e=>document.body.classList.toggle('teach',e.target.checked));
+document.addEventListener('keydown',e=>{
+  if(e.target.matches('input,textarea,select'))return;
+  if(e.key==='ArrowRight'||e.key==='PageDown'){e.preventDefault();go(i+1);}
+  else if(e.key==='ArrowLeft'||e.key==='PageUp'){e.preventDefault();go(i-1);}
+});
+new ResizeObserver(()=>fit()).observe(stage);
+addEventListener('hashchange',()=>{const n=parseInt(location.hash.slice(1),10);if(n>0&&n<=D.steps.length&&n-1!==i)go(n-1);});
+const h=parseInt(location.hash.slice(1),10);
+go(h>0&&h<=D.steps.length?h-1:0);
+}
+</script>
+<script>
+{const k='bio004-calm',c=document.getElementById('calm');let on=false;try{on=localStorage.getItem(k)==='1';}catch(e){}
+const set=v=>{document.body.classList.toggle('calm',v);c.checked=v;try{localStorage.setItem(k,v?'1':'0');}catch(e){}};set(on);c.addEventListener('change',()=>set(c.checked));}
+</script>
+<script>
+(function(){var ID='walk-l03-tissues';function s(){try{parent.postMessage({type:'resize',id:ID,height:document.documentElement.scrollHeight},'*');}catch(e){}}
+window.addEventListener('load',s);window.addEventListener('resize',s);if(window.ResizeObserver)new ResizeObserver(s).observe(document.body);})();
+</script>
+</body>
+</html>

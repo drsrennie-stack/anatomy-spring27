@@ -150,7 +150,7 @@ function fit(){ sideFit(); // size the frame to the image inside the fixed stage
   // overlays in frame space
   if(s.ring){ring.hidden=false;const r=s.ring.r/100*w*2;Object.assign(ring.style,{left:s.ring.x+'%',top:s.ring.y+'%',width:r+'px',height:r+'px'});}else ring.hidden=true;
   if(s.band){band.hidden=false;Object.assign(band.style,{left:s.band.x+'%',top:s.band.y+'%',width:s.band.w+'%',height:s.band.h+'%'});}else band.hidden=true;
-  const ms=$('marks');ms.innerHTML=(s.marks||[]).map(m=>{const mx=Math.min(100-1500/w,Math.max(1500/w,m.x)),my=Math.min(100-1500/h,Math.max(1500/h,m.y));return `<span class="mark" style="left:${mx}%;top:${my}%">${m.n}</span>`;}).join('');
+  const ms=$('marks');ms.innerHTML=(s.marks||[]).concat(s.n?(s.more||[]).map(m=>({n:s.n,x:m.x,y:m.y})):[]).map(m=>{const mx=Math.min(100-1500/w,Math.max(1500/w,m.x)),my=Math.min(100-1500/h,Math.max(1500/h,m.y));return `<span class="mark" style="left:${mx}%;top:${my}%">${m.n}</span>`;}).join('');
   if(s.mark&&s.n){mark.hidden=false;mark.textContent=s.n;
     const mx=Math.min(100-1500/w,Math.max(1500/w,s.mark.x)),my=Math.min(100-1500/h,Math.max(1500/h,s.mark.y));
     mark.style.left=mx+'%';mark.style.top=my+'%';}else mark.hidden=true;
@@ -167,7 +167,7 @@ function card(){
     if(s.lead)h+=`<p class="lead">${md(s.lead)}</p>`;
     if(s.list)h+='<ul>'+s.list.map(x=>`<li>${md(x)}</li>`).join('')+'</ul>';
     if(s.checks)h+=s.checks.map((g,gi)=>`<fieldset class="chk"><legend>${esc(g[0])}</legend>`+g[1].map((c,ci)=>`<label for="c${gi}-${ci}"><input type="checkbox" id="c${gi}-${ci}"><span>${md(c)}</span></label>`).join('')+'</fieldset>').join('')+'<p class="write" id="chkcount" aria-live="polite"></p>';
-    if(s.marks)h+='<dl>'+s.marks.map(m=>`<dt>${m.n}</dt><dd>${$('practice').checked?'Name it':esc(m.name)}</dd>`).join('')+'</dl>';
+    if(s.marks)h+='<dl>'+s.marks.filter((m,k,a)=>a.findIndex(x=>x.n===m.n)===k).map(m=>`<dt>${m.n}</dt><dd>${$('practice').checked?'Name it':esc(m.name)}</dd>`).join('')+'</dl>';
     if(s.rows)h+='<dl>'+s.rows.map(r=>`<dt>${md(r[0])}</dt><dd>${md(r[1])}</dd>`).join('')+'</dl>';
     if(s.n)h+=`<p class="write">Write it in packet box ${s.n}.</p>`;
     if(s.write)h+=`<p class="write">${md(s.write)}</p>`;

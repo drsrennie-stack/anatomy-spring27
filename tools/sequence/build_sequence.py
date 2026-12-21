@@ -16,8 +16,8 @@ CSV = os.path.join(ROOT, "bio004-solano-spring2027-schedule.csv")
 LOOPS = "Loops"
 # Image sources for each walkthrough (her Loops image sets and slide images), and gaps.
 WALK = {
-    "L01": ("Next to build", "Loops: Intro (44 stations); slide images m1-foundations-bodyplan", ""),
-    "L03": ("Next to build", "Loops: Tissues and Tissues II (61 stations); slide images m1-tissues", ""),
+    "L01": ("Built, for review", "Slide images m1-foundations-bodyplan (8), pins and facts from her Foundations deck", "No pinned images for comps 1, 2, 6, 8 (hierarchy, anatomical position, cavities, mediastinum)"),
+    "L03": ("Built, for review", "Slide images m1-tissues (4), pins and facts from her Tissues deck", "No dense CT, adipose or blood images in the deck"),
     "L05": ("Sample built", "Slide images m1-integumentary (7); Loops: Skin (12 stations)", "No nail image yet"),
     "L07": ("Planned", "Loops: Appendicular, Bone and Axial II (partial)", "Need joint model or cadaver images (synovial joint, ligaments, menisci)"),
     "L09": ("Planned", "Loops: Muscles upper, lower, head; cadaver UE, forearm, upper leg, lower leg; abdominal muscles", ""),
@@ -32,7 +32,7 @@ WALK = {
     "L26": ("Planned", "Loops: Brain lateral, midsagittal, inferior, Circle of Willis; CNS atlas slides", ""),
     "L28": ("Planned", "Loops: Cranial nerves (12) and Spinal cord and nerves (47)", ""),
 }
-BUILT = {"L05": "walkthroughs/walk-l05-integumentary.html"}
+BUILT = {"L01": "walkthroughs/walk-l01-introduction.html", "L03": "walkthroughs/walk-l03-tissues.html", "L05": "walkthroughs/walk-l05-integumentary.html"}
 
 CSS = """
 :root{color-scheme:light;--ink:#1B1B1D;--ox:#8B3A2E;--oxd:#6F2D23;--gold:#C9A14A;--gray:#4A4A4F;--line:#E5E5E7;--tint:#F4F4F5}

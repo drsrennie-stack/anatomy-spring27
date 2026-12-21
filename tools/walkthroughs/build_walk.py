@@ -142,7 +142,7 @@ function fit(){ sideFit(); // size the frame to the image inside the fixed stage
   // overlays in frame space
   if(s.ring){ring.hidden=false;const r=s.ring.r/100*w*2;Object.assign(ring.style,{left:s.ring.x+'%',top:s.ring.y+'%',width:r+'px',height:r+'px'});}else ring.hidden=true;
   if(s.band){band.hidden=false;Object.assign(band.style,{left:s.band.x+'%',top:s.band.y+'%',width:s.band.w+'%',height:s.band.h+'%'});}else band.hidden=true;
-  const ms=$('marks');ms.innerHTML=(s.marks||[]).map(m=>{const mx=Math.min(100-1500/w,Math.max(1500/w,m.x)),my=Math.min(100-1500/h,Math.max(1500/h,m.y));return `<span class="mark" style="left:${mx}%;top:${my}%">${m.n}</span>`;}).join('');
+  const ms=$('marks');ms.innerHTML=(s.marks||[]).concat(s.n?(s.more||[]).map(m=>({n:s.n,x:m.x,y:m.y})):[]).map(m=>{const mx=Math.min(100-1500/w,Math.max(1500/w,m.x)),my=Math.min(100-1500/h,Math.max(1500/h,m.y));return `<span class="mark" style="left:${mx}%;top:${my}%">${m.n}</span>`;}).join('');
   if(s.mark&&s.n){mark.hidden=false;mark.textContent=s.n;
     const mx=Math.min(100-1500/w,Math.max(1500/w,s.mark.x)),my=Math.min(100-1500/h,Math.max(1500/h,s.mark.y));
     mark.style.left=mx+'%';mark.style.top=my+'%';}else mark.hidden=true;
@@ -159,7 +159,7 @@ function card(){
     if(s.lead)h+=`<p class="lead">${md(s.lead)}</p>`;
     if(s.list)h+='<ul>'+s.list.map(x=>`<li>${md(x)}</li>`).join('')+'</ul>';
     if(s.checks)h+=s.checks.map((g,gi)=>`<fieldset class="chk"><legend>${esc(g[0])}</legend>`+g[1].map((c,ci)=>`<label for="c${gi}-${ci}"><input type="checkbox" id="c${gi}-${ci}"><span>${md(c)}</span></label>`).join('')+'</fieldset>').join('')+'<p class="write" id="chkcount" aria-live="polite"></p>';
-    if(s.marks)h+='<dl>'+s.marks.map(m=>`<dt>${m.n}</dt><dd>${$('practice').checked?'Name it':esc(m.name)}</dd>`).join('')+'</dl>';
+    if(s.marks)h+='<dl>'+s.marks.filter((m,k,a)=>a.findIndex(x=>x.n===m.n)===k).map(m=>`<dt>${m.n}</dt><dd>${$('practice').checked?'Name it':esc(m.name)}</dd>`).join('')+'</dl>';
     if(s.rows)h+='<dl>'+s.rows.map(r=>`<dt>${md(r[0])}</dt><dd>${md(r[1])}</dd>`).join('')+'</dl>';
     if(s.n)h+=`<p class="write">Write it in packet box ${s.n}.</p>`;
     if(s.write)h+=`<p class="write">${md(s.write)}</p>`;
@@ -216,7 +216,7 @@ def with_overviews(steps):
             group = steps[k:j]
             if len(group) >= 2:
                 out.append({"stop": s["stop"], "kind": "overview", "img": s["img"],
-                            "name": "On this image", "marks": [{"n": g["n"], "x": g["mark"]["x"], "y": g["mark"]["y"], "name": g["name"]} for g in group],
+                            "name": "On this image", "marks": [{"n": g["n"], "x": m["x"], "y": m["y"], "name": g["name"]} for g in group for m in [g["mark"]] + g.get("more", [])],
                             "lead": "Here is everything we will name on this image. Find each number in your packet, then we take them one at a time."})
             out.extend(group)
             k = j
@@ -315,6 +315,7 @@ h2{font-size:17px;margin:0 0 8px;font-weight:800;border-bottom:1px solid #999;pa
 figure{margin:0 0 10px;position:relative}
 figure{text-align:center}
 figure .fr{position:relative;display:inline-block;max-width:100%}
+figure.big img{max-height:560px}
 figure img{display:block;max-width:100%;max-height:290px;width:auto;filter:grayscale(1) contrast(.95) brightness(1.08)}
 figure .m{position:absolute;transform:translate(-50%,-50%);background:#fff;border:1.5px solid #111;font-weight:800;font-size:12px;min-width:22px;height:22px;display:flex;align-items:center;justify-content:center;padding:0 3px}
 .boxes{display:grid;grid-template-columns:1fr 1fr;gap:8px}
@@ -349,9 +350,10 @@ def build_packet(sp):
         for img_key in dict.fromkeys(s["img"] for s in steps):
             fn, w, h, alt = sp.IMAGES[img_key]
             marks = "".join(
-                f'<span class="m" style="left:{min(97,max(3,s["mark"]["x"]))}%;top:{min(96,max(4,s["mark"]["y"]))}%">{s["n"]}</span>'
-                for s in steps if s["img"] == img_key)
-            figs.append(f'<figure><div class="fr"><img src="../{L["img_dir"]}/{fn}" alt="{html.escape(alt)}">{marks}</div></figure>')
+                f'<span class="m" style="left:{min(97,max(3,m["x"]))}%;top:{min(96,max(4,m["y"]))}%">{s["n"]}</span>'
+                for s in steps if s["img"] == img_key for m in [s["mark"]] + s.get("more", []))
+            nm = sum(1 + len(s.get("more", [])) for s in steps if s["img"] == img_key)
+            figs.append(f'<figure{" class=\"big\"" if nm > 10 else ""}><div class="fr"><img src="../{L["img_dir"]}/{fn}" alt="{html.escape(alt)}">{marks}</div></figure>')
         boxes = []
         for s in steps:
             lines = "".join(
