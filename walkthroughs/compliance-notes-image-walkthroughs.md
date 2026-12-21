@@ -7,3 +7,5 @@
 5. **Screen reader**: checked by DOM review only (no live screen reader in this environment). The step card is aria-live polite; the route marks the current stop with aria-current; packet numbers are announced as "Packet box N".
 6. **Known limits**: L01 and L03 use her deck pins (arrow tails) with no spotlight ring; L03 zooms into one micrograph panel per step.  spotlight rings point at her arrows; they do not trace exact layer outlines. Image text inside her photos (arrows) has no separate description beyond alt text and the card. Needs a real VoiceOver/NVDA pass before launch.
 7. **Reviewer**: Claude (build check), pending Dr. Rennie's review.
+
+Addendum, Dec 21: js/view-choice.js (week view chooser on course-sequence.html and course-map.html). Native dialog element (focus moves to the first choice, Escape closes and keeps the current view), both previews have alt text, choice buttons and the Week view switch are real buttons with aria-pressed, 40 to 44px targets, focus ring oxblood 3px. Course sequence now uses the same Launch Studio brand block and Calm mode button (key ls-calm) as course-map.html.

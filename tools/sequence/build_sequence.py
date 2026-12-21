@@ -44,6 +44,12 @@ h1,h2,h3,.eyebrow,.stopname,.num,.mark,.btn,.count,summary,.wk,.tag,.rhythm b,.b
 a{color:var(--ox)}
 .skip{position:absolute;left:-999px;top:8px}.skip:focus{left:12px;background:var(--ink);color:#fff;padding:10px 14px;z-index:9}
 .wrap{max-width:980px;margin:0 auto;padding:22px max(16px,3vw) 48px}
+.hero{text-align:center;margin:0 auto 48px;max-width:760px}
+.hero .mk{width:84px;height:84px;margin:0 auto 28px;background:var(--ink);border-radius:6px;display:grid;place-items:center}
+.hero h1{font-weight:300;font-size:clamp(44px,8vw,84px);line-height:1;letter-spacing:-.02em;margin:0 0 14px}
+.hero .tagline{font-size:clamp(18px,2.4vw,24px);font-weight:400;margin:0 0 8px;color:var(--ink)}
+.hero .meta{font-size:15px;color:var(--gray);margin:0}
+.hero hr{width:min(400px,60%);border:0;border-top:3px solid var(--ink);margin:36px auto 0}
 .eyebrow{font-size:12px;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:var(--ox);margin:0 0 4px}
 h1{font-size:clamp(32px,4.4vw,46px);line-height:1.05;font-weight:300;letter-spacing:-.03em;margin:0 0 12px}
 h1 .acc{font-family:'Outfit',system-ui,sans-serif;font-weight:200;color:var(--ox);letter-spacing:0}
@@ -85,8 +91,8 @@ summary .now{font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:
 .legend2 span{display:inline-flex;align-items:center;gap:8px}
 .legend2 i{width:10px;height:10px;display:inline-block}
 .week{border-top:1px solid var(--line);padding:16px 0 18px}
-.week h3.wkh{font-size:19px;font-weight:400;margin:0 0 12px;display:flex;flex-wrap:wrap;gap:4px 12px;align-items:baseline}
-.week h3.wkh .dates{font-size:14px;font-weight:400;color:var(--gray);font-family:'Atkinson Hyperlegible',system-ui,sans-serif}
+.week h3.wkh{font-size:clamp(30px,4.4vw,42px);font-weight:300!important;line-height:1.05;letter-spacing:-.01em;margin:0 0 12px;display:flex;flex-wrap:wrap;gap:4px 12px;align-items:baseline}
+.week h3.wkh .dates{font-size:17px;font-weight:400;color:var(--gray);font-family:'Atkinson Hyperlegible',system-ui,sans-serif}
 .flow{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;align-items:stretch;row-gap:14px}
 .flow li{display:flex;align-items:center}
 .flow li+li::before{content:'';width:24px;height:1px;background:#C8C8CC;flex:none}
@@ -125,15 +131,17 @@ summary .now{font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:
 :focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 @media print{details{break-inside:avoid}.links,.skip{display:none}}
-body.calm{line-height:1.85;letter-spacing:.01em;word-spacing:.04em}
-body.calm *{transition:none!important;animation:none!important}
-body.calm .optional{display:none!important}
+html.ls-calm .optional{display:none!important}
 .calmsw{display:inline-flex;align-items:center;gap:8px;min-height:44px;cursor:pointer;font-size:14px;color:#4A4A4F}
 .calmsw input{width:20px;height:20px;accent-color:#8B3A2E}
 """
 
 FONTS = ("<link rel=\"preconnect\" href=\"https://fonts.googleapis.com\">\n"
-         "<link rel=\"stylesheet\" href=\"https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Outfit:wght@200&family=Plus+Jakarta+Sans:wght@200;300;400;500;600&display=swap\">")
+         "<link rel=\"stylesheet\" href=\"https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Outfit:wght@200;300&family=Plus+Jakarta+Sans:wght@200;300;400;500;600;700;800&display=swap\">")
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+LS_HEAD = open(os.path.join(HERE, "ls_brand_head.html")).read()  # same brand block as course-map.html
+LS_BAR = open(os.path.join(HERE, "ls_brand_bar.html")).read()  # Calm mode button, key ls-calm
 
 FIRST_DAY = "2027-01-20"  # first class meeting: no entry ticket, no warm-up
 
@@ -353,8 +361,8 @@ def build(instructor):
     title = "Course sequence" + (" (instructor)" if instructor else "")
     intro = ("The same sequence students see, plus what to build and how to run each day. Tags show the walkthrough build status. "
              "Gray tags mark walkthroughs that still need images.") if instructor else \
-        ("Each class day runs left to right: pre-work, then lecture, then lab. Select any box to see exactly what to do. "
-         "Only this week shows. The button under it opens the whole semester.")
+        ("Select any box to see exactly what to do. Only this week shows. The button under it opens the whole semester.")
+    tagline = "Every class day reads left to right: before class, in class, in lab."
     page = f"""<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -363,15 +371,21 @@ def build(instructor):
 <title>{title} · BIO 004 Spring 2027</title>
 <meta name="claude:search" content="A week-by-week course sequence for a human anatomy class. Each week opens to show the Monday team-based learning day, the Wednesday image walkthrough day and the lab, with what to do before class and what happens in class. White page with dark red accents.">
 {FONTS}
+{LS_HEAD}
 <style>{CSS}</style>
 </head>
 <body data-view="{'instructor' if instructor else 'student'}">
 <a class="skip" href="#weeks">Skip to the weeks</a>
+{LS_BAR}
 <div class="wrap">
-<div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px"><p class="eyebrow">BIO 004 Human Anatomy · Spring 2027 · {who}</p><label class="calmsw" for="calm"><input type="checkbox" id="calm"> Calm mode</label></div>
-<h1>Course <span class="acc">sequence</span></h1>
+<header class="hero">
+  <div class="mk" aria-hidden="true"><svg width="40" height="40" viewBox="0 0 40 40" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="14" width="10" height="12"/><rect x="27" y="14" width="10" height="12"/><rect x="15" y="14" width="10" height="12"/></svg></div>
+  <h1>Course <span class="ls-acc">Sequence</span></h1>
+  <p class="tagline">{tagline}</p>
+  <p class="meta">BIO 004 Human Anatomy · Spring 2027, Monday and Wednesday · Dr. Sharilyn Rennie{" · Instructor view" if instructor else ""}</p>
+  <hr>
+</header>
 <p class="intro">{intro}</p>
-<div class="rule" aria-hidden="true"></div>
 <div class="rhythm optional">
 <div><b>Monday</b><h3>TBL day</h3><p>Prep first: worksheet, slides and lecture videos. In class: quiz alone, quiz with your team, then team problems.</p></div>
 <div><b>Wednesday</b><h3>Walkthrough day</h3><p>Model, cadaver and slide images, one structure at a time. You fill your note packet as each number lights up.</p></div>
@@ -394,11 +408,7 @@ document.addEventListener('click',e=>{{const b=e.target.closest('button.node');i
 wk.querySelectorAll('button.node').forEach(x=>x.setAttribute('aria-expanded','false'));wk.querySelectorAll('.panel').forEach(p=>p.hidden=true);
 if(open){{b.setAttribute('aria-expanded','true');document.getElementById(b.getAttribute('aria-controls')).hidden=false;}}}});}}
 </script>
-<script>
-{{const k='bio004-calm',c=document.getElementById('calm');let on=false;try{{on=localStorage.getItem(k)==='1';}}catch(e){{}}
-const set=v=>{{document.body.classList.toggle('calm',v);c.checked=v;try{{localStorage.setItem(k,v?'1':'0');}}catch(e){{}}}};set(on);c.addEventListener('change',()=>set(c.checked));}}
-</script>
-<script>
+{"" if instructor else '<script src="js/view-choice.js" data-view="seq"></script>\n'}<script>
 (function(){{var ID='{"instructor-sequence" if instructor else "course-sequence"}';function s(){{try{{parent.postMessage({{type:'resize',id:ID,height:document.documentElement.scrollHeight}},'*');}}catch(e){{}}}}
 window.addEventListener('load',s);window.addEventListener('resize',s);if(window.ResizeObserver)new ResizeObserver(s).observe(document.body);}})();
 </script>
