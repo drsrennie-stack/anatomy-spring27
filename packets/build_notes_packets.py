@@ -47,7 +47,7 @@ UNITS = {
 INK = """
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;700&family=Plus+Jakarta+Sans:wght@300;500;600&display=swap');
 html,body{background:#fff!important}
-body,.notes,.notes *{font-family:'DM Sans',system-ui,sans-serif!important;color:#111!important}
+body,.notes,.notes *{font-family:'Plus Jakarta Sans',system-ui,sans-serif!important;color:#111!important}
 *{box-shadow:none!important;text-shadow:none!important}
 .notes *:not(table):not(thead):not(tbody):not(tr):not(th):not(td){background:transparent!important}
 th,td{background:#fff!important}
@@ -109,7 +109,7 @@ def rng(c):
 
 COVER_CSS = """@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;700&family=Plus+Jakarta+Sans:wght@300;500;600&display=swap');
 @page{size:letter;margin:0.7in 0.75in}
-body{font-family:'DM Sans',sans-serif;color:#111;font-size:10px;line-height:1.5}
+body{font-family:'Plus Jakarta Sans',sans-serif;color:#111;font-size:10px;line-height:1.5}
 .k{font-size:8px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:#444;margin:0 0 10px}
 .mark{width:34px;height:34px;background:#111;border-radius:3px;margin:0.2in 0 16px}
 h1{font-family:'Plus Jakarta Sans',sans-serif;font-weight:300;font-size:42px;line-height:1.02;letter-spacing:-.02em;margin:0 0 10px}
@@ -125,7 +125,9 @@ td.n{text-align:right;width:52px;font-variant-numeric:tabular-nums}td.c{width:11
 
 def cover(unit, exam, topics, rows, total):
     trs = "".join('<tr><td>%s</td><td class="c">%s</td><td class="n">%s</td></tr>' % r for r in rows)
-    h = """<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Unit %d Lecture Notes</title><style>%s</style></head><body>
+    h = """<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Unit %d Lecture Notes</title><style>%s</style>
+
+</head><body>
 <p class="k">BIO 004 · Human Anatomy · Spring 2027 · Dr. Sharilyn Rennie</p><div class="mark"></div>
 <h1>Unit %d<br>Lecture Notes</h1><p class="tag">%s</p>
 <p class="sub">One section per competency, each headed with its number and what you should be able to do, with worked exam questions at the end of every topic. %s, %s.</p><hr>
@@ -135,8 +137,8 @@ def cover(unit, exam, topics, rows, total):
     return HTML(string=h).write_pdf(pdf_variant="pdf/ua-1")
 
 def footer_overlay(n, unit):
-    css = """@page{size:letter;margin:0.5in;@bottom-left{content:"BIO 004 · Spring 2027 · Unit %d lecture notes · Dr. Sharilyn Rennie";font:300 7pt 'DM Sans',sans-serif;color:#555}
-@bottom-right{content:"Page " counter(page) " of " counter(pages);font:300 7pt 'DM Sans',sans-serif;color:#555}}""" % unit
+    css = """@page{size:letter;margin:0.5in;@bottom-left{content:"BIO 004 · Spring 2027 · Unit %d lecture notes · Dr. Sharilyn Rennie";font:300 7pt 'Plus Jakarta Sans',sans-serif;color:#555}
+@bottom-right{content:"Page " counter(page) " of " counter(pages);font:300 7pt 'Plus Jakarta Sans',sans-serif;color:#555}}""" % unit
     body = "".join('<div style="break-after:page"></div>' for _ in range(n - 1)) + "<div></div>"
     return HTML(string="<html><head><style>%s</style></head><body>%s</body></html>" % (css, body)).write_pdf()
 

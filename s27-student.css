@@ -3,12 +3,12 @@
    takes out logos, color bands and big decorative numbers, and squares off
    every button and tag. Page content is untouched. */
 
-:root{ --s27-navy:#0B1530; --s27-maroon:#8B3A2E; --s27-maroon-dk:#6E2D24; --s27-gray:#44525A; --s27-rule:#D5D8DE; }
+:root{ --s27-navy:#1B1B1D; --s27-maroon:#8B3A2E; --s27-maroon-dk:#6F2D23; --s27-gray:#4A4A4F; --s27-rule:#D4D4D8; }
 
 /* ---------- course bar ---------- */
 .s27-bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 24px;
   max-width:1180px;margin:0 auto;padding:14px 20px;border-bottom:1px solid var(--s27-rule);
-  font-family:'DM Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:15px;line-height:1.4;background:transparent}
+  font-family:'Plus Jakarta Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:15px;line-height:1.4;background:transparent}
 .s27-bar a{color:var(--s27-navy);text-decoration:none}
 .s27-bar a:hover{text-decoration:underline;text-decoration-color:var(--s27-maroon);text-underline-offset:3px}
 .s27-bar a:focus-visible{outline:3px solid var(--s27-maroon);outline-offset:3px}
@@ -138,3 +138,6 @@
 /* Spring copies of the notes pages */
 .f-notes .site-header{display:none!important}
 @media (max-width:900px){.f-notes .shell{grid-template-columns:minmax(0,1fr)!important}.f-notes main#topic{min-width:0!important}}
+
+/* ===== Launch Studio brand (Spring 2027): upright serif accent stays oxblood ===== */
+.s27 h1 .ls-acc{font-family:"Outfit",system-ui,sans-serif!important;font-weight:200!important;letter-spacing:0!important;color:#8B3A2E!important}

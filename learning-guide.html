@@ -7,16 +7,16 @@
 <meta name="description" content="Your BIO 004 study path: prepare for class, practice recall, practice lab ID, prepare for the exam, study on paper and get help.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;700&family=Plus+Jakarta+Sans:wght@300;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Outfit:wght@200;300&family=Plus+Jakarta+Sans:wght@200;300;400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 :root{
-  --navy:#0B1530; --gold:#B8924A; --maroon:#8B3A2E; --maroon-hover:#6E2D24; --terra-dark:#A0522D;
-  --white:#FFFFFF; --offwhite:#FAFAF9; --gray:#3F4D56; --rule:#D5D8DE;
+  --navy:#1B1B1D; --gold:#C9A14A; --maroon:#8B3A2E; --maroon-hover:#6F2D23; --terra-dark:#8B3A2E;
+  --white:#FFFFFF; --offwhite:#FFFFFF; --gray:#3F4D56; --rule:#D4D4D8;
   --jak:'Plus Jakarta Sans',system-ui,-apple-system,'Segoe UI',sans-serif;
   color-scheme:light;
 }
 *{box-sizing:border-box}
-body{margin:0;background:var(--offwhite);color:var(--navy);font-family:'DM Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased}
+body{margin:0;background:var(--offwhite);color:var(--navy);font-family:'Plus Jakarta Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased}
 .skip{position:absolute;left:-9999px;top:8px;background:var(--navy);color:var(--white);padding:10px 16px;border-radius:4px;font-weight:700;z-index:50}
 .skip:focus{left:16px}
 :focus-visible{outline:3px solid var(--terra-dark);outline-offset:3px;border-radius:4px}
@@ -62,11 +62,11 @@ b,strong{font-weight:700}
 .key{list-style:none;margin:34px 0 8px;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:8px 20px;font-size:13px;color:var(--gray)}
 .key li{display:flex;align-items:center;gap:7px}
 .key li::before{content:"";width:14px;height:14px;border-radius:50%;background:var(--k)}
-.key li.k-hlp::before{background:#fff;box-shadow:inset 0 0 0 2px #374151}
+.key li.k-hlp::before{background:#fff;box-shadow:inset 0 0 0 2px #3A3A3E}
 
 /* circle colors by type of resource */
-.k-vid{--k:#0B1530;--i:#fff}.k-rd{--k:#8B3A2E;--i:#fff}.k-cls{--k:#B8924A;--i:#0B1530}.k-rec{--k:#7A5B22;--i:#fff}
-.k-lab{--k:#3A5F8F;--i:#fff}.k-exm{--k:#5B3557;--i:#fff}.k-hlp{--k:#374151;--i:#374151}
+.k-vid{--k:#1B1B1D;--i:#fff}.k-rd{--k:#8B3A2E;--i:#fff}.k-cls{--k:#C9A14A;--i:#1B1B1D}.k-rec{--k:#7A5B22;--i:#fff}
+.k-lab{--k:#3A5F8F;--i:#fff}.k-exm{--k:#5B3557;--i:#fff}.k-hlp{--k:#3A3A3E;--i:#3A3A3E}
 
 /* steps */
 .steps{display:grid;gap:0}
@@ -100,7 +100,7 @@ ul.pick .tx{font-size:12.5px;line-height:1.3}
 ul.pick .hint{display:block;font-size:11.5px;color:var(--gray);margin-top:2px}
 
 .c{display:grid;place-items:center;border-radius:50%;background:var(--k);box-shadow:0 0 0 3px var(--offwhite),0 0 0 4px var(--k);color:var(--i);transition:transform 200ms ease,filter 200ms ease}
-.k-hlp .c{background:#fff;box-shadow:0 0 0 2px #374151}
+.k-hlp .c{background:#fff;box-shadow:0 0 0 2px #3A3A3E}
 .c svg{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 a:hover .c,a:focus-visible .c{transform:translateY(-2px);filter:brightness(.85)}
 a:hover .tx{text-decoration:underline;text-decoration-color:var(--terra-dark)}
@@ -150,14 +150,29 @@ ul.rows .ar{color:var(--terra-dark)}
 .gh{display:flex;align-items:center;gap:10px;font-family:var(--jak);font-weight:600;font-size:17px;margin:0}
 .gl{display:grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--navy);color:#fff;font-size:12px;font-weight:700}
 .gw{margin:4px 0 6px;font-size:14px;color:var(--gray)}
+.more-wrap{text-align:center;margin:28px 0 8px}.more-btn{min-height:48px;padding:12px 26px;background:#FFFFFF;color:#8B3A2E;border:1px solid #8B3A2E;border-radius:0;font-weight:700;font-size:15px;cursor:pointer}.more-btn:hover{background:#8B3A2E;color:#FFFFFF}.more-btn:focus-visible{outline:3px solid #8B3A2E;outline-offset:3px}.more-note{color:#4A4A4F;font-size:14px;margin:8px 0 0}
+
+/* group label column, items stacked */
+.grp{display:grid;grid-template-columns:minmax(150px,200px) 1fr;gap:0 28px;align-items:start;padding-top:16px;border-top:1px solid var(--rule)}
+.grp:first-child{border-top:0;padding-top:0}
+.grp ul.rows{grid-template-columns:1fr}
+.gwhen{margin:0 0 6px;font-family:var(--jak);font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:#4A4A4F;display:flex;align-items:center;gap:8px}
+.gwhen::before{content:"";width:10px;height:10px;flex:none}
+.gwhen.wp::before{background:#C9A14A}.gwhen.wc::before{background:#8B3A2E}.gwhen.wl::before{background:#1B1B1D}
+@media (max-width:640px){.grp{grid-template-columns:1fr}}
 </style>
+
+
+
+<style id="ls-brand">/* Launch Studio brand, Dec 21 picks: Outfit thin accent, Atkinson Hyperlegible body, white pages, Calm mode. No italics anywhere. */html,body{background:#FFFFFF!important}em,cite,dfn,address,var{font-style:normal}em{font-weight:700}h1{font-weight:800!important;letter-spacing:-.03em!important}h2{font-weight:700!important;letter-spacing:-.02em}body,body *:not(h1,h2,h3,h4,h5,h6,:is(h1,h2,h3,h4,h5,h6) *,code,pre,kbd,.ls-acc){font-family:"Atkinson Hyperlegible",Verdana,system-ui,sans-serif!important}.ls-acc{font-family:"Outfit",system-ui,sans-serif!important;font-weight:200!important;letter-spacing:-.01em!important;color:#8B3A2E}#ls-calm-bar{display:flex;justify-content:flex-end;padding:6px 14px 0;background:#FFFFFF}#ls-calm{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:6px 12px;background:#FFFFFF;color:#1B1B1D;border:1px solid #1B1B1D;border-radius:0;font:700 14px/1.2 "Atkinson Hyperlegible",Verdana,sans-serif;cursor:pointer}#ls-calm:hover{background:#1B1B1D;color:#FFFFFF}#ls-calm:focus-visible{outline:3px solid #8B3A2E;outline-offset:3px}#ls-calm[aria-pressed="true"]{background:#8B3A2E;border-color:#8B3A2E;color:#FFFFFF}html.ls-calm *,html.ls-calm *::before,html.ls-calm *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}html.ls-calm body p,html.ls-calm body li,html.ls-calm body td,html.ls-calm body dd,html.ls-calm body label,html.ls-calm body blockquote{line-height:1.9!important;letter-spacing:.012em!important;word-spacing:.08em!important}html.ls-calm .ls-optional{display:none!important}@media print{#ls-calm-bar{display:none!important}}</style><script id="ls-calm-init">try{if(localStorage.getItem("ls-calm")==="1")document.documentElement.classList.add("ls-calm")}catch(e){}</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to your study path</a>
+<div id="ls-calm-bar"><button type="button" id="ls-calm" aria-pressed="false">Calm mode: Off</button></div><script id="ls-calm-js">(function(){var b=document.getElementById("ls-calm"),h=document.documentElement;function set(on){h.classList.toggle("ls-calm",on);b.setAttribute("aria-pressed",on?"true":"false");b.textContent="Calm mode: "+(on?"On":"Off");try{localStorage.setItem("ls-calm",on?"1":"0")}catch(e){}document.querySelectorAll("video[autoplay]").forEach(function(v){if(on)v.pause()});}set(h.classList.contains("ls-calm"));b.addEventListener("click",function(){set(!h.classList.contains("ls-calm"))});})();</script>
 <div class="wrap">
 <header class="hero">
   <div class="mark" aria-hidden="true"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5a2 2 0 0 1 2-2h12v16H6a2 2 0 0 0-2 2z"/><path d="M4 21V5M8 7h6M8 11h6"/></svg></div>
-  <h1>Learning Guide</h1>
+  <h1>Learning <span class="ls-acc">Guide</span></h1>
   <p class="tagline">Start at <b>1</b>. Work your way down.</p>
   <p class="meta">BIO 004 Human Anatomy · Spring 2027, Monday and Wednesday · Dr. Sharilyn Rennie</p>
   <a class="cta" href="course-map.html" target="_top">Open this week <span aria-hidden="true">&rsaquo;</span></a>
@@ -252,7 +267,7 @@ ul.rows .ar{color:var(--terra-dark)}
     }).join('') + '</ul>';
   }
   function STEP(n, eb, title, why, list){
-    var right = list[0] && list[0].group ? '<div class="grps">'+list.map(function(g, i){ return '<div class="grp"><h3 class="gh"><span class="gl">'+String.fromCharCode(97+i)+'</span>'+g.group+'</h3><p class="gw">'+g.why+'</p>'+ROWS(g.items)+'</div>'; }).join('')+'</div>' : ROWS(list);
+    var right = list[0] && list[0].group ? '<div class="grps">'+list.map(function(g, i){ return '<div class="grp"><div class="glab">'+(g.when?'<p class="gwhen '+g.wc+'">'+g.when+'</p>':'')+'<h3 class="gh"><span class="gl">'+String.fromCharCode(97+i)+'</span>'+g.group+'</h3><p class="gw">'+g.why+'</p></div>'+ROWS(g.items)+'</div>'; }).join('')+'</div>' : ROWS(list);
     return '<section class="step" id="s'+n+'" aria-labelledby="h'+n+'"><div><div class="shd"><span class="sn" aria-hidden="true">'+n+'</span><div><span class="eb">'+eb+'</span><h2 id="h'+n+'">'+title+'</h2></div></div><p class="why">'+why+'</p></div>'+right+'</section>';
   }
 
@@ -267,34 +282,40 @@ ul.rows .ar{color:var(--terra-dark)}
 
   document.getElementById('steps').innerHTML =
     STEP(1, 'Want to', 'Prepare for class?', 'Each class has <b>a packet</b> and <b>something to watch</b>. You get a <b>printed copy</b> of each packet in class. Fill it in as you watch.',
-      [ {group:'Lecture', why:'<b>Lecture notes</b> go with the <b>lecture videos</b>.', items:[
+      [ {group:'Lecture pre-work', when:'Before class', wc:'wp', why:'<b>Lecture notes</b> go with the <b>lecture videos</b>.', items:[
           {h:'SP:packets/BIO004-Unit'+UNIT+'-Lecture-Notes-Packet.pdf', n:'Lecture notes, Unit '+UNIT, t:'rd', i:'doc', hint:'Printed copy given in class'},
           {h:'bio004-videos.html', n:'Lecture videos', t:'vid', i:'play', hint:'Fill in your notes as you watch'} ]},
-        {group:'Walkthrough', why:'<b>Note sheets</b> go with the <b>walkthrough</b>.', items:[
+        {group:'Walkthrough', when:'In class', wc:'wc', why:'<b>Note sheets</b> go with the <b>walkthrough</b>.', items:[
           {h:'SP:packets/BIO004-Unit'+UNIT+'-Note-Sheet-Packet.pdf', n:'Note sheets, Unit '+UNIT, t:'rd', i:'doc', hint:'Printed copy given in class. Want color? Print your own.'} ]
           .concat(wday ? [{h:'SP:'+wday.wp, n:'Walkthrough page, '+wd(wday.date)+' '+md(wday.date), t:'cls', i:'cal', hint:'The slides we work through in class', isNew:true}] : [])
-          .concat([{h:'bio004-walkthrough-videos.html', n:'Walkthrough videos', t:'vid', i:'play', hint:'Missed class? Fill in your note sheets here'}]) } ])
-  + STEP(2, 'Want to', 'Practice recall?', 'See what you can remember <b>without looking</b>. Pulling it <b>from memory</b> is what makes it stick.',
+          .concat([{h:'bio004-walkthrough-videos.html', n:'Walkthrough videos', t:'vid', i:'play', hint:'Missed class? Fill in your note sheets here'}]) },
+        {group:'Lab', when:'In lab', wc:'wl', why:'The <b>lab packet</b> goes with <b>lab</b>.', items:[
+          {h:'SP:lab-packets/BIO004-Practical-'+ROM[PRAC-1]+'-Lab-Packet.pdf', n:'Lab packet, Practical '+ROM[PRAC-1], t:'rd', i:'doc', hint:'Bring it to lab', isNew:true} ]} ])
+  + STEP(2, 'Need', 'Help with something?', '<b>Office hours</b> are listed in your syllabus. Tutoring and study sessions are below.',
+      [ {h:'mailto:srennie@solano.edu', n:'Email Dr. Rennie', t:'hlp', i:'mail', hint:'srennie@solano.edu'},
+        {h:'study-session-signup.html', n:'Study With Me', t:'hlp', i:'people', hint:'Join or host a study session'},
+        {h:'https://solano.edu/centers/astc/index.php', n:'Free tutoring', t:'hlp', i:'help', hint:'Free, in person or on Zoom', ext:true} ])
+  + '<div class="more-wrap ls-optional"><button type="button" class="more-btn" id="moreBtn" aria-expanded="false" aria-controls="moreSteps">More practice</button><p class="more-note">Optional. Open it when this week\'s must-dos are done.</p></div><div id="moreSteps" class="ls-optional" hidden>'
+  + STEP(3, 'Want to', 'Practice recall?', 'See what you can remember <b>without looking</b>. Pulling it <b>from memory</b> is what makes it stick.',
       [ {h:'mastery-os-fall-2026.html#s-recall', n:'Recall cards', t:'rec', i:'cards', hint:'Answer first, then flip to check'},
         {h:'mastery-os-fall-2026.html#s-dumps', n:'Brain dumps', t:'rec', i:'pen', hint:'Write all you remember, then check'},
         {h:'games.html', n:'Anatomy games', t:'rec', i:'game', hint:'Recall practice you can play'}
  ])
-  + STEP(3, 'Want to practice', 'Lab ID?', '<b>Name the structure</b> before you check the answer.',
-      [ {h:'SP:lab-packets/BIO004-Practical-'+ROM[PRAC-1]+'-Lab-Packet.pdf', n:'Lab packet, Practical '+ROM[PRAC-1], t:'rd', i:'doc', hint:'Bring it to lab', isNew:true},
-        {h:'SP:lab-packets/BIO004-Lab-Structure-List-All-Practicals.pdf', n:'Structure list', t:'lab', i:'list', hint:'Every structure you need to name'},
+  + STEP(4, 'Want to practice', 'Lab ID?', '<b>Name the structure</b> before you check the answer.',
+      [ {h:'SP:lab-packets/BIO004-Lab-Structure-List-All-Practicals.pdf', n:'Structure list', t:'lab', i:'list', hint:'Every structure you need to name'},
         {h:'https://drsrennie-stack.github.io/new-digital-atlas/', n:'Digital Atlas', t:'lab', i:'map', hint:'Labeled images to study from', ext:true},
         {h:'mastery-os-fall-2026.html#s-loops', n:'Loops', t:'lab', i:'loop', hint:'Repeat ID practice until it sticks'},
         {h:'histology-help.html', n:'Histology help', t:'lab', i:'lens', hint:'Tissues under the microscope, with chart practice'},
         {h:'https://www.medmasterscollaborative.com/muscle-charts-i-o-a-inn', n:'Muscle charts: I, O, A', t:'lab', i:'table', hint:'Insertion, origin and action', ext:true} ])
-  + STEP(4, 'Want to prepare for', 'The exam?', 'Find your <b>gaps</b> and spend your study time where you <b>need it most</b>.',
+  + STEP(5, 'Want to prepare for', 'The exam?', 'Find your <b>gaps</b> and spend your study time where you <b>need it most</b>.',
       [ {h:'bio004-competency-packet.html', n:'Competency list', t:'exm', i:'list', hint:'Everything the exam can ask. Print the packet if you lose yours.'},
         {h:'bio004-mastery-check.html', n:'Mastery Check', t:'exm', i:'clip', hint:'Practice exams built like the real one. Score yourself.'},
         {h:'mastery-os-fall-2026.html#s-weak', n:'My weak areas', t:'exm', i:'bars', hint:'What to review next'},
         {h:'bio004-study-process.html', n:'How to study', t:'exm', i:'steps', hint:'A step-by-step study plan'} ])
-  + STEP(5, 'Need', 'Help with something?', '<b>Office hours</b> are listed in your syllabus. Tutoring and study sessions are below.',
-      [ {h:'mailto:srennie@solano.edu', n:'Email Dr. Rennie', t:'hlp', i:'mail', hint:'srennie@solano.edu'},
-        {h:'study-session-signup.html', n:'Study With Me', t:'hlp', i:'people', hint:'Join or host a study session'},
-        {h:'https://solano.edu/centers/astc/index.php', n:'Free tutoring', t:'hlp', i:'help', hint:'Free, in person or on Zoom', ext:true} ]);
+  + '</div>';
+
+  (function(){ var mb=document.getElementById('moreBtn'), ms=document.getElementById('moreSteps');
+    if(mb&&ms) mb.addEventListener('click',function(){ var open=ms.hidden; ms.hidden=!open; mb.setAttribute('aria-expanded',String(open)); mb.textContent=open?'Hide more practice':'More practice'; }); })();
 
   // quick links and modules
   function LS(href, name, ext){ return '<li><a href="'+url(href)+'"'+tgt(href,ext)+'><span class="tx">'+name+(ext?EXT:'')+'</span><span class="ar" aria-hidden="true">'+(ext?'&#8599;':'&#8594;')+'</span></a></li>'; }

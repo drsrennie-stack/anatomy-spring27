@@ -1,7 +1,7 @@
-:root{--navy:#0B1530;--maroon:#8B3A2E;--gray:#44525A;--rule:#D5D8DE;--white:#FFFFFF;--offwhite:#FAFAF9;
+:root{--navy:#1B1B1D;--maroon:#8B3A2E;--gray:#4A4A4F;--rule:#D4D4D8;--white:#FFFFFF;--offwhite:#FAFAF9;
   --jak:'Plus Jakarta Sans',system-ui,-apple-system,'Segoe UI',sans-serif;color-scheme:light}
 *{box-sizing:border-box}
-body{margin:0;background:var(--offwhite);color:var(--navy);font-family:'DM Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased}
+body{margin:0;background:var(--offwhite);color:var(--navy);font-family:'Plus Jakarta Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased}
 .skip{position:absolute;left:-9999px;top:8px;background:var(--navy);color:#fff;padding:10px 16px;border-radius:3px;font-weight:700;z-index:50}
 .skip:focus{left:16px}
 :focus-visible{outline:3px solid var(--maroon);outline-offset:3px}
@@ -38,7 +38,7 @@ table{border-collapse:collapse;width:100%}
 .box{display:none}
 .ugrp{border-bottom:1px solid var(--rule)}
 .ugrp summary{cursor:pointer;padding:12px 0;font-family:var(--jak);font-weight:600;font-size:17px;min-height:44px}
-.ugrp summary .cnt{font-family:'DM Sans',sans-serif;font-weight:400;font-size:14px;color:var(--gray);margin-left:8px}
+.ugrp summary .cnt{font-family:'Plus Jakarta Sans',sans-serif;font-weight:400;font-size:14px;color:var(--gray);margin-left:8px}
 .ugrp[open] summary{border-bottom:1px solid var(--rule)}
 .clist td:nth-child(2){color:var(--gray);white-space:nowrap}
 .clist td:last-child{white-space:nowrap;color:var(--gray);font-size:14px}
@@ -52,7 +52,7 @@ table{border-collapse:collapse;width:100%}
 
 /* parts */
 .part{margin:44px 0 0;padding-top:28px;border-top:1px solid var(--rule);scroll-margin-top:12px}
-.pn{display:block;font-size:15px;font-weight:500;color:var(--gray);font-family:'DM Sans',system-ui,sans-serif}
+.pn{display:block;font-size:15px;font-weight:500;color:var(--gray);font-family:'Plus Jakarta Sans',system-ui,sans-serif}
 .when{margin:0 0 4px;color:var(--gray)}
 .chunks{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
 @media (max-width:700px){.chunks{grid-template-columns:1fr}}

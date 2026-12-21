@@ -1,14 +1,14 @@
 /* BIO 004 Spring 2027 minimal skin.
    Loaded last on slides, worksheets, note sheets and structure lists so every page
-   matches the Spring course map: DM Sans body, light Plus Jakarta Sans titles,
+   matches the Spring course map: Plus Jakarta Sans body, light Plus Jakarta Sans titles,
    dark navy text, thin rules, maroon buttons, no dark bands, no shadows. */
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;700&family=Plus+Jakarta+Sans:wght@300;500;600&display=swap');
 
 :root{
-  --m-navy:#0B1530; --m-gray:#4A5A63; --m-rule:#D5D8DE; --m-off:#FAFAF9;
-  --m-maroon:#8B3A2E; --m-maroon-h:#6E2D24; --m-terra:#A0522D; --m-gold:#B8924A;
+  --m-navy:#1B1B1D; --m-gray:#4A4A4F; --m-rule:#D4D4D8; --m-off:#FAFAF9;
+  --m-maroon:#8B3A2E; --m-maroon-h:#6F2D23; --m-terra:#8B3A2E; --m-gold:#C9A14A;
   --m-jak:'Plus Jakarta Sans',system-ui,-apple-system,'Segoe UI',sans-serif;
-  --m-dm:'DM Sans',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --m-dm:'Plus Jakarta Sans',system-ui,-apple-system,'Segoe UI',sans-serif;
 }
 
 /* type */
@@ -99,3 +99,7 @@ body a:not(.btn):not(.skip):not(.skip-link):not(.site-logo):not(.atl-tile){text-
 @media print{
   body .slide,body .panel,body .sheetpage{border-top:1px solid #000!important}
 }
+
+/* ===== Launch Studio brand (Spring 2027): bold headlines + one upright serif accent ===== */
+body h1,body .hero-headline,body .dv-title{font-weight:800!important;letter-spacing:-.03em!important}
+body h1 .ls-acc{font-family:"Outfit",system-ui,sans-serif!important;font-weight:200!important;letter-spacing:0!important;color:#8B3A2E!important;font-size:1.04em}
