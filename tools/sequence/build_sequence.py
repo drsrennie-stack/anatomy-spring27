@@ -135,6 +135,22 @@ body.calm .optional{display:none!important}
 FONTS = ("<link rel=\"preconnect\" href=\"https://fonts.googleapis.com\">\n"
          "<link rel=\"stylesheet\" href=\"https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Outfit:wght@200&family=Plus+Jakarta+Sans:wght@200;300;400;500;600&display=swap\">")
 
+FIRST_DAY = "2027-01-20"  # first class meeting: no entry ticket, no warm-up
+
+
+def in_class(k, r):
+    items = IN_CLASS[k]
+    if r["Date"] == FIRST_DAY:
+        items = [x for x in items if not x.startswith(("Entry ticket", "Warm-up"))]
+    return items
+
+
+def run_note(k, r):
+    if r["Date"] == FIRST_DAY and k == "Walkthrough":
+        return "First day: no entry ticket and no warm-up. Hand out the printed note packets. Run the walkthrough page in teaching-notes mode. End with the two draw-from-memory prompts."
+    return INST_RUN[k]
+
+
 IN_CLASS = {
     "TBL": ["Quiz on the prep (iRAT), on your own", "Same quiz with your team (tRAT)", "Appeals", "Team application problems"],
     "Walkthrough": ["Entry ticket: finished worksheet and drawing packet on your desk", "Warm-up: a short drawing from memory",
@@ -198,7 +214,7 @@ def day_html(r, instructor):
         prep = [p.strip() for p in r["Before class"].split(";") if p.strip()]
         if BEFORE_STUDENT[k]: prep.append(BEFORE_STUDENT[k])
         dl.append(("Before class", "<ol>" + "".join(f"<li>{esc(p)}</li>" for p in prep) + "</ol>"))
-        dl.append(("In class", "<ol>" + "".join(f"<li>{esc(p)}</li>" for p in IN_CLASS[k]) + "</ol>"))
+        dl.append(("In class", "<ol>" + "".join(f"<li>{esc(p)}</li>" for p in in_class(k, r)) + "</ol>"))
         if k == "Walkthrough" and r["Lesson"] in BUILT and not instructor:
             dl.append(("Walkthrough", f'<a href="{BUILT[r["Lesson"]]}" target="_top">Open the image walkthrough</a>'))
     if r["Lab"]:
@@ -211,7 +227,7 @@ def day_html(r, instructor):
     if instructor and k in ("TBL", "Walkthrough"):
         idl = [("Lesson", f'{esc(r["Lesson"])} · Chapter {esc(r["Chapter"])} · {esc(r["Lecture exam block"])}'),
                ("Competencies", esc(r["Lecture competencies"])),
-               ("Run it", esc(INST_RUN[k]))]
+               ("Run it", esc(run_note(k, r)))]
         if k == "Walkthrough":
             st, src, gap = WALK.get(r["Lesson"], ("Planned", "", ""))
             idl.append(("Images", esc(src)))
@@ -263,12 +279,12 @@ def nodes_for_day(r, instructor, uid):
         if BEFORE_STUDENT[k]: prep.append(BEFORE_STUDENT[k])
         panel = "<dl><dt>Do before " + fmt(d) + "</dt><dd><ol>" + "".join(f"<li>{esc(p)}</li>" for p in prep) + "</ol></dd></dl>"
         out.append(("prep", "Pre-work", short(prep[0], 40) + (f" + {len(prep) - 2} more" if len(prep) > 2 else ""), panel))
-        dl = [("In class", "<ol>" + "".join(f"<li>{esc(p)}</li>" for p in IN_CLASS[k]) + "</ol>")]
+        dl = [("In class", "<ol>" + "".join(f"<li>{esc(p)}</li>" for p in in_class(k, r)) + "</ol>")]
         if k == "Walkthrough" and r["Lesson"] in BUILT and not instructor:
             dl.append(("Walkthrough", f'<a href="{BUILT[r["Lesson"]]}" target="_top">Open the image walkthrough</a>'))
         if instructor:
             dl += [("Lesson", f'{esc(r["Lesson"])} · Chapter {esc(r["Chapter"])} · {esc(r["Lecture exam block"])}'),
-                   ("Competencies", esc(r["Lecture competencies"])), ("Run it", esc(INST_RUN[k]))]
+                   ("Competencies", esc(r["Lecture competencies"])), ("Run it", esc(run_note(k, r)))]
             if k == "Walkthrough":
                 st, src, gap = WALK.get(r["Lesson"], ("Planned", "", ""))
                 dl += [("Status", esc(st)), ("Images", esc(src))]
