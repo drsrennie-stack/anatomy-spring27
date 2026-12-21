@@ -15,8 +15,8 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.abspath(os.path.join(HERE, "..", ".."))
 sys.path.insert(0, HERE)
 
-FONTS = ("<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/@fontsource-variable/plus-jakarta-sans@5.1.1/index.css\">\n"
-         "<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/@fontsource/cormorant-garamond@5.1.0/500.css\">")
+FONTS = ("<link rel=\"preconnect\" href=\"https://fonts.googleapis.com\">\n"
+         "<link rel=\"stylesheet\" href=\"https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Outfit:wght@200&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap\">")
 
 HEIGHT_SENDER = """<script>
 (function(){var ID='%s';function s(){try{parent.postMessage({type:'resize',id:ID,height:document.documentElement.scrollHeight},'*');}catch(e){}}
@@ -40,15 +40,16 @@ WALK_CSS = """
 *{box-sizing:border-box;min-width:0}
 [hidden]{display:none!important}
 html{background:#fff}
-body{margin:0;background:#fff;color:var(--ink);font:16px/1.55 'Plus Jakarta Sans Variable','Plus Jakarta Sans',system-ui,sans-serif;font-style:normal}
+body{margin:0;background:#fff;color:var(--ink);font:16px/1.55 'Atkinson Hyperlegible',system-ui,sans-serif;font-style:normal}
 em,i{font-style:normal;font-weight:600}
+h1,h2,h3,.eyebrow,.stopname,.num,.mark,.btn,.count,summary,.wk,.tag,.rhythm b,.bn,.m{font-family:'Plus Jakarta Sans',system-ui,sans-serif}
 a{color:var(--ox)}
 .skip{position:absolute;left:-999px;top:8px}.skip:focus{left:12px;background:var(--ink);color:#fff;padding:10px 14px;z-index:60}
 .wrap{max-width:1240px;margin:0 auto;padding:18px max(16px,3vw) 40px}
 header{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:10px 24px;padding-bottom:14px;border-bottom:1px solid var(--gold)}
 .eyebrow{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--ox);margin:0 0 4px}
 h1{font-size:clamp(26px,3.4vw,38px);line-height:1.05;font-weight:800;letter-spacing:-.02em;margin:0}
-h1 .acc{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;color:var(--ox);font-style:normal;letter-spacing:0}
+h1 .acc{font-family:'Outfit',system-ui,sans-serif;font-weight:200;color:var(--ox);font-style:normal;letter-spacing:0}
 .toggles{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;color:var(--gray)}
 .toggles label{display:inline-flex;align-items:center;gap:8px;min-height:44px;cursor:pointer}
 .toggles input{width:20px;height:20px;accent-color:var(--ox)}
@@ -251,7 +252,7 @@ def build_walk(sp):
 PACKET_CSS = """
 :root{color-scheme:light}
 *{box-sizing:border-box}
-body{margin:0;background:#fff;color:#111;font:14px/1.45 'Plus Jakarta Sans Variable','Plus Jakarta Sans',system-ui,sans-serif}
+body{margin:0;background:#fff;color:#111;font:14px/1.45 'Atkinson Hyperlegible',system-ui,sans-serif}
 em,i{font-style:normal;font-weight:600}
 .page{max-width:820px;margin:0 auto;padding:28px 24px}
 .top{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;border-bottom:1px solid #111;padding-bottom:8px;margin-bottom:14px}
