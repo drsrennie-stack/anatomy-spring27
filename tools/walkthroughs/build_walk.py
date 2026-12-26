@@ -18,6 +18,10 @@ sys.path.insert(0, HERE)
 FONTS = ("<link rel=\"preconnect\" href=\"https://fonts.googleapis.com\">\n"
          "<link rel=\"stylesheet\" href=\"https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Outfit:wght@200&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap\">")
 
+# the body font has a slashed zero; these digit faces put a plain round one in front of it
+ZERO = ("<style>@font-face{font-family:'Plain Digits';src:url(../fonts/plain-digits-400.ttf) format('truetype');font-weight:100 599;unicode-range:U+30-39;size-adjust:94%;font-display:block}"
+        "@font-face{font-family:'Plain Digits';src:url(../fonts/plain-digits-700.ttf) format('truetype');font-weight:600 900;unicode-range:U+30-39;size-adjust:94%;font-display:block}</style>")
+
 HEIGHT_SENDER = """<script>
 (function(){var ID='%s';function s(){try{parent.postMessage({type:'resize',id:ID,height:document.documentElement.scrollHeight},'*');}catch(e){}}
 window.addEventListener('load',s);window.addEventListener('resize',s);if(window.ResizeObserver)new ResizeObserver(s).observe(document.body);})();
@@ -40,7 +44,7 @@ WALK_CSS = """
 *{box-sizing:border-box;min-width:0}
 [hidden]{display:none!important}
 html{background:#fff}
-body{margin:0;background:#fff;color:var(--ink);font:16px/1.55 'Atkinson Hyperlegible',system-ui,sans-serif;font-style:normal}
+body{margin:0;background:#fff;color:var(--ink);font:16px/1.55 'Plain Digits','Atkinson Hyperlegible',system-ui,sans-serif;font-style:normal}
 em,i{font-style:normal;font-weight:600}
 h1,h2,h3,.eyebrow,.stopname,.num,.mark,.btn,.count,summary,.wk,.tag,.rhythm b,.bn,.m{font-family:'Plus Jakarta Sans',system-ui,sans-serif}
 a{color:var(--ox)}
@@ -70,11 +74,11 @@ main{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(300px,1fr);gap:2
 .frame img{display:block;width:100%;height:100%}
 .ring{position:absolute;border-radius:50%;border:3px solid var(--gold);box-shadow:0 0 0 2px #fff,0 0 0 9999px rgba(27,27,29,.38);transform:translate(-50%,-50%);transition:all .45s ease;pointer-events:none}
 .band{position:absolute;border:3px solid var(--gold);box-shadow:0 0 0 2px #fff,0 0 0 9999px rgba(27,27,29,.38);transition:all .45s ease;pointer-events:none}
-.mark{position:absolute;transform:translate(-50%,-50%);background:var(--ox);color:#fff;font-weight:800;font-size:15px;min-width:30px;height:30px;padding:0 6px;display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 2px #fff}
+.mark{position:absolute;transform:translate(-50%,-50%);background:var(--ox);color:#fff;font-weight:800;font-size:14px;letter-spacing:-.02em;border-radius:50%;width:32px;height:32px;display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 2px #fff}
 .card{border-top:1px solid var(--gold);padding-top:12px}
 .card .stopname{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--ox);margin:0 0 8px}
 .card .head{display:flex;align-items:center;gap:12px;margin:0 0 10px}
-.card .num{flex:none;background:var(--ox);color:#fff;font-weight:800;font-size:18px;min-width:38px;height:38px;display:flex;align-items:center;justify-content:center}
+.card .num{flex:none;background:var(--ox);color:#fff;font-weight:800;font-size:17px;letter-spacing:-.02em;border-radius:50%;width:42px;height:42px;display:flex;align-items:center;justify-content:center}
 .card h2{font-size:clamp(22px,2.4vw,28px);line-height:1.15;font-weight:800;margin:0;letter-spacing:-.01em}
 .card .lead{margin:0 0 12px}
 .card dl{margin:0;display:grid;grid-template-columns:minmax(0,max-content) minmax(0,1fr);gap:0 14px}
@@ -226,14 +230,30 @@ def with_overviews(steps):
     return out
 
 
+def on_screen(sp):
+    """The screen can use close-ups with fewer numbers than the packet picture (WALK_IMAGES, WALK_MARKS)."""
+    marks = getattr(sp, "WALK_MARKS", {})
+    steps = []
+    for s in sp.STEPS:
+        m = marks.get(s.get("n"))
+        if m:
+            drop = ("zoom", "ring", "band", "more") if "x" in m else ()
+            s = {**{k: v for k, v in s.items() if k not in drop}, "img": m["img"]}
+            if "x" in m:
+                s["mark"] = {"x": m["x"], "y": m["y"]}
+        steps.append(s)
+    return {**sp.IMAGES, **getattr(sp, "WALK_IMAGES", {})}, steps
+
+
 def build_walk(sp):
     L = sp.LESSON
-    data = {"dir": "../" + L["img_dir"], "images": sp.IMAGES, "stops": sp.STOPS, "steps": with_overviews(sp.STEPS)}
+    images, steps = on_screen(sp)
+    data = {"dir": "../" + L["img_dir"], "images": images, "stops": sp.STOPS, "steps": with_overviews(steps)}
     title = f'{L["title"]} {L["accent"]}'
     packet = L["file"] + "-packet.html"
     links = [
         (packet, "Note packet (print this)"),
-        (os.path.basename(L["day_page"]), "This class day"),
+        *([(os.path.basename(L["day_page"]), "This class day")] if L.get("day_page") else []),
         ("../learning-guide.html", "Learning Guide"),
         ("../course-map.html", "Course map"),
     ]
@@ -245,6 +265,7 @@ def build_walk(sp):
 <title>{html.escape(title)} · Image walkthrough · BIO 004</title>
 <meta name="claude:search" content="An image walkthrough for a human anatomy class. Students step through model and microscope images one structure at a time, with a spotlight on each structure, short facts, and a numbered box to fill in a printed note packet. White page with dark red accents and thin gold lines.">
 {FONTS}
+{ZERO}
 <style>{WALK_CSS}</style>
 </head>
 <body>
@@ -301,7 +322,7 @@ const set=v=>{{document.body.classList.toggle('calm',v);c.checked=v;try{{localSt
 PACKET_CSS = """
 :root{color-scheme:light}
 *{box-sizing:border-box}
-body{margin:0;background:#fff;color:#111;font:14px/1.45 'Atkinson Hyperlegible',system-ui,sans-serif}
+body{margin:0;background:#fff;color:#111;font:14px/1.45 'Plain Digits','Atkinson Hyperlegible',system-ui,sans-serif}
 em,i{font-style:normal;font-weight:600}
 .page{max-width:820px;margin:0 auto;padding:28px 24px}
 .top{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;border-bottom:1px solid #111;padding-bottom:8px;margin-bottom:14px}
@@ -317,13 +338,14 @@ figure{text-align:center}
 figure .fr{position:relative;display:inline-block;max-width:100%}
 figure.big img{max-height:560px}
 figure img{display:block;max-width:100%;max-height:290px;width:auto;filter:grayscale(1) contrast(.95) brightness(1.08)}
-figure .m{position:absolute;transform:translate(-50%,-50%);background:#fff;border:1.5px solid #111;font-weight:800;font-size:12px;min-width:22px;height:22px;display:flex;align-items:center;justify-content:center;padding:0 3px}
+figure .m{position:absolute;transform:translate(-50%,-50%);background:#fff;border:1.5px solid #111;font-weight:800;font-size:11.5px;letter-spacing:-.03em;border-radius:50%;width:25px;height:25px;display:flex;align-items:center;justify-content:center}
+figure.big .m{width:21px;height:21px;font-size:10px;border-width:1.2px}
 .boxes{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .box{border:1px solid #777;padding:6px 8px 4px;break-inside:avoid}
-.box .bh{display:flex;gap:8px;align-items:baseline;font-weight:800}
-.box .bn{border:1.5px solid #111;min-width:22px;height:22px;display:inline-flex;align-items:center;justify-content:center;font-size:12px}
+.box .bh{display:flex;gap:8px;align-items:center;font-weight:800}
+.box .bn{flex:none;border:1.5px solid #111;border-radius:50%;width:26px;height:26px;display:inline-flex;align-items:center;justify-content:center;font-size:11.5px;letter-spacing:-.03em}
 .line{display:flex;gap:6px;align-items:flex-end;font-size:12.5px;margin-top:7px}
-.line b{white-space:nowrap;font-weight:700}
+.line b{white-space:nowrap;font-weight:400}
 .line span{flex:1;border-bottom:1px solid #999;height:15px}
 .line.tall span{height:30px}
 .notes{border:1px solid #777;padding:6px 8px;min-height:58px;margin-top:8px;break-inside:avoid}
@@ -401,13 +423,14 @@ def build_packet(sp):
 <title>{html.escape(title)} · Walkthrough note packet · BIO 004</title>
 <meta name="claude:search" content="A printable note packet for a human anatomy image walkthrough. Grayscale model and slide images with numbered markers, and a box for each numbered structure with leading words to fill in while watching the lecture video. Ends with two draw-from-memory boxes.">
 {FONTS}
+{ZERO}
 <style>{PACKET_CSS}</style>
 </head>
 <body>
 <div class="toolbar"><button type="button" id="print">Print this packet</button><a href="{L["file"]}.html" target="_top">Open the walkthrough</a></div>
 <main class="page">
 <div class="top"><div><p class="eyebrow">{html.escape(L["eyebrow"].replace("Walkthrough", "Walkthrough note packet"))}</p><h1>{html.escape(title)}</h1></div><div class="name">Name ____________________</div></div>
-<div class="how"><b>How to use this packet.</b><ol><li>Do this before class, while you watch the lecture video.</li><li>When a number comes up on the screen, find the same number here.</li><li>Write the name, then fill each line in your own words.</li></ol></div>
+<div class="how"><b>How to use this packet.</b><ol><li>{f"This packet is due {L['due']}. Do it while you watch the lecture video." if L.get("due") else "Do this before class, while you watch the lecture video."}</li><li>When a number comes up on the screen, find the same number here.</li><li>Write the name, then fill each line in your own words.</li></ol></div>
 {''.join(secs)}
 <p style="font-size:12px;margin-top:20px">Dr. Sharilyn Rennie · BIO 004 Human Anatomy · Spring 2027 · Competencies {L["competencies"]} · {L["exam"]}</p>
 </main>

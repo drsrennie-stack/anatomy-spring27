@@ -1,44 +1,56 @@
-"""Draws the L01 figures that were not in the slide deck. Run: python3 draw.py, then node shot.js
-Photos come from the course Loops sets; the 3D figure is the CC0 figure used in the lecture videos."""
-K,O,G,T="#1B1B1D","#8B3A2E","#C9A14A","#F4F4F5"
-F='font-family="Plus Jakarta Sans,Arial,sans-serif"'
-def svg(n,w,h,b):
-    open(n+'.svg.html','w').write(f'<!doctype html><meta charset="utf-8"><body style="margin:0"><svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" {F}><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="{K}"/></marker></defs><rect width="{w}" height="{h}" fill="#fff"/>{b}</svg></body>')
-def P(d,fill="none",st=K,w=3,x=""): return f'<path d="{d}" fill="{fill}" stroke="{st}" stroke-width="{w}" stroke-linejoin="round" stroke-linecap="round" {x}/>'
-def C(x,y,r,fill="#fff",st=K,w=3): return f'<circle cx="{x}" cy="{y}" r="{r}" fill="{fill}" stroke="{st}" stroke-width="{w}"/>'
-def E(x,y,a,b,fill="#fff",st=K,w=3,rot=0): return f'<ellipse cx="{x}" cy="{y}" rx="{a}" ry="{b}" fill="{fill}" stroke="{st}" stroke-width="{w}" transform="rotate({rot} {x} {y})"/>'
-def L(x1,y1,x2,y2,st=K,w=2.5,x=""): return f'<line x1="{x1}" y1="{y1}" x2="{x2}" y2="{y2}" stroke="{st}" stroke-width="{w}" {x}/>'
-def TX(x,y,s,z=20,f=K,a="middle",w=700): return f'<text x="{x}" y="{y}" font-size="{z}" text-anchor="{a}" font-weight="{w}" fill="{f}">{s}</text>'
-def G_(x,y,s,b): return f'<g transform="translate({x},{y}) scale({s})">{b}</g>'
-
+"""Draws the L01 figures that were not in the slide deck. Run: python3 draw.py, then node ../shot.js
+Photos come from the course Loops sets. Bodies are line sketches from sketch.py (no 3D models)."""
+from sketch import front, side
+import os,sys
+sys.path.insert(0,os.path.join(os.path.dirname(os.path.abspath(__file__)),".."))
+from figkit import *
+from figkit import G_
 STOM="M-8 -92 C-4 -60 -10 -48 -2 -40 C2 -70 40 -78 58 -48 C78 -8 62 40 20 58 C-10 70 -44 60 -62 50 L-60 30 C-36 38 -14 32 -4 14 C4 -4 -12 -24 -24 -44 C-28 -60 -24 -80 -24 -92 Z"
 def stomach(fill="#E9C9BF"): return P(STOM,fill)
-def person(fill="#E9E9EC"):
-    return C(0,-96,18,fill)+P("M-28 -70 Q0 -80 28 -70 L36 6 L24 8 L20 -40 L18 14 L16 100 L3 100 L0 24 L-3 100 L-16 100 L-18 14 L-20 -40 L-24 8 L-36 6 Z",fill)
-# 1 levels ------------------------------------------------------------
-xs=[250,750,1250]; b=""
-def cell(x,y,s): return G_(x,y,s,P("M-110 0 Q0 -46 110 0 Q0 46 -110 0Z","#F0D5CD")+E(0,0,22,12,O))
-pic=[C(-46,26,24,"#fff")+C(46,26,24,"#fff")+C(0,-14,40,"#E9C9BF",O)+TX(0,-4,"O",30)+TX(-46,34,"H",24)+TX(46,34,"H",24),
- cell(0,0,1),
- "".join(cell(x,y,.5) for x,y in [(-57,-46),(57,-46),(0,-23),(-114,-23),(114,-23),(-57,0),(57,0),(0,23),(-114,23),(114,23),(-57,46),(57,46)]),
- stomach(),
- P("M0 -112 L0 -52",w=9,st=O)+G_(14,-14,.55,stomach())+P("M-22 14 C-52 20 -46 44 -20 42",w=9,st=O)+P("M-52 96 L-52 44 L54 44 L54 88 Q54 104 30 104 Q4 104 4 122",w=13,st="#B98476")+P("M-30 64 q15 -16 30 0 t30 0 M-30 84 q15 -16 30 0 t30 0",w=8,st=O),
- person()]
-for i,p in enumerate(pic):
-    x=xs[i%3];y=220 if i<3 else 640
-    b+=f'<rect x="{x-205}" y="{y-150}" width="410" height="310" fill="#fff" stroke="#9a9aa0" stroke-width="2"/>'+G_(x,y+4,1.12,p)
-for x in (460,960): b+=L(x,220,x+78,220,x='marker-end="url(#a)"')+L(x,640,x+78,640,x='marker-end="url(#a)"')
-b+=P("M1250 386 V432 H250 V480",x='marker-end="url(#a)"',w=2.5)
-svg("levels",1500,830,b)
+def text(x,y,s,z=24,w=600): return TX(x,y,s,z,w=w)
+# 1 levels: each picture holds the one before it, marked in dark red ----
+def cell(x,y,s,hot=False): return G_(x,y,s,P("M-110 0 Q0 -46 110 0 Q0 46 -110 0Z","#D98F7F" if hot else "#F3DDD6",w=3/s if s<1 else 3)+E(0,0,20,11,O,w=2))
+def water(x,y,s): return G_(x,y,s,C(-46,30,26)+C(46,30,26)+C(0,-14,44,"#D98F7F")+TX(0,-2,"O",34)+TX(-46,39,"H",26)+TX(46,39,"H",26))
+def chest():
+    lung="M10 206 Q12 176 34 172 Q62 180 70 246 Q42 262 14 250Z"
+    o=P(lung,"#CDD6DF")+f'<g transform="scale(-1,1)">{P(lung,"#CDD6DF")}</g>'
+    return o+P("M-10 206 Q8 194 28 208 Q36 232 18 252 Q-10 240 -10 206Z","#B4584A")
+def gut(hot="#D98F7F",w=3):
+    """Digestive tract in the coordinates of the standing figure."""
+    o=P("M0 104 L2 268",w=13)+P("M0 104 L2 268",w=8,st="#F3DDD6")
+    o+=P("M-70 268 Q-66 250 -30 250 Q12 252 30 262 Q8 292 -30 300 Q-66 306 -70 268Z","#CFC3BD",w=w)
+    big="M-46 408 L-48 344 Q-46 332 -30 334 Q0 344 34 332 Q50 328 50 346 L50 400 Q48 420 26 422 Q6 424 4 444"
+    o+=P(big,w=21)+P(big,w=16,st="#F3DDD6")
+    small="M-26 352 Q0 364 28 352 Q34 368 4 370 Q-32 368 -28 382 Q0 392 30 380 Q32 396 4 398 Q-26 396 -24 408 Q-10 416 6 410"
+    o+=P(small,w=12)+P(small,w=8,st="#E9C9BF")
+    return o+G_(20,292,.36,P(STOM,hot,w=w/.36))
+W,H=470,400; b=""
+cols=[15,515,1015]; rows=[20,480]
+pics=[water(235,170,1.9),
+ cell(235,170,1.85)+C(392,92,44,"#fff",O,3)+water(392,90,.42)+L(300,158,352,112,O,3),
+ "".join(cell(x,y,.95,(x,y)==(235,129)) for x,y in [(128,86),(342,86),(21,129),(235,129),(449,129),(128,172),(342,172),(21,215),(235,215),(449,215),(128,258),(342,258)]),
+ G_(250,185,1.62,P(STOM,"#F3DDD6")+P("M-14 -40 C6 -52 34 -50 44 -30 C58 -2 44 28 14 40",w=13)+P("M-14 -40 C6 -52 34 -50 44 -30 C58 -2 44 28 14 40",w=9,st="#D98F7F")),
+ G_(235,-178,1.02,front(shorts=False,face=True,detail=False)+gut()),
+ G_(235,14,.345,front()+chest()+gut())]
+clue=["atoms joined together","one muscle cell","many of the same cell","stomach (muscle layer in red)","stomach and the organs it works with","all the systems together"]
+for i in range(6):
+    x,y=cols[i%3],rows[i//3]
+    b+=f'<clipPath id="k{i}"><rect x="1" y="1" width="{W-2}" height="{H-62}"/></clipPath>'
+    b+=f'<g transform="translate({x},{y})"><g clip-path="url(#k{i})">{pics[i]}</g><rect width="{W}" height="{H}" fill="none" stroke="{K}" stroke-width="2"/><line x1="0" y1="{H-60}" x2="{W}" y2="{H-60}" stroke="{K}" stroke-width="1.5"/>{text(W/2,H-21,clue[i],24)}</g>'
+for x in (485,985):
+    for y in (220,680): b+=P(f"M{x+2} {y-16} L{x+28} {y} L{x+2} {y+16}Z",O,O,2)
+b+=P("M1250 420 V450 H250 V462",w=4,st=O)+P("M236 460 L264 460 L250 479Z",O,O,2)
+svg("levels",1500,900,b)
 # 2 position ----------------------------------------------------------
-svg("position",1500,900,'<image href="src-stand.jpg" x="60" y="10" width="458" height="880"/><image href="src-supine.jpg" x="600" y="170" width="860" height="206"/><image href="src-prone.jpg" x="600" y="560" width="860" height="206"/>'+L(600,372,1460,372,"#9a9aa0")+L(600,762,1460,762,"#9a9aa0"))
+b=G_(290,4,.99,front())+L(120,891,460,891)+G_(610,330,1,side("supine"))+L(590,330,1470,330)+G_(610,740,1,side("prone"))+L(590,740,1470,740)
+svg("position",1500,900,b)
 # 3 more directions ---------------------------------------------------
-k=.88
-def pt(x,y): return (60+(x-700)*k,10+(y-40)*k)
-rh=pt(806,560);rf=pt(860,985);lf=pt(1062,985)
-b='<image href="src-stand.jpg" x="60" y="10" width="458" height="880"/>'
+rh,rf,lf=(-157,452),(-50,850),(50,850)
+f=lambda p:(290+p[0]*.99,4+p[1]*.99)
+rh,rf,lf=f(rh),f(rf),f(lf)
+b=G_(290,4,.99,front())
 b+=P(f"M{rh[0]} {rh[1]} L{rf[0]} {rf[1]}",w=7,st=O)+P(f"M{rh[0]} {rh[1]} L{lf[0]} {lf[1]}",w=7,st=K,x='stroke-dasharray="16 12"')+C(*rh,13,O,"#fff")+C(*rf,13,O,"#fff")+C(*lf,13,K,"#fff")
-b+=L(60,rh[1]+190,rh[0]+12,rh[1]+190,w=2)+L(rf[0]+118,rh[1]+200,560,rh[1]+200,w=2)
+b+=L(60,rh[1]+190,rh[0]+50,rh[1]+190,w=2)+L(rh[0]+110,rh[1]+215,560,rh[1]+215,w=2)
 cx,cy=1010,450
 b+=C(cx,cy,300,"#E8C7A6")+C(cx,cy,284,"#F6E3A8",w=2)+E(cx,cy,246,240,"#B4584A")+P(f"M{cx-240} {cy+20} Q{cx-80} {cy-20} {cx-52} {cy} M{cx+52} {cy} Q{cx+120} {cy-10} {cx+240} {cy+30} M{cx} {cy-52} L{cx+10} {cy-238} M{cx} {cy+52} L{cx-20} {cy+238}",w=3,st="#F3E0D8")+C(cx,cy,54,"#F7F1E2")+C(cx,cy,26,"#E9C98F",w=2)
 b+=P(f"M{cx+84} {cy-84} L{cx+196} {cy-196}",w=8,st=K)+P(f"M{cx+196} {cy-196} l-34 6 l28 28Z",K)+P(f"M{cx+216} {cy+196} L{cx+94} {cy+84}",w=8,st="#fff")+P(f"M{cx+94} {cy+84} l34 6 l-28 28Z","#fff","#fff")
@@ -76,9 +88,9 @@ b+=P("M640 380 Q700 330 800 346 Q960 350 1064 262 Q1086 280 1066 306 Q980 410 80
 b+=P("M622 300 Q580 320 588 400 Q592 500 660 508 L880 480",w=48,st=K)+P("M622 300 Q580 320 588 400 Q592 500 660 508 L880 480",w=42,st="#DDB3A0")
 b+=P("M800 60 Q806 110 850 130",w=36,st=K)+P("M800 60 Q806 110 850 130",w=30,st="#D9A79A")
 b+=P("M745 700 Q760 760 745 840",w=66,st=K)+P("M745 700 Q760 760 745 842",w=60,st="#D9A79A")
-lab=[("S",240,150,500,190),("A",620,30,694,90),("A",930,30,776,90),("D",240,470,584,440),("P",1330,330,1000,330),("U",1330,560,884,560),("C",240,380,340,380),("C",1330,440,1140,440),("K",1330,230,1000,270),("E",1090,60,846,118),("R",1000,860,770,800)]
+lab=[("S",240,150,500,190),("A",620,40,694,90),("A",930,40,776,90),("D",240,470,584,440),("P",1330,330,1000,330),("U",1330,560,884,560),("C",240,380,340,380),("C",1330,440,1140,440),("K",1330,230,1000,270),("E",1090,60,846,118),("R",1000,860,770,800)]
 for t,x,y,px,py in lab:
-    b+=L(x,y,px,py,w=2.2)+C(px,py,5,K)+f'<rect x="{x-26}" y="{y-26}" width="52" height="52" fill="#fff" stroke="{O}" stroke-width="3"/>'+TX(x,y+11,t,32,O,w=800)
+    b+=L(x,y,px,py,w=2.2)+C(px,py,5,K)+C(x,y,30,"#fff",O)+TX(x,y+11,t,32,O,w=800)
 b+=TX(90,460,"Patient's",22,w=400)+TX(90,488,"right",22,w=400)+TX(1430,660,"Patient's",22,w=400)+TX(1430,688,"left",22,w=400)
 svg("sadpucker",1500,900,b)
 # 8 peritoneal folds, side view + photos -------------------------------
@@ -100,7 +112,30 @@ b+=TX(605,860,"Spine",24)+TX(66,60,"Front",24)+TX(700,60,"Back",24)
 b+='<image href="src-greater.jpg" x="800" y="60" width="330" height="359"/><image href="src-lesser.jpg" x="800" y="470" width="400" height="382"/>'
 svg("folds",1300,900,b)
 # 9 nine regions -------------------------------------------------------
-b='<image href="src-torso.jpg" x="100" y="0" width="900" height="900"/>'
-X=lambda x:x-510+100
-b+=L(X(862),290,X(862),790,O,5)+L(X(1058),290,X(1058),790,O,5)+L(X(745),424,X(1175),424,O,5)+L(X(720),602,X(1200),602,O,5)
+z=2.5; X=lambda x:550+x*z; Y=lambda y:y*z-540
+b=G_(550,-540,z,front(shorts=False))
+b+=L(X(-42),Y(268),X(-42),Y(536),O,5)+L(X(42),Y(268),X(42),Y(536),O,5)+L(X(-108),Y(340),X(108),Y(340),O,5)+L(X(-114),Y(420),X(114),Y(420),O,5)
 svg("regions9",1100,860,b)
+# directions: "dirs-all" for the packet, a/b/c with fewer arrows for the screen -------
+FX,SX,TX_=330,850,1290
+def two(x1,y1,x2,y2,c): return P(f"M{x1} {y1} L{x2} {y2}",w=11,st=c,x=f'marker-start="url(#{MK[c]})" marker-end="url(#{MK[c]})"')
+MK={O:"mo",K:"a",G:"mg"}
+b0='<defs>'+"".join(f'<marker id="{i}" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="3.6" markerHeight="3.6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="{c}"/></marker>' for i,c in (("mo",O),("mg","#8A6A1F"),("mk",K)))+'</defs>'
+MK={O:"mo",K:"mk","#8A6A1F":"mg"}; GD="#8A6A1F"
+F1=G_(FX,30,.95,front()); F2=f'<g transform="translate({SX},880) rotate(-90)">{side("supine")}</g>'; F3=G_(TX_,30,.95,front())
+AR={"sup":two(FX-270,75,FX-270,840,K),"med":two(FX-6,315,FX-178,315,O),"ceph":two(SX+150,75,SX+150,415,K),"ant":two(SX-180,330,SX+48,330,O),
+    "prox":two(TX_+160,205,TX_+205,425,GD)+two(TX_+120,540,TX_+108,810,GD)}
+SH={"dirs-a":220,"dirs-b":260,"dirs-c":-520}
+for name,fig_,ar in (("dirs-all",F1+F2+F3,AR),("dirs-a",F1+F2,("sup","ceph")),("dirs-b",F1+F2,("med","ant")),("dirs-c",F3,("prox",))):
+    svg(name,1560,940,b0+f'<g transform="translate({SH.get(name,0)},0)">'+fig_+"".join(AR[k] for k in ar)+"</g>")
+# 10 planes ------------------------------------------------------------
+# Each figure stands in a glass sheet. dep = one step toward the back, drawn up and to the right.
+def sheet(pts,fill=O): return f'<polygon points="{" ".join(f"{x},{y}" for x,y in pts)}" fill="{fill}" fill-opacity=".20" stroke="{fill}" stroke-width="5" stroke-linejoin="round"/>'
+fig=front(); b=""
+def level(y,t):
+    back=[(-165,y+t),(165,y-t),(225,y-t-58),(-105,y+t-58)]; near=[(-165,y+t),(165,y-t),(105,y-t+58),(-225,y+t+58)]
+    return sheet(back)+fig+sheet(near)
+def sag(x): return sheet([(x,-14),(x+95,-84),(x+95,850),(x,920)])+fig+sheet([(x,-14),(x-95,56),(x-95,990),(x,920)])
+P5=[sheet([(-225,-30),(225,-30),(225,915),(-225,915)])+fig, level(330,0), level(330,-105), sag(0), sag(62)]
+for i,p in enumerate(P5): b+=G_(154+i*298,66,.58,p)
+svg("planes",1500,740,b)

@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The cell · Image walkthrough · BIO 004</title>
+<meta name="claude:search" content="An image walkthrough for a human anatomy class. Students step through model and microscope images one structure at a time, with a spotlight on each structure, short facts, and a numbered box to fill in a printed note packet. White page with dark red accents and thin gold lines.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Outfit:wght@200&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap">
+<style>@font-face{font-family:'Plain Digits';src:url(../fonts/plain-digits-400.ttf) format('truetype');font-weight:100 599;unicode-range:U+30-39;size-adjust:94%;font-display:block}@font-face{font-family:'Plain Digits';src:url(../fonts/plain-digits-700.ttf) format('truetype');font-weight:600 900;unicode-range:U+30-39;size-adjust:94%;font-display:block}</style>
+<style>
+:root{color-scheme:light;--ink:#1B1B1D;--ox:#8B3A2E;--oxd:#6F2D23;--gold:#C9A14A;--gray:#4A4A4F;--line:#E5E5E7;--tint:#F4F4F5}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html{background:#fff}
+body{margin:0;background:#fff;color:var(--ink);font:16px/1.55 'Plain Digits','Atkinson Hyperlegible',system-ui,sans-serif;font-style:normal}
+em,i{font-style:normal;font-weight:600}
+h1,h2,h3,.eyebrow,.stopname,.num,.mark,.btn,.count,summary,.wk,.tag,.rhythm b,.bn,.m{font-family:'Plus Jakarta Sans',system-ui,sans-serif}
+a{color:var(--ox)}
+.skip{position:absolute;left:-999px;top:8px}.skip:focus{left:12px;background:var(--ink);color:#fff;padding:10px 14px;z-index:60}
+.wrap{max-width:1240px;margin:0 auto;padding:18px max(16px,3vw) 40px}
+header{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:10px 24px;padding-bottom:14px;border-bottom:1px solid var(--gold)}
+.eyebrow{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--ox);margin:0 0 4px}
+h1{font-size:clamp(26px,3.4vw,38px);line-height:1.05;font-weight:800;letter-spacing:-.02em;margin:0}
+h1 .acc{font-family:'Outfit',system-ui,sans-serif;font-weight:200;color:var(--ox);font-style:normal;letter-spacing:0}
+.toggles{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;color:var(--gray)}
+.toggles label{display:inline-flex;align-items:center;gap:8px;min-height:44px;cursor:pointer}
+.toggles input{width:20px;height:20px;accent-color:var(--ox)}
+nav.route{margin:12px 0 14px}
+nav.route ol{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:4px 2px}
+nav.route button{font:inherit;font-size:14px;font-weight:600;color:var(--gray);background:none;border:0;border-bottom:2px solid transparent;padding:8px 10px;min-height:44px;cursor:pointer}
+nav.route button:hover{color:var(--ink)}
+nav.route button[aria-current="step"]{color:var(--ox);border-bottom-color:var(--ox)}
+nav.route button.done{color:var(--ink)}
+nav.route .k{font-weight:800;margin-right:6px}
+main{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(300px,1fr);gap:22px;align-items:start}
+.imgcol{position:sticky;top:10px}
+.side{position:sticky;top:10px;display:flex;flex-direction:column}
+.side .card{flex:1 1 auto;overflow-y:auto;padding-right:6px}
+@media(max-width:700px){main{grid-template-columns:minmax(0,1fr);gap:12px}.imgcol{top:0;z-index:5;background:#fff;padding-top:4px}.side{position:static;max-height:none;min-height:0}.side .card{overflow:visible}.controls{position:sticky;bottom:0;background:#fff;padding:8px 0;border-top:1px solid var(--line)}}
+.stage{position:relative;aspect-ratio:16/10;background:#fff;border:1px solid var(--line);overflow:hidden}
+.frame{position:absolute;transform-origin:0 0;transition:transform .7s ease,opacity .35s ease}
+.frame img{display:block;width:100%;height:100%}
+.ring{position:absolute;border-radius:50%;border:3px solid var(--gold);box-shadow:0 0 0 2px #fff,0 0 0 9999px rgba(27,27,29,.38);transform:translate(-50%,-50%);transition:all .45s ease;pointer-events:none}
+.band{position:absolute;border:3px solid var(--gold);box-shadow:0 0 0 2px #fff,0 0 0 9999px rgba(27,27,29,.38);transition:all .45s ease;pointer-events:none}
+.mark{position:absolute;transform:translate(-50%,-50%);background:var(--ox);color:#fff;font-weight:800;font-size:14px;letter-spacing:-.02em;border-radius:50%;width:32px;height:32px;display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 2px #fff}
+.card{border-top:1px solid var(--gold);padding-top:12px}
+.card .stopname{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--ox);margin:0 0 8px}
+.card .head{display:flex;align-items:center;gap:12px;margin:0 0 10px}
+.card .num{flex:none;background:var(--ox);color:#fff;font-weight:800;font-size:17px;letter-spacing:-.02em;border-radius:50%;width:42px;height:42px;display:flex;align-items:center;justify-content:center}
+.card h2{font-size:clamp(22px,2.4vw,28px);line-height:1.15;font-weight:800;margin:0;letter-spacing:-.01em}
+.card .lead{margin:0 0 12px}
+.card dl{margin:0;display:grid;grid-template-columns:minmax(0,max-content) minmax(0,1fr);gap:0 14px}
+.card dt{font-weight:700;color:var(--ox);padding:9px 0;border-bottom:1px solid var(--line);font-size:15px}
+.card dd{margin:0;padding:9px 0;border-bottom:1px solid var(--line);font-size:15.5px}
+@media(max-width:480px){.card dl{grid-template-columns:minmax(0,1fr)}.card dt{border-bottom:0;padding-bottom:0}}
+.card ul{margin:0 0 12px;padding-left:20px}.card li{margin:4px 0}
+.write{margin:14px 0 0;padding:10px 0 0;border-top:1px solid var(--line);font-weight:600}
+.reveal{font:inherit;font-weight:700;font-size:15px;background:#fff;color:var(--ox);border:1px solid var(--ox);padding:10px 14px;min-height:44px;cursor:pointer}
+.chk{border:0;margin:0 0 14px;padding:0}
+.chk legend{font-family:'Plus Jakarta Sans',system-ui,sans-serif;font-weight:800;color:var(--ox);padding:0;margin-bottom:4px}
+.chk label{display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid var(--line);cursor:pointer;font-size:15px;min-height:44px}
+.chk input{flex:none;width:20px;height:20px;margin-top:2px;accent-color:var(--ox)}
+.tnote{display:none;margin:14px 0 0;padding:10px 12px;background:var(--tint);font-size:14.5px}
+.tnote b{color:var(--ox)}
+body.teach .tnote{display:block}
+.controls{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:12px;flex:none}
+.controls .btn{padding:10px 18px}
+.btn{font:inherit;font-weight:700;font-size:16px;min-height:48px;padding:10px 22px;border:1px solid var(--ox);cursor:pointer}
+.btn.primary{background:var(--ox);color:#fff}.btn.primary:hover{background:var(--oxd)}
+.btn.ghost{background:#fff;color:var(--ox)}.btn.ghost:hover{background:var(--tint)}
+.btn:disabled{opacity:.4;cursor:default}
+.count{font-size:14px;color:var(--gray);text-align:center}
+.bar{height:3px;background:var(--line);margin-top:6px}.bar i{display:block;height:100%;background:var(--ox);transition:width .3s ease}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.links{margin-top:28px;padding-top:12px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:8px 22px;font-size:15px}
+.links a{font-weight:700;text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
+.links a:hover{text-decoration:underline}
+.keys{font-size:13px;color:var(--gray);margin-top:8px}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+body.calm{line-height:1.85;letter-spacing:.01em;word-spacing:.04em}
+body.calm *{transition:none!important;animation:none!important}
+body.calm .optional{display:none!important}
+.calmsw{display:inline-flex;align-items:center;gap:8px;min-height:44px;cursor:pointer;font-size:14px;color:#4A4A4F}
+.calmsw input{width:20px;height:20px;accent-color:#8B3A2E}
+</style>
+</head>
+<body>
+<a class="skip" href="#card">Skip to the current step</a>
+<div class="wrap">
+<header>
+  <div>
+    <p class="eyebrow">BIO 004 · Walkthrough · Mon Jan 25</p>
+    <h1>The <span class="acc">cell</span></h1>
+  </div>
+  <div class="toggles">
+    <label class="calmsw" for="calm"><input type="checkbox" id="calm"> Calm mode</label>
+    <label for="practice"><input type="checkbox" id="practice"> Practice: hide the names</label>
+    <label for="teach"><input type="checkbox" id="teach"> Teaching notes</label>
+  </div>
+</header>
+<nav class="route" aria-label="Walkthrough route"><ol id="route"></ol></nav>
+<main>
+  <div class="imgcol">
+    <div class="stage" id="stage">
+      <div class="frame" id="frame"><img id="img" alt="">
+        <div class="band" id="band" hidden></div><div class="ring" id="ring" hidden></div><span class="mark" id="mark" aria-hidden="true" hidden></span><div id="marks" aria-hidden="true"></div>
+      </div>
+    </div>
+  </div>
+  <div class="side">
+  <section class="card" id="card" aria-live="polite" tabindex="-1"></section>
+  <div class="controls">
+    <button type="button" class="btn ghost" id="back">Back</button>
+    <div style="flex:1;max-width:320px"><div class="count" id="count"></div><div class="bar" aria-hidden="true"><i id="barfill"></i></div></div>
+    <button type="button" class="btn primary" id="next">Next</button>
+  </div>
+  </div>
+</main>
+<p class="keys optional">Keyboard: right and left arrow keys move through the steps.</p>
+<nav class="links optional" aria-label="Related pages"><a href="walk-l02-cell-packet.html" target="_top">Note packet (print this)</a><a href="../learning-guide.html" target="_top">Learning Guide</a><a href="../course-map.html" target="_top">Course map</a></nav>
+</div>
+<script type="application/json" id="walk-data">{"dir": "../img/walk/l02", "images": {"regions": ["regions.jpg", 1400, 900, "Drawing of a cell with lines pointing to its three regions"], "membrane": ["membrane.jpg", 1500, 830, "Drawing of the plasma membrane in cross section, with proteins, cholesterol and a carbohydrate chain"], "surface": ["surface.jpg", 1450, 870, "Drawings of an intestinal cell, an airway cell and a sperm cell, each with a different surface structure"], "dna": ["dna.jpg", 1450, 870, "Drawing of a nucleus with loose threads inside, and an arrow to one tightly coiled X shape"], "cyto": ["cyto.jpg", 1350, 830, "Drawings of three protein fibers: the thinnest, the one in between, and the widest, which is hollow"], "path": ["path.jpg", 1470, 830, "Drawing of the path a protein takes from the nucleus side of the cell to the outside"], "mem": ["zoom-mem.jpg", 2680, 1890, "Lab cell model with numbered arrows at the organelles"], "nonmem": ["zoom-nonmem.jpg", 2680, 1280, "Lab cell model with numbered arrows at the ribosomes, centrosome and cytosol"], "nuc": ["zoom-nuc.jpg", 1800, 990, "Close-up of the nucleus on the lab cell model with three numbered arrows"], "mem-a": ["zoom-mem-a.jpg", 2680, 1680, "Lab cell model with numbered arrows at the organelles"], "mem-b": ["zoom-mem-b.jpg", 2680, 1680, "Lab cell model with numbered arrows at the organelles"]}, "stops": [{"id": "start", "name": "Start"}, {"id": "regions", "name": "Three regions", "dump": "brain dump sheet **11** (Generalized cell regions)."}, {"id": "membrane", "name": "Plasma membrane", "dump": "brain dump sheet **12** (Plasma membrane structure)."}, {"id": "nucleus", "name": "Nucleus", "dump": "brain dump sheet **13** (Nucleus structure)."}, {"id": "mem", "name": "Organelles with a membrane"}, {"id": "nonmem", "name": "Organelles without a membrane"}, {"id": "path", "name": "From rough ER to exocytosis", "dump": "brain dump sheet **14** (Organelle identification)."}, {"id": "end", "name": "Check it"}], "steps": [{"stop": "start", "kind": "intro", "img": "regions", "name": "What is inside a cell", "lead": "Watch this with your packet next to you. We start at the outside of the cell and work in.", "list": ["The **three regions** of a cell", "The **plasma membrane** and what sticks out of it", "The **nucleus**", "The **organelles**, with and without a membrane", "The **path** a protein takes out of the cell"], "write": "Every number on the screen matches a numbered box in your packet. After each topic, draw it on the brain dump sheet named in the packet.", "note": "Students do this packet and the Intro packet at home before Monday, January 25. TBL 1 is that day."}, {"stop": "regions", "kind": "overview", "img": "regions", "name": "On this image", "marks": [{"n": 1, "x": 7.9, "y": 23.3, "name": "Plasma membrane"}, {"n": 2, "x": 7.9, "y": 50.0, "name": "Cytoplasm"}, {"n": 3, "x": 7.9, "y": 76.7, "name": "Nucleus"}], "lead": "Here is everything we will name on this image. Find each number in your packet, then we take them one at a time."}, {"stop": "regions", "n": 1, "name": "Plasma membrane", "img": "regions", "mark": {"x": 7.9, "y": 23.3}, "rows": [["Where:", "The outer boundary of the cell"], ["Contains:", "Phospholipids, cholesterol, proteins and carbohydrates"], ["Job:", "Controls what enters and leaves the cell"]], "note": "Three regions first. Every organelle today sits in region 2."}, {"stop": "regions", "n": 2, "name": "Cytoplasm", "img": "regions", "mark": {"x": 7.9, "y": 50.0}, "rows": [["Where:", "Between the plasma membrane and the nucleus"], ["Contains:", "Cytosol (the fluid) and the organelles"], ["Job:", "Most of the work of the cell happens here"]]}, {"stop": "regions", "n": 3, "name": "Nucleus", "img": "regions", "mark": {"x": 7.9, "y": 76.7}, "rows": [["Contains:", "DNA, the nucleolus and nucleoplasm"], ["Job:", "Holds the instructions for making proteins"], ["Exceptions:", "Mature red blood cells have none. Skeletal muscle fibers have many."]]}, {"stop": "membrane", "kind": "overview", "img": "membrane", "name": "On this image", "marks": [{"n": 4, "x": 4.9, "y": 53.6, "name": "Phospholipid bilayer"}, {"n": 5, "x": 22.6, "y": 27.5, "name": "Cholesterol"}, {"n": 6, "x": 56.7, "y": 86.0, "name": "Integral protein"}, {"n": 7, "x": 83.7, "y": 89.6, "name": "Peripheral protein"}, {"n": 8, "x": 80.3, "y": 17.6, "name": "Carbohydrate chain (on a glycoprotein)"}], "lead": "Here is everything we will name on this image. Find each number in your packet, then we take them one at a time."}, {"stop": "membrane", "n": 4, "name": "Phospholipid bilayer", "img": "membrane", "mark": {"x": 4.9, "y": 53.6}, "rows": [["Heads:", "Hydrophilic, face the water on both sides"], ["Tails:", "Hydrophobic, face each other in the middle"], ["Lets through:", "Small nonpolar substances, such as oxygen and carbon dioxide"]], "note": "Lipids and proteins drift sideways. That is why it is called the fluid mosaic model."}, {"stop": "membrane", "n": 5, "name": "Cholesterol", "img": "membrane", "mark": {"x": 22.6, "y": 27.5}, "rows": [["Where:", "Between the phospholipids"], ["Job:", "Keeps the membrane stable as temperature changes"]]}, {"stop": "membrane", "n": 6, "name": "Integral protein", "img": "membrane", "mark": {"x": 56.7, "y": 86.0}, "rows": [["Where:", "Embedded in the bilayer. Most span all the way across."], ["Jobs:", "Channels, carriers and receptors"]]}, {"stop": "membrane", "n": 7, "name": "Peripheral protein", "img": "membrane", "mark": {"x": 83.7, "y": 89.6}, "rows": [["Where:", "Attached to the inner or outer surface, not embedded"], ["Jobs:", "Enzymes, and support on the inner surface"]]}, {"stop": "membrane", "n": 8, "name": "Carbohydrate chain (on a glycoprotein)", "img": "membrane", "mark": {"x": 80.3, "y": 17.6}, "rows": [["Where:", "The outer surface only"], ["Job:", "Cell recognition, so cells can identify each other"], ["All of them together:", "Glycocalyx"]]}, {"stop": "membrane", "kind": "overview", "img": "surface", "name": "On this image", "marks": [{"n": 9, "x": 17.9, "y": 30.5, "name": "Microvilli"}, {"n": 10, "x": 52.4, "y": 19.0, "name": "Cilia"}, {"n": 11, "x": 79.3, "y": 64.4, "name": "Flagellum"}], "lead": "Here is everything we will name on this image. Find each number in your packet, then we take them one at a time."}, {"stop": "membrane", "n": 9, "name": "Microvilli", "img": "surface", "mark": {"x": 17.9, "y": 30.5}, "rows": [["Look:", "Short, finger-like folds of the membrane"], ["Job:", "Increase surface area for absorption"], ["Where:", "Small intestine, proximal tubule of the kidney"]]}, {"stop": "membrane", "n": 10, "name": "Cilia", "img": "surface", "mark": {"x": 52.4, "y": 19.0}, "rows": [["Look:", "Many hairlike projections with microtubules inside"], ["Job:", "Move fluid or mucus across the cell surface"], ["Where:", "Trachea and bronchi, uterine tubes"]], "note": "Cilia move the fluid. A flagellum moves the cell."}, {"stop": "membrane", "n": 11, "name": "Flagellum", "img": "surface", "mark": {"x": 79.3, "y": 64.4}, "rows": [["Look:", "One long tail with microtubules inside"], ["Job:", "Moves the whole cell"], ["Where:", "Sperm cell, the only human cell with one"]]}, {"stop": "nucleus", "kind": "overview", "img": "nuc", "name": "On this image", "marks": [{"n": 12, "x": 6.7, "y": 22.7, "name": "Nuclear envelope"}, {"n": 13, "x": 94.2, "y": 83.3, "name": "Nuclear pore"}, {"n": 14, "x": 94.2, "y": 27.3, "name": "Nucleolus"}], "lead": "Here is everything we will name on this image. Find each number in your packet, then we take them one at a time."}, {"stop": "nucleus", "n": 12, "name": "Nuclear envelope", "img": "nuc", "mark": {"x": 6.7, "y": 22.7}, "rows": [["Look:", "A double membrane around the nucleus"], ["Continuous with:", "The rough endoplasmic reticulum"]]}, {"stop": "nucleus", "n": 13, "name": "Nuclear pore", "img": "nuc", "mark": {"x": 94.2, "y": 83.3}, "rows": [["Look:", "A protein-lined opening through both membranes"], ["Job:", "Lets RNA leave and proteins enter"]]}, {"stop": "nucleus", "n": 14, "name": "Nucleolus", "img": "nuc", "mark": {"x": 94.2, "y": 27.3}, "rows": [["Look:", "The dense region inside the nucleus"], ["Job:", "Makes ribosomal RNA and assembles ribosome subunits"]]}, {"stop": "nucleus", "kind": "overview", "img": "dna", "name": "On this image", "marks": [{"n": 15, "x": 48.6, "y": 8.7, "name": "Nucleoplasm"}, {"n": 16, "x": 8.7, "y": 9.2, "name": "Chromatin"}, {"n": 17, "x": 81.4, "y": 17.2, "name": "Chromosome"}], "lead": "Here is everything we will name on this image. Find each number in your packet, then we take them one at a time."}, {"stop": "nucleus", "n": 15, "name": "Nucleoplasm", "img": "dna", "mark": {"x": 48.6, "y": 8.7}, "rows": [["What:", "The gel-like fluid that fills the nucleus"], ["Compare it to:", "Cytosol, which is the fluid of the cytoplasm"]]}, {"stop": "nucleus", "n": 16, "name": "Chromatin", "img": "dna", "mark": {"x": 8.7, "y": 9.2}, "rows": [["Made of:", "DNA wrapped around histone proteins"], ["When you see it:", "Most of the time, when the cell is not dividing"], ["Job:", "Loose, so the genes can be read"]], "note": "Chromatin and chromosome are the same material in two states."}, {"stop": "nucleus", "n": 17, "name": "Chromosome", "img": "dna", "mark": {"x": 81.4, "y": 17.2}, "rows": [["Made of:", "The same DNA and proteins, coiled tight"], ["When you see it:", "When the cell is dividing"], ["How many:", "46 in most human cells"]]}, {"stop": "mem", "kind": "overview", "img": "mem-a", "name": "On this image", "marks": [{"n": 18, "x": 6.7, "y": 76.2, "name": "Rough endoplasmic reticulum"}, {"n": 19, "x": 6.7, "y": 25.6, "name": "Smooth endoplasmic reticulum"}, {"n": 20, "x": 93.3, "y": 19.0, "name": "Golgi apparatus"}, {"n": 21, "x": 93.3, "y": 32.1, "name": "Vesicles"}], "lead": "Here is everything we will name on this image. Find each number in your packet, then we take them one at a time."}, {"stop": "mem", "n": 18, "name": "Rough endoplasmic reticulum", "img": "mem-a", "mark": {"x": 6.7, "y": 76.2}, "rows": [["Look:", "Membrane sheets with ribosomes attached"], ["Job:", "Makes proteins for the membrane or for export"], ["Next stop:", "Golgi apparatus"]], "note": "Membranous organelles: each one has its own membrane around it."}, {"stop": "mem", "n": 19, "name": "Smooth endoplasmic reticulum", "img": "mem-a", "mark": {"x": 6.7, "y": 25.6}, "rows": [["Look:", "Membrane tubes with no ribosomes"], ["Job:", "Makes lipids, breaks down drugs, stores calcium ions"]]}, {"stop": "mem", "n": 20, "name": "Golgi apparatus", "img": "mem-a", "mark": {"x": 93.3, "y": 19.0}, "rows": [["Look:", "A stack of flattened sacs called cisternae"], ["Job:", "Modifies, sorts and packages proteins and lipids"]]}, {"stop": "mem", "n": 21, "name": "Vesicles", "img": "mem-a", "mark": {"x": 93.3, "y": 32.1}, "rows": [["Look:", "Small membrane sacs"], ["Job:", "Carry material between organelles or to the plasma membrane"]]}, {"stop": "mem", "kind": "overview", "img": "mem-b", "name": "On this image", "marks": [{"n": 22, "x": 6.7, "y": 38.7, "name": "Lysosome"}, {"n": 23, "x": 6.7, "y": 12.5, "name": "Peroxisome"}, {"n": 24, "x": 6.7, "y": 52.4, "name": "Mitochondrion"}], "lead": "Here is everything we will name on this image. Find each number in your packet, then we take them one at a time."}, {"stop": "mem", "n": 22, "name": "Lysosome", "img": "mem-b", "mark": {"x": 6.7, "y": 38.7}, "rows": [["Holds:", "Digestive enzymes"], ["Job:", "Breaks down worn organelles and engulfed bacteria"], ["If it fails:", "Tay-Sachs disease: lipid builds up in nerve cells"]]}, {"stop": "mem", "n": 23, "name": "Peroxisome", "img": "mem-b", "mark": {"x": 6.7, "y": 12.5}, "rows": [["Holds:", "Oxidase and catalase enzymes"], ["Job:", "Breaks down fatty acids and toxins, including hydrogen peroxide"], ["Many in:", "Liver and kidney cells"]]}, {"stop": "mem", "n": 24, "name": "Mitochondrion", "img": "mem-b", "mark": {"x": 6.7, "y": 52.4}, "rows": [["Look:", "Double membrane. The inner folds are cristae."], ["Job:", "Makes most of the ATP in the cell"], ["Many in:", "Muscle, liver and kidney cells"]]}, {"stop": "nonmem", "kind": "overview", "img": "nonmem", "name": "On this image", "marks": [{"n": 25, "x": 6.7, "y": 79.7, "name": "Ribosomes"}, {"n": 26, "x": 93.3, "y": 28.1, "name": "Centrosome with two centrioles"}, {"n": 27, "x": 6.7, "y": 42.2, "name": "Cytosol"}], "lead": "Here is everything we will name on this image. Find each number in your packet, then we take them one at a time."}, {"stop": "nonmem", "n": 25, "name": "Ribosomes", "img": "nonmem", "mark": {"x": 6.7, "y": 79.7}, "rows": [["Made of:", "Ribosomal RNA and protein, in a large and a small subunit"], ["Where:", "Free in the cytosol, or attached to the rough ER"], ["Job:", "Build proteins"]], "note": "Non-membranous: no membrane around these. On the model, the ribosomes are the white dots."}, {"stop": "nonmem", "n": 26, "name": "Centrosome with two centrioles", "img": "nonmem", "mark": {"x": 93.3, "y": 28.1}, "rows": [["Look:", "Two short cylinders at right angles"], ["Made of:", "Microtubules"], ["Job:", "Organizes the spindle for cell division"]]}, {"stop": "nonmem", "n": 27, "name": "Cytosol", "img": "nonmem", "mark": {"x": 6.7, "y": 42.2}, "rows": [["What:", "The fluid part of the cytoplasm"], ["Not the same as:", "Cytoplasm, which is the cytosol plus the organelles"]]}, {"stop": "nonmem", "kind": "overview", "img": "cyto", "name": "On this image", "marks": [{"n": 28, "x": 5.6, "y": 18.1, "name": "Microfilaments"}, {"n": 29, "x": 5.6, "y": 50.6, "name": "Intermediate filaments"}, {"n": 30, "x": 5.6, "y": 81.4, "name": "Microtubules"}], "lead": "Here is everything we will name on this image. Find each number in your packet, then we take them one at a time."}, {"stop": "nonmem", "n": 28, "name": "Microfilaments", "img": "cyto", "mark": {"x": 5.6, "y": 18.1}, "rows": [["Made of:", "Actin"], ["Job:", "Cell shape and movement, and the core of microvilli"]]}, {"stop": "nonmem", "n": 29, "name": "Intermediate filaments", "img": "cyto", "mark": {"x": 5.6, "y": 50.6}, "rows": [["Made of:", "Strong rope-like proteins, such as keratin"], ["Job:", "Resist pulling forces"]]}, {"stop": "nonmem", "n": 30, "name": "Microtubules", "img": "cyto", "mark": {"x": 5.6, "y": 81.4}, "rows": [["Made of:", "Tubulin"], ["Job:", "Tracks for vesicles, and the inside of cilia, flagella and centrioles"]]}, {"stop": "path", "kind": "overview", "img": "path", "name": "On this image", "marks": [{"n": 31, "x": 25.2, "y": 60.2, "name": "Rough ER"}, {"n": 32, "x": 38.1, "y": 59.0, "name": "Transport vesicle"}, {"n": 33, "x": 53.7, "y": 71.1, "name": "Golgi apparatus"}, {"n": 34, "x": 67.3, "y": 59.0, "name": "Secretory vesicle"}, {"n": 35, "x": 91.5, "y": 65.1, "name": "Exocytosis"}], "lead": "Here is everything we will name on this image. Find each number in your packet, then we take them one at a time."}, {"stop": "path", "n": 31, "name": "Rough ER", "img": "path", "mark": {"x": 25.2, "y": 60.2}, "rows": [["What happens here:", "Ribosomes build the protein and it folds"]], "note": "Have students name each stop before you click."}, {"stop": "path", "n": 32, "name": "Transport vesicle", "img": "path", "mark": {"x": 38.1, "y": 59.0}, "rows": [["What happens here:", "Carries the protein to the Golgi apparatus"]]}, {"stop": "path", "n": 33, "name": "Golgi apparatus", "img": "path", "mark": {"x": 53.7, "y": 71.1}, "rows": [["What happens here:", "Modifies, sorts and packages the protein"]]}, {"stop": "path", "n": 34, "name": "Secretory vesicle", "img": "path", "mark": {"x": 67.3, "y": 59.0}, "rows": [["What happens here:", "Carries the finished protein to the plasma membrane"]]}, {"stop": "path", "n": 35, "name": "Exocytosis", "img": "path", "mark": {"x": 91.5, "y": 65.1}, "rows": [["What happens here:", "The vesicle joins the membrane and releases the protein"]]}, {"stop": "end", "kind": "outro", "img": "mem", "dumps": true, "name": "Check your brain dump sheets", "lead": "Compare each brain dump sheet with this packet. Add anything you missed in a second color.", "list": ["All 35 numbered boxes in your packet are filled in", "Brain dump sheets 11 to 14 are drawn", "The questions at the end of the packet are answered"], "write": "Due Monday, January 25, with the Intro to Anatomy packet. Bring both packets and your brain dump sheets to class."}, {"stop": "end", "kind": "check", "img": "mem", "name": "What each sheet should show", "lead": "Tick each box only if it is on your sheet **and** in the right place.", "checks": [["Sheets 11 and 12", ["**11. Regions:** plasma membrane, cytoplasm and nucleus, with what each one contains?", "**12. Membrane:** heads facing the water, tails facing in, cholesterol between them?", "**12. Proteins:** an integral protein through the bilayer and a peripheral protein on the surface?", "**12. Surface:** microvilli, cilia and a flagellum, each with a cell type?"]], ["Sheets 13 and 14", ["**13. Nucleus:** a double envelope with pores, the nucleolus, nucleoplasm, chromatin and one chromosome?", "**14. With a membrane:** rough ER, smooth ER, Golgi, vesicles, lysosome, peroxisome, mitochondrion?", "**14. Without a membrane:** ribosomes, centrosome with centrioles, and the three cytoskeleton fibers?", "**14. Path:** arrows from rough ER to Golgi to the plasma membrane, ending in exocytosis?"]]]}]}</script>
+<script>
+{
+const D=JSON.parse(document.getElementById('walk-data').textContent);
+const $=id=>document.getElementById(id);
+const stage=$('stage'),frame=$('frame'),img=$('img'),ring=$('ring'),band=$('band'),mark=$('mark');
+let i=0,revealed=false,curImg=null,zoomed=null;
+const reduce=()=>matchMedia('(prefers-reduced-motion: reduce)').matches||document.body.classList.contains('calm');
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const md=s=>esc(s).replace(/\*\*(.+?)\*\*/g,'<strong>$1</strong>');
+const stopIdx=id=>D.stops.findIndex(s=>s.id===id);
+
+// route
+$('route').innerHTML=D.stops.map((s,k)=>`<li><button type="button" data-stop="${esc(s.id)}"><span class="k">${k}</span>${esc(s.name)}</button></li>`).join('');
+$('route').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const k=D.steps.findIndex(s=>s.stop===b.dataset.stop);if(k>-1)go(k,true);});
+
+function sideFit(){const sd=document.querySelector('.side');if(innerWidth<=700){sd.style.height='';return;}
+  const top=sd.getBoundingClientRect().top+scrollY;sd.style.height=Math.max(380,innerHeight-Math.max(10,top-scrollY)-14)+'px';}
+addEventListener('scroll',sideFit,{passive:true});addEventListener('resize',sideFit);
+function fit(){ sideFit(); // size the frame to the image inside the fixed stage
+  const s=D.steps[i],im=D.images[s.img],W=stage.clientWidth,H=stage.clientHeight;
+  const ar=im[1]/im[2];let w=W,h=W/ar;if(h>H){h=H;w=H*ar;}
+  frame.style.width=w+'px';frame.style.height=h+'px';
+  const ox=(W-w)/2,oy=(H-h)/2,z=s.zoom;
+  if(z){const sc=z.s;let tx=W/2-sc*(z.x/100)*w,ty=H/2-sc*(z.y/100)*h;
+    tx=Math.min(0,Math.max(W-sc*w,tx));ty=Math.min(0,Math.max(H-sc*h,ty));
+    frame.style.transform=`translate(${tx}px,${ty}px) scale(${sc})`;}
+  else frame.style.transform=`translate(${ox}px,${oy}px)`;
+  // overlays in frame space
+  if(s.ring){ring.hidden=false;const r=s.ring.r/100*w*2;Object.assign(ring.style,{left:s.ring.x+'%',top:s.ring.y+'%',width:r+'px',height:r+'px'});}else ring.hidden=true;
+  if(s.band){band.hidden=false;Object.assign(band.style,{left:s.band.x+'%',top:s.band.y+'%',width:s.band.w+'%',height:s.band.h+'%'});}else band.hidden=true;
+  const ms=$('marks');ms.innerHTML=(s.marks||[]).concat(s.n?(s.more||[]).map(m=>({n:s.n,x:m.x,y:m.y})):[]).map(m=>{const mx=Math.min(100-1500/w,Math.max(1500/w,m.x)),my=Math.min(100-1500/h,Math.max(1500/h,m.y));return `<span class="mark" style="left:${mx}%;top:${my}%">${m.n}</span>`;}).join('');
+  if(s.mark&&s.n){mark.hidden=false;mark.textContent=s.n;
+    const mx=Math.min(100-1500/w,Math.max(1500/w,s.mark.x)),my=Math.min(100-1500/h,Math.max(1500/h,s.mark.y));
+    mark.style.left=mx+'%';mark.style.top=my+'%';}else mark.hidden=true;
+}
+
+function card(){
+  const s=D.steps[i],st=D.stops[stopIdx(s.stop)],hide=$('practice').checked&&s.n&&!revealed;
+  let h=`<p class="stopname">Stop ${stopIdx(s.stop)} &middot; ${esc(st.name)}</p><div class="head">`;
+  if(s.n)h+=`<span class="num" aria-label="Packet box ${s.n}">${s.n}</span>`;
+  h+= hide?`<h2 id="cardtitle">Name number ${s.n}</h2>`:`<h2 id="cardtitle">${esc(s.name)}</h2>`;
+  h+='</div>';
+  if(hide){h+=`<p class="lead">Say it or write it first, then check.</p><button type="button" class="reveal" id="reveal">Show the name and facts</button>`;}
+  else{
+    if(s.lead)h+=`<p class="lead">${md(s.lead)}</p>`;
+    if(s.list)h+='<ul>'+s.list.map(x=>`<li>${md(x)}</li>`).join('')+'</ul>';
+    if(s.checks)h+=s.checks.map((g,gi)=>`<fieldset class="chk"><legend>${esc(g[0])}</legend>`+g[1].map((c,ci)=>`<label for="c${gi}-${ci}"><input type="checkbox" id="c${gi}-${ci}"><span>${md(c)}</span></label>`).join('')+'</fieldset>').join('')+'<p class="write" id="chkcount" aria-live="polite"></p>';
+    if(s.marks)h+='<dl>'+s.marks.filter((m,k,a)=>a.findIndex(x=>x.n===m.n)===k).map(m=>`<dt>${m.n}</dt><dd>${$('practice').checked?'Name it':esc(m.name)}</dd>`).join('')+'</dl>';
+    if(s.rows)h+='<dl>'+s.rows.map(r=>`<dt>${md(r[0])}</dt><dd>${md(r[1])}</dd>`).join('')+'</dl>';
+    if(s.n)h+=`<p class="write">Write it in packet box ${s.n}.</p>`;
+    if(s.write)h+=`<p class="write">${md(s.write)}</p>`;
+  }
+  if(s.note)h+=`<p class="tnote"><b>Teaching note.</b> ${md(s.note)}</p>`;
+  $('card').innerHTML=h;
+  if(s.checks){const all=[...document.querySelectorAll('.chk input')],upd=()=>{const n=all.filter(x=>x.checked).length;$('chkcount').textContent=`${n} of ${all.length} checked.`+(n===all.length?' Nice work.':' Add anything missing in a second color.');};all.forEach(x=>x.addEventListener('change',upd));upd();}
+  const rv=$('reveal');if(rv)rv.addEventListener('click',()=>{revealed=true;card();$('cardtitle').focus();});
+}
+
+function go(k,focusCard){
+  if(k<0||k>=D.steps.length)return;
+  const prev=D.steps[i];i=k;revealed=false;const s=D.steps[i],im=D.images[s.img];
+  if(curImg!==s.img){
+    const swap=()=>{img.src=D.dir+'/'+im[0];img.alt=im[3];curImg=s.img;fit();frame.style.opacity=1;};
+    if(curImg&&!reduce()){frame.style.opacity=0;setTimeout(swap,300);}else swap();
+  } else fit();
+  card();
+  $('back').disabled=i===0;$('next').textContent=i===D.steps.length-1?'Back to start':'Next';
+  $('count').textContent=`Step ${i+1} of ${D.steps.length}`;
+  $('barfill').style.width=((i+1)/D.steps.length*100)+'%';
+  const cur=stopIdx(s.stop);
+  document.querySelectorAll('#route button').forEach((b,k2)=>{if(k2===cur)b.setAttribute('aria-current','step');else b.removeAttribute('aria-current');b.classList.toggle('done',k2<cur);});
+  if(location.hash!=='#'+(i+1))history.replaceState(null,'','#'+(i+1));
+  if(focusCard)$('cardtitle').focus();
+}
+
+$('next').addEventListener('click',()=>go(i===D.steps.length-1?0:i+1));
+$('back').addEventListener('click',()=>go(i-1));
+$('practice').addEventListener('change',()=>{revealed=false;card();});
+$('teach').addEventListener('change',e=>document.body.classList.toggle('teach',e.target.checked));
+document.addEventListener('keydown',e=>{
+  if(e.target.matches('input,textarea,select'))return;
+  if(e.key==='ArrowRight'||e.key==='PageDown'){e.preventDefault();go(i+1);}
+  else if(e.key==='ArrowLeft'||e.key==='PageUp'){e.preventDefault();go(i-1);}
+});
+new ResizeObserver(()=>fit()).observe(stage);
+addEventListener('hashchange',()=>{const n=parseInt(location.hash.slice(1),10);if(n>0&&n<=D.steps.length&&n-1!==i)go(n-1);});
+const h=parseInt(location.hash.slice(1),10);
+go(h>0&&h<=D.steps.length?h-1:0);
+}
+</script>
+<script>
+{const k='bio004-calm',c=document.getElementById('calm');let on=false;try{on=localStorage.getItem(k)==='1';}catch(e){}
+const set=v=>{document.body.classList.toggle('calm',v);c.checked=v;try{localStorage.setItem(k,v?'1':'0');}catch(e){}};set(on);c.addEventListener('change',()=>set(c.checked));}
+</script>
+<script>
+(function(){var ID='walk-l02-cell';function s(){try{parent.postMessage({type:'resize',id:ID,height:document.documentElement.scrollHeight},'*');}catch(e){}}
+window.addEventListener('load',s);window.addEventListener('resize',s);if(window.ResizeObserver)new ResizeObserver(s).observe(document.body);})();
+</script>
+</body>
+</html>

@@ -238,7 +238,7 @@ STEPS_BODY = [{'stop': 'simple',
   'n': 21,
   'img': 'cart',
   'name': 'Compact bone',
-  'mark': {'x': 55.6, 'y': 54.6},
+  'mark': {'x': 53.4, 'y': 52.6},
   'zoom': {'x': 73, 'y': 76, 's': 2.0},
   'rows': [['Look:', 'Hard calcified matrix in rings around a central canal; osteocytes in lacunae'],
            ['Job:', 'Supports, protects, stores calcium, houses blood formation'],
@@ -323,3 +323,7 @@ OUTRO = [
 ]
 
 STEPS = INTRO + STEPS_BODY + OUTRO
+
+# on screen, the cartilage and bone picture comes up twice so the numbers do not crowd
+WALK_IMAGES = {"cart2": IMAGES["cart"]}
+WALK_MARKS = {n: {"img": "cart2"} for n in range(22, 29)}
