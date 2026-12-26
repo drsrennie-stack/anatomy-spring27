@@ -35,7 +35,7 @@ Gold #C9A14A is used only for decorative lines.
 
 ## 4. Keyboard navigation flow
 
-Tabbed through in Chromium: skip link, Calm mode, dates link, phone, email, second dates link, six questions. Order matches the page. The question toggles are outside the closed answers, so hidden links are skipped until opened.
+Tabbed through in Chromium: skip link, Calm mode, dates link, phone, email, OpenStax link, second dates link, six questions. Order matches the page. The question toggles are outside the closed answers, so hidden links are skipped until opened.
 
 ## 5. Screen reader testing
 
