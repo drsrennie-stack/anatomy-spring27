@@ -58,3 +58,9 @@
    - Mastery Check and Practice Exam group questions by the five content modules, not by the Spring exam units, so they show no exam dates.
    - A few links still go to Fall pages: the quick-access page, the Fall competency packet PDF, the M3 lab packet PDF, Virtual Office and the study protocol.
 7. **Reviewer:** Claude, Dec 26, 2026. Dr. Rennie to review.
+
+## Update, Dec 26, 2026: plain zeros and icon contrast
+
+- **Plain zeros.** Atkinson Hyperlegible draws a slashed zero, and Dr. Rennie asked for plain zeros. Two digits-only font files, `fonts/plain-digits-400.ttf` and `fonts/plain-digits-700.ttf`, carry the digits 0 to 9 from Plus Jakarta Sans (unicode-range U+30-39, size-adjust 94%). They come first in the body font stack on 174 pages and in the syllabus PDF. All letters still use Atkinson Hyperlegible.
+- **Icon contrast.** The Digital Atlas globe tile (33 pages) and the recall-cards tile (39 concept video pages) had charcoal strokes on a charcoal tile, about 1.95:1. The strokes are now #F5F1E8, about 15:1, which passes 1.4.11 non-text contrast (3:1). A scan of every small SVG icon on 182 pages finds no remaining dark-on-dark icons. The items it still flags are QR codes and logos, which are drawn white with an outline.
+- **Not changed here:** course-map.html, course-sequence.html, instructor-sequence.html and the walk-* pages. Those are being built in other threads.
