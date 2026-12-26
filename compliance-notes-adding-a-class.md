@@ -2,8 +2,8 @@
 
 ## 1. Project
 
-- Project: Directions for students hoping to add BIO 004, Spring 2027
-- File covered: adding-bio004.html
+- Project: Directions for students hoping to add BIO 004 or BIO 005, Spring 2027
+- File covered: adding-a-class.html
 - Date: December 26, 2026
 
 ## 2. WCAG version and level
@@ -35,7 +35,7 @@ Gold #C9A14A is used only for decorative lines.
 
 ## 4. Keyboard navigation flow
 
-Tabbed through in Chromium: skip link, Calm mode, phone, email, dates link, six questions. Order matches the page. The question toggles are outside the closed answers, so hidden links are skipped until opened.
+Tabbed through in Chromium: skip link, Calm mode, dates link, phone, email, second dates link, six questions. Order matches the page. The question toggles are outside the closed answers, so hidden links are skipped until opened.
 
 ## 5. Screen reader testing
 
