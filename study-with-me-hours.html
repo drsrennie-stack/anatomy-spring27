@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Study With Me Hours, BIO 004</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Outfit:wght@200;300&family=Plus+Jakarta+Sans:wght@200;300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#FFFFFF; --ink:#1B1B1D; --soft:#5C5C61; --line:rgba(27,27,29,.10);
+    --card:#FFFFFF; --card-soft:#F4F4F5;
+    --terra:#8B3A2E; --terra-dark:#8B3A2E; --gold:#C9A14A; --red:#AD4D3F;
+    --navy:#1B1B1D; --slate:#4A4A4F;
+    --radius:12px; --shadow:0 8px 20px rgba(27,27,29,.10); --shadow-h:0 14px 30px rgba(27,27,29,.16);
+    --fd:'Plus Jakarta Sans',-apple-system,BlinkMacSystemFont,sans-serif;
+    --fe:'Plus Jakarta Sans',-apple-system,sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{scroll-behavior:smooth;color-scheme:light;}
+  body{font-family:var(--fd);background:var(--bg);color:var(--ink);line-height:1.5;-webkit-font-smoothing:antialiased;}
+  .skip{position:absolute;left:-999px;}
+  .skip:focus{left:12px;top:12px;background:var(--navy);color:#fff;padding:10px 14px;border-radius:6px;z-index:60;}
+  .site-header{background:#fff;padding:20px max(20px,5vw);box-shadow:0 2px 12px rgba(27,27,29,.06);}
+  .site-logo{display:inline-flex;align-items:center;gap:14px;text-decoration:none;max-width:1000px;}
+  .site-logo svg{height:48px;width:auto;display:block;}
+  .logo-title{font-family:var(--fd);font-size:1.5rem;font-weight:800;letter-spacing:-.02em;color:var(--ink);line-height:1;}
+  .logo-title .a{color:var(--terra);}
+  .logo-sub{font-family:var(--fe);font-size:.7rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--ink);opacity:.7;}
+  .wrap{max-width:1000px;margin:0 auto;padding:30px max(20px,5vw) 60px;}
+
+  .eyebrow{font-family:var(--fe);font-weight:700;font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;color:var(--terra);margin:0 0 8px;}
+  h1{font-size:clamp(2rem,4.5vw,2.9rem);font-weight:800;letter-spacing:-.02em;line-height:1.05;margin:0 0 10px;}
+  h1 .a{color:var(--terra);}
+  .lead{font-size:1.02rem;color:var(--soft);max-width:60ch;}
+  .lead b{color:var(--ink);}
+
+  .card{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);padding:22px 22px 20px;margin-top:22px;}
+  h2{font-size:1.15rem;font-weight:800;color:var(--ink);margin:0 0 4px;}
+  .card .sub{font-size:.9rem;color:var(--soft);margin:0 0 16px;}
+
+  .grid{display:grid;gap:14px;}
+  .g2{grid-template-columns:1fr 1fr;}
+  .g3{grid-template-columns:1fr 1fr 1fr;}
+  @media(max-width:640px){.g2,.g3{grid-template-columns:1fr;}}
+  .field{display:flex;flex-direction:column;gap:5px;}
+  .field label{font-family:var(--fe);font-weight:700;font-size:.68rem;letter-spacing:.06em;text-transform:uppercase;color:var(--terra);}
+  .field .req{color:var(--red);}
+  .field input,.field select{font:inherit;font-family:var(--fd);font-weight:600;color:var(--ink);background:var(--card-soft);border:2px solid transparent;border-radius:9px;padding:10px 12px;color-scheme:light;}
+  .field input:focus,.field select:focus{outline:none;border-color:var(--terra);background:#fff;}
+  .field .hint{font-family:var(--fe);font-size:.74rem;color:var(--soft);font-weight:400;}
+
+  .btn{font-family:var(--fd);font-weight:800;font-size:.95rem;border-radius:9px;padding:11px 20px;cursor:pointer;border:none;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;display:inline-flex;align-items:center;gap:8px;text-decoration:none;}
+  .btn-primary{background:var(--terra);color:#fff;}
+  .btn-primary:hover,.btn-primary:focus-visible{background:var(--terra-dark);transform:translateY(-2px);box-shadow:var(--shadow-h);outline:none;}
+  .btn-ghost{background:var(--slate);color:#fff;}
+  .btn-ghost:hover,.btn-ghost:focus-visible{background:#4A4A4F;transform:translateY(-2px);box-shadow:var(--shadow-h);outline:none;}
+  .btn:focus-visible{outline:3px solid var(--gold);outline-offset:3px;}
+  .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:6px;}
+
+  table{width:100%;border-collapse:collapse;margin-top:4px;}
+  th,td{text-align:left;padding:10px 10px;font-size:.9rem;vertical-align:top;}
+  thead th{font-family:var(--fe);font-weight:700;font-size:.66rem;letter-spacing:.06em;text-transform:uppercase;color:var(--soft);border-bottom:2px solid var(--line);}
+  tbody tr{border-bottom:1px solid var(--line);}
+  tbody td .tp{font-weight:800;}
+  .tp.host{color:var(--terra);} .tp.attend{color:var(--navy);} .tp.lab{color:#4A4A4F;} .tp.other{color:#7a4fa3;}
+  td a{color:var(--terra);font-weight:700;word-break:break-all;}
+  .hrs{font-weight:800;white-space:nowrap;}
+  .rm{background:none;border:none;color:var(--red);font-weight:800;cursor:pointer;font-size:.82rem;text-decoration:underline;}
+  .empty{color:var(--soft);font-style:normal;padding:18px 4px;font-weight:600;}
+
+  .totals{position:relative;overflow:hidden;background:
+      radial-gradient(130% 120% at 100% 0%, rgba(139,58,46,.14), rgba(139,58,46,0) 55%),
+      var(--card-soft);}
+  .tot-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:12px;margin-top:6px;}
+  @media(max-width:640px){.tot-grid{grid-template-columns:1fr 1fr;}}
+  .tot{background:#fff;border-radius:10px;padding:14px 16px;box-shadow:0 2px 8px rgba(27,27,29,.06);}
+  .tot .lbl{font-family:var(--fe);font-weight:700;font-size:.62rem;letter-spacing:.06em;text-transform:uppercase;color:var(--soft);}
+  .tot .big{font-size:1.7rem;font-weight:800;color:var(--ink);line-height:1.1;margin-top:4px;}
+  .tot .pts{font-size:.82rem;font-weight:700;color:var(--terra);margin-top:2px;}
+  .tot.grand{background:var(--navy);}
+  .tot.grand .lbl{color:#D4D4D8;} .tot.grand .big{color:#fff;} .tot.grand .pts{color:var(--gold);}
+  .rubric{font-family:var(--fe);font-size:.78rem;color:var(--soft);margin-top:14px;}
+  .hrs.capped{color:var(--terra);}
+  .capnote{font-family:var(--fe);font-weight:700;font-size:.64rem;color:var(--terra);white-space:nowrap;}
+  .progress-outer{background:#F4F4F5;border-radius:999px;height:16px;overflow:hidden;margin:10px 0 8px;}
+  .progress-bar{height:100%;width:0;border-radius:999px;background:linear-gradient(90deg,var(--terra),var(--gold));transition:width .3s ease;}
+  .reqline{font-size:.95rem;color:var(--ink);}
+  .reqline b{color:var(--terra);}
+
+  .note{background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);padding:16px 18px;margin-top:22px;font-size:.92rem;}
+  .note strong{color:var(--terra);}
+  .note ul{margin:8px 0 0;padding-left:1.1rem;}
+  .note li{margin:5px 0;}
+
+  footer{color:var(--soft);font-size:.85rem;margin-top:30px;text-align:center;}
+  footer b{color:var(--ink);}
+
+  /* print / save as PDF */
+  @media print{
+    .no-print{display:none !important;}
+    body{background:#fff;}
+    .site-header{box-shadow:none;padding:0 0 10px;}
+    .card,.note{box-shadow:none;border:1px solid #E5E5E7;break-inside:avoid;}
+    .wrap{padding:0 10px;}
+    a[href]:after{content:"";}
+  }
+  @media (prefers-reduced-motion: reduce){*{transition:none !important;}}
+</style>
+
+<style id="ls-brand">/* Launch Studio brand, Dec 21 picks: Outfit thin accent, Atkinson Hyperlegible body, white pages, Calm mode. No italics anywhere. */html,body{background:#FFFFFF!important}em,cite,dfn,address,var{font-style:normal}em{font-weight:700}h1{font-weight:800!important;letter-spacing:-.03em!important}h2{font-weight:700!important;letter-spacing:-.02em}body,body *:not(h1,h2,h3,h4,h5,h6,:is(h1,h2,h3,h4,h5,h6) *,code,pre,kbd,.ls-acc){font-family:"Atkinson Hyperlegible",Verdana,system-ui,sans-serif!important}.ls-acc{font-family:"Outfit",system-ui,sans-serif!important;font-weight:200!important;letter-spacing:-.01em!important;color:#8B3A2E}#ls-calm-bar{display:flex;justify-content:flex-end;padding:6px 14px 0;background:#FFFFFF}#ls-calm{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:6px 12px;background:#FFFFFF;color:#1B1B1D;border:1px solid #1B1B1D;border-radius:0;font:700 14px/1.2 "Atkinson Hyperlegible",Verdana,sans-serif;cursor:pointer}#ls-calm:hover{background:#1B1B1D;color:#FFFFFF}#ls-calm:focus-visible{outline:3px solid #8B3A2E;outline-offset:3px}#ls-calm[aria-pressed="true"]{background:#8B3A2E;border-color:#8B3A2E;color:#FFFFFF}html.ls-calm *,html.ls-calm *::before,html.ls-calm *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}html.ls-calm body p,html.ls-calm body li,html.ls-calm body td,html.ls-calm body dd,html.ls-calm body label,html.ls-calm body blockquote{line-height:1.9!important;letter-spacing:.012em!important;word-spacing:.08em!important}html.ls-calm .ls-optional{display:none!important}@media print{#ls-calm-bar{display:none!important}}</style><script id="ls-calm-init">try{if(localStorage.getItem("ls-calm")==="1")document.documentElement.classList.add("ls-calm")}catch(e){}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<div id="ls-calm-bar"><button type="button" id="ls-calm" aria-pressed="false">Calm mode: Off</button></div><script id="ls-calm-js">(function(){var b=document.getElementById("ls-calm"),h=document.documentElement;function set(on){h.classList.toggle("ls-calm",on);b.setAttribute("aria-pressed",on?"true":"false");b.textContent="Calm mode: "+(on?"On":"Off");try{localStorage.setItem("ls-calm",on?"1":"0")}catch(e){}document.querySelectorAll("video[autoplay]").forEach(function(v){if(on)v.pause()});}set(h.classList.contains("ls-calm"));b.addEventListener("click",function(){set(!h.classList.contains("ls-calm"))});})();</script>
+
+<header class="site-header">
+  <a href="index.html" class="site-logo" target="_top" aria-label="BIO 004 Human Anatomy, course home">
+    <svg viewBox="40 10 125 148" role="img" aria-hidden="true" focusable="false">
+      <g transform="translate(0,18)">
+        <g transform="translate(60,0) rotate(8 0 130)"><circle cx="0" cy="20" r="10" fill="#1B1B1D"/><path d="M 0,32 C -10,32 -16,36 -16,42 C -16,55 -13,68 -11,82 C -10,100 -12,118 -14,130 L 14,130 C 12,118 10,100 11,82 C 13,68 16,55 16,42 C 16,36 10,32 0,32 Z" fill="#1B1B1D"/></g>
+        <g transform="translate(100,0)"><circle cx="0" cy="10" r="11" fill="#8B3A2E"/><path d="M 0,22 C -11,22 -17,26 -17,34 C -17,52 -14,70 -12,86 C -11,108 -13,122 -15,132 L 15,132 C 13,122 11,108 12,86 C 14,70 17,52 17,34 C 17,26 11,22 0,22 Z" fill="#8B3A2E"/></g>
+        <g transform="translate(140,0) rotate(-8 0 130)"><circle cx="0" cy="20" r="10" fill="#C9A14A"/><path d="M 0,32 C -10,32 -16,36 -16,42 C -16,55 -13,68 -11,82 C -10,100 -12,118 -14,130 L 14,130 C 12,118 10,100 11,82 C 13,68 16,55 16,42 C 16,36 10,32 0,32 Z" fill="#C9A14A"/></g>
+      </g>
+    </svg>
+    <span><span class="logo-title">Human <span class="a">Anatomy</span></span><br><span class="logo-sub">BIO 004 &middot; Solano Community College</span></span>
+  </a>
+</header>
+
+<main id="main" class="wrap">
+  <p class="eyebrow">BIO 004 &middot; Study With Me</p>
+  <h1>My Study With Me <span class="a">Hours</span></h1>
+  <p class="lead">Scholar Points hours come from three kinds of work: <b>Study With Me</b> (hosting or attending, they count the same), <b>tutoring</b>, and <b>open lab</b>. Log each session as you do it, it <b>saves in your browser</b>. At the <b>end of every module</b>, click Save as PDF and upload it to the Canvas assignment. Do not save it all up for May. A Study With Me session only counts if it was on the schedule, I check. New for Spring 2027: completing <b>Bio101, How to Study Science</b> with a passing grade banks a one-time <b>20 hours</b>, see the Bio101 card below.</p>
+
+  <!-- YOUR INFO -->
+  <section class="card no-print" aria-labelledby="infoH">
+    <h2 id="infoH">Your info</h2>
+    <p class="sub">Saved on this device so you do not retype it.</p>
+    <div class="grid g3">
+      <div class="field"><label for="s-name">Full name <span class="req">*</span></label><input id="s-name" type="text" maxlength="70" placeholder="As on the class roster"></div>
+      <div class="field"><label for="s-email">Email</label><input id="s-email" type="email" maxlength="120" placeholder="you@solano.edu"></div>
+      <div class="field"><label for="s-term">Term <span class="req">*</span></label>
+        <select id="s-term">
+          <option value="full" selected>Spring semester (full term)</option>
+          <option value="summer">Summer session (8 weeks)</option>
+        </select>
+      </div>
+    </div>
+  </section>
+
+  <!-- ADD ENTRY -->
+  <section class="card no-print" aria-labelledby="addH">
+    <h2 id="addH">Add an entry</h2>
+    <p class="sub">Pick the type, the date, and your start and end time. Hours calculate automatically.</p>
+    <div class="grid g3">
+      <div class="field">
+        <label for="e-type">Type <span class="req">*</span></label>
+        <select id="e-type">
+          <option value="host">Study With Me, hosted</option>
+          <option value="attend" selected>Study With Me, attended</option>
+          <option value="tutor">Tutoring, given or received</option>
+          <option value="lab">Open lab</option>
+          <option value="other">Something else (logged, does not count)</option>
+        </select>
+      </div>
+      <div class="field"><label for="e-date">Date <span class="req">*</span></label><input id="e-date" type="date"></div>
+      <div class="field"><label for="e-topic" id="e-topic-lbl">Topic</label><input id="e-topic" type="text" maxlength="70" placeholder="e.g. Skull and spine"></div>
+    </div>
+    <div class="grid g3" style="margin-top:14px;">
+      <div class="field"><label for="e-from">Start time <span class="req">*</span></label><input id="e-from" type="time"></div>
+      <div class="field"><label for="e-to">End time <span class="req">*</span></label><input id="e-to" type="time"></div>
+      <div class="field"><label for="e-link" id="e-link-lbl">Link (recording or session)</label><input id="e-link" type="url" maxlength="400" placeholder="https://..."><span class="hint" id="e-link-hint">Paste your recording or meeting link so it can be verified.</span></div>
+    </div>
+    <div class="field" id="e-att-wrap" style="margin-top:14px;display:none;">
+      <label for="e-link2">Attendance report link (hosts)</label>
+      <input id="e-link2" type="url" maxlength="400" placeholder="https://... your Zoom usage / attendance report">
+      <span class="hint">Hosts: the Zoom usage report showing who joined and for how long. This proves you ran it.</span>
+    </div>
+    <div id="e-bonus-wrap" style="margin-top:14px;display:none;">
+      <label for="e-bonus" style="display:flex;align-items:flex-start;gap:9px;font-weight:700;cursor:pointer;font-size:.92rem;">
+        <input type="checkbox" id="e-bonus" style="width:18px;height:18px;margin-top:2px;accent-color:var(--gold);flex:none;">
+        <span>Bonus Week session</span>
+      </label>
+      <span class="hint" style="font-family:var(--fe);font-size:.74rem;color:var(--soft);">Only when Dr. Rennie has announced a Bonus Week. Hosts earn +1 bonus point per hour, attendees +0.5, and the Study With Me cap rises to 5 hours that week.</span>
+    </div>
+    <p class="dlg-err" id="addErr" role="alert" style="color:var(--red);font-weight:700;font-size:.86rem;min-height:1em;margin:10px 0 0;"></p>
+    <div class="actions"><button type="button" class="btn btn-primary" id="addBtn">Add to my log</button></div>
+  </section>
+
+  <!-- BIO101 ONE-TIME CREDIT -->
+  <section class="card" aria-labelledby="bioH">
+    <h2 id="bioH">Bio101 credit, one time</h2>
+    <p class="sub">Bio101, How to Study Science, is a half unit online Solano course, see the Spring 2027 class schedule for its dates and CRN. Pass it with a P or a C or above and it banks a one-time <strong>20 hours</strong> toward your 36. Weekly caps do not apply to it, and 20 is the most it can add.</p>
+    <label for="bio101Chk" style="display:flex;align-items:flex-start;gap:10px;font-weight:700;cursor:pointer;">
+      <input type="checkbox" id="bio101Chk" style="width:20px;height:20px;margin-top:2px;accent-color:var(--terra);flex:none;">
+      <span>I completed Bio101 with a passing grade, a P or a C or above</span>
+    </label>
+    <p class="hint" style="font-family:var(--fe);font-size:.78rem;color:var(--soft);margin:8px 0 0;">To make it official, the Bio101 professor of record emails Dr. Rennie directly confirming you completed the course with a passing score. This box puts it on your log sheet; the 20 hours are final once that email arrives.</p>
+  </section>
+
+  <!-- LOG -->
+  <section class="card" aria-labelledby="logH">
+    <h2 id="logH">My log</h2>
+    <p class="sub" id="logSub">Nothing logged yet.</p>
+    <div style="overflow-x:auto;">
+      <table>
+        <thead><tr><th>Type</th><th>Date</th><th>Topic</th><th>Time</th><th>Hours</th><th>Link</th><th class="no-print"></th></tr></thead>
+        <tbody id="logBody"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- WEEKLY SUMMARY -->
+  <section class="card" aria-labelledby="wkH">
+    <h2 id="wkH">Weekly summary</h2>
+    <p class="sub" id="wkSub">Hours per week.</p>
+    <div style="overflow-x:auto;">
+      <table>
+        <thead><tr><th>Week of</th><th>Study With Me</th><th>Tutoring</th><th>Open lab</th><th>Not counted</th><th>Logged</th><th>Banked</th></tr></thead>
+        <tbody id="wkBody"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- TOTALS -->
+  <section class="card totals" aria-labelledby="totH">
+    <h2 id="totH">My totals</h2>
+    <div class="tot-grid">
+      <div class="tot"><div class="lbl">Study With Me</div><div class="big" id="t-swm-h">0.00</div><div class="pts" id="t-swm-p">0 banked</div></div>
+      <div class="tot"><div class="lbl">Tutoring</div><div class="big" id="t-tutor-h">0.00</div><div class="pts" id="t-tutor-p">0 banked</div></div>
+      <div class="tot"><div class="lbl">Open lab</div><div class="big" id="t-lab-h">0.00</div><div class="pts" id="t-lab-p">0 banked</div></div>
+      <div class="tot"><div class="lbl">Not counted</div><div class="big" id="t-other-h">0.00</div><div class="pts" id="t-other-p">0 banked</div></div>
+      <div class="tot"><div class="lbl">Bio101</div><div class="big" id="t-bio-h">0</div><div class="pts" id="t-bio-p">not claimed</div></div>
+      <div class="tot"><div class="lbl">Bonus Week</div><div class="big" id="t-bonus-h">0.00</div><div class="pts" id="t-bonus-p">bonus points</div></div>
+      <div class="tot grand"><div class="lbl">Banked total</div><div class="big" id="t-all-h">0.00</div><div class="pts" id="t-all-p">of 36</div></div>
+    </div>
+    <p class="rubric" id="rubricLine"></p>
+  </section>
+
+  <!-- REQUIREMENT PROGRESS -->
+  <section class="card" aria-labelledby="reqH">
+    <h2 id="reqH">Requirement progress</h2>
+    <p class="sub" id="reqSub"></p>
+    <div class="progress-outer" role="progressbar" aria-labelledby="reqH"><div class="progress-bar" id="reqBar"></div></div>
+    <p class="reqline" id="reqLine"></p>
+  </section>
+
+  <div class="note no-print">
+    <strong>How to turn this in</strong>
+    <ul>
+      <li>Add entries as you go, they save in this browser automatically.</li>
+      <li>At the <strong>end of every module</strong>, click <strong>Save as PDF</strong> below and upload the PDF to that module's Canvas assignment. Five submissions across the term, not one in May.</li>
+      <li>Open lab is verified by your sign-in when you arrive, so no link is needed.</li>
+      <li>Tutoring counts whether you gave it or received it, at the ASTC or peer to peer. Name who it was with.</li>
+      <li>A Study With Me session only counts if it was on the schedule. I compare your links against it.</li>
+      <li>Anything logged as "something else" stays in your record but does not bank toward the 36.</li>
+      <li><strong>Bio101</strong> is a one-time 20 hours, checked off on this sheet. It becomes final when the Bio101 professor of record emails me that you completed the course with a passing score.</li>
+      <li><strong>Bonus Weeks</strong> happen when I announce them. Check the Bonus Week box on those sessions: hosts earn +1 bonus point per hour, attendees +0.5, the Study With Me cap rises to 5 hours that week, and the bonus points stack on top of your banked hours.</li>
+    </ul>
+  </div>
+
+  <div class="actions no-print" style="margin-top:22px;">
+    <button type="button" class="btn btn-primary" id="printBtn">Save as PDF (Print)</button>
+    <button type="button" class="btn btn-ghost" id="backupBtn">Download a backup</button>
+  </div>
+
+  <footer><b>Dr. Sharilyn Rennie</b> &middot; BIO 004 Human Anatomy &middot; Solano Community College</footer>
+</main>
+
+<script>
+/* ============ RULES, Dr. Rennie can change these ============
+   Scholar Points hours come from THREE kinds of work. Hosting and
+   attending a Study With Me session are the same kind.
+
+     swm    Study With Me, hosted or attended
+     tutor  Tutoring, given or received
+     lab    Open lab
+
+   weeklyCapPerKind  most hours of ANY ONE KIND that bank in a week
+   termCapPerKind    most hours of ANY ONE KIND that bank all term
+   required          total banked hours needed
+
+   Students are welcome to keep going past a cap, it just stops
+   adding to the total. 'other' is logged for their own record and
+   banks nothing.
+
+   Bio101 (How to Study Science, Spring 2027) is separate from the
+   three kinds: a one-time 20-hour credit via the checkbox card,
+   exempt from both caps, verified by email from the Bio101
+   professor of record.
+============================================================= */
+const TERMS = {
+  summer: { label: "Summer (8 weeks)",         weeks: 8,  weeklyCapPerKind: 9, termCapPerKind: 20, required: 36 },
+  full:   { label: "Full semester (17 weeks)", weeks: 17, weeklyCapPerKind: 3, termCapPerKind: 20, required: 36 }
+};
+/* Which of the three kinds each entry type belongs to. */
+const KIND = { host:"swm", attend:"swm", tutor:"tutor", lab:"lab", other:null };
+const KIND_LABEL = { swm:"Study With Me", tutor:"Tutoring", lab:"Open lab" };
+const KINDS = ["swm","tutor","lab"];
+/* ============================================================ */
+
+const $ = s => document.querySelector(s);
+const KEY = "swm_hours_v1";
+const TYPES = { host:"SWM hosted", attend:"SWM attended", tutor:"Tutoring", lab:"Open lab", other:"Not counted" };
+let state = { name:"", email:"", term:"", bio101:false, entries:[] };
+
+function load(){ try{ const s = JSON.parse(localStorage.getItem(KEY)); if(s) state = Object.assign(state, s); }catch(e){} }
+function save(){ try{ localStorage.setItem(KEY, JSON.stringify(state)); }catch(e){} }
+
+function esc(s){ return String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c])); }
+function hoursBetween(f,t){
+  if(!f||!t) return 0;
+  const [fh,fm]=f.split(":").map(Number), [th,tm]=t.split(":").map(Number);
+  let mins = (th*60+tm) - (fh*60+fm);
+  if(mins < 0) mins += 24*60;         // crossed midnight
+  return Math.round((mins/60)*100)/100;
+}
+function fmtDate(d){ if(!d) return ""; const x=new Date(d+"T00:00:00"); return x.toLocaleDateString(undefined,{weekday:"short",month:"short",day:"numeric"}); }
+function fmtTime(t){ if(!t) return ""; let [h,m]=t.split(":").map(Number); const ap=h>=12?"PM":"AM"; h=((h+11)%12)+1; return h+":"+String(m).padStart(2,"0")+" "+ap; }
+function weekStartYmd(dateStr){ const d=new Date(dateStr+"T00:00:00"); d.setDate(d.getDate()-d.getDay()); return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0"); }
+
+/* ---- info fields ---- */
+["name","email"].forEach(k=>{
+  const el = $("#s-"+k);
+  el.value = state[k] || "";
+  el.addEventListener("input", ()=>{ state[k]=el.value; save(); });
+});
+const termEl = $("#s-term");
+termEl.value = TERMS[state.term] ? state.term : "summer";
+state.term = termEl.value;
+termEl.addEventListener("change", ()=>{ state.term = termEl.value; save(); render(); });
+
+/* ---- Bio101 one-time credit ---- */
+const bioEl = $("#bio101Chk");
+bioEl.addEventListener("change", ()=>{ state.bio101 = bioEl.checked; save(); render(); });
+
+/* ---- type-driven labels ---- */
+function syncTypeUI(){
+  const t = $("#e-type").value;
+  const isLab = t==="lab", isOther = t==="other";
+  $("#e-topic-lbl").textContent = isLab ? "Note (optional)" : (isOther ? "Activity" : "Topic");
+  $("#e-topic").placeholder = isLab ? "e.g. Fairfield open lab" : (isOther ? "e.g. AI tutor session, lab clean up" : "e.g. Skull and spine");
+  $("#e-link-lbl").textContent = isLab ? "Link (not needed for open lab)" : (isOther ? "Link (optional)" : (t==="host" ? "Recording link" : "Recording or session link"));
+  $("#e-link-hint").textContent = isLab ? "Open lab is verified by your sign-in, no link needed." : (isOther ? "Optional. Add a link or note if you have one." : "Paste your link so it can be verified.");
+  $("#e-att-wrap").style.display = (t==="host") ? "flex" : "none";
+  $("#e-bonus-wrap").style.display = (t==="host"||t==="attend") ? "block" : "none";
+}
+$("#e-type").addEventListener("change", syncTypeUI);
+syncTypeUI();
+
+/* ---- add entry ---- */
+$("#addBtn").addEventListener("click", ()=>{
+  const type=$("#e-type").value, date=$("#e-date").value, topic=$("#e-topic").value.trim();
+  const from=$("#e-from").value, to=$("#e-to").value, link=$("#e-link").value.trim(), link2=$("#e-link2").value.trim();
+  const err=$("#addErr"); err.textContent="";
+  if(!date || !from || !to){ err.textContent="Please add a date, start time, and end time."; return; }
+  const hrs = hoursBetween(from,to);
+  if(hrs <= 0){ err.textContent="End time must be after start time."; return; }
+  if(type!=="lab" && type!=="other" && !link){ err.textContent="Paste your recording or session link so it can be verified."; return; }
+  if(type==="other" && !topic){ err.textContent="Name the activity, for example AI tutor session or lab clean up."; return; }
+  var bonus = (type==="host"||type==="attend") && $("#e-bonus").checked;
+  state.entries.push({ id:Date.now()+"-"+Math.random().toString(36).slice(2,6), type, date, topic, from, to, link, link2, bonus:bonus });
+  $("#e-bonus").checked = false;
+  state.entries.sort((a,b)=> (a.date+a.from).localeCompare(b.date+b.from));
+  save(); render();
+  $("#e-topic").value=""; $("#e-link").value=""; $("#e-link2").value=""; $("#e-from").value=""; $("#e-to").value="";
+  $("#e-date").focus();
+});
+
+function removeEntry(id){ state.entries = state.entries.filter(e=>e.id!==id); save(); render(); }
+
+/* ---- render ---- */
+function render(){
+  const body=$("#logBody"); const n=state.entries.length;
+  $("#logSub").textContent = n ? (n + (n===1?" entry logged.":" entries logged.")) : "Nothing logged yet. Add your first above.";
+  if(!n){ body.innerHTML = '<tr><td colspan="7" class="empty">No entries yet.</td></tr>'; }
+  else {
+    body.innerHTML = state.entries.map(e=>{
+      const hrs = hoursBetween(e.from,e.to);
+      let linkCell;
+      if(e.type==="host"){
+        const p=[];
+        if(e.link) p.push('<a href="'+esc(e.link)+'" target="_blank" rel="noopener">recording</a>');
+        if(e.link2) p.push('<a href="'+esc(e.link2)+'" target="_blank" rel="noopener">attendance</a>');
+        linkCell = p.length ? p.join(' &middot; ') : '<span style="color:var(--soft)">, </span>';
+      } else {
+        linkCell = e.link ? '<a href="'+esc(e.link)+'" target="_blank" rel="noopener">open link</a>' : '<span style="color:var(--soft)">, </span>';
+      }
+      return '<tr>'+
+        '<td><span class="tp '+e.type+'">'+TYPES[e.type]+'</span>'+(e.bonus?' <span style="color:var(--gold);font-weight:800;font-size:.78rem">+BONUS</span>':'')+'</td>'+
+        '<td>'+esc(fmtDate(e.date))+'</td>'+
+        '<td>'+esc(e.topic||"")+'</td>'+
+        '<td>'+esc(fmtTime(e.from))+' &ndash; '+esc(fmtTime(e.to))+'</td>'+
+        '<td class="hrs">'+hrs.toFixed(2)+'</td>'+
+        '<td>'+linkCell+'</td>'+
+        '<td class="no-print"><button type="button" class="rm" data-rm="'+e.id+'">Remove</button></td>'+
+      '</tr>';
+    }).join("");
+    body.querySelectorAll("[data-rm]").forEach(b=> b.addEventListener("click", ()=>removeEntry(b.getAttribute("data-rm"))));
+  }
+  // Weekly summary. Two caps, both PER KIND, applied in order:
+  //   1. no more than weeklyCapPerKind hours of one kind bank in a week
+  //   2. no more than termCapPerKind hours of one kind bank all term
+  const term = TERMS[state.term] || TERMS.full;
+  const wcap = term.weeklyCapPerKind, tcap = term.termCapPerKind;
+  const weeks = {};
+  state.entries.forEach(e=>{ const wk=weekStartYmd(e.date); (weeks[wk]=weeks[wk]||[]).push(e); });
+  const wkKeys = Object.keys(weeks).sort();
+
+  const termBanked = { swm:0, tutor:0, lab:0 };   // running per-kind bank
+  let bankedTotal = 0, loggedTotal = 0, weeklyClipped = false, termClipped = false;
+  let bonusTotal = 0;                              // Bonus Week points, on top of hours
+
+  const rows = wkKeys.map(k=>{
+    const list = weeks[k].slice().sort((a,b)=> a.from.localeCompare(b.from));
+    const raw = { swm:0, tutor:0, lab:0 };
+    let other = 0;
+    list.forEach(e=>{ const h=hoursBetween(e.from,e.to); const kind=KIND[e.type];
+      if(kind) raw[kind]+=h; else other+=h;
+    });
+    const logged = raw.swm + raw.tutor + raw.lab + other;
+    /* Bonus Week: any bonus-flagged SWM entry lifts this week's SWM cap
+       to 5 hours, and pays +1/hour hosted, +0.5/hour attended, on up to
+       5 bonus hours in the week. */
+    const hasBonus = list.some(e=> e.bonus && KIND[e.type]==="swm");
+    const capFor = kd => (kd==="swm" && hasBonus) ? Math.max(wcap, 5) : wcap;
+    let weekBonus = 0, bonusHrsUsed = 0;
+    if (hasBonus) {
+      list.forEach(e=>{
+        if (!e.bonus || KIND[e.type]!=="swm") return;
+        const h = hoursBetween(e.from,e.to);
+        const take = Math.max(0, Math.min(h, 5 - bonusHrsUsed));
+        if (take > 0) { weekBonus += take * (e.type==="host" ? 1 : 0.5); bonusHrsUsed += take; }
+      });
+      weekBonus = Math.round(weekBonus*100)/100;
+    }
+    let weekBanked = 0;
+    KINDS.forEach(kd=>{
+      const afterWeekly = Math.min(raw[kd], capFor(kd));
+      if(afterWeekly < raw[kd] - 0.001) weeklyClipped = true;
+      const room = Math.max(0, tcap - termBanked[kd]);
+      const b = Math.min(afterWeekly, room);
+      if(b < afterWeekly - 0.001) termClipped = true;
+      termBanked[kd] += b; weekBanked += b;
+    });
+    bankedTotal += weekBanked; loggedTotal += logged; bonusTotal += weekBonus;
+    const capped = weekBanked < logged - 0.001;
+    return '<tr><td><b>'+esc(fmtDate(k))+'</b>'+(hasBonus?' <span class="capnote" style="color:var(--gold)">BONUS WK</span>':'')+'</td>'+
+      '<td>'+raw.swm.toFixed(2)+'</td><td>'+raw.tutor.toFixed(2)+'</td><td>'+raw.lab.toFixed(2)+'</td>'+
+      '<td>'+other.toFixed(2)+'</td>'+
+      '<td>'+logged.toFixed(2)+'</td>'+
+      '<td class="hrs'+(capped?' capped':'')+'">'+weekBanked.toFixed(2)+
+      (weekBonus>0?' <span class="capnote" style="color:var(--gold)">+'+weekBonus.toFixed(2)+' bonus</span>':'')+
+      (capped?' <span class="capnote">cap '+capFor("swm")+' swm</span>':'')+'</td></tr>';
+  });
+  const wkBody=$("#wkBody");
+  wkBody.innerHTML = wkKeys.length ? rows.join("") : '<tr><td colspan="7" class="empty">No entries yet.</td></tr>';
+  $("#wkSub").textContent = "Up to " + wcap + " hours a week bank from each kind, and up to " + tcap +
+    " hours all term from each kind. Log more if you like, and please do. Past a cap it just stops adding to the 36." +
+    (state.bio101 ? " Your Bio101 credit is not part of the weekly table, it shows in your totals." : "");
+
+  // Bio101 one-time credit: 20 hours, flat, exempt from the weekly and
+  // per-kind caps because it is a single award, 20 is its own maximum.
+  bioEl.checked = !!state.bio101;
+  const bioBank = state.bio101 ? 20 : 0;
+  bankedTotal += bioBank;
+  // Bonus Week points ride on top of the hour caps: that is the point.
+  bankedTotal += bonusTotal;
+
+  // requirement progress
+  const required = term.required;
+  const prog = Math.min(bankedTotal, required);
+  const pct = required>0 ? Math.round((prog/required)*100) : 0;
+  $("#reqBar").style.width = Math.min(100,pct) + "%";
+  $("#reqSub").textContent = term.label + ", " + required + " banked hours for the full +2%. Up to " + wcap +
+    " hours a week and " + tcap + " hours all term from any one kind. Bio101 adds a one-time 20 on top of that. 25 of the 36 also unlocks the +1% if your exam average is above 80%.";
+  const remaining = Math.max(0, Math.round((required - bankedTotal)*100)/100);
+  const parts = [];
+  KINDS.forEach(kd=>{ parts.push(KIND_LABEL[kd] + " " + termBanked[kd].toFixed(2) + "/" + tcap); });
+  parts.push("Bio101 " + bioBank + "/20");
+  if (bonusTotal > 0) parts.push("Bonus Week +" + bonusTotal.toFixed(2));
+  $("#reqLine").innerHTML = "<b>" + bankedTotal.toFixed(2) + " of " + required + " hours banked</b> (" + pct + "%). " +
+    (remaining>0 ? (remaining.toFixed(2) + " to go. ") : "That is the full +2%, nice work. ") +
+    (bankedTotal >= 25 ? "You have also passed 25 hours, so the +1% is open to you if your exam average finishes above 80%. " : "") +
+    "By kind: " + parts.join(", ") + "." +
+    (weeklyClipped || termClipped
+      ? (" You have logged " + loggedTotal.toFixed(2) + " hours in total. Anything over a cap stays on your record and is worth doing, it just does not add to the 36.")
+      : "");
+
+  // totals
+  const sum = { swm:0, tutor:0, lab:0, other:0 };
+  state.entries.forEach(e=>{ const kd=KIND[e.type]; sum[kd || "other"] += hoursBetween(e.from,e.to); });
+  const set=(h,p,logged,banked)=>{ $(h).textContent=logged.toFixed(2); $(p).textContent=banked.toFixed(2)+" banked"; };
+  set("#t-swm-h","#t-swm-p",sum.swm,termBanked.swm);
+  set("#t-tutor-h","#t-tutor-p",sum.tutor,termBanked.tutor);
+  set("#t-lab-h","#t-lab-p",sum.lab,termBanked.lab);
+  $("#t-other-h").textContent = sum.other.toFixed(2);
+  $("#t-other-p").textContent = "not counted";
+  $("#t-bio-h").textContent = state.bio101 ? "20.00" : "0.00";
+  $("#t-bio-p").textContent = state.bio101 ? "banked, one time" : "not claimed";
+  $("#t-bonus-h").textContent = bonusTotal.toFixed(2);
+  $("#t-bonus-p").textContent = bonusTotal > 0 ? "host +1/hr, attend +0.5/hr" : "bonus points";
+  $("#t-all-h").textContent = bankedTotal.toFixed(2);
+  $("#t-all-p").textContent = "of " + required;
+  $("#rubricLine").textContent = "Every hour counts the same, whether you hosted it, attended it, gave the tutoring or "
+    + "received it. The big number on each tile is what you logged; the line under it is what has banked after the caps. "
+    + "Anything past a cap is still worth doing, it just stops adding to the 36.";
+}
+
+/* ---- buttons ---- */
+$("#printBtn").addEventListener("click", ()=> window.print());
+$("#backupBtn").addEventListener("click", ()=>{
+  const blob = new Blob([JSON.stringify(state,null,2)], {type:"application/json"});
+  const a=document.createElement("a"); a.href=URL.createObjectURL(blob);
+  a.download="study-with-me-hours-backup.json"; a.click(); URL.revokeObjectURL(a.href);
+});
+
+load(); render();
+</script>
+
+<!-- iframe height-sender -->
+<script>
+(function(){function s(){parent.postMessage({type:"setHeight",id:"study-with-me-hours",height:(window.BIO004_CONTENT_HEIGHT ? window.BIO004_CONTENT_HEIGHT() : document.body.scrollHeight)},"*");}
+window.addEventListener("load",s);window.addEventListener("resize",s);if(window.ResizeObserver)new ResizeObserver(s).observe(document.body);})();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Course Competencies &middot; BIO 004 Human Anatomy &middot; Spring 2027</title>
+<meta name="description" content="All 193 BIO 004 competencies, exactly as printed in the Spring 2027 Competency Packet, as an online checklist.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Outfit:wght@200;300&family=Plus+Jakarta+Sans:wght@200;300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* ============================================================
+   COURSE COMPETENCIES, ONLINE (Spring 2027 rebuild)
+   The Competency Packet PDF students were handed in class, in the
+   browser: the same 193 numbers, names, wording and LECTURE / LAB
+   tags. Content comes from bio004-competency-packet-data.js, which
+   is built straight from the PDF. Ticks persist in this browser only.
+   Site brand: navy #141416, maroon #8B3A2E, gold #D9BC82,
+   white cards on off-white lifted by shadow only (no borders,
+   no accent bars). Plus Jakarta Sans with Plus Jakarta Sans eyebrows.
+   No serif, no italics.
+   ============================================================ */
+  :root{
+    --ink:#141416; --ink-soft:#4A4A4F; --maroon:#8B3A2E; --maroon-dark:#6F2D23;
+    --gold:#D9BC82; --straw:#D9BC82; --mist:#F4F4F5;
+    --line:#E5E5E7; --page:#FFFFFF; --card:#FFFFFF;
+    --shadow:0 1px 3px rgba(20,20,22,.08);
+    --shadow-hover:0 8px 16px rgba(20,20,22,.10);
+    --f:'Plus Jakarta Sans',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+    --fe:'Plus Jakarta Sans',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion:reduce){ html{scroll-behavior:auto} *{transition:none !important} }
+  html,body{margin:0}
+  body{background:var(--page);color:var(--ink);font-family:var(--f);line-height:1.55;font-size:16.5px}
+  em,i{font-style:normal}
+  [hidden]{display:none !important}
+  .skip{position:absolute;left:-9999px}
+  .skip:focus{left:12px;top:12px;background:var(--card);padding:10px 14px;border-radius:6px;z-index:20;outline:3px solid var(--ink)}
+  a{color:var(--maroon)}
+  a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--maroon);outline-offset:2px}
+  .wrap{max-width:880px;margin:0 auto;padding:28px 20px 80px}
+
+  .eyebrow{font-family:var(--fe);font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--maroon);margin:0 0 8px}
+  h1{font-size:clamp(28px,5vw,40px);font-weight:800;letter-spacing:-.02em;margin:0;line-height:1.1}
+  .lede{font-size:17px;max-width:68ch;margin:14px 0 0}
+  .actions{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0 0}
+  .btn{display:inline-block;padding:11px 16px;border-radius:10px;font-weight:700;font-size:15px;text-decoration:none}
+  .btn.primary{background:var(--ink);color:#FFFFFF}
+  .btn.primary:hover{background:#3A3A3E}
+  .btn.ghost{background:var(--card);color:var(--ink);box-shadow:var(--shadow)}
+  .btn.ghost:hover{box-shadow:var(--shadow-hover)}
+
+  .card{background:var(--card);border-radius:14px;box-shadow:var(--shadow);padding:18px 20px}
+  .howto{margin:24px 0 0;font-size:15px}
+  .howto p{margin:0}
+  .tag{display:inline-block;font-family:var(--fe);font-size:11px;font-weight:700;letter-spacing:.08em;border-radius:5px;padding:2px 7px;vertical-align:1px;color:var(--ink)}
+  .tag.lec{background:var(--mist)}
+  .tag.lab{background:var(--straw)}
+
+  h2.sec{font-family:var(--fe);font-size:12.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--maroon);margin:30px 0 10px}
+  .tbl-wrap{overflow-x:auto;border-radius:14px;box-shadow:var(--shadow);background:var(--card)}
+  table{border-collapse:collapse;width:100%;font-size:15px;font-variant-numeric:tabular-nums}
+  thead th{background:var(--ink);color:#FFFFFF;font-family:var(--fe);font-size:12px;letter-spacing:.08em;text-transform:uppercase;text-align:left;padding:10px 12px;font-weight:700}
+  td{padding:10px 12px;border-top:1px solid var(--line)}
+  td.n,th.n{text-align:right}
+  tfoot td{font-weight:800}
+  td.mod{color:var(--maroon);font-weight:800}
+
+  /* controls */
+  .controls{margin:28px 0 0;display:grid;gap:14px}
+  .jump{display:flex;flex-wrap:wrap;gap:8px}
+  .jump a{display:inline-flex;flex-direction:column;gap:1px;text-decoration:none;color:var(--ink);background:var(--card);box-shadow:var(--shadow);border-radius:10px;padding:8px 12px;font-weight:700;font-size:14px;transition:transform 200ms ease,box-shadow 200ms ease}
+  .jump a span{font-family:var(--fe);font-weight:500;font-size:12px;color:var(--ink-soft)}
+  .jump a:hover{transform:translateY(-2px);box-shadow:var(--shadow-hover)}
+  .filters{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center}
+  .search{flex:1 1 260px;display:flex;flex-direction:column;gap:4px}
+  .search label,.show legend{font-family:var(--fe);font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-soft)}
+  .search input{font:inherit;font-size:16px;padding:10px 12px;border:1px solid #8E8E93;border-radius:10px;background:var(--card);color:var(--ink);width:100%}
+  fieldset.show{border:0;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center}
+  fieldset.show legend{width:100%;margin-bottom:4px}
+  .show label{display:inline-flex;align-items:center;gap:6px;font-size:15px;cursor:pointer}
+  .count{font-size:14px;color:var(--ink-soft);margin:0}
+
+  /* modules */
+  section.module{margin:34px 0 0;scroll-margin-top:16px}
+  .mhead{background:var(--ink);color:#FFFFFF;border-radius:14px;padding:16px 20px}
+  .mhead h2{margin:0;font-size:20px;font-weight:800;letter-spacing:-.01em}
+  .mhead p{margin:4px 0 0;font-family:var(--fe);font-size:12.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--gold)}
+  .mhead .dates{margin-top:6px;font-family:var(--f);font-weight:600;font-size:14px;letter-spacing:0;text-transform:none;color:#F4F4F5}
+  h3.topic{font-family:var(--fe);font-size:12.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--maroon);margin:22px 0 8px}
+  ol.comps{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+  li.comp{background:var(--card);border-radius:12px;box-shadow:var(--shadow);scroll-margin-top:16px}
+  li.comp label{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;padding:14px 16px;cursor:pointer;align-items:start}
+  li.comp input{width:20px;height:20px;margin:3px 0 0;accent-color:var(--ink)}
+  .ctext{min-width:0}
+  .ctext .num{font-weight:800;color:var(--maroon);margin-right:4px;font-variant-numeric:tabular-nums}
+  .ctext .name{font-weight:800}
+  .ctext .tags{display:inline-flex;gap:6px;margin-left:6px;flex-wrap:wrap}
+  li.comp.done{background:#F4F4F5}
+  li.comp.done .ctext{color:var(--ink-soft)}
+  li.comp:target{box-shadow:0 0 0 3px var(--gold),var(--shadow-hover)}
+  .empty{margin:24px 0 0}
+
+  footer{margin:40px 0 0;font-size:14px;color:var(--ink-soft)}
+  footer p{margin:0 0 6px}
+
+  @media print{
+    body{background:#FFFFFF;font-size:12pt}
+    .actions,.controls,.skip,footer .noprint{display:none !important}
+    .card,li.comp,.tbl-wrap,.jump a{box-shadow:none}
+    li.comp{break-inside:avoid}
+    .mhead{break-after:avoid}
+  }
+</style>
+
+<style id="ls-brand">/* Launch Studio brand, Dec 21 picks: Outfit thin accent, Atkinson Hyperlegible body, white pages, Calm mode. No italics anywhere. */html,body{background:#FFFFFF!important}em,cite,dfn,address,var{font-style:normal}em{font-weight:700}h1{font-weight:800!important;letter-spacing:-.03em!important}h2{font-weight:700!important;letter-spacing:-.02em}body,body *:not(h1,h2,h3,h4,h5,h6,:is(h1,h2,h3,h4,h5,h6) *,code,pre,kbd,.ls-acc){font-family:"Atkinson Hyperlegible",Verdana,system-ui,sans-serif!important}.ls-acc{font-family:"Outfit",system-ui,sans-serif!important;font-weight:200!important;letter-spacing:-.01em!important;color:#8B3A2E}#ls-calm-bar{display:flex;justify-content:flex-end;padding:6px 14px 0;background:#FFFFFF}#ls-calm{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:6px 12px;background:#FFFFFF;color:#1B1B1D;border:1px solid #1B1B1D;border-radius:0;font:700 14px/1.2 "Atkinson Hyperlegible",Verdana,sans-serif;cursor:pointer}#ls-calm:hover{background:#1B1B1D;color:#FFFFFF}#ls-calm:focus-visible{outline:3px solid #8B3A2E;outline-offset:3px}#ls-calm[aria-pressed="true"]{background:#8B3A2E;border-color:#8B3A2E;color:#FFFFFF}html.ls-calm *,html.ls-calm *::before,html.ls-calm *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}html.ls-calm body p,html.ls-calm body li,html.ls-calm body td,html.ls-calm body dd,html.ls-calm body label,html.ls-calm body blockquote{line-height:1.9!important;letter-spacing:.012em!important;word-spacing:.08em!important}html.ls-calm .ls-optional{display:none!important}@media print{#ls-calm-bar{display:none!important}}</style><script id="ls-calm-init">try{if(localStorage.getItem("ls-calm")==="1")document.documentElement.classList.add("ls-calm")}catch(e){}</script>
+</head>
+<body>
+<a class="skip" href="#list">Skip to the competency list</a>
+<div id="ls-calm-bar"><button type="button" id="ls-calm" aria-pressed="false">Calm mode: Off</button></div><script id="ls-calm-js">(function(){var b=document.getElementById("ls-calm"),h=document.documentElement;function set(on){h.classList.toggle("ls-calm",on);b.setAttribute("aria-pressed",on?"true":"false");b.textContent="Calm mode: "+(on?"On":"Off");try{localStorage.setItem("ls-calm",on?"1":"0")}catch(e){}document.querySelectorAll("video[autoplay]").forEach(function(v){if(on)v.pause()});}set(h.classList.contains("ls-calm"));b.addEventListener("click",function(){set(!h.classList.contains("ls-calm"))});})();</script>
+<main class="wrap" id="top">
+
+  <header>
+    <p class="eyebrow">BIO 004 &middot; Human Anatomy &middot; Solano Community College &middot; Spring 2027</p>
+    <h1>Course Competencies</h1>
+    <p class="lede">These 193 competencies are the whole of what BIO 004 asks you to be able to do. They are what the five lecture exams and five lab practicals are written from. Nothing is assessed that is not on this list. This page matches the Competency Packet you were handed in class, number for number.</p>
+    <div class="actions">
+      <a class="btn primary" href="https://drsrennie-stack.github.io/new-build-bio4-solano/BIO004-Fall2026-Competency-Packet.pdf" target="_blank" rel="noopener">Open the PDF version</a>
+      <a class="btn ghost" href="https://drsrennie-stack.github.io/new-build-bio4-solano/bio004-study-protocol.html" target="_top">How do I study these?</a>
+    </div>
+  </header>
+
+  <div class="card howto">
+    <p><strong>How to read this list.</strong> Competencies are grouped by module, then by topic, in teaching order.
+      <span class="tag lec">LECTURE</span> means it is on the lecture exam for that module.
+      <span class="tag lab">LAB</span> means you have to find or produce it in the lab practical, on a slide, a model, a chart, or prosected material.
+      Many carry both. Tick a box when you can do it without looking.</p>
+  </div>
+
+  <h2 class="sec" id="load-title">Competency load by module</h2>
+  <div class="tbl-wrap" role="region" aria-labelledby="load-title" tabindex="0">
+    <table>
+      <thead><tr><th scope="col">Mod</th><th scope="col">Module</th><th scope="col" class="n">Total</th><th scope="col" class="n">Lecture</th><th scope="col" class="n">Lab</th><th scope="col" class="n">Core</th></tr></thead>
+      <tbody id="loadBody"></tbody>
+      <tfoot><tr><td></td><td>All five modules</td><td class="n" id="tTotal"></td><td class="n" id="tLec"></td><td class="n" id="tLab"></td><td class="n" id="tCore"></td></tr></tfoot>
+    </table>
+  </div>
+
+  <div class="controls" role="search" aria-label="Find and filter competencies">
+    <nav class="jump" aria-label="Jump to a module" id="jump"></nav>
+    <div class="filters">
+      <div class="search">
+        <label for="find">Search</label>
+        <input id="find" type="search" placeholder="For example: brachial plexus, or 64" autocomplete="off">
+      </div>
+      <fieldset class="show">
+        <legend>Show</legend>
+        <label><input type="radio" name="kind" value="all" checked> Everything</label>
+        <label><input type="radio" name="kind" value="lecture"> Lecture</label>
+        <label><input type="radio" name="kind" value="lab"> Lab</label>
+        <label><input type="checkbox" id="hideDone"> Hide the ones I ticked</label>
+      </fieldset>
+    </div>
+    <p class="count" id="count" role="status" aria-live="polite"></p>
+  </div>
+
+  <div id="list"></div>
+  <p class="empty" id="empty" hidden>Nothing matches that search. Try a shorter word, or a competency number.</p>
+
+  <footer>
+    <p>Same content as the <a href="https://drsrennie-stack.github.io/new-build-bio4-solano/BIO004-Fall2026-Competency-Packet.pdf" target="_blank" rel="noopener">Spring 2027 Competency Packet PDF</a>. Your ticks are saved in this browser on this device only.</p>
+    <p class="noprint"><a href="#top">Back to the top</a></p>
+  </footer>
+</main>
+
+<script src="bio004-competency-packet-data.js"></script>
+<script>
+(function () {
+  'use strict';
+  var P = window.BIO004_PACKET;
+  var list = document.getElementById('list');
+  if (!P) {
+    list.innerHTML = '<p class="card">The list did not load. The <a href="https://drsrennie-stack.github.io/new-build-bio4-solano/BIO004-Fall2026-Competency-Packet.pdf" target="_blank" rel="noopener">PDF version</a> has the same content.</p>';
+    return;
+  }
+
+  /* Exam dates per section, from schedule-spring2027.js (Spring 2027). */
+  var EXAMS = {
+    mw: ['2026-09-09', '2026-09-30', '2026-10-21', '2026-11-16', '2026-12-09'],
+    tr: ['2026-09-08', '2026-09-29', '2026-10-22', '2026-11-17', '2026-12-10']
+  };
+  var DAYS = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
+  var MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+  function fmt(iso) {
+    var p = iso.split('-'); var d = new Date(+p[0], +p[1] - 1, +p[2]);
+    return DAYS[d.getDay()] + ' ' + MONTHS[d.getMonth()] + ' ' + d.getDate();
+  }
+  function esc(s) {
+    return String(s).replace(/[&<>"']/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+    });
+  }
+
+  /* Saved ticks. New key: the old page used different ids. */
+  var KEY = 'bio004-packet-ticks-fa26';
+  function loadTicks() { try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) { return {}; } }
+  function saveTicks(t) { try { localStorage.setItem(KEY, JSON.stringify(t)); } catch (e) {} }
+  var ticks = loadTicks();
+
+  /* Load table */
+  var sum = { t: 0, lec: 0, lab: 0, core: 0 };
+  var rows = P.modules.map(function (m) {
+    var lec = m.comps.filter(function (c) { return c.lecture; }).length;
+    var lab = m.comps.filter(function (c) { return c.lab; }).length;
+    sum.t += m.comps.length; sum.lec += lec; sum.lab += lab; sum.core += m.core;
+    return '<tr><td class="mod">' + m.n + '</td><td>' + esc(m.title) + '</td><td class="n">' + m.comps.length +
+      '</td><td class="n">' + lec + '</td><td class="n">' + lab + '</td><td class="n">' + m.core + '</td></tr>';
+  });
+  document.getElementById('loadBody').innerHTML = rows.join('');
+  document.getElementById('tTotal').textContent = sum.t;
+  document.getElementById('tLec').textContent = sum.lec;
+  document.getElementById('tLab').textContent = sum.lab;
+  document.getElementById('tCore').textContent = sum.core;
+
+  /* Jump chips */
+  document.getElementById('jump').innerHTML = P.modules.map(function (m) {
+    var first = m.comps[0].n, last = m.comps[m.comps.length - 1].n;
+    return '<a href="#module-' + m.n + '">Module ' + m.n + '<span>' + first + ' to ' + last + ' &middot; Exam ' + m.exam + '</span></a>';
+  }).join('');
+
+  /* Modules and competencies */
+  list.innerHTML = P.modules.map(function (m) {
+    var first = m.comps[0].n, last = m.comps[m.comps.length - 1].n;
+    var i = m.exam - 1;
+    var html = '<section class="module" id="module-' + m.n + '" aria-labelledby="mh-' + m.n + '">' +
+      '<div class="mhead"><h2 id="mh-' + m.n + '">Module ' + m.n + '. ' + esc(m.title) + '</h2>' +
+      '<p>' + m.comps.length + ' competencies &middot; ' + first + ' to ' + last + ' &middot; Assessed on Exam ' + m.exam + '</p>' +
+      '<p class="dates">Exam ' + m.exam + ': ' + fmt(EXAMS.mw[i]) + ' (Mon/Wed) &middot; ' + fmt(EXAMS.tr[i]) + ' (Tue/Thu)</p></div>';
+    var topic = null;
+    m.comps.forEach(function (c) {
+      if (c.topic !== topic) {
+        if (topic !== null) html += '</ol>';
+        topic = c.topic;
+        html += '<h3 class="topic">' + esc(topic) + '</h3><ol class="comps">';
+      }
+      var tags = (c.lecture ? '<span class="tag lec">LECTURE</span>' : '') + (c.lab ? '<span class="tag lab">LAB</span>' : '');
+      var done = ticks['c' + c.n] ? ' done' : '';
+      html += '<li class="comp' + done + '" id="c' + c.n + '" data-n="' + c.n + '" data-lec="' + (c.lecture ? 1 : 0) + '" data-lab="' + (c.lab ? 1 : 0) +
+        '" data-q="' + esc((c.n + ' ' + c.name + ' ' + c.text + ' ' + c.topic).toLowerCase()) + '">' +
+        '<label><input type="checkbox"' + (done ? ' checked' : '') + ' aria-label="I can do competency ' + c.n + ', ' + esc(c.name) + '">' +
+        '<span class="ctext"><span class="num">' + c.n + '.</span><span class="name">' + esc(c.name) + '.</span> ' + esc(c.text) +
+        ' <span class="tags">' + tags + '</span></span></label></li>';
+    });
+    if (topic !== null) html += '</ol>';
+    return html + '</section>';
+  }).join('');
+
+  /* Filters */
+  var find = document.getElementById('find');
+  var hideDone = document.getElementById('hideDone');
+  var count = document.getElementById('count');
+  var empty = document.getElementById('empty');
+  function kind() { var r = document.querySelector('input[name="kind"]:checked'); return r ? r.value : 'all'; }
+  function apply() {
+    var q = find.value.trim().toLowerCase();
+    var k = kind();
+    var shown = 0;
+    var items = list.querySelectorAll('li.comp');
+    items.forEach(function (li) {
+      var ok = true;
+      if (k === 'lecture' && li.getAttribute('data-lec') !== '1') ok = false;
+      if (k === 'lab' && li.getAttribute('data-lab') !== '1') ok = false;
+      if (hideDone.checked && li.classList.contains('done')) ok = false;
+      if (ok && q) {
+        ok = /^\d+$/.test(q) ? li.getAttribute('data-n') === q : li.getAttribute('data-q').indexOf(q) > -1;
+      }
+      li.hidden = !ok;
+      if (ok) shown++;
+    });
+    list.querySelectorAll('ol.comps').forEach(function (ol) {
+      var any = ol.querySelector('li.comp:not([hidden])');
+      ol.hidden = !any; ol.previousElementSibling.hidden = !any;
+    });
+    list.querySelectorAll('section.module').forEach(function (s) {
+      s.hidden = !s.querySelector('li.comp:not([hidden])');
+    });
+    var ticked = Object.keys(ticks).length;
+    count.textContent = 'Showing ' + shown + ' of ' + items.length + ' competencies. You have ticked ' + ticked + '.';
+    empty.hidden = shown > 0;
+  }
+  find.addEventListener('input', apply);
+  document.querySelectorAll('input[name="kind"]').forEach(function (r) { r.addEventListener('change', apply); });
+  hideDone.addEventListener('change', apply);
+  list.addEventListener('change', function (e) {
+    if (e.target.type !== 'checkbox') return;
+    var li = e.target.closest('li.comp');
+    var id = 'c' + li.getAttribute('data-n');
+    if (e.target.checked) { ticks[id] = 1; li.classList.add('done'); }
+    else { delete ticks[id]; li.classList.remove('done'); }
+    saveTicks(ticks);
+    apply();
+  });
+  apply();
+
+  /* Open at #module-3 or #c64 when linked that way. */
+  if (location.hash) {
+    var target = document.getElementById(location.hash.slice(1));
+    if (target) setTimeout(function () { target.scrollIntoView(); }, 50);
+  }
+
+  /* Height sender for Canvas and Kajabi embeds. */
+  var FRAME_ID = 'bio004-competency-packet';
+  function sendHeight() {
+    var h = (window.BIO004_CONTENT_HEIGHT ? window.BIO004_CONTENT_HEIGHT() : document.body.scrollHeight);
+    if (window.parent && window.parent !== window) parent.postMessage({ type: 'resize', id: FRAME_ID, height: h }, '*');
+  }
+  window.addEventListener('load', sendHeight);
+  window.addEventListener('resize', sendHeight);
+  if (window.ResizeObserver) new ResizeObserver(sendHeight).observe(document.body);
+  [200, 600, 1200].forEach(function (t) { setTimeout(sendHeight, t); });
+})();
+</script>
+</body>
+</html>

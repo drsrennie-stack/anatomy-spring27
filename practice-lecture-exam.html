@@ -1,0 +1,1661 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Practice Exam &middot; BIO 004 Human Anatomy &middot; Spring 2027</title>
+<meta name="description" content="Generate a practice lecture exam in the real BIO 004 format: true or false with the fix word, confidence-based multiple choice, matching, and a free response. No repeats inside a paper, and a different paper every time.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Outfit:wght@200;300&family=Plus+Jakarta+Sans:wght@200;300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<!-- ============================================================
+     PRACTICE EXAM, IN THE REAL FORMAT
+
+     The four parts, the point split and the scoring rules are her
+     Fall module exams (bio004-module-1..5-exam.html), which is how
+     BIO 004 lecture exams actually run:
+
+       Part 1  True or false, 20 pts. One point for the call. If it
+               is false, the bolded term is the only wrong word, and
+               naming the word that fixes it earns +0.25 of extra
+               credit, banked apart from the part total.
+       Part 2  Multiple choice, confidence based, 40 pts. Four
+               confidence points per question, spread across the
+               four options however you like. Score is the points
+               you placed on the correct option x 0.25. Placing
+               more than four scales the whole question back.
+       Part 3  Matching, 10 items at 2 pts. The bank carries extra
+               options that match nothing.
+       Part 4  Free response, 20 pts. Pick one prompt of three,
+               write it, then self-score against her rubric with
+               the model answer in front of you.
+
+     WHERE THE ITEMS COME FROM
+
+     practice-exam-bank.js pools every item she has written: the
+     five module exams plus the three Summer midterm papers, minus
+     duplicates. Multiple choice is topped up from the card bank,
+     scoped to the chosen exam by the same chain the lab sprint and
+     materials indexes use: topic -> competency -> week -> module
+     -> exam.
+
+     NO REPEATS, AND BREADTH
+
+     A paper is dealt through one shared ledger, so a question
+     cannot appear twice in any part, and the draw is greedy for
+     coverage: an item touching an untouched topic outranks a
+     fifth question on the topic already asked. The paper header
+     reports how many topics and competencies it reached, so a
+     narrow paper is visible rather than assumed.
+
+     A finished paper writes one entry per competency into
+     bio004-evidence-v1 as source 'exam', so it moves the weak spot
+     board. Only competency ids and scores are stored.
+
+     WHAT THE STUDENT CHOOSES (merged in from the old Practice Exam
+     Builder, which now forwards here)
+
+     What it covers: modules and single topics from the audited card
+     bank (bio004-card-bank.js), starting with every topic whose first
+     class date has passed for the student's section (bio004-section,
+     or ?sec=). ?exam=N starts on module N. Cards join by their own
+     competencyId. Her written items join a partial module through
+     their topic's competencies (BIO004_EXAM_TOPIC_COMPS), brain dump
+     prompts through braindump-competency-map.js.
+
+     How hard: a DOK mix for true or false and multiple choice. Mixed
+     is the default and copies her real exams, half DOK 1 and 2 and
+     half DOK 3. A level that runs short borrows from its nearest
+     neighbour, and the paper header reports the mix it actually got.
+
+     If the real exam were tomorrow: a range built from the last few
+     papers aimed at the same exam, weighted half DOK 1 and 2, half
+     DOK 3, and shifted by how far the student's logged real scores
+     have run from earlier predictions. Practice history lives in
+     bio004-pexam-history, real scores in bio004_real_exam_scores
+     (the builder's key, so scores already logged carry over). Both
+     stay in this browser.
+     ============================================================ -->
+
+<style>
+  :root{
+    --navy:#141416; --navy-tint:#F4F4F5;
+    --terra-dark:#6F2D23; --terra:#8B3A2E;
+    --gold:#D9BC82; --gold-text:#6F2D23;
+    --white:#FFFFFF; --offwhite:#FFFFFF; --sub:#F4F4F5;
+    --ink-2:#3A3A3E; --ink-3:#5C5C61; --line:#F4F4F5;
+    --ok:#4A4A4F; --bad:#8B3A2E;
+    --radius:8px;
+    --rest:0 1px 3px rgba(0,0,0,0.08);
+    --hover:0 10px 22px rgba(0,0,0,0.12);
+    --t:transform 180ms ease, box-shadow 180ms ease;
+    --font:'Plus Jakarta Sans',-apple-system,BlinkMacSystemFont,sans-serif;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:var(--font);color:var(--navy);background:var(--offwhite);
+       line-height:1.55;font-size:16px;-webkit-font-smoothing:antialiased}
+  .skip{position:absolute;left:-9999px;background:var(--terra-dark);color:#fff;padding:10px 16px;
+        border-radius:8px;font-weight:700;z-index:60}
+  .skip:focus{left:16px;top:16px}
+  :focus-visible{outline:3px solid var(--terra-dark);outline-offset:2px;border-radius:6px}
+  .sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;
+      clip:rect(0 0 0 0);white-space:nowrap;border:0}
+  .hidden{display:none !important}
+
+  .topbar{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;
+          padding:16px 30px;background:var(--white);border-bottom:1px solid var(--line)}
+  .topbar .crumb{font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:800;
+                 color:var(--terra-dark)}
+  .topnav{display:flex;gap:20px;font-size:13px;font-weight:700}
+  .topnav a{color:var(--ink-3);text-decoration:none}
+  .topnav a:hover{color:var(--navy)}
+  .topnav a[aria-current="page"]{color:var(--navy);border-bottom:3px solid var(--gold);padding-bottom:3px}
+
+  .wrap{max-width:1100px;margin:0 auto;padding:26px 30px 110px}
+  h1{font-weight:800;font-size:clamp(26px,4.6vw,34px);line-height:1.04;letter-spacing:-.02em;margin:0 0 8px}
+  /* Red, not gold. Gold is the accent the practice exam badge uses
+     over on the materials page, and two golds on one screen made
+     the title compete with the thing it is introducing. */
+  h1 span{color:var(--terra-dark)}
+  .lede{font-size:15px;color:var(--ink-3);margin:0;max-width:66ch}
+  .lede b{color:var(--navy)}
+
+  .controls{display:flex;flex-wrap:wrap;align-items:center;gap:9px;margin:18px 0 20px}
+  .controls .lbl{font-size:12px;letter-spacing:.12em;text-transform:uppercase;font-weight:800;
+                 color:var(--terra-dark);margin-right:2px}
+  .pill{background:var(--white);color:var(--navy);font-family:var(--font);font-weight:700;
+        font-size:13.5px;padding:10px 15px;border:0;border-radius:999px;box-shadow:var(--rest);
+        cursor:pointer;transition:var(--t)}
+  .pill:hover{transform:translateY(-2px);box-shadow:var(--hover)}
+  .pill[aria-pressed="true"]{background:var(--navy);color:#fff}
+  .count-line{font-size:13.5px;color:var(--ink-3);margin:0 0 16px}
+
+  .layout{display:grid;grid-template-columns:250px 1fr;gap:20px;align-items:start}
+  @media (max-width:820px){ .layout{grid-template-columns:1fr} .modnav{position:static !important} }
+
+  .modnav{background:var(--white);border-radius:var(--radius);box-shadow:var(--rest);
+          padding:16px 0;position:sticky;top:18px}
+  .modnav .lbl{font-size:11px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;
+               color:var(--terra-dark);padding:0 18px 10px;display:block}
+  .modnav button{display:block;width:100%;text-align:left;background:none;border:0;
+                 font-family:var(--font);cursor:pointer;padding:11px 18px;color:var(--navy)}
+  .modnav button:hover{background:#F4F4F5}
+  .modnav button .k{display:block;font-size:11px;font-weight:800;color:#6E6E73}
+  .modnav button .t{display:block;font-size:13px;font-weight:600;line-height:1.3;margin-top:3px}
+  .modnav button[aria-pressed="true"]{background:var(--navy);color:#fff;border-radius:var(--radius);
+                 margin:0 -8px;padding:13px 18px;width:calc(100% + 16px);
+                 box-shadow:0 10px 24px rgba(20,20,22,.35),0 2px 6px rgba(0,0,0,.15);
+                 transform:translateY(-2px);position:relative;transition:var(--t)}
+  .modnav button[aria-pressed="true"]:hover{background:var(--navy)}
+  .modnav button[aria-pressed="true"] .k{color:var(--gold)}
+  .modnav button[aria-pressed="true"] .t{font-weight:700}
+
+  .mod{background:var(--white);border-radius:var(--radius);box-shadow:var(--rest)}
+  .mod-h{display:flex;align-items:baseline;justify-content:space-between;gap:12px;
+         padding:18px 22px 6px}
+  .mod-h .title{font-size:19px;font-weight:800;letter-spacing:-.02em;color:var(--navy);margin:0}
+  .mod-h .count{font-size:12px;font-weight:700;color:var(--gold-text);white-space:nowrap}
+  .mod-sub{font-size:12.5px;color:var(--ink-3);margin:3px 0 12px;padding:0 22px}
+  .mod-b{padding:0 22px 18px}
+
+  .row{display:grid;grid-template-columns:126px 1fr auto;align-items:center;gap:14px;
+       padding:11px 0;border-top:1px solid #D9BC82}
+  .tag{font-size:10.5px;font-weight:800;letter-spacing:.06em;background:var(--navy);
+       color:var(--offwhite);border-radius:6px;padding:5px 0;text-align:center}
+  .tag.short{background:var(--terra-dark)}
+  .row .what{font-size:14.5px;font-weight:700}
+  .row .what .sub{display:block;font-weight:500;font-size:12.5px;color:var(--ink-3);margin-top:1px}
+  .row .go{font-size:12.5px;font-weight:800;color:var(--terra-dark);white-space:nowrap}
+  .row.total{border-top:2px solid var(--navy);padding-top:13px}
+  .row.total .what{font-weight:800}
+  .row.total .go{color:var(--navy);font-size:14px}
+
+  /* The one button that starts the thing, in the raised card the
+     design gives to whatever on a page has a deadline attached. */
+  .start-card{display:grid;grid-template-columns:1fr auto;align-items:center;gap:16px;
+              padding:16px 18px;margin:16px 0 0;background:var(--white);border-radius:var(--radius);
+              box-shadow:0 10px 26px rgba(0,0,0,.18),0 2px 6px rgba(0,0,0,.10);
+              transform:translateY(-2px)}
+  .start-card .what{font-size:14.5px;font-weight:800}
+  .start-card .note{display:block;font-size:12px;color:var(--ink-3);margin-top:2px;font-weight:500}
+  .big{background:var(--gold);color:#141416;font-family:var(--font);font-weight:800;font-size:16px;
+       padding:13px 22px;border:0;border-radius:10px;cursor:pointer;transition:var(--t);
+       box-shadow:0 10px 22px -8px rgba(201,161,74,.65);white-space:nowrap}
+  .big:hover{transform:translateY(-2px);box-shadow:0 16px 30px -8px rgba(201,161,74,.75)}
+  .big:disabled{background:#E5E5E7;color:#5C5C61;cursor:default;transform:none;box-shadow:var(--rest)}
+  .ghost{background:#fff;color:var(--navy);font-family:var(--font);font-weight:800;font-size:14px;
+         padding:12px 18px;border:0;border-radius:10px;cursor:pointer;transition:var(--t);
+         box-shadow:var(--rest);text-decoration:none;display:inline-block}
+  .ghost:hover{transform:translateY(-2px);box-shadow:var(--hover)}
+  .btnrow{display:flex;flex-wrap:wrap;gap:11px;align-items:center;margin-top:18px}
+
+  /* ---------- the paper ---------- */
+  .card{background:#fff;border-radius:var(--radius);padding:22px 24px;margin:0 0 16px;box-shadow:var(--rest)}
+  .card h2{font-size:19px;font-weight:800;letter-spacing:-.02em;margin:0 0 4px}
+  .step-k{font-size:11.5px;letter-spacing:.13em;text-transform:uppercase;font-weight:800;
+          color:var(--terra-dark);display:block;margin-bottom:4px}
+  .hint{color:var(--ink-3);font-size:14px;margin:0 0 10px}
+  .hint b{color:var(--navy)}
+
+  .part{margin:22px 0 0}
+  .part-h{background:var(--navy);color:#fff;border-radius:var(--radius);padding:18px 22px;margin:0 0 12px}
+  .part-h .pk{font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;font-weight:800;
+              color:var(--gold);display:block;margin-bottom:4px}
+  .part-h h2{font-size:19px;font-weight:800;margin:0 0 6px;letter-spacing:-.02em}
+  .part-h p{margin:0;font-size:14px;color:#D4D4D8;max-width:70ch}
+
+  .q{background:#fff;border-radius:var(--radius);padding:18px 20px;margin:0 0 10px;box-shadow:var(--rest)}
+  .q fieldset{border:0;margin:0;padding:0}
+  .q legend{padding:0;font-weight:800;font-size:16px;line-height:1.45}
+  .qn{font-size:11.5px;letter-spacing:.13em;text-transform:uppercase;font-weight:800;
+      color:var(--terra-dark);display:block;margin-bottom:6px}
+  .q legend b{color:var(--terra-dark)}
+.tfrow{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+  .tfrow label{display:flex;gap:9px;align-items:center;background:var(--sub);border-radius:10px;
+               padding:11px 18px;cursor:pointer;font-weight:800;box-shadow:0 1px 2px rgba(0,0,0,.05)}
+  .tfrow input{width:19px;height:19px;accent-color:#6F2D23;cursor:pointer}
+  .fixwrap{margin-top:12px}
+  .fixwrap label{display:block;font-size:14px;color:var(--ink-3);font-weight:700;margin-bottom:6px}
+  .fixwrap input{width:min(320px,100%);background:#fff;border:0;border-radius:9px;padding:11px 14px;
+                 font-family:var(--font);font-size:15.5px;box-shadow:inset 0 0 0 2px #B4B4B9}
+  .fixwrap input:focus{box-shadow:inset 0 0 0 2px var(--terra-dark)}
+
+  .conf{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:8px}
+  .conf li{display:flex;gap:12px;align-items:center;background:var(--sub);border-radius:10px;
+           padding:11px 14px}
+  .conf .ct{flex:1;font-size:15.5px}
+  .conf input{width:66px;background:#fff;border:0;border-radius:8px;padding:9px 10px;text-align:center;
+              font-family:var(--font);font-weight:800;font-size:16px;box-shadow:inset 0 0 0 2px #B4B4B9}
+  .conf input:focus{box-shadow:inset 0 0 0 2px var(--terra-dark)}
+  .ctally{font-size:13.5px;font-weight:800;margin-top:10px;color:var(--ink-3)}
+  .ctally.over{color:var(--bad)}
+  .ctally.ok{color:var(--ok)}
+
+  .mtable{width:100%;border-collapse:collapse;margin-top:12px}
+  .mtable th{text-align:left;font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;
+             color:var(--terra-dark);padding:0 0 8px}
+  .mtable td{padding:6px 10px 6px 0;vertical-align:top;font-size:15.5px}
+  .mtable select{width:100%;max-width:340px;background:#fff;border:0;border-radius:9px;padding:10px 12px;
+                 font-family:var(--font);font-size:15px;box-shadow:inset 0 0 0 2px #B4B4B9}
+  .mtable select:focus{box-shadow:inset 0 0 0 2px var(--terra-dark)}
+  .bank{background:var(--sub);border-radius:10px;padding:13px 15px;margin-top:12px;font-size:14.5px;
+        color:var(--ink-2)}
+  .bank b{color:var(--navy)}
+
+  .dumppick{display:grid;gap:10px;margin-top:12px}
+  .dumppick label{display:flex;gap:12px;align-items:flex-start;background:var(--sub);border-radius:10px;
+                  padding:14px 16px;cursor:pointer;box-shadow:0 1px 2px rgba(0,0,0,.05)}
+  .dumppick input{width:20px;height:20px;flex:none;margin:2px 0 0;accent-color:#6F2D23;cursor:pointer}
+  .dumppick .dt{font-size:15.5px}
+  .dumppick .dt b{display:block;margin-bottom:3px}
+  .q textarea{width:100%;min-height:190px;margin-top:14px;background:#fff;border:0;border-radius:10px;
+              padding:14px;font-family:var(--font);font-size:15.5px;line-height:1.6;
+              box-shadow:inset 0 0 0 2px #B4B4B9;resize:vertical}
+  .q textarea:focus{box-shadow:inset 0 0 0 2px var(--terra-dark)}
+
+  /* ---------- marked ---------- */
+  .q.right{box-shadow:inset 0 0 0 2px rgba(74,74,79,.55), var(--rest)}
+  .q.wrong{box-shadow:inset 0 0 0 2px rgba(139,58,46,.5), var(--rest)}
+  .q.part-credit{box-shadow:inset 0 0 0 2px rgba(201,161,74,.7), var(--rest)}
+  .verdict{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;
+           padding:4px 10px;border-radius:999px;margin-top:12px}
+  .verdict.ok{background:#F4F4F5;color:var(--ok)}
+  .verdict.no{background:#F4F4F5;color:var(--bad)}
+  .verdict.part{background:#D9BC82;color:var(--gold-text)}
+  .why{background:var(--sub);border-radius:10px;padding:13px 15px;margin-top:12px;font-size:14.5px;
+       color:var(--ink-2)}
+  .why b{color:var(--navy)}
+  .rubric{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:7px}
+  .rubric label{display:flex;gap:11px;align-items:flex-start;background:var(--sub);border-radius:9px;
+                padding:11px 13px;cursor:pointer;font-size:14.5px}
+  .rubric input{width:19px;height:19px;flex:none;margin:1px 0 0;accent-color:#6F2D23;cursor:pointer}
+
+  .result{background:#fff;border-radius:12px;padding:24px;margin:18px 0;box-shadow:var(--hover)}
+  .score{font-size:44px;font-weight:800;letter-spacing:-.03em;line-height:1;margin:0}
+  .score small{font-size:18px;font-weight:700;color:var(--ink-3);letter-spacing:0}
+  .bar{height:10px;border-radius:99px;background:var(--navy-tint);margin:14px 0 6px;overflow:hidden}
+  .bar i{display:block;height:100%;background:var(--gold);border-radius:99px}
+  .partscores{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:8px}
+  .partscores li{display:flex;justify-content:space-between;gap:12px;background:var(--sub);
+                 border-radius:9px;padding:11px 14px;font-size:14.5px}
+  .partscores li b{white-space:nowrap}
+
+  .float{position:fixed;right:20px;bottom:20px;z-index:60;display:none;background:#fff;border-radius:16px;
+         padding:12px 16px;box-shadow:0 24px 46px -12px rgba(0,0,0,.35);align-items:center;gap:13px}
+  .float.on{display:flex}
+  .float .tt{font-variant-numeric:tabular-nums;font-weight:800;font-size:23px;letter-spacing:-.02em;line-height:1}
+  .float .tl{font-size:11px;letter-spacing:.11em;text-transform:uppercase;color:var(--ink-3);font-weight:800;margin-top:3px}
+  .float.up .tt{color:var(--bad)}
+  .float button{background:var(--sub);color:var(--navy);border:0;border-radius:9px;font-family:var(--font);
+                font-weight:800;font-size:13px;padding:9px 12px;cursor:pointer}
+
+  /* ---------- what it covers ---------- */
+  .setcard{margin:0 0 16px}
+  .setcard .mod-b{padding-top:2px}
+  .smod{padding:12px 0;border-top:1px solid #D9BC82}
+  .smod:first-child{border-top:0;padding-top:4px}
+  .smod-h{display:flex;flex-wrap:wrap;align-items:flex-start;justify-content:space-between;gap:6px 12px}
+  .chk{display:flex;gap:10px;align-items:flex-start;cursor:pointer;font-size:14.5px;line-height:1.4;min-width:0}
+  .chk input{width:19px;height:19px;flex:none;margin:1px 0 0;accent-color:#6F2D23;cursor:pointer}
+  .chk .mk{display:block;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--terra-dark)}
+  .chk .mt{display:block;font-weight:700}
+  .scount{font-size:12px;font-weight:800;color:var(--gold-text);white-space:nowrap;padding-top:2px}
+  .smod details{margin:6px 0 0 29px}
+  .smod summary{cursor:pointer;font-size:13.5px;font-weight:700;color:var(--terra-dark);padding:4px 0;width:max-content;max-width:100%}
+  .tlist{list-style:none;margin:6px 0 2px;padding:0;display:grid;gap:8px}
+  .tlist .chk{font-size:14px;font-weight:500}
+  .tdate{display:block;font-size:12px;color:var(--ink-3);font-weight:600;margin-top:1px}
+  .tdate.later{color:var(--terra-dark)}
+  .quick{display:flex;flex-wrap:wrap;gap:8px;padding:0 22px 6px}
+  .quick .pill{font-size:13px;padding:8px 13px}
+
+  /* ---------- how hard ---------- */
+  .mixes{border:0;margin:0;padding:0 22px 18px;display:grid;
+         grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:9px;min-width:0}
+  .mix{position:relative;display:block;background:var(--sub);border-radius:10px;padding:12px 14px;
+       cursor:pointer;box-shadow:0 1px 2px rgba(0,0,0,.05);transition:var(--t)}
+  .mix:hover{transform:translateY(-2px);box-shadow:var(--hover)}
+  .mix input{position:absolute;opacity:0;width:1px;height:1px;margin:0}
+  .mix:focus-within{outline:3px solid var(--terra-dark);outline-offset:2px}
+  .mix b{display:block;font-size:14.5px}
+  .mix span{display:block;font-size:12.5px;color:var(--ink-3);margin-top:2px;line-height:1.4}
+  .mix.on{background:var(--navy);color:#fff}
+  .mix.on span{color:#D4D4D8}
+  .mix.on b{color:var(--gold)}
+
+  /* ---------- prediction and real scores ---------- */
+  .pred{background:#fff;border-radius:12px;padding:22px 24px;margin:16px 0;box-shadow:var(--hover)}
+  .pred h3{margin:0 0 6px;font-size:17px;font-weight:800;letter-spacing:-.01em}
+  .pred .range{font-size:28px;font-weight:800;color:var(--terra-dark);letter-spacing:-.02em;margin:0;line-height:1.15}
+  .pred .cave{font-size:14px;color:var(--ink-3);margin:8px 0 0;max-width:66ch}
+  .pred h4{margin:20px 0 4px;font-size:15px;font-weight:800}
+  .logrow{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end;margin-top:10px}
+  .logrow .field{display:flex;flex-direction:column;gap:5px}
+  .logrow label{font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-3)}
+  .logrow input,.logrow select{font-family:var(--font);font-size:15.5px;font-weight:600;background:#fff;color:var(--navy);
+       border:0;border-radius:9px;padding:10px 12px;box-shadow:inset 0 0 0 2px #B4B4B9}
+  .logrow input{width:110px}
+  .logrow input:focus,.logrow select:focus{box-shadow:inset 0 0 0 2px var(--terra-dark)}
+  .loglist{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:6px}
+  .loglist li{background:var(--sub);border-radius:9px;padding:9px 13px;font-size:14px}
+  .say-ok{color:var(--ok);font-weight:700}
+  .say-no{color:var(--bad);font-weight:700}
+
+  footer{margin-top:34px;padding-top:20px;color:var(--ink-3);font-size:14px;
+         box-shadow:inset 0 1px 0 rgba(20,20,22,.10)}
+  footer a{color:var(--terra-dark);font-weight:700}
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    .opt,.big,.ghost{transition:none}
+    .opt:hover,.big:hover,.ghost:hover{transform:none}
+  }
+  @media print{
+    .float,.row,.btnrow,#setup,.ghost,.pred{display:none !important}
+    .q,.card,.result,.part-h{box-shadow:none}
+    .part-h{background:#fff;color:var(--navy)}
+    .part-h .pk{color:var(--terra-dark)} .part-h p{color:var(--ink-3)}
+  }
+</style>
+
+<style id="ls-brand">/* Launch Studio brand, Dec 21 picks: Outfit thin accent, Atkinson Hyperlegible body, white pages, Calm mode. No italics anywhere. */html,body{background:#FFFFFF!important}em,cite,dfn,address,var{font-style:normal}em{font-weight:700}h1{font-weight:800!important;letter-spacing:-.03em!important}h2{font-weight:700!important;letter-spacing:-.02em}body,body *:not(h1,h2,h3,h4,h5,h6,:is(h1,h2,h3,h4,h5,h6) *,code,pre,kbd,.ls-acc){font-family:"Atkinson Hyperlegible",Verdana,system-ui,sans-serif!important}.ls-acc{font-family:"Outfit",system-ui,sans-serif!important;font-weight:200!important;letter-spacing:-.01em!important;color:#8B3A2E}#ls-calm-bar{display:flex;justify-content:flex-end;padding:6px 14px 0;background:#FFFFFF}#ls-calm{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:6px 12px;background:#FFFFFF;color:#1B1B1D;border:1px solid #1B1B1D;border-radius:0;font:700 14px/1.2 "Atkinson Hyperlegible",Verdana,sans-serif;cursor:pointer}#ls-calm:hover{background:#1B1B1D;color:#FFFFFF}#ls-calm:focus-visible{outline:3px solid #8B3A2E;outline-offset:3px}#ls-calm[aria-pressed="true"]{background:#8B3A2E;border-color:#8B3A2E;color:#FFFFFF}html.ls-calm *,html.ls-calm *::before,html.ls-calm *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}html.ls-calm body p,html.ls-calm body li,html.ls-calm body td,html.ls-calm body dd,html.ls-calm body label,html.ls-calm body blockquote{line-height:1.9!important;letter-spacing:.012em!important;word-spacing:.08em!important}html.ls-calm .ls-optional{display:none!important}@media print{#ls-calm-bar{display:none!important}}</style><script id="ls-calm-init">try{if(localStorage.getItem("ls-calm")==="1")document.documentElement.classList.add("ls-calm")}catch(e){}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the exam</a>
+<div id="ls-calm-bar"><button type="button" id="ls-calm" aria-pressed="false">Calm mode: Off</button></div><script id="ls-calm-js">(function(){var b=document.getElementById("ls-calm"),h=document.documentElement;function set(on){h.classList.toggle("ls-calm",on);b.setAttribute("aria-pressed",on?"true":"false");b.textContent="Calm mode: "+(on?"On":"Off");try{localStorage.setItem("ls-calm",on?"1":"0")}catch(e){}document.querySelectorAll("video[autoplay]").forEach(function(v){if(on)v.pause()});}set(h.classList.contains("ls-calm"));b.addEventListener("click",function(){set(!h.classList.contains("ls-calm"))});})();</script>
+
+<div class="topbar">
+  <span class="crumb">BIO 004 &middot; Human Anatomy &middot; Spring 2027</span>
+  <nav class="topnav" aria-label="Course sections">
+    <a href="course-map.html" target="_top">Calendar</a>
+    <a href="learning-guide.html" target="_top">Materials</a>
+    <a href="index.html" target="_top">Welcome</a>
+  </nav>
+</div>
+
+<div class="wrap">
+<main id="main">
+  <h1>Practice <span>exam</span></h1>
+  <p class="lede">Built like the real thing: true or false with the fix word, confidence-based multiple
+     choice, matching, and a free response. 100 points, and you get a different paper every time.
+     Pick what it covers and how hard it is, then make your exam.</p>
+  <p class="lede" id="lastLine"></p>
+
+  <section id="setup">
+    <div class="controls">
+      <span class="lbl" id="clockLblTop">Clock</span>
+      <div id="timePick" style="display:flex;flex-wrap:wrap;gap:9px" role="group" aria-labelledby="clockLblTop"></div>
+    </div>
+    <p class="count-line" id="setupNote" role="status" aria-live="polite"></p>
+
+    <div class="layout">
+      <nav class="modnav" id="examPick" role="group" aria-label="Quick picks for what the exam covers">
+        <span class="lbl">Quick pick</span>
+      </nav>
+
+      <div>
+        <div class="mod setcard">
+          <div class="mod-h">
+            <h2 class="title" id="h-scope">What does it cover?</h2>
+            <span class="count" id="scopeCount"></span>
+          </div>
+          <p class="mod-sub">It starts with everything taught so far. Tick a whole module, or open
+             one and pick single topics.</p>
+          <div class="quick" role="group" aria-label="Select or clear every topic">
+            <button type="button" class="pill" id="scopeAll">Tick everything</button>
+            <button type="button" class="pill" id="scopeNone">Clear all</button>
+          </div>
+          <div class="mod-b" id="scopeList"></div>
+        </div>
+
+        <div class="mod setcard">
+          <div class="mod-h">
+            <h2 class="title" id="h-mix">How hard?</h2>
+          </div>
+          <p class="mod-sub">DOK 1 is recall. DOK 2 is using what you know. DOK 3 is reasoning through
+             a case. This sets the true or false and the multiple choice.</p>
+          <fieldset class="mixes" id="mixes">
+            <legend class="sr">How hard should the exam be?</legend>
+          </fieldset>
+        </div>
+
+        <div class="mod">
+          <div class="mod-h">
+            <h2 class="title" id="h-setup">What you get</h2>
+            <span class="count" id="planTotal"></span>
+          </div>
+          <p class="mod-sub" id="planSub"></p>
+          <div class="mod-b" id="blueprint"></div>
+        </div>
+
+        <div class="start-card">
+          <span class="what">Ready when you are
+            <span class="note">Press it and you get a brand new paper. No question shows up twice on
+              it, and it spreads across everything you picked instead of hammering one topic.</span></span>
+          <button type="button" class="big" id="startBtn">Make my exam</button>
+        </div>
+
+        <div id="predSetup"></div>
+
+        <div class="btnrow">
+          <a class="ghost" href="mastery-os.html#s-weak" target="_top">Open my weak spot board</a>
+          <a class="ghost" href="course-map.html" target="_top">Back to the calendar</a>
+          <a class="ghost" href="learning-guide.html" target="_top">Course materials</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="paper" class="hidden">
+    <div class="card">
+      <span class="step-k">In progress</span>
+      <h2 id="paperTitle"></h2>
+      <p class="hint" id="paperMeta"></p>
+      <p class="hint" style="margin:0"><b>Do the whole thing like it is the real exam, then hit submit at the bottom.</b>
+         You will not see a single answer until you do, so keep your notes shut.</p>
+    </div>
+    <form id="parts"></form>
+    <div class="btnrow">
+      <button type="button" class="big" id="submitBtn">Submit exam</button>
+      <button type="button" class="ghost" id="abandonBtn">Start over</button>
+    </div>
+    <p class="hint" id="unanswered" role="status" aria-live="polite" style="margin-top:12px"></p>
+  </section>
+
+  <section id="out" class="hidden" tabindex="-1" aria-labelledby="outH">
+    <h2 class="sr" id="outH">Your result</h2>
+    <p class="sr" id="resultSay" role="status" aria-live="polite"></p>
+    <div id="resultWrap"></div>
+    <div id="predOut"></div>
+  </section>
+
+  <footer>
+    <p>Every question is one Dr. Rennie wrote for a BIO 004 exam, with multiple choice topped up from the
+       course card bank. Nothing repeats inside a paper. Nothing you answer leaves this browser. Your
+       score goes to your <a href="mastery-os.html#s-weak" target="_top">weak spot board</a>.</p>
+    <p>Dr. Sharilyn Rennie &middot; BIO 004 Human Anatomy &middot; Solano Community College</p>
+  </footer>
+</main>
+</div>
+
+<div class="float" id="clock" role="group" aria-label="Exam clock">
+  <div><div class="tt" id="clockTime">00:00</div><div class="tl" id="clockLbl">remaining</div></div>
+  <button type="button" id="stopClock">Submit now</button>
+  <p class="sr" id="clockSay" role="status" aria-live="polite"></p>
+</div>
+
+<script src="competenciesfall2026.js"></script>
+<script src="card-competency-map.js"></script>
+<script src="card-competency-fine.js"></script>
+<script src="schedule-spring2027.js"></script>
+<script src="loops-index.js"></script>
+<script src="mastery-evidence.js"></script>
+<script src="bio004-card-bank.js"></script>
+<script src="bio004-braindump-data.js"></script>
+<script src="braindump-competency-map.js"></script>
+<script src="practice-exam-bank.js"></script>
+
+<script>
+(function(){
+  'use strict';
+
+  var BANK   = window.BIO004_CARD_BANK || {modules:[]};
+  var CMAP   = window.BIO004_CARD_COMPETENCY_MAP || {};
+  var BTCOMP = window.BIO004_TOPIC_COMPS || {};
+  var COMPS  = window.BIO004_COMPETENCIES || [];
+  var MODS   = window.BIO004_MODULES || [];
+  var AUTH   = window.BIO004_EXAM_BANK || {tf:[],mc:[],match:[],fr:[]};
+  var TCOMP  = window.BIO004_EXAM_TOPIC_COMPS || {};
+  var DUMPS  = window.BRAINDUMP_BANK || {pools:{}};
+  var DMAP   = window.BIO004_DUMP_COMPETENCY_MAP || {};
+
+  function $(id){ return document.getElementById(id); }
+  function esc(s){ return String(s==null?'':s).replace(/[&<>"]/g,function(c){
+    return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
+  /* Her items mark the key term with **double asterisks**. */
+  function bold(s){ return esc(s).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>'); }
+  function lsGet(k){ try{ return localStorage.getItem(k); }catch(e){ return null; } }
+  function lsSet(k,v){ try{ localStorage.setItem(k,v); return true; }catch(e){ return false; } }
+  function lsJSON(k,d){ try{ var r=localStorage.getItem(k); if(!r) return d; var v=JSON.parse(r); return v==null?d:v; }catch(e){ return d; } }
+  function lsPut(k,v){ try{ localStorage.setItem(k, JSON.stringify(v)); return true; }catch(e){ return false; } }
+  function shuffle(a){ for(var i=a.length-1;i>0;i--){ var j=Math.floor(Math.random()*(i+1)); var t=a[i];a[i]=a[j];a[j]=t; } return a; }
+  function r2(x){ return Math.round(x*100)/100; }
+  function isoDay(d){ return d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2); }
+  function fmtDay(s){
+    var m=/^(\d{4})-(\d{2})-(\d{2})/.exec(String(s||'')); if(!m) return String(s||'');
+    return new Date(+m[1],+m[2]-1,+m[3]).toLocaleDateString('en-US',{month:'short',day:'numeric'});
+  }
+
+  function moduleForWeek(wk){ var f=null; MODS.forEach(function(m){ if(m.weeks&&m.weeks.indexOf(wk)!==-1) f=m; }); return f; }
+  function examTitle(n){ var m=MODS.filter(function(x){return x.exam===n;})[0]; return m?m.title:''; }
+  function compsOfTopic(t){ return TCOMP[t] || null; }
+
+  /* ============================================================
+     WHAT HAS BEEN TAUGHT
+
+     Every bank topic carries its first class date for the Mon/Wed
+     (mw) and Tue/Thu (tr) sections. The student's section comes
+     from ?sec= or bio004-section, the key the rest of the site
+     uses. With no section known, a topic counts as taught once
+     both sections have had it, so nobody is quizzed early.
+     ============================================================ */
+  var TODAY = isoDay(new Date());
+  var SECTION = (function(){
+    var s=null;
+    try{ var m=location.search.match(/[?&]sec=(mw|tr-am|tr-eve)/); s=m?m[1]:localStorage.getItem('bio004-section'); }catch(e){}
+    if(s==='class1') s='mw'; if(s==='class2') s='tr-am'; if(s==='class3') s='tr-eve';
+    return s;
+  })();
+  function taughtOn(t){
+    if(SECTION==='mw') return t.mw||'';
+    if(SECTION==='tr-am'||SECTION==='tr-eve') return t.tr||'';
+    var d=[t.mw,t.tr].filter(Boolean).sort(); return d.length?d[d.length-1]:'';
+  }
+
+  /* ============================================================
+     THE AUDITED CARD BANK, BY MODULE AND TOPIC
+
+     A card joins on its own competencyId, so a card answer credits
+     the one competency it teaches. Cards the audit could not place
+     on any competency carry no competencyId and are left out: an
+     exam only asks what the competencies cover. The "More practice"
+     block (topics outside this term) is left out too.
+     ============================================================ */
+  var MODLIST=[], TOPIC={}, CARDS=[];
+  BANK.modules.forEach(function(m){
+    if(!m || m.extra || !(m.n>=1 && m.n<=5)) return;
+    var mod={n:m.n, title:String(m.title||'').replace(/^Module\s*\d+\.\s*/,''), topics:[]};
+    (m.topics||[]).forEach(function(t){
+      var comps={};
+      (BTCOMP[t.id]||[]).forEach(function(c){ comps[c]=1; });
+      var e=CMAP[t.id]; if(e && e.comps) e.comps.forEach(function(c){ comps[c]=1; });
+      var tp={id:t.id, title:t.title, mod:m.n, date:taughtOn(t), comps:comps, n:0};
+      (t.cards||[]).forEach(function(c){
+        if(!c || !c.q || !c.options || c.options.length<2 || c.correctIndex==null || !c.competencyId) return;
+        comps[c.competencyId]=1; tp.n++;
+        CARDS.push({stem:c.q, options:c.options, correctIndex:c.correctIndex,
+                    rationale:c.why||c.explanation||'', topic:t.title, topicId:t.id, mod:m.n,
+                    dok:c.dok||2, comps:[c.competencyId]});
+      });
+      tp.compList=Object.keys(comps);
+      mod.topics.push(tp); TOPIC[t.id]=tp;
+    });
+    if(mod.topics.length) MODLIST.push(mod);
+  });
+
+  /* Her written items, tagged with the module they belong to and the
+     competencies of their topic. */
+  function authItems(kind){
+    return (AUTH[kind]||[]).map(function(x){
+      var o={}; for(var k in x) if(Object.prototype.hasOwnProperty.call(x,k)) o[k]=x[k];
+      o.mod=x.exam; o.comps=compsOfTopic(x.topic); return o;
+    });
+  }
+  var A_TF=authItems('tf'), A_MC=authItems('mc'), A_MATCH=authItems('match'), A_FR=authItems('fr');
+
+  /* Brain dump prompts, the fallback for Part 4. */
+  var A_DUMP=[];
+  Object.keys(DUMPS.pools||{}).forEach(function(k){
+    var p=DUMPS.pools[k]; if(!p||p.kind==='team') return;
+    var mod=p.week?moduleForWeek(p.week):null; if(!mod||!mod.exam) return;
+    (p.items||[]).forEach(function(it,i){
+      if(!it||!it.p) return;
+      A_DUMP.push({prompt:it.p, topic:it.t||'', rubric:(it.l||[]).slice(), lines:10, src:'dump',
+                   mod:mod.exam, comps:DMAP[k+':'+i]||null});
+    });
+  });
+
+  /* ============================================================
+     SCOPE: WHAT THE PAPER COVERS
+     ============================================================ */
+  var SCOPE={};
+  function setScope(fn){ SCOPE={}; MODLIST.forEach(function(m){ m.topics.forEach(function(t){ if(fn(t)) SCOPE[t.id]=1; }); }); }
+  function taught(t){ return !!t.date && t.date<=TODAY; }
+  function scopeSoFar(){ setScope(taught); if(!Object.keys(SCOPE).length) setScope(function(t){ return t.mod===1; }); }
+
+  function scopeInfo(){
+    var mods={}, full={}, comps={}, n=0;
+    MODLIST.forEach(function(m){
+      var on=0;
+      m.topics.forEach(function(t){ if(SCOPE[t.id]){ on++; n++; t.compList.forEach(function(c){ comps[c]=1; }); } });
+      if(on){ mods[m.n]=1; if(on===m.topics.length) full[m.n]=1; }
+    });
+    var list=Object.keys(mods).map(Number).sort(function(a,b){return a-b;});
+    /* The paper aims at the latest exam it reaches, the next one the
+       student will sit on that material. */
+    return {mods:mods, full:full, comps:comps, n:n, list:list, target:list.length?list[list.length-1]:1};
+  }
+  function inScope(item, S){
+    if(item.topicId) return !!SCOPE[item.topicId];
+    if(!S.mods[item.mod]) return false;
+    if(S.full[item.mod]) return true;
+    var cs=item.comps||[];
+    for(var i=0;i<cs.length;i++) if(S.comps[cs[i]]) return true;
+    return false;
+  }
+  function buildPools(){
+    var S=scopeInfo();
+    function f(list){ return list.filter(function(x){ return inScope(x,S); }); }
+    return {S:S, tf:f(A_TF), mcA:f(A_MC), cards:f(CARDS), match:f(A_MATCH), fr:f(A_FR).concat(f(A_DUMP))};
+  }
+  function scopeName(S){
+    if(!S.list.length) return 'Nothing picked yet';
+    var partial=S.list.some(function(n){ return !S.full[n]; });
+    var mods = S.list.length===1 ? 'Module '+S.list[0]
+             : (S.list.join(',')===rangeList(S.list[0],S.list[S.list.length-1]).join(',')
+                 ? 'Modules '+S.list[0]+' to '+S.list[S.list.length-1]
+                 : 'Modules '+S.list.slice(0,-1).join(', ')+' and '+S.list[S.list.length-1]);
+    return mods + (partial ? ', the topics you picked' : '');
+  }
+  function rangeList(a,b){ var o=[]; for(var i=a;i<=b;i++) o.push(i); return o; }
+
+  /* ============================================================
+     ONE PAPER, NO REPEATS, SPREAD ACROSS THE MATERIAL
+
+     Two things go wrong when you deal 80 items at random from a
+     pool of hundreds. The same question can turn up twice, once in
+     Part 2 and again as a matching clue. And the draw clumps: nine
+     heart-valve questions and nothing on the conduction system is
+     a perfectly random paper and a useless one.
+
+     So a paper is dealt through one shared ledger.
+
+       LEDGER.text   every question already on this paper, keyed on
+                     its normalized text. Nothing goes on twice, in
+                     any part.
+       LEDGER.topic  how many items each topic has contributed.
+       LEDGER.comp   how many items each competency has contributed.
+
+     Every draw is greedy: score the candidates, take the best one,
+     write it into the ledger, score again. A candidate scores high
+     for touching a topic and competencies nothing has touched yet,
+     and is penalized by how loaded its topic and competencies
+     already are. The pool is shuffled first so ties break
+     differently every time and two papers are never the same.
+     ============================================================ */
+
+  function normText(s){
+    return String(s==null?'':s).toLowerCase().replace(/\*\*/g,'')
+      .replace(/[^a-z0-9]+/g,' ').trim();
+  }
+  function newLedger(){ return {text:{}, topic:{}, comp:{}}; }
+
+  function scoreOf(item, L){
+    var topic = item.topic || '';
+    var cs = item.comps || compsOfTopic(topic) || [];
+    var s = 0;
+    /* An untouched topic is the strongest signal of breadth. */
+    var tSeen = L.topic[topic] || 0;
+    s += tSeen === 0 ? 600 : -120 * tSeen;
+    /* Then competencies: fresh ones lift, loaded ones drag. */
+    for(var i=0;i<cs.length;i++){
+      var n = L.comp[cs[i]] || 0;
+      s += n === 0 ? 90 : -30 * n;
+    }
+    /* An item with no competencies is not disqualified, it just
+       does not earn the freshness bonus, so mapped items go first
+       and unmapped ones still fill a thin pool. */
+    return s;
+  }
+
+  function ledgerWrite(item, L){
+    L.text[normText(item.stem || item.statement || item.prompt || item.key)] = 1;
+    var topic = item.topic || '';
+    L.topic[topic] = (L.topic[topic] || 0) + 1;
+    var cs = item.comps || compsOfTopic(topic) || [];
+    cs.forEach(function(c){ L.comp[c] = (L.comp[c] || 0) + 1; });
+  }
+
+  /* Draw `want` items from `pool`, best breadth first, never
+     repeating anything already in the ledger. */
+  function drawSpread(pool, want, L){
+    if(want <= 0) return [];
+    var p = shuffle(pool.slice()), out = [];
+    /* Drop anything already on the paper before scoring starts. */
+    p = p.filter(function(it){
+      return !L.text[normText(it.stem || it.statement || it.prompt || it.key)];
+    });
+    while(out.length < want && p.length){
+      var bi = 0, bs = scoreOf(p[0], L);
+      for(var i=1;i<p.length;i++){
+        var s = scoreOf(p[i], L);
+        if(s > bs){ bs = s; bi = i; }
+      }
+      var pick = p.splice(bi,1)[0];
+      ledgerWrite(pick, L);
+      out.push(pick);
+    }
+    return out;
+  }
+
+  /* ============================================================
+     HOW HARD: THE DOK MIX
+
+     Mixed copies her real exams: half DOK 1 and 2, half DOK 3. The
+     others lean easier or harder. Each level is drawn through the
+     same ledger, so the paper stays broad inside every level. A
+     level that runs short (a single topic has few DOK 3 items, her
+     written true or false has few DOK 1) borrows from the nearest
+     level the mix allows, then from any level, so the paper keeps
+     its 100 points. The header reports the mix it actually got.
+     ============================================================ */
+  var MIXES = [
+    {id:'recall',  name:'Recall only',  sub:'All DOK 1. Good early in a module.',          w:{1:1,2:0,3:0},     fill:[1,2,3]},
+    {id:'easier',  name:'Easier',       sub:'DOK 1 and 2, half and half. A warm-up.',      w:{1:.5,2:.5,3:0},   fill:[2,1,3]},
+    {id:'mixed',   name:'Mixed',        sub:'Like the real exam: half DOK 1 and 2, half DOK 3.', w:{1:.25,2:.25,3:.5}, fill:[3,2,1]},
+    {id:'harder',  name:'Harder',       sub:'DOK 2 and 3, half and half. No easy ones.',   w:{1:0,2:.5,3:.5},   fill:[3,2,1]},
+    {id:'reason',  name:'Reasoning only', sub:'All DOK 3. The deep end.',                  w:{1:0,2:0,3:1},     fill:[3,2,1]}
+  ];
+  function mixOf(id){ return MIXES.filter(function(m){ return m.id===id; })[0] || MIXES[2]; }
+  function dokOf(x){ var d=parseInt(x.dok,10); return (d>=1&&d<=3)?d:2; }
+
+  /* Split n across the levels by the mix weights, largest remainder. */
+  function quota(mix, n){
+    var q={1:0,2:0,3:0}, rem=[], used=0;
+    [1,2,3].forEach(function(d){ var v=n*mix.w[d]; q[d]=Math.floor(v); used+=q[d]; rem.push({d:d, r:v-q[d], w:mix.w[d]}); });
+    rem.sort(function(a,b){ return (b.r-a.r) || (b.w-a.w); });
+    for(var i=0; used<n && i<rem.length; i++){ if(rem[i].w>0){ q[rem[i].d]++; used++; } }
+    return q;
+  }
+  function drawMix(pool, n, L, mix){
+    if(n<=0) return [];
+    var q=quota(mix, n), out=[];
+    var by={1:[],2:[],3:[]}; pool.forEach(function(x){ by[dokOf(x)].push(x); });
+    [3,2,1].forEach(function(d){ if(q[d]) out=out.concat(drawSpread(by[d], q[d], L)); });
+    mix.fill.forEach(function(d){
+      if(out.length>=n) return;
+      out=out.concat(drawSpread(by[d], n-out.length, L));
+    });
+    return out;
+  }
+
+  /* Where the right answer sits on multiple choice. Spread evenly
+     over A to D, with no three in a row, no A-B-C or C-B-A runs, and
+     no A-B-A-B alternation, so the key is not a pattern to spot. */
+  function okNext(a, x){
+    var n=a.length;
+    if(n>=2 && a[n-1]===x && a[n-2]===x) return false;
+    if(n>=2 && Math.abs(x-a[n-1])===1 && (x-a[n-1])===(a[n-1]-a[n-2])) return false;
+    if(n>=3 && a[n-1]!==a[n-2] && a[n-3]===a[n-1] && a[n-2]===x) return false;
+    return true;
+  }
+  function balancedSlots(n){
+    for(var tries=0; tries<60; tries++){
+      var left=[0,0,0,0], extra=shuffle([0,1,2,3]);
+      for(var i=0;i<4;i++) left[i]=Math.floor(n/4);
+      for(var j=0;j<n%4;j++) left[extra[j]]++;
+      var out=[], fail=false;
+      for(var k=0;k<n;k++){
+        var c=[0,1,2,3].filter(function(x){ return left[x]>0 && okNext(out,x); });
+        if(!c.length){ fail=true; break; }
+        var tot=0; c.forEach(function(x){ tot+=left[x]; });
+        var r=Math.random()*tot, pick=c[c.length-1];
+        for(var z=0;z<c.length;z++){ r-=left[c[z]]; if(r<0){ pick=c[z]; break; } }
+        out.push(pick); left[pick]--;
+      }
+      if(!fail) return out;
+    }
+    var o=[]; for(var y=0;y<n;y++) o.push(y%4); return shuffle(o);
+  }
+
+  /* ============================================================
+     THE BLUEPRINT
+
+     Taken from her five Fall module exams, not the Summer practice
+     papers. Both come to 100, but the split is different and the
+     module papers are the ones the class will actually sit:
+
+       Part 1  True or false ......... 20 items, 1 pt each
+       Part 2  Multiple choice ....... 40 items, confidence based
+       Part 3  Matching .............. 10 items at 2 pts
+       Part 4  Free response ......... 20 pts, choose one
+
+     A narrow pick can leave Part 1 short of her written true or
+     false, in which case its spare points go to Part 2, and the
+     paper still comes to 100.
+     ============================================================ */
+  var PLAN = { tf:20, mc:40, matchRows:10, matchPts:20, fr:20 };
+
+  function planFor(P){
+    var tfHave    = P.tf.length;
+    var mcHave    = P.mcA.length + P.cards.length;
+    var frHave    = P.fr.length;
+
+    var tf = Math.min(PLAN.tf, tfHave);
+    var mc = Math.min(PLAN.mc + (PLAN.tf - tf), mcHave);
+    var match = (P.cards.length >= 13 || P.match.length) ? PLAN.matchRows : 0;
+    var fr = frHave ? PLAN.fr : 0;
+
+    /* Part 3 is worth 20 whatever the set holds. Her module sets
+       run ten items at two points; a Summer set runs eight, so
+       those rows are worth 2.5 each and the part still comes to
+       20. */
+    var matchPts = match ? PLAN.matchPts : 0;
+    return {tf:tf, mc:mc, match:match, matchPts:matchPts, fr:fr,
+            total: tf + mc + matchPts + fr,
+            tfShort: tf < PLAN.tf, frShort: !fr};
+  }
+
+  var K_TIME='bio004-pexam-time', K_LAST='bio004-pexam-last', K_MIX='bio004-pexam-mix';
+  var K_HIST='bio004-pexam-history', K_REAL='bio004_real_exam_scores';
+
+  /* ?exam=3 lands straight on that module, so the practice exam row
+     on the materials page can name a module and mean it. Otherwise
+     the paper starts with everything taught so far. */
+  (function(){
+    var m=null; try{ m=location.search.match(/[?&]exam=([1-5])/); }catch(e){}
+    if(m){ var n=parseInt(m[1],10); setScope(function(t){ return t.mod===n; }); }
+    else scopeSoFar();
+  })();
+  var mins=parseInt(lsGet(K_TIME),10); if(isNaN(mins)) mins=0;
+  var mixId=(function(){ var v=lsGet(K_MIX); return mixOf(v).id; })();
+  try{ var mq=location.search.match(/[?&]mix=(recall|easier|mixed|harder|reason)/); if(mq) mixId=mq[1]; }catch(e){}
+  var TIME=[{m:0,b:'No clock',i:'Take as long as you need'},
+            {m:50,b:'50 minutes',i:'A class period'},
+            {m:75,b:'75 minutes',i:'The long block'}];
+
+  var POOLS=buildPools();
+
+  /* ---------- setup: quick picks rail ---------- */
+  var QUICK=[{k:'sofar', k1:'Taught so far', t:'Everything taught so far'}];
+  for(var qn=1;qn<=5;qn++) QUICK.push({k:'exam'+qn, k1:'Exam '+qn, t:examTitle(qn), n:qn});
+  QUICK.push({k:'all', k1:'Final', t:'Every module, for the final'});
+
+  function sameScope(fn){
+    var ok=true;
+    MODLIST.forEach(function(m){ m.topics.forEach(function(t){ if(!!fn(t)!==!!SCOPE[t.id]) ok=false; }); });
+    return ok;
+  }
+  function quickFn(q){
+    if(q.k==='sofar') return function(t){ return taught(t); };
+    if(q.k==='all') return function(){ return true; };
+    return function(t){ return t.mod===q.n; };
+  }
+  function renderQuick(){
+    var h='<span class="lbl">Quick pick</span>';
+    QUICK.forEach(function(q){
+      h+='<button type="button" data-quick="'+q.k+'" aria-pressed="'+(sameScope(quickFn(q))?'true':'false')+'">'
+        +  '<span class="k">'+esc(q.k1)+'</span>'
+        +  '<span class="t">'+esc(q.t)+'</span>'
+        +'</button>';
+    });
+    $('examPick').innerHTML=h;
+  }
+
+  /* ---------- setup: modules and topics ---------- */
+  function renderScopeList(){
+    var h='';
+    MODLIST.forEach(function(m){
+      var on=m.topics.filter(function(t){ return SCOPE[t.id]; }).length;
+      h+='<div class="smod" data-smod="'+m.n+'">'
+        + '<div class="smod-h">'
+        +   '<label class="chk"><input type="checkbox" data-mod="'+m.n+'"'+(on===m.topics.length?' checked':'')+'>'
+        +     '<span><span class="mk">Module '+m.n+' &middot; Exam '+m.n+'</span><span class="mt">'+esc(m.title)+'</span></span></label>'
+        +   '<span class="scount" id="sc'+m.n+'">'+on+' of '+m.topics.length+' topics</span>'
+        + '</div>'
+        + '<details><summary>Pick topics in module '+m.n+'</summary><ul class="tlist">';
+      m.topics.forEach(function(t){
+        var when = !t.date ? '' : (t.date<=TODAY ? 'Taught '+fmtDay(t.date) : 'Not taught yet, starts '+fmtDay(t.date));
+        h+='<li><label class="chk"><input type="checkbox" data-topic="'+esc(t.id)+'"'+(SCOPE[t.id]?' checked':'')+'>'
+          +'<span>'+esc(t.title)+(when?'<span class="tdate'+(t.date>TODAY?' later':'')+'">'+esc(when)+'</span>':'')+'</span></label></li>';
+      });
+      h+='</ul></details></div>';
+    });
+    $('scopeList').innerHTML=h;
+    syncModBoxes();
+  }
+  /* Module boxes show mixed when only some of their topics are in. */
+  function syncModBoxes(){
+    MODLIST.forEach(function(m){
+      var on=m.topics.filter(function(t){ return SCOPE[t.id]; }).length;
+      var box=$('scopeList').querySelector('[data-mod="'+m.n+'"]');
+      if(box){ box.checked = on===m.topics.length; box.indeterminate = on>0 && on<m.topics.length; }
+      m.topics.forEach(function(t){
+        var tb=$('scopeList').querySelector('[data-topic="'+t.id+'"]'); if(tb) tb.checked=!!SCOPE[t.id];
+      });
+      var sc=$('sc'+m.n); if(sc) sc.textContent=on+' of '+m.topics.length+' topics';
+    });
+  }
+
+  /* ---------- setup: how hard ---------- */
+  function renderMixes(){
+    var h='<legend class="sr">How hard should the exam be?</legend>';
+    MIXES.forEach(function(m){
+      h+='<label class="mix'+(m.id===mixId?' on':'')+'"><input type="radio" name="mix" value="'+m.id+'"'
+        +(m.id===mixId?' checked':'')+'><b>'+esc(m.name)+(m.id==='mixed'?' (start here)':'')+'</b><span>'+esc(m.sub)+'</span></label>';
+    });
+    $('mixes').innerHTML=h;
+  }
+
+  function dokCount(list){ var c={1:0,2:0,3:0}; list.forEach(function(x){ c[dokOf(x)]++; }); return c; }
+
+  function renderSetup(){
+    POOLS=buildPools();
+    renderQuick();
+    var S=POOLS.S;
+
+    var h='';
+    TIME.forEach(function(T){
+      h+='<button type="button" class="pill" data-min="'+T.m+'" aria-pressed="'+(mins===T.m?'true':'false')+'">'
+        + esc(T.b) + '</button>';
+    });
+    $('timePick').innerHTML=h;
+
+    var p=planFor(POOLS);
+    var rows=[
+      ['PART 1','True or false',                        p.tf+' points',    p.tfShort,
+       'One point for getting true or false right. If it is false, name the word that fixes it and get a quarter point on top.'],
+      ['PART 2','Multiple choice, confidence based',    p.mc+' points',    false,
+       'You get four points per question to spread across the four answers, however sure you are.'],
+      ['PART 3','Matching',                             p.matchPts+' points', !p.match,
+       'Watch out: the bank has extra options that do not match anything.'],
+      ['PART 4','Free response, choose one',            p.fr+' points',    p.frShort,
+       'Write one out, then mark your own with the model answer in front of you.']
+    ];
+    var bh='';
+    rows.forEach(function(r){
+      bh += '<div class="row">'
+         +    '<span class="tag'+(r[3]?' short':'')+'">'+r[0]+'</span>'
+         +    '<span class="what">'+r[1]+'<span class="sub">'+r[4]+'</span></span>'
+         +    '<span class="go">'+r[2]+'</span>'
+         +  '</div>';
+    });
+    $('blueprint').innerHTML = bh;
+    $('planTotal').textContent = p.total + ' points';
+
+    var mix=mixOf(mixId);
+    var sub = esc(scopeName(S)) + ' &middot; ' + esc(mix.name);
+    if(mins) sub += ' &middot; ' + mins + ' minutes on the clock';
+    else sub += ' &middot; no clock';
+    $('planSub').innerHTML = sub;
+
+    $('scopeCount').textContent = S.n + ' topic' + (S.n===1?'':'s');
+
+    var say;
+    if(!S.n){
+      say='Pick at least one topic to make an exam.';
+    } else {
+      var qs=POOLS.tf.concat(POOLS.mcA, POOLS.cards), dc=dokCount(qs);
+      say='What you picked has '+qs.length+' questions to draw from: '+dc[1]+' DOK 1, '+dc[2]+' DOK 2 and '+dc[3]+' DOK 3.';
+      if(p.tfShort) say += ' Part 1 only has '+p.tf+' true or false this time, so its spare points go to Part 2.';
+      if(p.total !== 100) say += ' This one adds up to '+p.total+' points.';
+    }
+    $('setupNote').textContent = say;
+
+    $('startBtn').disabled = !S.n || p.total < 10;
+    renderPredCard($('predSetup'), 'ps', S.target, null);
+  }
+
+  $('examPick').addEventListener('click',function(e){
+    var b=e.target.closest('button[data-quick]'); if(!b) return;
+    var q=QUICK.filter(function(x){ return x.k===b.getAttribute('data-quick'); })[0]; if(!q) return;
+    setScope(quickFn(q));
+    if(!Object.keys(SCOPE).length && q.k==='sofar') scopeSoFar();
+    syncModBoxes(); renderSetup(); paintLast();
+  });
+  $('scopeList').addEventListener('change',function(e){
+    var t=e.target;
+    if(t.hasAttribute('data-mod')){
+      var n=parseInt(t.getAttribute('data-mod'),10);
+      MODLIST.forEach(function(m){ if(m.n!==n) return; m.topics.forEach(function(tp){ if(t.checked) SCOPE[tp.id]=1; else delete SCOPE[tp.id]; }); });
+    } else if(t.hasAttribute('data-topic')){
+      var id=t.getAttribute('data-topic');
+      if(t.checked) SCOPE[id]=1; else delete SCOPE[id];
+    } else return;
+    syncModBoxes(); renderSetup(); paintLast();
+  });
+  $('scopeAll').addEventListener('click',function(){ setScope(function(){ return true; }); syncModBoxes(); renderSetup(); paintLast(); });
+  $('scopeNone').addEventListener('click',function(){ SCOPE={}; syncModBoxes(); renderSetup(); paintLast(); });
+  $('mixes').addEventListener('change',function(e){
+    var r=e.target.closest('input[name="mix"]'); if(!r) return;
+    mixId=r.value; lsSet(K_MIX,mixId);
+    Array.prototype.forEach.call($('mixes').querySelectorAll('.mix'),function(l){
+      l.classList.toggle('on', !!l.querySelector('input:checked'));
+    });
+    renderSetup();
+  });
+  $('timePick').addEventListener('click',function(e){
+    var b=e.target.closest('.pill'); if(!b) return;
+    mins=parseInt(b.getAttribute('data-min'),10); lsSet(K_TIME,String(mins)); renderSetup();
+  });
+
+  /* ---------- deal a paper ---------- */
+  var paper=null, marked=false, armed=false;
+
+  /* Matching: her written set if there is one, otherwise a set
+     built from cards where the stem is the clue and the answer is
+     the match. Either way the bank carries three options that
+     match nothing, which is how her banks work. */
+  function dealMatch(P, rows, L){
+    if(rows <= 0) return null;
+
+    var written = drawSpread(P.match.map(function(s){
+      return {key:'match:'+s.topic, topic:s.topic, comps:s.comps, set:s};
+    }), 1, L);
+
+    if(written.length){
+      var s = written[0].set;
+      var n = Math.min(rows, s.columnA.length);
+      var rowComps = [];
+      for(var i=0;i<n;i++) rowComps.push(compsOfTopic(s.topic));
+      return {termsCol:s.columnA.slice(0,n), bank:s.columnB.slice(),
+              answers:s.answers.slice(0,n), comps:rowComps, written:true};
+    }
+
+    /* Short clues and short answers read as matching; long case
+       stems belong in Part 2. Falls back to every card if too few. */
+    var pool = P.cards.filter(function(c){
+      return String(c.options[c.correctIndex]).length<=60 && String(c.stem).length<=170;
+    });
+    if(pool.length < rows+3) pool = P.cards.slice();
+    /* One clue per answer, so the bank never shows the same answer twice. */
+    var picks=[], seenA={}, cands=pool.slice();
+    while(picks.length<rows && cands.length){
+      var pk=drawSpread(cands,1,L)[0]; if(!pk) break;
+      var a=normText(pk.options[pk.correctIndex]);
+      cands=cands.filter(function(c){ return c!==pk && normText(c.options[c.correctIndex])!==a; });
+      if(seenA[a]) continue;
+      seenA[a]=1; picks.push(pk);
+    }
+    if(picks.length < 2) return null;
+    /* Three extra answers that belong to nobody on the list. */
+    var spare = shuffle(pool.filter(function(c){ return picks.indexOf(c)===-1; }));
+    var right  = picks.map(function(c){ return c.options[c.correctIndex]; });
+    var extras = [];
+    for(var k=0;k<spare.length && extras.length<3;k++){
+      var x = spare[k].options[spare[k].correctIndex], nx=normText(x);
+      if(!seenA[nx] && extras.map(normText).indexOf(nx) === -1) extras.push(x);
+    }
+    /* Never let the key run in item order. */
+    var bank, answers, guard=0;
+    do {
+      bank = shuffle(right.concat(extras));
+      answers = right.map(function(a){ return bank.indexOf(a); });
+      guard++;
+    } while(guard<30 && answers.every(function(v,i){ return i===0 || v>answers[i-1]; }));
+    return {termsCol:picks.map(function(c){ return c.stem; }), bank:bank, answers:answers,
+            comps:picks.map(function(c){ return c.comps; }), written:false};
+  }
+
+  /* Free response: three prompts, from different modules whenever the
+     paper covers more than one, so the choice is a real choice. */
+  function dealFR(pool, L){
+    var want=Math.min(3, pool.length), by={}, out=[];
+    pool.forEach(function(x){ (by[x.mod]=by[x.mod]||[]).push(x); });
+    var mods=shuffle(Object.keys(by)), i=0, guard=0;
+    if(mods.length<2) return drawSpread(pool, want, L);
+    while(out.length<want && mods.length && guard++<50){
+      var m=mods[i%mods.length];
+      var got=drawSpread(by[m],1,L);
+      if(got.length){ out.push(got[0]); by[m].splice(by[m].indexOf(got[0]),1); i++; }
+      else mods.splice(i%mods.length,1);
+    }
+    return out;
+  }
+
+  function deal(){
+    var P = POOLS, p = planFor(P), mix = mixOf(mixId);
+    var L = newLedger();
+
+    /* Order matters. The tightest pool draws first so it is not
+       left choosing from what the wide pools have already spent,
+       and multiple choice, the widest pool by far, draws last and
+       fills whatever breadth is still missing. */
+    var tf = shuffle(drawMix(P.tf, p.tf, L, mix));
+
+    var frs = dealFR(P.fr, L);
+
+    var set = dealMatch(P, p.match, L);
+    if(set) set.perRow = p.matchPts / set.termsCol.length;
+
+    var mcPool = P.mcA.map(function(x){
+        return {stem:x.stem, options:x.options.slice(), correctIndex:x.correctIndex,
+                rationale:x.rationale||'', topic:x.topic, comps:x.comps, dok:x.dok};
+      }).concat(P.cards.map(function(c){
+        return {stem:c.stem, options:c.options.slice(), correctIndex:c.correctIndex,
+                rationale:c.rationale||'', topic:c.topic, comps:c.comps, dok:c.dok};
+      }));
+    var mc = shuffle(drawMix(mcPool, p.mc, L, mix));
+
+    /* Put each right answer in its balanced slot, wrong options
+       shuffled around it. */
+    var slots = balancedSlots(mc.length);
+    mc = mc.map(function(q, qi){
+      var wrong = shuffle(q.options.map(function(_,i){return i;}).filter(function(i){ return i!==q.correctIndex; }));
+      var at = Math.min(slots[qi], q.options.length-1), idx=[];
+      for(var k=0;k<q.options.length;k++) idx.push(k===at ? q.correctIndex : wrong.shift());
+      return {stem:q.stem, rationale:q.rationale, comps:q.comps, topic:q.topic, dok:dokOf(q),
+              options:idx.map(function(i){return q.options[i];}), correctIndex:at};
+    });
+
+    var spread = {topics:Object.keys(L.topic).length, comps:Object.keys(L.comp).length};
+    var got = dokCount(tf.concat(mc));
+    return {plan:p, tf:tf, mc:mc, set:set, frs:frs, spread:spread, mix:mix, dok:got,
+            scope:P.S, target:P.S.target, title:scopeName(P.S)};
+  }
+
+  /* ---------- render ---------- */
+  function renderPaper(){
+    var h='';
+
+    if(paper.tf.length){
+      h+='<section class="part"><div class="part-h"><span class="pk">Part 1 &middot; '+paper.tf.length+' points</span>'
+        +'<h2>True or false</h2><p>Is it true or false? If it is false, the bold word is the only thing '
+        +'wrong with it, so mark False and type the word that would fix it. A point for the true or false, '
+        +'and a quarter point on top if you fix it.</p></div>';
+      paper.tf.forEach(function(it,i){
+        h+='<div class="q" id="tf'+i+'"><fieldset><legend><span class="qn">Question '+(i+1)+'</span>'
+          + bold(it.statement)+'</legend>'
+          +'<div class="tfrow">'
+          +'<label><input type="radio" name="tf'+i+'" value="T"> True</label>'
+          +'<label><input type="radio" name="tf'+i+'" value="F"> False</label>'
+          +'</div>'
+          +'<div class="fixwrap"><label for="fix'+i+'">If false, the word that fixes it</label>'
+          +'<input type="text" id="fix'+i+'" autocomplete="off" spellcheck="false"></div>'
+          +'</fieldset></div>';
+      });
+      h+='</section>';
+    }
+
+    if(paper.mc.length){
+      h+='<section class="part"><div class="part-h"><span class="pk">Part 2 &middot; '+paper.mc.length+' points</span>'
+        +'<h2>Multiple choice, confidence based</h2><p>You get four points per question. Put all four on one '
+        +'answer if you are sure, or split them if you are torn between two. You score a quarter point for '
+        +'every point you put on the right answer, so spreading is safer than guessing wrong.</p></div>';
+      paper.mc.forEach(function(q,i){
+        h+='<div class="q" id="mc'+i+'"><fieldset><legend><span class="qn">Question '+(i+1)+'</span>'
+          + esc(q.stem)+'</legend><ul class="conf">';
+        q.options.forEach(function(o,j){
+          h+='<li><span class="ct">'+esc(o)+'</span>'
+            +'<input type="number" min="0" max="4" step="1" value="0" data-mc="'+i+'" data-opt="'+j+'" '
+            +'aria-label="Confidence points for option '+(j+1)+', '+esc(o).replace(/"/g,'')+'"></li>';
+        });
+        h+='</ul><p class="ctally" id="ct'+i+'">0 of 4 placed</p></fieldset></div>';
+      });
+      h+='</section>';
+    }
+
+    if(paper.set){
+      var s=paper.set, pts=paper.plan.matchPts, per=Math.round(s.perRow*100)/100;
+      h+='<section class="part"><div class="part-h"><span class="pk">Part 3 &middot; '+pts+' points</span>'
+        +'<h2>Matching</h2><p>Pick the best match for each one, '+per+' points each. '
+        +'Careful: the bank has extra options that do not match anything.</p></div>';
+      h+='<div class="q" id="ms0"><fieldset><legend><span class="qn">Matching</span>'
+        +'Match each item to the best option in the bank.</legend>'
+        +'<table class="mtable"><thead><tr><th scope="col">Item</th><th scope="col">Your match</th></tr></thead><tbody>';
+      s.termsCol.forEach(function(t,ti){
+        h+='<tr><td>'+esc(t)+'</td><td><select data-row="'+ti+'" '
+          +'aria-label="Match for '+esc(String(t)).replace(/"/g,'').slice(0,60)+'">'
+          +'<option value="-1">Choose one</option>';
+        s.bank.forEach(function(b,bi){ h+='<option value="'+bi+'">'+esc(b)+'</option>'; });
+        h+='</select></td></tr>';
+      });
+      h+='</tbody></table><p class="bank"><b>Bank:</b> '+s.bank.map(esc).join(' &middot; ')+'</p>'
+        +'</fieldset></div></section>';
+    }
+
+    if(paper.frs.length){
+      h+='<section class="part"><div class="part-h"><span class="pk">Part 4 &middot; '+paper.plan.fr+' points</span>'
+        +'<h2>Free response, pick one</h2><p>Choose one and write it out. Once you submit you get the model '
+        +'answer and a checklist, and you tick off what you actually had. Only the one you pick counts.</p></div>';
+      h+='<div class="q" id="frq"><fieldset><legend><span class="qn">Choose your prompt</span>Which one are you answering?</legend>'
+        +'<div class="dumppick">';
+      paper.frs.forEach(function(d,i){
+        h+='<label><input type="radio" name="frpick" value="'+i+'">'
+          +'<span class="dt">'+(d.topic?'<b>'+esc(d.topic)+'</b>':'')+esc(d.prompt)
+          +(d.type==='chart'?' (A chart or table is fine here.)':'')+'</span></label>';
+      });
+      h+='</div><label class="sr" for="frtext">Your response</label>'
+        +'<textarea id="frtext" placeholder="Write your answer here. On the real exam this is on paper."></textarea>'
+        +'</fieldset></div></section>';
+    }
+
+    $('parts').innerHTML=h;
+    var single = paper.scope.list.length===1 && paper.scope.full[paper.scope.list[0]];
+    $('paperTitle').textContent = single ? 'Exam '+paper.scope.list[0]+' practice paper' : 'Practice paper: '+paper.title;
+    $('paperMeta').innerHTML='Worth <b>'+paper.plan.total+' points</b>'
+      + (mins? ' &middot; '+mins+' minutes' : ' &middot; no clock')
+      + ' &middot; '+esc(paper.mix.name)+': '+paper.dok[1]+' DOK 1, '+paper.dok[2]+' DOK 2, '+paper.dok[3]+' DOK 3'
+      + ' &middot; ' + paper.spread.topics + ' topics, ' + paper.spread.comps + ' competencies';
+  }
+
+  /* confidence tally */
+  $('parts').addEventListener('input', function(e){
+    var t=e.target;
+    if(t && t.hasAttribute && t.hasAttribute('data-mc')){
+      var i=t.getAttribute('data-mc');
+      var ins=$('parts').querySelectorAll('[data-mc="'+i+'"]');
+      var sum=0; ins.forEach(function(x){ sum += Math.max(0, Math.min(4, parseInt(x.value,10)||0)); });
+      var el=$('ct'+i);
+      el.textContent = sum+' of 4 placed'+(sum>4?', that is too many':'');
+      el.className = 'ctally'+(sum===4?' ok':(sum>4?' over':''));
+    }
+  });
+
+  $('startBtn').addEventListener('click', function(){
+    if(!POOLS.S.n) return;
+    paper=deal(); marked=false; armed=false;
+    $('submitBtn').disabled=false; $('submitBtn').textContent='Submit exam';
+    $('unanswered').textContent='';
+    $('setup').classList.add('hidden'); $('out').classList.add('hidden');
+    $('paper').classList.remove('hidden');
+    $('resultWrap').innerHTML=''; $('predOut').innerHTML=''; $('resultSay').textContent='';
+    renderPaper();
+    if(mins) startClock(); else stopClock(true);
+    try{ $('paper').scrollIntoView({block:'start'}); }catch(e){}
+    var h2=$('paperTitle'); if(h2){ h2.setAttribute('tabindex','-1'); try{ h2.focus({preventScroll:true}); }catch(e){ h2.focus(); } }
+  });
+  $('abandonBtn').addEventListener('click', function(){
+    stopClock(true); $('paper').classList.add('hidden'); $('setup').classList.remove('hidden');
+    try{ $('setup').scrollIntoView({block:'start'}); }catch(e){}
+    $('startBtn').focus();
+  });
+
+  /* ---------- clock ---------- */
+  var tick=null,left=0;
+  function fmt(s){ s=Math.max(0,s); var m=Math.floor(s/60),r=s%60; return (m<10?'0':'')+m+':'+(r<10?'0':'')+r; }
+  function startClock(){
+    left=mins*60; $('clock').classList.add('on'); $('clock').classList.remove('up');
+    $('clockLbl').textContent='remaining'; $('clockTime').textContent=fmt(left);
+    $('clockSay').textContent=mins+' minutes on the clock.';
+    window.clearInterval(tick);
+    tick=window.setInterval(function(){
+      left--; $('clockTime').textContent=fmt(left);
+      if(left===300) $('clockSay').textContent='Five minutes left.';
+      if(left<=0){ window.clearInterval(tick); tick=null; $('clock').classList.add('up');
+        $('clockLbl').textContent='time up'; $('clockSay').textContent='Time is up. Marked as it stands.'; mark(); }
+    },1000);
+  }
+  function stopClock(silent){ window.clearInterval(tick); tick=null; $('clock').classList.remove('on','up');
+    if(!silent) $('clockSay').textContent='Clock stopped.'; }
+  $('stopClock').addEventListener('click', function(){ mark(); });
+
+  /* ---------- submit ---------- */
+  function countBlank(){
+    var blank=0;
+    paper.tf.forEach(function(_,i){ if(!$('parts').querySelector('[name="tf'+i+'"]:checked')) blank++; });
+    paper.mc.forEach(function(_,i){
+      var sum=0; $('parts').querySelectorAll('[data-mc="'+i+'"]').forEach(function(x){ sum+=parseInt(x.value,10)||0; });
+      if(sum===0) blank++;
+    });
+    if(paper.set){
+      paper.set.termsCol.forEach(function(_,ti){
+        var sel=$('parts').querySelector('[data-row="'+ti+'"]');
+        if(!sel || sel.value==='-1') blank++;
+      });
+    }
+    if(paper.frs.length && !$('parts').querySelector('[name="frpick"]:checked')) blank++;
+    return blank;
+  }
+
+  $('submitBtn').addEventListener('click', function(){
+    var blank=countBlank();
+    if(blank>0 && !armed){
+      armed=true;
+      $('unanswered').innerHTML='<b>You have left '+blank+' blank.</b> Those score zero. Press submit again '
+        +'to mark it as it is, or go back and fill them in.';
+      this.textContent='Submit anyway';
+      return;
+    }
+    mark();
+  });
+
+  /* ============================================================
+     IF THE REAL EXAM WERE TOMORROW
+
+     Carried over from the old builder. A range, not a promise:
+
+       center  the last few practice papers aimed at the same exam,
+               newest weighted most. Each paper counts as half its
+               DOK 1 and 2 score and half its DOK 3 score, because
+               that is how her real exams are built.
+       shift   the average gap between the student's logged real
+               scores and what was predicted for them.
+       width   wide after one paper, tighter after four. Wider again
+               when the latest paper had no DOK 3, since the real
+               exam is half DOK 3 and a paper without it reads high.
+     ============================================================ */
+  function examWeighted(dok, pct){
+    var g12=dok[1][0]+dok[2][0], m12=dok[1][1]+dok[2][1];
+    var p12 = m12 ? g12/m12*100 : null, p3 = dok[3][1] ? dok[3][0]/dok[3][1]*100 : null;
+    if(p12!=null && p3!=null) return 0.5*p12 + 0.5*p3;
+    return p12!=null ? p12 : (p3!=null ? p3 : pct);
+  }
+  function hist(){ var v=lsJSON(K_HIST,[]); return Array.isArray(v)?v:[]; }
+  function realList(){ var v=lsJSON(K_REAL,[]); return Array.isArray(v)?v:[]; }
+  function predictFor(no){
+    var hs=hist().filter(function(h){ return +h.exam===+no && typeof h.ew==='number'; }).slice(-4);
+    if(!hs.length) return null;
+    var c=0, w=0; hs.forEach(function(h,i){ c+=h.ew*(i+1); w+=i+1; }); c/=w;
+    var offs=realList().filter(function(x){ return (x.kind||'lecture')==='lecture' && x.predAt!=null && !isNaN(+x.score); })
+      .map(function(x){ return +x.score - +x.predAt; });
+    var off = offs.length ? offs.reduce(function(a,b){return a+b;},0)/offs.length : 0;
+    var center = Math.max(0, Math.min(100, c + off));
+    var last = hs[hs.length-1];
+    var noD3 = !last.d3;
+    var half = (hs.length>=4 ? 6 : hs.length===3 ? 8 : hs.length===2 ? 10 : 13) + (noD3 ? 4 : 0);
+    return {lo:Math.max(0,Math.round(center-half)), hi:Math.min(100,Math.round(center+half)),
+            center:Math.round(center*10)/10, n:hs.length, off:off, nOffs:offs.length, noD3:noD3};
+  }
+
+  function predHTML(no){
+    var p=predictFor(no);
+    if(!p) return '<p class="range">Exam '+no+': no prediction yet</p>'
+      + '<p class="cave">Take a practice paper that covers exam '+no+' and your range shows here.</p>';
+    var h='<p class="range">Exam '+no+': likely '+p.lo+' to '+p.hi+' percent</p>';
+    h+='<p class="cave">'+(p.n<3
+      ? 'The range is wide because it comes from '+(p.n===1?'one practice paper':p.n+' practice papers')+'. It gets tighter as you take more.'
+      : 'Built from your last '+p.n+' practice papers on exam '+no+', counted the way the real exam is built: half DOK 1 and 2, half DOK 3.')+'</p>';
+    if(p.noD3) h+='<p class="cave">Your last paper had no DOK 3 questions. Half of the real exam is DOK 3, so expect the real one to feel harder than this.</p>';
+    h+='<p class="cave">'+(p.nOffs
+      ? 'Your real exam scores have run '+(Math.abs(p.off)<0.5?'right on':(Math.round(Math.abs(p.off)*10)/10)+' points '+(p.off>0?'above':'below'))+' the predictions, so that is built in.'
+      : 'Log your real exam scores below and the prediction learns how far off it runs for you.')+'</p>';
+    return h;
+  }
+
+  function renderPredCard(host, px, no){
+    if(!host) return;
+    var real=realList();
+    var h='<div class="pred" aria-labelledby="'+px+'H">'
+      + '<h3 id="'+px+'H">If the real exam were tomorrow</h3>'
+      + '<div id="'+px+'Range">'+predHTML(no)+'</div>'
+      + '<h4 id="'+px+'LogH">Log your real exam score</h4>'
+      + '<p class="cave">When you get a real exam back, put the score here. It shows how close the predictions run, and the next prediction adjusts to you. Your scores stay in this browser only.</p>'
+      + '<div class="logrow" role="group" aria-labelledby="'+px+'LogH">'
+      +   '<div class="field"><label for="'+px+'No">Which exam</label><select id="'+px+'No">';
+    for(var n=1;n<=5;n++) h+='<option value="'+n+'"'+(n===+no?' selected':'')+'>Lecture exam '+n+'</option>';
+    h+= '</select></div>'
+      +   '<div class="field"><label for="'+px+'Score">Score, percent</label>'
+      +     '<input id="'+px+'Score" type="number" min="0" max="110" step="0.1" inputmode="decimal"></div>'
+      +   '<button type="button" class="ghost" id="'+px+'Save">Save my score</button>'
+      + '</div>'
+      + '<p class="cave" id="'+px+'Say" role="status" aria-live="polite"></p>';
+    if(real.length){
+      h+='<ul class="loglist" aria-label="Real exam scores you have logged">'+real.map(function(x){
+        return '<li><b>'+((x.kind==='lab')?'Lab exam ':'Lecture exam ')+esc(x.no)+':</b> '+esc(x.score)+' percent'
+          +(x.when?', logged '+esc(fmtDay(x.when)):'')
+          +(x.predAt!=null?'. The prediction was '+Math.round(+x.predAt)+'.':'.')+'</li>';
+      }).join('')+'</ul>';
+    }
+    h+='</div>';
+    host.innerHTML=h;
+    $(px+'Save').addEventListener('click', function(){
+      var raw=$(px+'Score').value, sc=parseFloat(raw), which=parseInt($(px+'No').value,10);
+      var say=$(px+'Say');
+      if(raw==='' || isNaN(sc) || sc<0 || sc>110){
+        say.className='cave say-no'; say.textContent='Type your score as a percent, from 0 to 110.';
+        $(px+'Score').focus(); return;
+      }
+      var p=predictFor(which), list=realList();
+      list.push({kind:'lecture', no:String(which), score:Math.round(sc*10)/10,
+                 predAt: p ? p.center : null, when: TODAY});
+      var ok=lsPut(K_REAL, list.slice(-40));
+      rerenderPreds();
+      var say2=$(px+'Say');
+      if(say2){
+        say2.className='cave '+(ok?'say-ok':'say-no');
+        say2.textContent = ok ? 'Saved. Lecture exam '+which+': '+(Math.round(sc*10)/10)+' percent.'
+                              : 'This browser would not save it. Private windows often block saving.';
+      }
+      var b=$(px+'Save'); if(b) b.focus();
+    });
+  }
+  function rerenderPreds(){
+    renderPredCard($('predSetup'), 'ps', POOLS.S.target);
+    if(paper && marked) renderPredCard($('predOut'), 'po', paper.target);
+  }
+
+  var curHist=null;
+  function saveHistory(entry){
+    var list=hist().filter(function(h){ return h.id!==entry.id; });
+    list.push(entry);
+    lsPut(K_HIST, list.slice(-30));
+  }
+
+  function mark(){
+    if(marked) return;
+    marked=true; stopClock(true); $('unanswered').textContent='';
+
+    var got={tf:0,mc:0,match:0,fr:0,bonus:0};
+    var dok={1:[0,0],2:[0,0],3:[0,0]};
+    var byComp={};
+    function credit(comps, gotN, ofN){
+      (comps||[]).forEach(function(c){
+        var g=byComp[c]||(byComp[c]={got:0,of:0}); g.got+=gotN; g.of+=ofN;
+      });
+    }
+
+    /* Part 1 */
+    paper.tf.forEach(function(it,i){
+      var row=$('tf'+i);
+      var picked=$('parts').querySelector('[name="tf'+i+'"]:checked');
+      var call=picked?picked.value:null;
+      var right=call===it.answer;
+      var fix=($('fix'+i)||{}).value||'';
+      var accepts=(it.accept||[]).concat(it.correction?[it.correction]:[])
+                    .map(function(s){ return String(s).trim().toLowerCase(); });
+      var fixRight = it.answer==='F' && accepts.length &&
+                     accepts.indexOf(fix.trim().toLowerCase())>-1;
+      /* The call is the point. The fix word is her quarter point of
+         extra credit, banked apart so Part 1 cannot read 22.5 of 20. */
+      got.tf += right?1:0;
+      got.bonus += (right&&fixRight)?0.25:0;
+      dok[dokOf(it)][0] += right?1:0; dok[dokOf(it)][1] += 1;
+      credit(it.comps || compsOfTopic(it.topic), right?1:0, 1);
+
+      row.querySelectorAll('input').forEach(function(x){ x.disabled=true; });
+      row.classList.add(right ? (fixRight||it.answer==='T' ? 'right':'part-credit') : 'wrong');
+      var v=document.createElement('p');
+      v.className='verdict '+(right?(fixRight||it.answer==='T'?'ok':'part'):'no');
+      v.textContent = right ? (it.answer==='F' ? (fixRight?'Correct, plus the fix':'Correct call, fix not matched') : 'Correct') : 'Not right';
+      row.appendChild(v);
+      if(!right || (it.answer==='F' && !fixRight) || it.why){
+        var w=document.createElement('div'); w.className='why';
+        w.innerHTML='<b>Answer:</b> '+(it.answer==='T'?'True':'False')
+          + (it.correction? '. The word that fixes it is <b>'+esc(it.correction)+'</b>.' : '.')
+          + (it.why? ' '+esc(it.why) : '');
+        row.appendChild(w);
+      }
+    });
+
+    /* Part 2 */
+    paper.mc.forEach(function(q,i){
+      var row=$('mc'+i);
+      var ins=$('parts').querySelectorAll('[data-mc="'+i+'"]');
+      var vals=[]; ins.forEach(function(x){ vals.push(Math.max(0,Math.min(4,parseInt(x.value,10)||0))); x.disabled=true; });
+      var sum=vals.reduce(function(a,b){return a+b;},0);
+      /* Over-allocating cannot buy points: the four are scaled back. */
+      var onRight=vals[q.correctIndex]||0;
+      if(sum>4) onRight=onRight*4/sum;
+      var pts=onRight*0.25;
+      got.mc+=pts;
+      dok[q.dok][0] += pts; dok[q.dok][1] += 1;
+      credit(q.comps || compsOfTopic(q.topic), pts, 1);
+
+      row.classList.add(pts>=1?'right':(pts>0?'part-credit':'wrong'));
+      var v=document.createElement('p');
+      v.className='verdict '+(pts>=1?'ok':(pts>0?'part':'no'));
+      v.textContent=r2(pts)+' of 1 point';
+      row.appendChild(v);
+      var w=document.createElement('div'); w.className='why';
+      w.innerHTML='<b>Correct:</b> '+esc(q.options[q.correctIndex])
+        + (q.rationale? '. '+esc(q.rationale) : '.');
+      row.appendChild(w);
+    });
+
+    /* Part 3 */
+    if(paper.set){
+      var s=paper.set, row=$('ms0'), right=0;
+      s.termsCol.forEach(function(_,ti){
+        var sel=$('parts').querySelector('[data-row="'+ti+'"]');
+        var v=sel?parseInt(sel.value,10):-1;
+        if(sel) sel.disabled=true;
+        var ok = v===s.answers[ti];
+        if(ok) right++;
+        /* Credit the row that was answered, not the whole set. */
+        if(s.comps && s.comps[ti]) credit(s.comps[ti], ok?1:0, 1);
+      });
+      got.match = r2(right*s.perRow);
+      row.classList.add(right===s.termsCol.length?'right':(right?'part-credit':'wrong'));
+      var mv=document.createElement('p');
+      mv.className='verdict '+(right===s.termsCol.length?'ok':(right?'part':'no'));
+      mv.textContent=right+' of '+s.termsCol.length+' matched, '+got.match+' of '+paper.plan.matchPts+' points';
+      row.appendChild(mv);
+      var mw=document.createElement('div'); mw.className='why';
+      mw.innerHTML='<b>Key:</b> '+s.termsCol.map(function(t,ti){
+        return esc(String(t).slice(0,60))+' &rarr; '+esc(s.bank[s.answers[ti]]);
+      }).join('<br>');
+      row.appendChild(mw);
+    }
+
+    /* Part 4: self-scored against her rubric, with the model answer */
+    var frMax=0;
+    if(paper.frs.length){
+      var pickEl=$('parts').querySelector('[name="frpick"]:checked');
+      var frow=$('frq');
+      frow.querySelectorAll('input,textarea').forEach(function(x){ x.disabled=true; });
+      if(pickEl){
+        var d=paper.frs[parseInt(pickEl.value,10)];
+        frMax=paper.plan.fr;
+        if(d.model){
+          var mm=document.createElement('div'); mm.className='why';
+          mm.innerHTML='<b>Model answer.</b> '+esc(d.model);
+          frow.appendChild(mm);
+        }
+        var w2=document.createElement('div'); w2.className='why';
+        w2.innerHTML='<b>Tick everything you actually wrote down.</b> Be honest with yourself. Each one is '
+                    + 'worth the same share of ' + frMax + ' points.';
+        frow.appendChild(w2);
+        var ul=document.createElement('ul'); ul.className='rubric';
+        var pts=(d.rubric&&d.rubric.length)?d.rubric:['A real attempt: organized, labeled, and it answers what was asked.'];
+        pts.forEach(function(pt,pi){
+          var li=document.createElement('li');
+          li.innerHTML='<label><input type="checkbox" data-rub="'+pi+'"><span>'+esc(pt)+'</span></label>';
+          ul.appendChild(li);
+        });
+        frow.appendChild(ul);
+        var say=document.createElement('p'); say.className='verdict part'; say.id='frScore';
+        say.setAttribute('aria-live','polite');
+        say.textContent='0 of '+frMax+' points';
+        frow.appendChild(say);
+        frow.addEventListener('change', function(e){
+          if(!e.target.hasAttribute('data-rub')) return;
+          var boxes=frow.querySelectorAll('[data-rub]');
+          var on=0; boxes.forEach(function(b){ if(b.checked) on++; });
+          var sc=boxes.length? r2(on/boxes.length*frMax) : 0;
+          got.fr=sc;
+          $('frScore').textContent=sc+' of '+frMax+' points';
+          paint(false);
+        });
+      } else {
+        var nv=document.createElement('p'); nv.className='verdict no'; nv.textContent='No prompt chosen';
+        frow.appendChild(nv);
+      }
+    }
+
+    var maxTotal=paper.plan.total;
+    curHist={id:Date.now().toString(36)+Math.random().toString(36).slice(2,6), at:TODAY,
+             exam:paper.target, mix:paper.mix.id, d3:dok[3][1]};
+
+    function paint(first){
+      var total=got.tf+got.bonus+got.mc+got.match+got.fr;
+      var pct=maxTotal? Math.round(total/maxTotal*100) : 0;
+      var msg = pct>=85 ? 'That is exam ready. Leave it a few days before you sit another one.'
+              : pct>=70 ? 'Solid, with some gaps. The parts below show you where.'
+              : pct>=50 ? 'About half of it is there. Take your weakest part back to your notes, then make a new paper.'
+              : 'Not ready yet, and far better to find that out here than in the room. Start with your weakest part.';
+      function dokLine(d, label){
+        var g=dok[d]; if(!g[1]) return '';
+        return '<li><span>'+label+'</span><b>'+r2(g[0])+' of '+g[1]+'</b></li>';
+      }
+      var h='<div class="result">'
+        +'<p class="score">'+pct+'%<small> &middot; '+r2(total)+' of '+maxTotal+' points</small></p>'
+        +'<div class="bar" aria-hidden="true"><span style="display:block;height:100%;background:var(--gold);border-radius:99px;width:'+Math.min(100,pct)+'%"></span></div>'
+        +'<p class="hint" style="margin:12px 0 0">'+msg+'</p>'
+        +'<ul class="partscores" aria-label="Score by part">'
+        +(paper.tf.length?'<li><span>Part 1, true or false</span><b>'+r2(got.tf)+' of '+paper.tf.length
+            +(got.bonus?', plus '+r2(got.bonus)+' bonus':'')+'</b></li>':'')
+        +(paper.mc.length?'<li><span>Part 2, multiple choice</span><b>'+r2(got.mc)+' of '+paper.mc.length+'</b></li>':'')
+        +(paper.set?'<li><span>Part 3, matching</span><b>'+got.match+' of '+paper.plan.matchPts+'</b></li>':'')
+        +(frMax?'<li><span>Part 4, free response</span><b>'+r2(got.fr)+' of '+frMax+'</b></li>':'')
+        +'</ul>'
+        +'<ul class="partscores" aria-label="True or false and multiple choice by difficulty">'
+        + dokLine(1,'DOK 1, recall') + dokLine(2,'DOK 2, using what you know') + dokLine(3,'DOK 3, reasoning through a case')
+        +'</ul>'
+        +'<div class="btnrow">'
+        +'<button type="button" class="big" id="againBtn">Make another exam</button>'
+        +'<a class="ghost" href="mastery-os.html#s-weak" target="_top">Open my weak spot board</a>'
+        +'<a class="ghost" href="learning-guide.html" target="_top">Go to the notes</a>'
+        +'</div></div>';
+      $('resultWrap').innerHTML=h;
+      $('againBtn').addEventListener('click', function(){
+        marked=false; armed=false;
+        $('submitBtn').disabled=false; $('submitBtn').textContent='Submit exam';
+        $('out').classList.add('hidden'); $('paper').classList.add('hidden'); $('setup').classList.remove('hidden');
+        renderSetup();
+        try{ $('setup').scrollIntoView({block:'start'}); }catch(e){}
+        $('startBtn').focus();
+      });
+      lsSet(K_LAST, JSON.stringify({exam:paper.target, pct:pct, of:maxTotal}));
+      paintLast();
+
+      curHist.pct=pct; curHist.ew=Math.round(examWeighted(dok, pct)*10)/10;
+      saveHistory(curHist);
+      renderPredCard($('predOut'), 'po', paper.target);
+      var p=predictFor(paper.target);
+      $('resultSay').textContent = (first ? 'Marked. ' : 'Updated. ') + pct+' percent, '+r2(total)+' of '+maxTotal+' points.'
+        + (p && first ? ' If the real exam were tomorrow: likely '+p.lo+' to '+p.hi+' percent.' : '');
+    }
+
+    if(window.BIO004_EVIDENCE && window.BIO004_EVIDENCE.record){
+      Object.keys(byComp).forEach(function(c){
+        var g=byComp[c];
+        window.BIO004_EVIDENCE.record([c],'exam', r2(g.got), g.of, null);
+      });
+    }
+
+    paint(true);
+    $('submitBtn').disabled=true;
+    $('out').classList.remove('hidden');
+    $('out').focus();
+    try{ $('out').scrollIntoView({block:'start'}); }catch(e){}
+  }
+
+  function paintLast(){
+    var v=null; try{ v=JSON.parse(lsGet(K_LAST)||'null'); }catch(e){}
+    var t=POOLS.S.target;
+    $('lastLine').textContent = (v && v.exam===t)
+      ? 'Last time on exam '+v.exam+' you scored '+v.pct+' percent.' : '';
+  }
+
+  renderScopeList();
+  renderMixes();
+  renderSetup();
+  paintLast();
+})();
+</script>
+
+<!-- iframe height sender -->
+<script>
+(function(){
+  'use strict';
+  var frameId=null;
+  try{ var m=location.search.match(/[?&]frameId=([^&#]+)/); if(m) frameId=decodeURIComponent(m[1]); }catch(e){}
+  var last=0;
+  function postHeight(){
+    var h=(window.BIO004_CONTENT_HEIGHT ? window.BIO004_CONTENT_HEIGHT() : document.body.scrollHeight);
+    if(Math.abs(h-last)<2) return;
+    last=h;
+    try{ parent.postMessage({frameId:frameId,type:'resize',height:h},'*'); }catch(e){}
+  }
+  window.addEventListener('load',postHeight);
+  window.addEventListener('resize',postHeight);
+  if(window.ResizeObserver){ try{ new ResizeObserver(postHeight).observe(document.body); }catch(e){} }
+  document.addEventListener('click',function(){ window.setTimeout(postHeight,60); });
+  postHeight();
+})();
+</script>
+
+</body>
+</html>

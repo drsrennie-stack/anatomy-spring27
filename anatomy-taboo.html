@@ -1,0 +1,2241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anatomy Taboo · BIO 004 Human Anatomy</title>
+<meta name="description" content="Retrieval practice game for BIO 004 Human Anatomy. Describe the term without using the forbidden words.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Outfit:wght@200;300&family=Plus+Jakarta+Sans:wght@200;300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#141416;
+  --navy-tint:#F4F4F5;
+  --navy-line:#3A3A3E;
+  --maroon:#8B3A2E;
+  --maroon-dark:#6F2D23;
+  --terra:#8B3A2E;
+  --terra-dark:#6F2D23;
+  --gold:#D9BC82;
+  --gold-text:#6F2D23;
+  --straw:#D9BC82;
+  --straw-light:#D9BC82;
+  --offwhite-text:#F4F4F5;
+  --page:#FFFFFF;
+  --card:#FFFFFF;
+  --ink-muted:#5C5C61;
+  --rule:#D4D4D8;
+  --rule-soft:#E5E5E7;
+  --placeholder:#B4B4B9;
+  --r-block:8px;
+  --r-card:16px;
+  --shadow-rest:0 1px 3px rgba(27,27,29,.10);
+  --shadow-hover:0 12px 26px rgba(27,27,29,.16);
+  --display:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --body:"Figtree",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+/* DUSK.
+   A second colour for the same game, taken from the photo: deep dusk
+   blue where the maroon sits, warm gold kept as the accent, white cards
+   unchanged. Only four tokens move, so every contrast pair already
+   audited stays audited. */
+[data-theme="dusk"]{
+  --maroon:#3A3A3E;
+  --maroon-dark:#3A3A3E;
+  --straw-light:#E5E5E7;
+  --straw:#D4D4D8;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  background:var(--maroon);
+  color:var(--navy);
+  font-family:var(--body);
+  font-size:17px;
+  line-height:1.55;
+}
+em,i,cite,dfn,var,address{font-style:normal}
+[hidden]{display:none !important}
+h1,h2,h3,h4{font-family:var(--display);font-weight:800;line-height:1.15;margin:0}
+p{margin:0 0 .8rem}
+p:last-child{margin-bottom:0}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--navy);outline-offset:2px;box-shadow:0 0 0 6px var(--gold);border-radius:4px}
+
+.skip-link{
+  position:absolute;left:-9999px;top:0;background:var(--navy);color:#fff;
+  padding:.7rem 1.1rem;border-radius:0 0 var(--r-block) 0;z-index:200;font-weight:700;
+}
+.skip-link:focus{left:0}
+
+.wrap{max-width:1200px;margin:0 auto;padding:1.6rem 1.1rem 3rem}
+
+/* ---------- header ---------- */
+.masthead{padding:.5rem 0 1.4rem}
+.eyebrow{
+  font-family:var(--display);font-weight:700;font-size:.72rem;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--straw-light);margin:0 0 .5rem
+}
+.masthead h1{font-size:clamp(2rem,5vw,3rem);color:#fff;letter-spacing:-.01em}
+.masthead .sub{color:var(--straw-light);font-weight:600;margin-top:.4rem;font-size:1.02rem}
+
+/* ---------- cards ---------- */
+.card{
+  background:var(--card);border-radius:var(--r-card);box-shadow:var(--shadow-rest);
+  padding:1.3rem 1.4rem;
+}
+.card.dark{background:var(--navy);color:#fff}
+.card.dark h2,.card.dark h3{color:#fff}
+.card h2{font-size:1.12rem;letter-spacing:.01em}
+.card h3{font-size:.98rem;font-weight:700}
+.section-label{
+  font-family:var(--display);font-weight:700;font-size:.7rem;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--terra-dark);margin:0 0 .55rem
+}
+.card.dark .section-label{color:var(--gold)}
+
+.grid{display:grid;gap:1.1rem}
+@media(min-width:900px){
+  .layout{grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);align-items:start}
+}
+
+/* ---------- controls ---------- */
+.btn{
+  font-family:var(--display);font-weight:700;font-size:.95rem;
+  border-radius:var(--r-block);border:2px solid transparent;
+  padding:.72rem 1.1rem;cursor:pointer;background:var(--navy);color:#fff;
+  transition:transform 160ms ease,box-shadow 160ms ease,background-color 160ms ease;
+  line-height:1.2;
+}
+.btn:hover:not(:disabled){transform:translateY(-1px);box-shadow:var(--shadow-hover)}
+.btn:disabled{opacity:.55;cursor:not-allowed}
+.card.dark .btn-ghost:disabled{background:var(--navy-line);color:#fff;border-color:var(--navy-line);opacity:.8}
+.btn-gold{background:var(--gold);color:var(--navy)}
+.btn-ghost{background:#fff;color:var(--navy);border-color:var(--navy)}
+.btn-buzz{background:var(--terra);color:#fff;font-size:1.35rem;padding:1.05rem 1.2rem;width:100%;letter-spacing:.06em}
+.btn-sm{font-size:.82rem;padding:.42rem .7rem}
+.btn-row{display:flex;flex-wrap:wrap;gap:.6rem}
+.btn-row .btn{flex:1 1 auto;min-width:120px}
+
+.field{display:block;margin-bottom:.85rem}
+.field > .lab{display:block;font-weight:700;font-size:.86rem;margin-bottom:.28rem;font-family:var(--display)}
+input[type=text],select,textarea{
+  width:100%;padding:.55rem .65rem;border:1.5px solid var(--rule);border-radius:var(--r-block);
+  background:#fff;
+}
+input::placeholder,textarea::placeholder{color:var(--placeholder)}
+.inline{display:flex;align-items:center;gap:.5rem;flex-wrap:wrap}
+.check{display:flex;align-items:flex-start;gap:.55rem;margin-bottom:.6rem}
+.check{padding:.15rem 0}
+.check input{margin-top:.15rem;width:24px;height:24px;flex:0 0 24px;accent-color:var(--navy)}
+.check label{font-weight:600;font-size:.92rem}
+.hint{font-size:.85rem;color:var(--ink-muted)}
+.card.dark .hint{color:var(--navy-tint)}
+
+/* ---------- play card ---------- */
+.playcard{
+  background:#fff;border-radius:var(--r-card);box-shadow:var(--shadow-rest);
+  padding:1.6rem 1.5rem;min-height:330px;display:flex;flex-direction:column;justify-content:center;
+  text-align:center;position:relative;
+}
+.playcard.correct{box-shadow:0 0 0 4px var(--gold),var(--shadow-hover)}
+.target{
+  font-family:var(--display);font-weight:800;color:var(--navy);
+  font-size:clamp(1.7rem,4.4vw,2.7rem);line-height:1.1;margin:.2rem 0 1rem;
+}
+.forbidden-label{
+  font-family:var(--display);font-weight:700;font-size:.72rem;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--terra-dark);margin-bottom:.7rem;
+}
+ul.forbidden{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:.5rem;justify-content:center}
+ul.forbidden li{
+  font-family:var(--display);font-weight:700;font-size:1.05rem;color:var(--terra-dark);
+  border:1.5px solid var(--terra);border-radius:99px;padding:.32rem .95rem;background:#fff;
+}
+.autoban{margin-top:1rem;font-size:.87rem;color:var(--ink-muted)}
+.autoban b{color:var(--navy)}
+.cover{display:flex;flex-direction:column;align-items:center;gap:.9rem}
+.cover .big{font-family:var(--display);font-weight:800;font-size:1.5rem;color:var(--navy)}
+
+/* ---------- timer ---------- */
+.timerbar{display:flex;align-items:center;gap:1rem;flex-wrap:wrap;justify-content:space-between}
+.clock{
+  font-family:var(--display);font-weight:800;font-variant-numeric:tabular-nums;
+  font-size:clamp(2.4rem,7vw,3.6rem);line-height:1;color:#fff;
+}
+.clock.warn{color:var(--gold)}
+.clock.done{color:var(--gold)}
+.track{height:10px;border-radius:99px;background:var(--navy-line);overflow:hidden;margin-top:.6rem}
+.track > i{display:block;height:100%;background:var(--gold);width:100%}
+
+/* ---------- teams ---------- */
+.teams{display:grid;gap:.7rem;grid-template-columns:repeat(auto-fit,minmax(122px,1fr))}
+/* ---------- topic picker ---------- */
+.picker{
+  width:100%;display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  background:#fff;border:1.5px solid var(--rule);border-radius:var(--r-block);
+  padding:.55rem .65rem;cursor:pointer;text-align:left;
+  font-family:var(--display);font-weight:700;font-size:.95rem;color:var(--navy);
+}
+.picker:hover{border-color:var(--navy)}
+.picker .pchev{font-family:var(--display);font-weight:800;color:var(--terra-dark);font-size:1.1rem;line-height:1}
+.decklist{
+  margin-top:.6rem;border:1.5px solid var(--rule-soft);border-radius:var(--r-block);padding:.75rem .8rem;
+}
+.deckcheck{display:flex;align-items:flex-start;gap:.6rem;padding:.3rem 0}
+.deckcheck input{margin-top:.15rem;width:24px;height:24px;flex:0 0 24px;accent-color:var(--navy)}
+.deckcheck label{font-weight:600;font-size:.92rem;line-height:1.35}
+.deckcheck .cnt{color:var(--ink-muted);font-weight:600}
+
+/* ---------- practice tally ---------- */
+.tally{display:grid;gap:.7rem;grid-template-columns:repeat(auto-fit,minmax(112px,1fr))}
+.tally .t{
+  background:#fff;border:1.5px solid var(--rule-soft);border-radius:var(--r-card);
+  padding:.7rem .6rem;text-align:center;box-shadow:var(--shadow-rest);
+}
+.tally .t.lead{background:var(--navy);border-color:var(--gold);color:#fff}
+.tally .t b{
+  display:block;font-family:var(--display);font-weight:800;font-size:2rem;line-height:1.1;
+  font-variant-numeric:tabular-nums;
+}
+.tally .t span{
+  display:block;font-family:var(--display);font-weight:700;font-size:.66rem;letter-spacing:.1em;
+  text-transform:uppercase;color:var(--ink-muted);margin-top:.15rem;
+}
+.tally .t.lead span{color:var(--gold)}
+
+.namegrid{display:grid;gap:.55rem}
+.namerow{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:.6rem}
+.namerow .nn{
+  font-family:var(--display);font-weight:800;font-size:.8rem;color:var(--navy);
+  background:var(--navy-tint);border-radius:99px;padding:.25rem .6rem;white-space:nowrap;
+}
+.namerow input{padding:.45rem .6rem}
+.team{
+  background:#fff;border:1.5px solid var(--rule-soft);border-radius:var(--r-card);
+  padding:.75rem .8rem;box-shadow:var(--shadow-rest);text-align:center;
+}
+.team.active{background:var(--navy);border-color:var(--gold);color:#fff}
+.team .tname{font-family:var(--display);font-weight:700;font-size:.95rem;word-break:break-word}
+.team.active .tname{color:#fff}
+.team .tscore{font-family:var(--display);font-weight:800;font-size:2rem;line-height:1.1;font-variant-numeric:tabular-nums}
+.team .turnflag{
+  display:inline-block;font-family:var(--display);font-weight:700;font-size:.62rem;letter-spacing:.12em;
+  text-transform:uppercase;color:var(--navy);background:var(--gold);border-radius:99px;padding:.12rem .5rem;margin-bottom:.3rem;
+}
+.team .adj{display:flex;gap:.35rem;justify-content:center;margin-top:.4rem}
+.team .adj button{
+  font-family:var(--display);font-weight:700;font-size:.85rem;border-radius:var(--r-block);
+  border:1.5px solid var(--navy);background:#fff;color:var(--navy);padding:.15rem .6rem;cursor:pointer;
+}
+.team.active .adj button{border-color:var(--gold);background:var(--navy);color:#fff}
+
+/* ---------- counter ---------- */
+.counter{display:flex;gap:1.4rem;flex-wrap:wrap;align-items:baseline}
+.counter .num{font-family:var(--display);font-weight:800;font-size:1.6rem;color:var(--navy);font-variant-numeric:tabular-nums}
+.card.dark .counter .num{color:#fff}
+.counter .cap{font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;font-family:var(--display);font-weight:700;color:var(--ink-muted)}
+.card.dark .counter .cap{color:var(--navy-tint)}
+
+/* ---------- status ---------- */
+.status{
+  min-height:2.6rem;display:flex;align-items:center;justify-content:center;text-align:center;
+  font-family:var(--display);font-weight:700;font-size:1.05rem;color:var(--navy);
+  background:var(--navy-tint);border-radius:var(--r-block);padding:.6rem .8rem;margin-top:1rem;
+}
+.status.alert{background:var(--navy);color:#fff}
+
+/* ---------- challenge ---------- */
+.challenge{margin-top:1rem;border-radius:var(--r-card);background:var(--navy);color:#fff;padding:1.1rem 1.2rem}
+.challenge h3{color:var(--gold);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700;margin-bottom:.5rem}
+.challenge .q{font-size:1.08rem;font-weight:600;margin-bottom:.9rem}
+.challenge .ans{
+  font-family:var(--display);font-weight:800;color:var(--gold);font-size:1.15rem;
+  border-top:1px solid var(--navy-line);padding-top:.7rem;margin-bottom:.9rem;
+}
+
+/* ---------- builder ---------- */
+details.builder{margin-top:1.2rem}
+details.builder > summary{
+  list-style:none;cursor:pointer;background:#fff;border-radius:var(--r-card);padding:1rem 1.2rem;
+  font-family:var(--display);font-weight:700;font-size:1.05rem;color:var(--navy);box-shadow:var(--shadow-rest);
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+}
+details.builder > summary::-webkit-details-marker{display:none}
+details.builder > summary .chev{font-family:var(--display);font-weight:800;color:var(--terra-dark)}
+details.builder[open] > summary{border-radius:var(--r-card) var(--r-card) 0 0}
+.builder-body{background:#fff;border-radius:0 0 var(--r-card) var(--r-card);padding:1.2rem;box-shadow:var(--shadow-rest)}
+table.cards{width:100%;border-collapse:collapse;font-size:.9rem}
+table.cards th,table.cards td{text-align:left;padding:.5rem .5rem;border-bottom:1px solid var(--rule-soft);vertical-align:top}
+table.cards th{font-family:var(--display);font-size:.74rem;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-muted)}
+table.cards td.tgt{font-family:var(--display);font-weight:700}
+.tablewrap{max-height:420px;overflow:auto;border:1px solid var(--rule-soft);border-radius:var(--r-block);margin-top:.9rem}
+.five{display:grid;gap:.5rem;grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}
+
+footer.credit{
+  margin-top:2rem;color:var(--offwhite-text);font-size:.88rem;text-align:center;
+}
+footer.credit b{color:#fff;font-weight:700}
+
+.visually-hidden{
+  position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;
+  clip:rect(0 0 0 0);white-space:nowrap;border:0;
+}
+
+/* ---------- present mode ---------- */
+.stage{
+  position:fixed;inset:0;z-index:120;background:var(--maroon);
+  display:flex;flex-direction:column;gap:1rem;padding:1.1rem 1.4rem 1.2rem;overflow:auto;
+}
+.stage-top{display:flex;align-items:center;gap:1rem;flex-wrap:wrap}
+.stage-eyebrow{
+  font-family:var(--display);font-weight:700;font-size:.8rem;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--straw-light);margin:0;
+}
+.stage-turn{
+  margin:0 auto 0 0;font-family:var(--display);font-weight:800;color:#fff;
+  font-size:clamp(1.1rem,2.2vw,1.7rem);
+}
+.stage-turn b{color:var(--gold)}
+.stage-main{display:grid;gap:1rem;grid-template-columns:minmax(0,1fr) minmax(240px,26%);flex:1 1 auto;min-height:0}
+@media(max-width:820px){.stage-main{grid-template-columns:1fr}}
+.stage-card{
+  background:#fff;border-radius:var(--r-card);box-shadow:var(--shadow-rest);
+  padding:1.6rem;display:flex;flex-direction:column;align-items:center;justify-content:center;
+  text-align:center;min-height:0;
+}
+.stage-card.correct{box-shadow:0 0 0 6px var(--gold),var(--shadow-hover)}
+.stage-cover{font-family:var(--display);font-weight:800;color:var(--navy);font-size:clamp(1.3rem,3vw,2.2rem);margin:0}
+.stage-label{
+  font-family:var(--display);font-weight:700;font-size:clamp(.7rem,1.1vw,.9rem);letter-spacing:.14em;
+  text-transform:uppercase;color:var(--terra-dark);margin:0 0 .5rem;
+}
+.stage-target{
+  font-family:var(--display);font-weight:800;color:var(--navy);line-height:1.05;
+  font-size:clamp(2.2rem,6.4vw,5.2rem);margin:0 0 1.2rem;
+}
+ul.stage-forbidden{list-style:none;margin:0 0 .9rem;padding:0;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:center}
+ul.stage-forbidden li{
+  font-family:var(--display);font-weight:700;color:var(--terra-dark);
+  font-size:clamp(1.1rem,2.4vw,1.9rem);border:2px solid var(--terra);border-radius:99px;padding:.28rem 1.1rem;
+}
+.stage-auto{font-size:clamp(.85rem,1.3vw,1.05rem);color:var(--ink-muted);margin:0}
+.stage-auto b{color:var(--navy)}
+.stage-side{
+  background:var(--navy);border-radius:var(--r-card);padding:1.2rem;
+  display:flex;flex-direction:column;justify-content:center;gap:.5rem;text-align:center;
+}
+.stage-challenge{
+  background:var(--navy-line);border-radius:var(--r-block);padding:.9rem 1rem;margin-bottom:.6rem;text-align:left;
+}
+.stage-q{color:#fff;font-weight:600;font-size:clamp(1rem,1.7vw,1.35rem);margin:0}
+.stage-a{
+  font-family:var(--display);font-weight:800;color:var(--gold);font-size:clamp(1.05rem,1.9vw,1.5rem);
+  margin:.7rem 0 0;padding-top:.6rem;border-top:1px solid rgba(255,255,255,.25);
+}
+.stage-clock{
+  font-family:var(--display);font-weight:800;color:#fff;font-variant-numeric:tabular-nums;
+  font-size:clamp(2.6rem,7vw,5.5rem);line-height:1;margin:0;
+}
+.stage-clock.warn,.stage-clock.done{color:var(--gold)}
+.stage-track{height:12px;border-radius:99px;background:var(--navy-line);overflow:hidden}
+.stage-track > i{display:block;height:100%;background:var(--gold);width:100%}
+.stage-turn-score{
+  font-family:var(--display);font-weight:800;color:var(--gold);margin:.3rem 0 0;
+  font-size:clamp(1rem,1.8vw,1.4rem);
+}
+.stage-count{
+  font-family:var(--display);font-weight:700;font-size:clamp(.72rem,1.1vw,.9rem);letter-spacing:.1em;
+  text-transform:uppercase;color:var(--gold);margin:.4rem 0 0;
+}
+.stage-status{color:#fff;font-weight:600;font-size:clamp(.95rem,1.5vw,1.2rem);margin:0}
+.stage-scores{display:flex;flex-wrap:wrap;gap:.6rem;justify-content:center}
+.stage-scores .s{
+  background:#fff;border-radius:var(--r-block);padding:.45rem .95rem;text-align:center;min-width:104px;
+}
+.stage-scores .s.on{background:var(--navy);color:#fff;box-shadow:0 0 0 3px var(--gold)}
+.stage-scores .s .n{display:block;font-family:var(--display);font-weight:700;font-size:clamp(.8rem,1.2vw,1rem)}
+.stage-scores .s .v{
+  display:block;font-family:var(--display);font-weight:800;font-variant-numeric:tabular-nums;
+  font-size:clamp(1.3rem,2.4vw,2rem);line-height:1.1;
+}
+.stage-bar{display:flex;flex-wrap:wrap;gap:.6rem;justify-content:center}
+.stage-bar .btn{flex:0 1 auto}
+.stage-bar .btn-buzz{width:auto;font-size:1.05rem;padding:.72rem 1.6rem}
+/* A white ghost button at 55 percent over the maroon ground reads pink.
+   Disabled controls on the stage go to the navy line colour instead. */
+.stage-bar .btn:disabled{background:var(--navy-line);color:#fff;border-color:var(--navy-line);opacity:.9}
+
+/* ---------- print card sheets ---------- */
+#printArea{display:none}
+@media print{
+  body{background:#fff}
+  .wrap,.skip-link{display:none !important}
+  #printArea{display:block}
+  .sheet{display:grid;grid-template-columns:1fr 1fr;gap:0}
+  .pcard{
+    border:1.5px solid #141416;padding:.5cm;height:6.2cm;page-break-inside:avoid;
+    display:flex;flex-direction:column;justify-content:flex-start;
+  }
+  .pcard .pt{font-family:var(--display);font-weight:800;font-size:14pt;color:#141416;margin-bottom:.25cm;line-height:1.15}
+  .pcard .pf{font-size:11pt;color:#6F2D23;font-weight:600;line-height:1.5;margin:0;padding:0;list-style:none}
+  .pcard .pd{margin-top:auto;font-size:7.5pt;color:#5C5C61}
+  @page{margin:1cm}
+}
+
+@media (prefers-reduced-motion:reduce){
+  *{animation-duration:.001ms !important;animation-iteration-count:1 !important;transition-duration:.001ms !important;scroll-behavior:auto !important}
+  .btn:hover:not(:disabled){transform:none}
+}
+</style>
+
+<style id="ls-brand">/* Launch Studio brand, Dec 21 picks: Outfit thin accent, Atkinson Hyperlegible body, white pages, Calm mode. No italics anywhere. */html,body{background:#FFFFFF!important}em,cite,dfn,address,var{font-style:normal}em{font-weight:700}h1{font-weight:800!important;letter-spacing:-.03em!important}h2{font-weight:700!important;letter-spacing:-.02em}body,body *:not(h1,h2,h3,h4,h5,h6,:is(h1,h2,h3,h4,h5,h6) *,code,pre,kbd,.ls-acc){font-family:"Atkinson Hyperlegible",Verdana,system-ui,sans-serif!important}.ls-acc{font-family:"Outfit",system-ui,sans-serif!important;font-weight:200!important;letter-spacing:-.01em!important;color:#8B3A2E}#ls-calm-bar{display:flex;justify-content:flex-end;padding:6px 14px 0;background:#FFFFFF}#ls-calm{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:6px 12px;background:#FFFFFF;color:#1B1B1D;border:1px solid #1B1B1D;border-radius:0;font:700 14px/1.2 "Atkinson Hyperlegible",Verdana,sans-serif;cursor:pointer}#ls-calm:hover{background:#1B1B1D;color:#FFFFFF}#ls-calm:focus-visible{outline:3px solid #8B3A2E;outline-offset:3px}#ls-calm[aria-pressed="true"]{background:#8B3A2E;border-color:#8B3A2E;color:#FFFFFF}html.ls-calm *,html.ls-calm *::before,html.ls-calm *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}html.ls-calm body p,html.ls-calm body li,html.ls-calm body td,html.ls-calm body dd,html.ls-calm body label,html.ls-calm body blockquote{line-height:1.9!important;letter-spacing:.012em!important;word-spacing:.08em!important}html.ls-calm .ls-optional{display:none!important}@media print{#ls-calm-bar{display:none!important}}</style><script id="ls-calm-init">try{if(localStorage.getItem("ls-calm")==="1")document.documentElement.classList.add("ls-calm")}catch(e){}</script>
+<style id="s27-fix">.masthead .eyebrow{color:#8B3A2E!important}.masthead h1{color:#1B1B1D!important}.masthead .sub{color:#4A4A4F!important}.credit,.credit *{color:#4A4A4F!important}#btnTheme,#stTheme{display:none!important}</style>
+</head>
+<body>
+<div id="ls-calm-bar"><button type="button" id="ls-calm" aria-pressed="false">Calm mode: Off</button></div><script id="ls-calm-js">(function(){var b=document.getElementById("ls-calm"),h=document.documentElement;function set(on){h.classList.toggle("ls-calm",on);b.setAttribute("aria-pressed",on?"true":"false");b.textContent="Calm mode: "+(on?"On":"Off");try{localStorage.setItem("ls-calm",on?"1":"0")}catch(e){}document.querySelectorAll("video[autoplay]").forEach(function(v){if(on)v.pause()});}set(h.classList.contains("ls-calm"));b.addEventListener("click",function(){set(!h.classList.contains("ls-calm"))});})();</script>
+<script>
+/* Set before first paint so the room never sees the colour switch. */
+(function(){
+  try{
+    var t = localStorage.getItem("bio004-game-theme");
+    if(t === "dusk"){ document.documentElement.setAttribute("data-theme", "dusk"); }
+  }catch(e){}
+})();
+</script>
+<a class="skip-link" href="#main">Skip to the game</a>
+
+<!-- ============================================================
+     PRESENT MODE
+     The whole game on one screen for the projector. Setup, the deck
+     picker and the builder are the instructor's business and stay off
+     the wall. Everything a student needs to see is here.
+     ============================================================ -->
+<div id="stage" class="stage" hidden>
+  <div class="stage-top">
+    <p class="stage-eyebrow" id="stDeck">&nbsp;</p>
+    <p class="stage-turn" id="stTeam">&nbsp;</p>
+    <button type="button" class="btn btn-ghost btn-sm" id="stTheme">Switch to dusk</button>
+    <button type="button" class="btn btn-ghost btn-sm" id="stExit">Exit present mode</button>
+  </div>
+
+  <div class="stage-main">
+    <div class="stage-card">
+      <p class="stage-cover" id="stCover">Press Start turn.</p>
+      <div id="stFace" hidden>
+        <p class="stage-label">Describe this term</p>
+        <p class="stage-target" id="stTarget">&nbsp;</p>
+        <p class="stage-label">Do not say</p>
+        <ul class="stage-forbidden" id="stForbidden"></ul>
+        <p class="stage-auto" id="stAuto"></p>
+      </div>
+    </div>
+    <div class="stage-side">
+      <div class="stage-challenge" id="stChallenge" hidden>
+        <p class="stage-label" style="color:var(--gold)">Challenge, whole team</p>
+        <p class="stage-q" id="stChQ">&nbsp;</p>
+        <p class="stage-a" id="stChA" hidden>&nbsp;</p>
+      </div>
+      <p class="stage-clock" id="stClock">1:30</p>
+      <div class="stage-track" aria-hidden="true"><i id="stTrack"></i></div>
+      <p class="stage-turn-score" id="stTurnScore">&nbsp;</p>
+      <p class="stage-count" id="stCount">&nbsp;</p>
+      <p class="stage-status" id="stStatus">&nbsp;</p>
+    </div>
+  </div>
+
+  <div class="stage-scores" id="stScores"></div>
+
+  <div class="stage-bar">
+    <button type="button" class="btn btn-gold" id="stStart">Start turn</button>
+    <button type="button" class="btn" id="stCorrect">Correct</button>
+    <button type="button" class="btn btn-ghost" id="stMissed" hidden>Missed it</button>
+    <button type="button" class="btn btn-ghost" id="stSkip">Skip</button>
+    <button type="button" class="btn btn-ghost" id="stNext">Next round</button>
+    <button type="button" class="btn btn-gold" id="stChShow" hidden>Read the challenge</button>
+    <button type="button" class="btn btn-gold" id="stChReveal" hidden>Show the answer</button>
+    <button type="button" class="btn btn-gold" id="stChWin" hidden>They got it, plus 1</button>
+    <button type="button" class="btn btn-ghost" id="stChMiss" hidden>No bonus</button>
+    <button type="button" class="btn btn-buzz" id="stBuzz">BUZZER</button>
+  </div>
+</div>
+
+<div class="wrap">
+  <header class="masthead">
+    <p class="eyebrow">BIO 004 &middot; Human Anatomy</p>
+    <h1>Anatomy Taboo</h1>
+    <p class="sub" id="deckSub">Describe the term. Do not say the words on the card.</p>
+  </header>
+
+  <main id="main" class="grid layout">
+
+    <!-- ============ LEFT: PLAY ============ -->
+    <div class="grid" style="gap:1.1rem">
+
+      <section class="card" aria-labelledby="cardHeading">
+        <h2 id="cardHeading" class="visually-hidden">Current card</h2>
+        <div class="playcard" id="playcard">
+          <div class="cover" id="cover">
+            <p class="big" id="coverLine">Set up your teams, then press Start turn.</p>
+            <p class="hint">The card stays covered until the clue giver is ready, so nobody sees the term early.</p>
+          </div>
+          <div id="cardFace" hidden>
+            <p class="forbidden-label" id="faceEyebrow">Describe this term</p>
+            <p class="target" id="targetTerm">&nbsp;</p>
+            <p class="forbidden-label">Forbidden words</p>
+            <ul class="forbidden" id="forbiddenList"></ul>
+            <p class="autoban" id="autoBan"></p>
+          </div>
+        </div>
+
+        <div class="status" id="status" role="status" aria-live="polite">Press Start game to begin.</div>
+
+        <div class="challenge" id="challengePanel" hidden>
+          <h3>Challenge, whole team, one bonus point</h3>
+          <p class="q" id="challengeQ">&nbsp;</p>
+          <p class="ans" id="challengeA" hidden>&nbsp;</p>
+          <div class="btn-row">
+            <button type="button" class="btn btn-gold" id="btnChallengeShow">Read the challenge question</button>
+            <button type="button" class="btn btn-gold" id="btnChallengeReveal" hidden>Show the answer</button>
+            <button type="button" class="btn btn-gold" id="btnChallengeWin" hidden>They got it, plus 1</button>
+            <button type="button" class="btn btn-ghost" id="btnChallengeMiss" hidden>No bonus</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="card dark" aria-labelledby="timerHeading">
+        <p class="section-label" id="timerHeading">Timer</p>
+        <div class="timerbar">
+          <p class="clock" id="clock" role="timer" aria-live="off">1:30</p>
+          <div class="btn-row" style="flex:1 1 320px">
+            <button type="button" class="btn btn-gold" id="btnStart">Start game</button>
+            <button type="button" class="btn btn-ghost" id="btnPause" disabled>Pause</button>
+            <button type="button" class="btn btn-ghost" id="btnTimerReset" disabled>Reset timer</button>
+          </div>
+        </div>
+        <div class="track" aria-hidden="true"><i id="trackFill"></i></div>
+        <p class="hint" id="turnLine" style="margin-top:.7rem">&nbsp;</p>
+        <p class="hint" style="margin-top:.35rem">Keyboard: space starts or pauses, C is correct, S is skip, M is missed in practice mode, N is next card, B is the buzzer.</p>
+      </section>
+
+      <section class="card" aria-labelledby="controlHeading">
+        <p class="section-label" id="controlHeading">Turn controls</p>
+        <div class="btn-row" style="margin-bottom:.7rem">
+          <button type="button" class="btn" id="btnCorrect" disabled>Correct, plus 1</button>
+          <button type="button" class="btn btn-ghost" id="btnMissed" disabled hidden>Missed it</button>
+          <button type="button" class="btn btn-ghost" id="btnSkip" disabled>Skip</button>
+          <button type="button" class="btn btn-ghost" id="btnNext" disabled>Next round</button>
+        </div>
+        <button type="button" class="btn btn-buzz" id="btnBuzz">BUZZER</button>
+        <p class="hint" style="margin-top:.6rem">Buzz a forbidden word, a piece of the target term, a rule violation, or time running out.</p>
+      </section>
+
+    </div>
+
+    <!-- ============ RIGHT: SETUP, TEAMS, COUNTER ============ -->
+    <div class="grid" style="gap:1.1rem">
+
+      <section class="card" aria-labelledby="setupHeading">
+        <p class="section-label" id="setupHeading">Game setup</p>
+
+        <label class="field" for="modePick">
+          <span class="lab">How you are playing</span>
+          <select id="modePick">
+            <option value="teams" selected>Teams against each other</option>
+            <option value="practice">One team practicing</option>
+          </select>
+        </label>
+
+        <div class="field">
+          <span class="lab" id="deckLab">Topics in play</span>
+          <button type="button" class="picker" id="deckToggle" aria-expanded="false" aria-controls="deckList">
+            <span id="deckSummary">1 topic, 15 cards</span>
+            <span class="pchev" aria-hidden="true">+</span>
+          </button>
+          <div class="decklist" id="deckList" hidden role="group" aria-labelledby="deckLab">
+            <div id="deckChecks"></div>
+            <div class="btn-row" style="margin-top:.7rem">
+              <button type="button" class="btn btn-ghost btn-sm" id="deckAll">Select all</button>
+              <button type="button" class="btn btn-ghost btn-sm" id="deckNone">Clear</button>
+            </div>
+            <p class="hint" style="margin-top:.6rem">Tick more than one and the cards shuffle together into a single deck.</p>
+          </div>
+        </div>
+
+        <div class="field" id="teamCountField">
+          <span class="lab" id="teamCountLab">Number of teams</span>
+          <select id="teamCount" aria-labelledby="teamCountLab">
+            <option value="2">2 teams</option>
+            <option value="3">3 teams</option>
+            <option value="4" selected>4 teams</option>
+            <option value="5">5 teams</option>
+            <option value="6">6 teams</option>
+            <option value="7">7 teams</option>
+            <option value="8">8 teams</option>
+          </select>
+        </div>
+
+        <label class="field" for="timerLen">
+          <span class="lab">Time per card</span>
+          <select id="timerLen">
+            <option value="0">No timer</option>
+            <option value="30">30 seconds</option>
+            <option value="45">45 seconds</option>
+            <option value="60">60 seconds</option>
+            <option value="90" selected>90 seconds</option>
+          </select>
+        </label>
+
+        <div class="check">
+          <input type="checkbox" id="optChallenge">
+          <label for="optChallenge">Challenge mode, a bonus recall question for the whole team after a correct answer</label>
+        </div>
+        <div class="check">
+          <input type="checkbox" id="optSound" checked>
+          <label for="optSound">Sound on</label>
+        </div>
+
+        <div class="btn-row">
+          <button type="button" class="btn btn-sm" id="btnPresent">Present mode</button>
+          <button type="button" class="btn btn-ghost btn-sm" id="btnTheme">Switch to dusk</button>
+          <button type="button" class="btn btn-ghost btn-sm" id="btnResetGame">Reset game</button>
+          <button type="button" class="btn btn-ghost btn-sm" id="btnPrint">Print card sheets</button>
+        </div>
+      </section>
+
+      <section class="card" aria-labelledby="nameHeading">
+        <p class="section-label" id="nameHeading">Team names</p>
+        <p class="hint" id="nameHint" style="margin-bottom:.8rem">Hand the keyboard around and let each team type their own name, or fill a set and edit from there.</p>
+        <div id="teamNames" class="namegrid"></div>
+        <div class="btn-row" id="nameSets" style="margin-top:.9rem">
+          <button type="button" class="btn btn-ghost btn-sm" data-theme="space">Space set</button>
+          <button type="button" class="btn btn-ghost btn-sm" data-theme="leaves">Leaves set</button>
+          <button type="button" class="btn btn-ghost btn-sm" data-theme="success">Success set</button>
+          <button type="button" class="btn btn-ghost btn-sm" data-theme="numbered">Numbered</button>
+        </div>
+        <p class="hint" style="margin-top:.7rem">Names stay in this browser session only. Nothing about a student is saved anywhere.</p>
+      </section>
+
+      <section class="card" aria-labelledby="teamHeading">
+        <p class="section-label" id="teamHeading">Scores</p>
+        <div class="teams" id="teamBoard"></div>
+        <div class="tally" id="practiceBoard" hidden>
+          <div class="t lead"><b id="pGot">0</b><span>Got it</span></div>
+          <div class="t"><b id="pMissed">0</b><span>Came back around</span></div>
+          <div class="t"><b id="pPct">0%</b><span>First try</span></div>
+        </div>
+      </section>
+
+      <section class="card dark" aria-labelledby="counterHeading">
+        <p class="section-label" id="counterHeading">Deck progress</p>
+        <div class="counter">
+          <span><span class="num" id="cCompleted">0</span> <span class="cap">of <span id="cTotal">0</span> completed</span></span>
+          <span><span class="num" id="cLeft">0</span> <span class="cap">cards left</span></span>
+          <span><span class="num" id="cRound">1</span> <span class="cap">pass through the deck</span></span>
+        </div>
+        <p class="hint" id="teamNote" style="margin-top:.7rem">No card repeats until every card has been played. Skipped cards go back in and come around again.</p>
+        <p class="hint" id="practiceNote" hidden style="margin-top:.7rem">Anything you miss goes back into the deck, so the round is not over until you have cleared every card once.</p>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- ============ INSTRUCTOR BUILDER ============ -->
+  <details class="builder" id="builder">
+    <summary id="builderSummary" aria-expanded="false">Instructor mode: build decks and cards <span class="chev" aria-hidden="true">+</span></summary>
+    <div class="builder-body">
+
+      <div class="grid" style="gap:1.4rem">
+
+        <section aria-labelledby="deckMgmt">
+          <p class="section-label" id="deckMgmt">Decks</p>
+          <label class="field" for="editDeckPick">
+            <span class="lab">Deck you are editing</span>
+            <select id="editDeckPick"></select>
+          </label>
+          <div class="btn-row" style="margin-bottom:.6rem">
+            <button type="button" class="btn btn-sm" id="btnDeckNew">New deck</button>
+            <button type="button" class="btn btn-ghost btn-sm" id="btnDeckRename">Rename this deck</button>
+            <button type="button" class="btn btn-ghost btn-sm" id="btnDeckDelete">Delete this deck</button>
+            <button type="button" class="btn btn-ghost btn-sm" id="btnExport">Export all decks</button>
+            <button type="button" class="btn btn-ghost btn-sm" id="btnImport">Import decks</button>
+            <button type="button" class="btn btn-ghost btn-sm" id="btnRestore">Restore the built in decks</button>
+          </div>
+          <label class="field" for="importBox">
+            <span class="lab">Paste deck data here to import, then press Import decks</span>
+            <textarea id="importBox" rows="2" placeholder="Examples: paste the text you copied from Export all decks"></textarea>
+          </label>
+        </section>
+
+        <section aria-labelledby="cardForm">
+          <p class="section-label" id="cardForm">Add or edit a card</p>
+          <label class="field" for="fTarget">
+            <span class="lab">Target term</span>
+            <input type="text" id="fTarget" placeholder="Examples: Simple Squamous Epithelium">
+          </label>
+          <p class="lab" style="font-family:var(--display);font-weight:700;font-size:.86rem;margin:0 0 .3rem">Forbidden words</p>
+          <div class="five" style="margin-bottom:.85rem">
+            <label class="visually-hidden" for="fF1">Forbidden word 1</label>
+            <input type="text" id="fF1" placeholder="Forbidden 1">
+            <label class="visually-hidden" for="fF2">Forbidden word 2</label>
+            <input type="text" id="fF2" placeholder="Forbidden 2">
+            <label class="visually-hidden" for="fF3">Forbidden word 3</label>
+            <input type="text" id="fF3" placeholder="Forbidden 3">
+            <label class="visually-hidden" for="fF4">Forbidden word 4</label>
+            <input type="text" id="fF4" placeholder="Forbidden 4">
+            <label class="visually-hidden" for="fF5">Forbidden word 5</label>
+            <input type="text" id="fF5" placeholder="Forbidden 5">
+          </div>
+          <label class="field" for="fChallenge">
+            <span class="lab">Challenge question, optional</span>
+            <input type="text" id="fChallenge" placeholder="Examples: Name the structures that waterproof the epidermis">
+          </label>
+          <label class="field" for="fAnswer">
+            <span class="lab">Challenge answer</span>
+            <input type="text" id="fAnswer" placeholder="Examples: Lamellar granules, also called lamellar bodies">
+          </label>
+          <div class="btn-row">
+            <button type="button" class="btn" id="btnCardSave">Add card</button>
+            <button type="button" class="btn btn-ghost" id="btnCardClear">Clear the form</button>
+          </div>
+          <p class="hint" style="margin-top:.6rem">The words inside the target term are blocked automatically, so you do not need to list them.</p>
+        </section>
+
+        <section aria-labelledby="cardTable">
+          <p class="section-label" id="cardTable">Cards in this deck (<span id="deckCount">0</span>)</p>
+          <div class="tablewrap">
+            <table class="cards">
+              <caption class="visually-hidden">Cards in the selected deck, with edit and delete controls</caption>
+              <thead>
+                <tr><th scope="col">Target term</th><th scope="col">Forbidden words</th><th scope="col">Actions</th></tr>
+              </thead>
+              <tbody id="cardRows"></tbody>
+            </table>
+          </div>
+        </section>
+
+      </div>
+    </div>
+  </details>
+
+  <footer class="credit">
+    <p><b>Dr. Sharilyn Rennie</b> &middot; BIO 004 Human Anatomy &middot; Solano College</p>
+  </footer>
+</div>
+
+<div id="printArea" aria-hidden="true"></div>
+
+<script>
+(function(){
+"use strict";
+
+/* ============================================================
+   DECK DATA
+   ============================================================ */
+var BUILT_IN = [
+{ id:"d1", builtIn:true, name:"Histology: Epithelium & Connective Tissue", cards:[
+ {id:"d1c01", t:"Simple Squamous Epithelium", f:["flat", "thin", "one layer", "alveoli", "diffusion"], c:"Simple squamous epithelium lining the blood vessels and heart chambers has its own name. What is it?", a:"Endothelium. The version lining the serous cavities is mesothelium"},
+ {id:"d1c02", t:"Simple Cuboidal Epithelium", f:["cube", "kidney", "tubules", "one layer", "secretion"], c:"Name the tiny projections on the free surface of kidney tubule cells that increase absorption.", a:"Microvilli"},
+ {id:"d1c03", t:"Simple Columnar Epithelium", f:["tall", "intestine", "digestive", "one layer", "microvilli"], c:"What do we call the dense carpet of microvilli on the free surface of an intestinal lining cell?", a:"The brush border"},
+ {id:"d1c04", t:"Pseudostratified Ciliated Columnar Epithelium", f:["respiratory", "trachea", "cilia", "mucus", "goblet"], c:"Name the clearing mechanism this tissue runs, sweeping trapped debris up and out of the airway.", a:"The mucociliary escalator"},
+ {id:"d1c05", t:"Stratified Squamous Epithelium", f:["many layers", "flat", "skin", "protection", "keratin"], c:"Name the junction, abundant between these cells, that keeps the layers from shearing apart.", a:"Desmosomes"},
+ {id:"d1c06", t:"Transitional Epithelium", f:["bladder", "urinary", "stretch", "dome", "distension"], c:"Transitional epithelium has a formal name used in most current texts. What is it?", a:"Urothelium"},
+ {id:"d1c07", t:"Goblet Cell", f:["mucus", "secrete", "epithelial", "cup", "intestine"], c:"Name the glycoprotein a goblet cell releases, which becomes mucus once it takes on water.", a:"Mucin"},
+ {id:"d1c08", t:"Basement Membrane", f:["epithelium", "underneath", "anchor", "connective", "basal"], c:"Name the two layers of the basement membrane.", a:"The basal lamina and the reticular lamina"},
+ {id:"d1c09", t:"Areolar Connective Tissue", f:["loose", "packing", "underneath", "collagen", "elastic"], c:"Name the cell in areolar tissue that releases histamine and heparin during inflammation.", a:"The mast cell"},
+ {id:"d1c10", t:"Adipose Tissue", f:["fat", "energy", "adipocyte", "insulation", "lipid"], c:"Name the multilocular, mitochondria-rich fat found mostly in newborns.", a:"Brown adipose tissue, brown fat"},
+ {id:"d1c11", t:"Dense Regular Connective Tissue", f:["tendon", "ligament", "parallel", "collagen", "tensile"], c:"Name the flattened sheet version of this tissue that attaches muscle to muscle.", a:"An aponeurosis"},
+ {id:"d1c12", t:"Dense Irregular Connective Tissue", f:["dermis", "collagen", "directions", "strength", "irregular"], c:"Which layer of the dermis is built from dense irregular connective tissue?", a:"The reticular layer"},
+ {id:"d1c13", t:"Hyaline Cartilage", f:["glassy", "trachea", "nose", "chondrocyte", "lacuna"], c:"Name the membrane around most hyaline cartilage that carries its blood supply.", a:"The perichondrium"},
+ {id:"d1c14", t:"Elastic Cartilage", f:["ear", "epiglottis", "flexible", "elastic fibers", "cartilage"], c:"Name the protein that makes up the fibers giving this cartilage its springiness.", a:"Elastin"},
+ {id:"d1c15", t:"Fibrocartilage", f:["intervertebral disc", "pubic symphysis", "collagen", "compression", "cartilage"], c:"Name the fibrocartilage ring around the outside of an intervertebral disc.", a:"The anulus fibrosus. The soft centre is the nucleus pulposus"}
+]},
+{ id:"d2", builtIn:true, name:"Module 1: Intro to Anatomy", cards:[
+ {id:"d2c01", t:"Anatomical Position", f:["standing", "palms", "forward", "reference", "feet"], c:"In anatomical position the palms face forward. What is that forearm position called?", a:"Supination"},
+ {id:"d2c02", t:"Supine", f:["back", "lying", "face up", "position", "prone"], c:"Name the position with the patient on their back, hips and knees flexed, feet in supports.", a:"The lithotomy position"},
+ {id:"d2c03", t:"Prone", f:["face down", "stomach", "lying", "back", "supine"], c:"Name the position for lying on one side, used to keep an airway clear.", a:"The lateral recumbent position, the recovery position"},
+ {id:"d2c04", t:"Sagittal Plane", f:["left", "right", "vertical", "midline", "divide"], c:"What is the specific name for a sagittal cut exactly down the midline?", a:"The midsagittal, or median, plane"},
+ {id:"d2c05", t:"Frontal Plane", f:["coronal", "front", "back", "anterior", "vertical"], c:"Name the plane that passes at an angle, parallel to none of the three standard planes.", a:"An oblique plane"},
+ {id:"d2c06", t:"Transverse Plane", f:["horizontal", "superior", "inferior", "cross section", "divide"], c:"What is a transverse section also called in medical imaging?", a:"A cross section, or axial section"},
+ {id:"d2c07", t:"Proximal", f:["closer", "trunk", "attachment", "limb", "distal"], c:"Which directional term means toward the midline of the body?", a:"Medial"},
+ {id:"d2c08", t:"Distal", f:["farther", "away", "limb", "trunk", "proximal"], c:"Which directional term means toward the tail, or the lower part of a structure?", a:"Caudal, or inferior"},
+ {id:"d2c09", t:"Superficial", f:["surface", "skin", "deep", "outer"], c:"Which term means on the same side of the body, the opposite of contralateral?", a:"Ipsilateral"},
+ {id:"d2c10", t:"Deep", f:["inside", "internal", "below surface", "superficial", "under"], c:"Which term names the back of the hand and the top of the foot?", a:"Dorsal, the dorsum"},
+ {id:"d2c11", t:"Dorsal Body Cavity", f:["brain", "spinal cord", "cranial", "vertebral", "back"], c:"Name the three connective tissue membranes covering the brain and spinal cord.", a:"Dura mater, arachnoid mater and pia mater, the meninges"},
+ {id:"d2c12", t:"Ventral Body Cavity", f:["front", "thoracic", "abdominal", "organs", "anterior"], c:"Name the serous membrane lining the abdominal cavity and covering its organs.", a:"The peritoneum"},
+ {id:"d2c13", t:"Mediastinum", f:["heart", "middle", "thoracic", "between the lungs", "esophagus"], c:"Name the gland in the superior mediastinum that is large in children and shrinks with age.", a:"The thymus"},
+ {id:"d2c14", t:"Pericardium", f:["heart", "sac", "serous", "membrane", "surrounds"], c:"Name the fluid-filled space between the two layers of serous pericardium.", a:"The pericardial cavity"},
+ {id:"d2c15", t:"Parietal Layer", f:["wall", "lines", "cavity", "visceral", "serous"], c:"Name the serous membrane lining the thoracic wall around the lungs.", a:"The parietal pleura"},
+ {id:"d2c16", t:"Visceral Layer", f:["organ", "covers", "surface", "parietal", "serous"], c:"The visceral serous membrane on the outer surface of the heart has another name. What is it?", a:"The epicardium"},
+ {id:"d2c17", t:"Retroperitoneal", f:["behind", "peritoneum", "kidney", "posterior", "abdominal"], c:"Which retroperitoneal glands sit on top of the kidneys?", a:"The adrenal, or suprarenal, glands"},
+ {id:"d2c18", t:"Serous Membrane", f:["fluid", "slippery", "double layer", "friction", "cavity"], c:"Name the double fold of peritoneum that anchors the intestines to the posterior abdominal wall.", a:"The mesentery"},
+ {id:"d2c19", t:"Umbilical Region", f:["navel", "belly button", "center", "abdomen", "middle"], c:"Name the two regions that sit to the left and right of the umbilical region.", a:"The lumbar, or lateral, regions"},
+ {id:"d2c20", t:"Right Upper Quadrant", f:["liver", "gallbladder", "quadrant", "upper", "right"], c:"Which quadrant contains the appendix?", a:"The right lower quadrant"},
+ {id:"d2c21", t:"Antebrachial", f:["forearm", "arm", "elbow", "wrist"], c:"Which regional term names the wrist?", a:"Carpal"},
+ {id:"d2c22", t:"Popliteal", f:["behind the knee", "back of the leg", "knee", "posterior", "joint"], c:"Which regional term names the calf?", a:"Sural"},
+ {id:"d2c23", t:"Axillary", f:["armpit", "underarm", "shoulder", "hair", "sweat"], c:"Which regional term names the shoulder blade region?", a:"Scapular"},
+ {id:"d2c24", t:"Inguinal", f:["groin", "hip", "thigh", "junction", "hernia"], c:"Which regional term names the hip, the lateral pelvis?", a:"Coxal"},
+ {id:"d2c25", t:"Antecubital", f:["elbow", "front", "crease", "blood draw", "arm"], c:"Name the vein most often used for a blood draw in this region.", a:"The median cubital vein"}
+]},
+{ id:"d3", builtIn:true, name:"Module 1: Cell Anatomy", cards:[
+ {id:"d3c01", t:"Plasma Membrane", f:["phospholipid", "bilayer", "boundary", "barrier", "cell"], c:"Name the model describing the membrane as proteins drifting in a lipid bilayer.", a:"The fluid mosaic model"},
+ {id:"d3c02", t:"Nucleus", f:["DNA", "control", "center", "chromatin", "membrane"], c:"Name the protein meshwork just inside the nuclear envelope that gives the nucleus its shape.", a:"The nuclear lamina"},
+ {id:"d3c03", t:"Nucleolus", f:["ribosome", "nucleus", "dark", "dense", "RNA"], c:"Name the two things that combine here to build a ribosomal subunit.", a:"Ribosomal RNA and protein"},
+ {id:"d3c04", t:"Rough Endoplasmic Reticulum", f:["ribosome", "protein", "rough", "membrane", "folded"], c:"Name the process, beginning in the rough ER, that adds sugar chains to a new protein.", a:"Glycosylation"},
+ {id:"d3c05", t:"Smooth Endoplasmic Reticulum", f:["lipid", "no ribosomes", "tubules", "calcium", "detoxify"], c:"In a muscle cell the smooth ER has its own name and stores calcium. What is it called?", a:"The sarcoplasmic reticulum"},
+ {id:"d3c06", t:"Golgi Apparatus", f:["package", "ship", "stack", "vesicle", "sort"], c:"Name the flattened membrane sacs stacked to make the Golgi.", a:"Cisternae"},
+ {id:"d3c07", t:"Mitochondrion", f:["ATP", "energy", "powerhouse", "cristae", "double membrane"], c:"Name the fluid held inside the inner mitochondrial membrane.", a:"The matrix"},
+ {id:"d3c08", t:"Lysosome", f:["enzyme", "digest", "break down", "vesicle", "waste"], c:"Name the process by which a cell digests its own worn out organelles.", a:"Autophagy"},
+ {id:"d3c09", t:"Peroxisome", f:["enzyme", "detoxify", "hydrogen peroxide", "liver", "vesicle"], c:"Name the peroxisome enzyme that splits hydrogen peroxide into water and oxygen.", a:"Catalase"},
+ {id:"d3c10", t:"Ribosome", f:["protein", "synthesis", "small", "RNA", "build"], c:"Name the two pieces a ribosome is assembled from.", a:"A large subunit and a small subunit"},
+ {id:"d3c11", t:"Centriole", f:["microtubule", "division", "pair", "spindle", "cylinder"], c:"Name the region of the cell that holds the centrioles and organizes microtubules.", a:"The centrosome"},
+ {id:"d3c12", t:"Cytoskeleton", f:["filament", "microtubule", "support", "shape", "structure"], c:"Name the protein that microfilaments are built from.", a:"Actin"},
+ {id:"d3c13", t:"Microvilli", f:["finger", "surface area", "absorption", "brush border", "projections"], c:"Name the protein that builds the microtubules in a cilium, in contrast to the actin inside a microvillus.", a:"Tubulin"},
+ {id:"d3c14", t:"Cilia", f:["hair", "move", "sweep", "respiratory", "surface"], c:"Name the microtubule arrangement inside a motile cilium.", a:"The 9 + 2 arrangement"},
+ {id:"d3c15", t:"Flagellum", f:["tail", "sperm", "whip", "movement", "long"], c:"Name the structure at the base of a cilium or flagellum that anchors it.", a:"The basal body"},
+ {id:"d3c16", t:"Cytosol", f:["fluid", "cytoplasm", "watery", "organelles"], c:"Name the general term for everything between the plasma membrane and the nucleus.", a:"Cytoplasm"},
+ {id:"d3c17", t:"Chromatin", f:["DNA", "protein", "nucleus", "thread", "coiled"], c:"Name the bead-like unit of DNA wound around histone proteins.", a:"A nucleosome"},
+ {id:"d3c18", t:"Nuclear Envelope", f:["double membrane", "pores", "nucleus", "surrounds", "barrier"], c:"Which organelle is the nuclear envelope continuous with?", a:"The rough endoplasmic reticulum"},
+ {id:"d3c19", t:"Vesicle", f:["sac", "transport", "membrane", "small", "carry"], c:"Name the process a cell uses to take material in by wrapping it in membrane.", a:"Endocytosis"},
+ {id:"d3c20", t:"Desmosome", f:["anchor", "junction", "rivet", "cells", "skin"], c:"Name the filaments inside the cell that anchor into a desmosome.", a:"Intermediate filaments, keratin filaments"},
+ {id:"d3c21", t:"Tight Junction", f:["seal", "leak", "junction", "impermeable", "stomach"], c:"Name the two proteins that seal a tight junction.", a:"Claudins and occludins"},
+ {id:"d3c22", t:"Gap Junction", f:["pore", "connexon", "communicate", "ions", "cardiac"], c:"Name the channel that forms a gap junction.", a:"A connexon, built from connexin proteins"}
+]},
+{ id:"d4", builtIn:true, name:"Module 1: Tissues Beyond Epithelium", cards:[
+ {id:"d4c01", t:"Epithelial Tissue", f:["cover", "line", "avascular", "sheet", "surface"], c:"Epithelium has no blood supply of its own. How does it get its nutrients?", a:"By diffusion from the connective tissue underneath"},
+ {id:"d4c02", t:"Apical Surface", f:["free", "top", "exposed", "lumen", "basal"], c:"Name the surface of an epithelial cell that faces the basement membrane.", a:"The basal surface"},
+ {id:"d4c03", t:"Reticular Connective Tissue", f:["network", "lymph node", "spleen", "mesh", "fibers"], c:"Name the cell that produces reticular fibers.", a:"The reticular cell, a type of fibroblast"},
+ {id:"d4c04", t:"Elastic Connective Tissue", f:["stretch", "recoil", "artery", "elastin", "fibers"], c:"Name the artery whose wall carries the most elastic tissue in the body.", a:"The aorta"},
+ {id:"d4c05", t:"Blood", f:["plasma", "red cells", "vessels", "liquid", "connective tissue"], c:"Name the three formed elements of blood.", a:"Erythrocytes, leukocytes and platelets"},
+ {id:"d4c06", t:"Compact Bone", f:["hard", "osteon", "dense", "calcium", "matrix"], c:"Name the channel at the centre of an osteon that carries its blood vessels.", a:"The central, or Haversian, canal"},
+ {id:"d4c07", t:"Spongy Bone", f:["trabeculae", "holes", "light", "marrow", "porous"], c:"Which marrow fills the spaces of spongy bone in an adult flat bone?", a:"Red bone marrow"},
+ {id:"d4c08", t:"Osteocyte", f:["bone cell", "lacuna", "mature", "canaliculi", "matrix"], c:"Name the bone cell that builds matrix and the one that breaks it down.", a:"The osteoblast builds, the osteoclast breaks down"},
+ {id:"d4c09", t:"Chondrocyte", f:["cartilage", "cell", "lacuna", "matrix", "round"], c:"Name the immature cell that lays down cartilage matrix before it is trapped inside.", a:"The chondroblast"},
+ {id:"d4c10", t:"Lacuna", f:["space", "cell", "sits", "cartilage", "bone"], c:"Name the tiny channels connecting one lacuna to the next in bone.", a:"Canaliculi"},
+ {id:"d4c11", t:"Perichondrium", f:["cover", "cartilage", "membrane", "connective", "outside"], c:"Name the equivalent membrane on the outside of a bone.", a:"The periosteum"},
+ {id:"d4c12", t:"Skeletal Muscle Tissue", f:["striated", "voluntary", "multinucleated", "bone", "long"], c:"Name the connective tissue sheath around a whole skeletal muscle.", a:"The epimysium"},
+ {id:"d4c13", t:"Cardiac Muscle Tissue", f:["heart", "intercalated disc", "branched", "striated", "involuntary"], c:"Name the junction inside an intercalated disc that passes the signal cell to cell.", a:"The gap junction"},
+ {id:"d4c14", t:"Smooth Muscle Tissue", f:["involuntary", "spindle", "no striations", "organ wall", "hollow"], c:"Name the two smooth muscle layers in the intestinal wall by their fiber direction.", a:"An inner circular layer and an outer longitudinal layer"},
+ {id:"d4c15", t:"Neuron", f:["nerve cell", "axon", "dendrite", "signal", "brain"], c:"Name the fatty sheath around many axons and the cell that makes it outside the brain and cord.", a:"Myelin, made by Schwann cells"},
+ {id:"d4c16", t:"Neuroglia", f:["glial", "support", "nervous", "neuron", "small"], c:"Name the glial cell whose end feet wrap capillaries and help form the blood brain barrier.", a:"The astrocyte"},
+ {id:"d4c17", t:"Mucous Membrane", f:["line", "moist", "mucus", "cavity", "outside"], c:"Name the loose connective tissue layer under the epithelium of a mucous membrane.", a:"The lamina propria"},
+ {id:"d4c18", t:"Synovial Membrane", f:["joint", "lubricate", "cavity", "fluid", "cartilage"], c:"Name the small fluid filled sacs lined by this membrane that cushion tendons over bone.", a:"Bursae"},
+ {id:"d4c19", t:"Cutaneous Membrane", f:["skin", "dry", "epidermis", "dermis", "cover"], c:"Name the layer beneath the skin that is not part of the cutaneous membrane.", a:"The hypodermis, the subcutaneous layer"},
+ {id:"d4c20", t:"Exocrine Gland", f:["duct", "surface", "secrete", "sweat", "saliva"], c:"Name the two parts of a typical multicellular exocrine gland.", a:"A duct and a secretory unit, the acinus"},
+ {id:"d4c21", t:"Endocrine Gland", f:["hormone", "ductless", "blood", "secrete", "thyroid"], c:"Which organ is both exocrine and endocrine, releasing digestive enzymes and hormones?", a:"The pancreas"},
+ {id:"d4c22", t:"Merocrine Gland", f:["exocytosis", "sweat", "intact", "vesicle", "secrete"], c:"Name the sweat gland that secretes by this method and is found nearly everywhere on the body.", a:"The eccrine sweat gland"},
+ {id:"d4c23", t:"Holocrine Gland", f:["whole cell", "rupture", "sebaceous", "oil", "dies"], c:"Name the oily secretion released by the holocrine gland of the skin.", a:"Sebum"},
+ {id:"d4c24", t:"Apocrine Gland", f:["pinch off", "apex", "portion", "sweat", "axillary"], c:"Name the modified gland of this type found in the ear canal.", a:"The ceruminous gland"},
+ {id:"d4c25", t:"Fibroblast", f:["connective tissue", "collagen", "fibers", "produce", "cell"], c:"Name what happens when fibroblasts fill a wound with new collagen.", a:"Fibrosis, scar formation"},
+ {id:"d4c26", t:"Macrophage", f:["engulf", "eat", "immune", "phagocyte", "debris"], c:"Name the fixed macrophage found in the liver.", a:"The Kupffer cell"},
+ {id:"d4c27", t:"Mast Cell", f:["histamine", "allergy", "granules", "release", "connective"], c:"Name the anticoagulant mast cells release alongside histamine.", a:"Heparin"},
+ {id:"d4c28", t:"Collagen Fiber", f:["strong", "protein", "white", "tough", "connective"], c:"Name the vitamin needed to build collagen properly, whose lack causes scurvy.", a:"Vitamin C"},
+ {id:"d4c29", t:"Elastic Fiber", f:["stretch", "recoil", "elastin", "yellow", "connective"], c:"Name the sheet of elastic fibers between the tunics of an artery wall.", a:"The internal elastic lamina"},
+ {id:"d4c30", t:"Reticular Fiber", f:["thin", "branching", "network", "collagen", "support"], c:"Which type of collagen are reticular fibers made from?", a:"Type III collagen"}
+]},
+{ id:"d5", builtIn:true, name:"Module 1: Integumentary System", cards:[
+ {id:"d5c01", t:"Epidermis", f:["outer", "skin", "layer", "epithelium", "avascular"], c:"Name the structures that release lipids between the cells and waterproof the epidermis.", a:"Lamellar granules, also called lamellar bodies"},
+ {id:"d5c02", t:"Dermis", f:["under the skin", "connective tissue", "blood vessels", "thick", "below"], c:"Name the tension lines in the dermis that surgeons cut along so a wound heals neatly.", a:"Cleavage lines, or Langer lines"},
+ {id:"d5c03", t:"Hypodermis", f:["fat", "under", "deep", "insulation", "adipose"], c:"Name the clinical term for the hypodermis.", a:"Superficial fascia"},
+ {id:"d5c04", t:"Stratum Basale", f:["deepest", "bottom", "dividing", "new cells", "layer"], c:"This layer has an older name meaning the germinating layer. What is it?", a:"The stratum germinativum"},
+ {id:"d5c05", t:"Stratum Spinosum", f:["spiny", "thick", "desmosome", "prickly", "layer"], c:"Name the filaments pulled into spines when this tissue is prepared for a slide.", a:"Tonofilaments, bundles of keratin intermediate filaments"},
+ {id:"d5c06", t:"Stratum Granulosum", f:["granule", "keratohyalin", "dying", "flatten", "layer"], c:"Name the process by which these cells fill with keratin and die.", a:"Keratinization, or cornification"},
+ {id:"d5c07", t:"Stratum Lucidum", f:["clear", "thin", "palms", "soles", "layer"], c:"Name the clear protein in this layer, made from keratohyalin.", a:"Eleidin"},
+ {id:"d5c08", t:"Stratum Corneum", f:["dead", "surface", "keratin", "flakes", "top"], c:"Name the process by which the surface cells flake away.", a:"Desquamation, exfoliation"},
+ {id:"d5c09", t:"Keratinocyte", f:["keratin", "epidermis", "most common", "tough", "cell"], c:"Name the fully keratinized dead cell at the skin surface.", a:"A corneocyte, or squame"},
+ {id:"d5c10", t:"Melanocyte", f:["pigment", "melanin", "color", "basale", "ultraviolet"], c:"Name the vesicle that carries melanin from a melanocyte into a keratinocyte.", a:"A melanosome"},
+ {id:"d5c11", t:"Melanin", f:["pigment", "color", "brown", "protect", "ultraviolet"], c:"Name the two forms of melanin, the brown black one and the red yellow one.", a:"Eumelanin and pheomelanin"},
+ {id:"d5c12", t:"Tactile Cell", f:["touch", "Merkel", "sensory", "receptor", "basale"], c:"Name the sensory nerve ending this cell partners with.", a:"A tactile disc, a Merkel disc"},
+ {id:"d5c13", t:"Dendritic Cell", f:["Langerhans", "immune", "epidermis", "star", "defense"], c:"Where do these cells travel once they have picked up an antigen?", a:"To the lymph nodes"},
+ {id:"d5c14", t:"Papillary Layer", f:["dermis", "bumpy", "areolar", "fingerprint", "upper"], c:"Name the light touch receptor found in the dermal papillae.", a:"The tactile corpuscle, a Meissner corpuscle"},
+ {id:"d5c15", t:"Reticular Layer", f:["dermis", "dense irregular", "deep", "thick", "collagen"], c:"Name the deep pressure receptor found in this layer and the hypodermis.", a:"The lamellar corpuscle, a Pacinian corpuscle"},
+ {id:"d5c16", t:"Dermal Papillae", f:["projection", "bump", "upward", "ridge", "dermis"], c:"Name the surface ridges these projections produce.", a:"Friction ridges, the epidermal ridges"},
+ {id:"d5c17", t:"Sebaceous Gland", f:["oil", "sebum", "hair follicle", "holocrine", "skin"], c:"Name the unit made of a hair, its follicle, an arrector pili and this gland.", a:"The pilosebaceous unit"},
+ {id:"d5c18", t:"Eccrine Sweat Gland", f:["sweat", "cool", "merocrine", "palms", "water"], c:"Name two solutes in eccrine sweat besides water.", a:"Sodium chloride and urea. Potassium and lactic acid also count"},
+ {id:"d5c19", t:"Apocrine Sweat Gland", f:["armpit", "odor", "puberty", "axillary", "sweat"], c:"Where does an apocrine sweat gland empty its secretion?", a:"Into a hair follicle"},
+ {id:"d5c20", t:"Ceruminous Gland", f:["ear", "wax", "canal", "modified", "cerumen"], c:"Name the other gland type that contributes to earwax alongside these.", a:"Sebaceous glands"},
+ {id:"d5c21", t:"Hair Follicle", f:["hair", "root", "sheath", "grow", "skin"], c:"Name the three layers of a hair shaft from the outside in.", a:"Cuticle, cortex and medulla"},
+ {id:"d5c22", t:"Arrector Pili", f:["goosebumps", "hair", "muscle", "smooth", "stand up"], c:"Which division of the nervous system makes this muscle contract?", a:"The sympathetic division"},
+ {id:"d5c23", t:"Hair Bulb", f:["root", "base", "grow", "matrix", "expanded"], c:"Name the cluster of dermal tissue that pokes into the hair bulb and feeds it.", a:"The dermal papilla, the hair papilla"},
+ {id:"d5c24", t:"Nail Matrix", f:["nail", "grow", "thicken", "divide", "proximal"], c:"Name the visible part of the nail in front of the lunule.", a:"The nail body, the nail plate"},
+ {id:"d5c25", t:"Lunule", f:["moon", "white", "nail", "crescent", "base"], c:"Name the fold of skin overlapping the base of the nail.", a:"The eponychium, the cuticle"},
+ {id:"d5c26", t:"Nail Bed", f:["under", "nail", "epidermis", "pink", "attach"], c:"Name the thickened stratum corneum under the free edge of the nail.", a:"The hyponychium"}
+]},
+{ id:"d6", builtIn:true, name:"Module 2: Skeletal System & Joints", cards:[
+ {id:"d6c01", t:"Scapula", f:["shoulder blade", "shoulder", "wing", "triangle", "back"], c:"Name the socket that receives the head of the humerus.", a:"The glenoid cavity, the glenoid fossa"},
+ {id:"d6c02", t:"Clavicle", f:["collarbone", "collar", "S shape", "break", "neck"], c:"Name the two bones it articulates with.", a:"The manubrium of the sternum medially, the acromion laterally"},
+ {id:"d6c03", t:"Humerus", f:["upper arm", "arm bone", "funny bone", "long", "shoulder"], c:"Name the groove on its posterior shaft that carries a major nerve.", a:"The radial groove"},
+ {id:"d6c04", t:"Radius", f:["thumb side", "forearm", "lower arm", "wrist", "ulna"], c:"Name the disc-shaped proximal end that spins during supination.", a:"The head of the radius"},
+ {id:"d6c05", t:"Ulna", f:["pinky side", "forearm", "elbow", "radius", "lower arm"], c:"Name the notch that grips the trochlea of the humerus.", a:"The trochlear notch"},
+ {id:"d6c06", t:"Olecranon", f:["elbow", "point", "tip", "lean", "bump"], c:"Which muscle inserts on it?", a:"The triceps brachii"},
+ {id:"d6c07", t:"Femur", f:["thigh", "leg", "longest", "strongest", "hip"], c:"Name the two rounded distal projections that meet the tibia.", a:"The medial and lateral condyles"},
+ {id:"d6c08", t:"Patella", f:["kneecap", "knee", "cap", "round", "front"], c:"Which tendon is this bone embedded in?", a:"The quadriceps femoris tendon"},
+ {id:"d6c09", t:"Tibia", f:["shin", "shinbone", "leg", "weight", "front"], c:"Name the roughened anterior projection where the patellar ligament attaches.", a:"The tibial tuberosity"},
+ {id:"d6c10", t:"Fibula", f:["outside", "calf", "thin", "splint", "tibia"], c:"Name its distal projection, the one you can feel on the outside of the ankle.", a:"The lateral malleolus"},
+ {id:"d6c11", t:"Calcaneus", f:["heel", "foot", "back", "largest", "Achilles"], c:"Which tendon attaches to it?", a:"The calcaneal tendon, the Achilles tendon"},
+ {id:"d6c12", t:"Sternum", f:["breastbone", "chest", "flat", "CPR", "front"], c:"Name its three parts from superior to inferior.", a:"Manubrium, body and xiphoid process"},
+ {id:"d6c13", t:"Sternal Angle", f:["bump", "ridge", "chest", "landmark", "feel"], c:"Which rib pair attaches at this level, making it a counting landmark?", a:"The second rib"},
+ {id:"d6c14", t:"Vertebral Foramen", f:["hole", "opening", "spinal cord", "middle", "canal"], c:"Name the passage formed by all of them stacked together.", a:"The vertebral canal"},
+ {id:"d6c15", t:"Intervertebral Foramen", f:["hole", "opening", "side", "nerve"], c:"What passes through it?", a:"A spinal nerve"},
+ {id:"d6c16", t:"Atlas", f:["first", "C1", "nod", "yes", "skull"], c:"Name the vertebra below it and the peg it pivots around.", a:"The axis, C2, and the dens"},
+ {id:"d6c17", t:"Axis", f:["second", "C2", "no", "turn", "atlas"], c:"Name its superior peg-like projection.", a:"The dens, the odontoid process"},
+ {id:"d6c18", t:"Sacrum", f:["triangle", "fused", "bottom", "pelvis", "tailbone"], c:"Name the joint it forms with the hip bone.", a:"The sacroiliac joint"},
+ {id:"d6c19", t:"Foramen Magnum", f:["big hole", "opening", "skull", "base", "spinal cord"], c:"Which bone is it in?", a:"The occipital bone"},
+ {id:"d6c20", t:"Zygomatic Bone", f:["cheekbone", "cheek", "face", "high", "arch"], c:"Name the arch it forms with the temporal bone.", a:"The zygomatic arch"},
+ {id:"d6c21", t:"Mandible", f:["jaw", "jawbone", "lower", "chew", "teeth"], c:"Name the joint it forms with the temporal bone.", a:"The temporomandibular joint"},
+ {id:"d6c22", t:"Maxilla", f:["upper jaw", "jaw", "teeth", "face", "palate"], c:"Which part of it forms the front of the hard palate?", a:"The palatine process"},
+ {id:"d6c23", t:"Temporal Bone", f:["temple", "side", "ear", "skull", "hearing"], c:"Name the projection behind the ear opening that you can palpate.", a:"The mastoid process"},
+ {id:"d6c24", t:"Sphenoid Bone", f:["butterfly", "bat", "wings", "center", "skull"], c:"Name the saddle-shaped depression that cradles the pituitary gland.", a:"The sella turcica"},
+ {id:"d6c25", t:"Ethmoid Bone", f:["nose", "roof", "smell", "light", "spongy"], c:"Name the perforated plate that olfactory fibers pass through.", a:"The cribriform plate"},
+ {id:"d6c26", t:"Sagittal Suture", f:["line", "wiggly", "joint", "top", "skull"], c:"Which two bones does it lie between?", a:"The two parietal bones"},
+ {id:"d6c27", t:"Acetabulum", f:["hip socket", "socket", "cup", "hip", "ball"], c:"Which three bones fuse to form it?", a:"The ilium, the ischium and the pubis"},
+ {id:"d6c28", t:"Iliac Crest", f:["hip", "top", "belt", "ridge", "bone"], c:"Name the projection at its anterior end.", a:"The anterior superior iliac spine"},
+ {id:"d6c29", t:"Epiphyseal Plate", f:["growth plate", "growth", "child", "ends", "cartilage"], c:"What does it become once growth stops?", a:"The epiphyseal line"},
+ {id:"d6c30", t:"Medullary Cavity", f:["hollow", "marrow", "center", "inside", "shaft"], c:"Name the membrane that lines it.", a:"The endosteum"},
+ {id:"d6c31", t:"Synovial Joint", f:["freely movable", "fluid", "knee", "shoulder", "hinge"], c:"Name the six types.", a:"Plane, hinge, pivot, condylar, saddle and ball and socket"},
+ {id:"d6c32", t:"Meniscus", f:["knee", "cushion", "cartilage", "tear", "pad"], c:"Which cartilage type is it?", a:"Fibrocartilage"}
+]},
+{ id:"d7", builtIn:true, name:"Module 3: Muscle, Heart & Blood", cards:[
+ {id:"d7c01", t:"Sarcomere", f:["smallest unit", "contract", "shorten", "muscle cell", "repeating"], c:"Name the two structures that mark its boundaries.", a:"The Z discs, the Z lines"},
+ {id:"d7c02", t:"Myofibril", f:["thread", "strand", "bundle", "muscle cell", "rod"], c:"What is one of these built from, end to end?", a:"Sarcomeres in series"},
+ {id:"d7c03", t:"Sarcolemma", f:["membrane", "covering", "wrap", "muscle cell", "outside"], c:"Name the inward extensions of it that carry the signal into the fiber.", a:"T tubules, transverse tubules"},
+ {id:"d7c04", t:"Actin", f:["thin", "slide", "protein", "myosin", "filament"], c:"Name the two regulatory proteins sitting on it.", a:"Tropomyosin and troponin"},
+ {id:"d7c05", t:"Myosin", f:["thick", "head", "protein", "actin", "filament"], c:"What is formed when its head binds the thin filament?", a:"A cross bridge"},
+ {id:"d7c06", t:"Tendon", f:["attach", "muscle to bone", "cord", "tough", "connect"], c:"Which connective tissue type is it built from?", a:"Dense regular connective tissue"},
+ {id:"d7c07", t:"Origin", f:["start", "fixed", "attachment", "stationary", "beginning"], c:"What is the moveable attachment called?", a:"The insertion"},
+ {id:"d7c08", t:"Biceps Brachii", f:["bicep", "arm", "curl", "flex", "front"], c:"Name the action it produces at the radioulnar joint.", a:"Supination of the forearm"},
+ {id:"d7c09", t:"Deltoid", f:["shoulder", "triangle", "injection", "cap", "raise"], c:"Name its three parts by where they arise.", a:"Clavicular, acromial and spinal, anterior, middle and posterior"},
+ {id:"d7c10", t:"Rectus Abdominis", f:["six pack", "abs", "stomach", "crunch", "front"], c:"Name the fibrous bands crossing it that create the segmented look.", a:"Tendinous intersections"},
+ {id:"d7c11", t:"Gastrocnemius", f:["calf", "tiptoe", "leg", "back", "bulge"], c:"Which tendon does it share with the soleus?", a:"The calcaneal tendon"},
+ {id:"d7c12", t:"Diaphragm", f:["breathing", "dome", "chest", "lungs", "muscle"], c:"Name its three major openings.", a:"The caval opening, the esophageal hiatus and the aortic hiatus"},
+ {id:"d7c13", t:"Myocardium", f:["heart muscle", "middle", "thick", "pump", "wall"], c:"Which chamber carries the thickest myocardium, and why?", a:"The left ventricle, because it drives the systemic circuit"},
+ {id:"d7c14", t:"Interventricular Septum", f:["wall", "divide", "middle", "ventricles", "partition"], c:"Name the surface groove that marks its position.", a:"The anterior interventricular sulcus"},
+ {id:"d7c15", t:"Tricuspid Valve", f:["three", "right", "flaps", "atrium", "leaflets"], c:"What is its other name?", a:"The right atrioventricular valve"},
+ {id:"d7c16", t:"Bicuspid Valve", f:["mitral", "two", "left", "flaps", "leaflets"], c:"Name the cords that anchor its cusps.", a:"The chordae tendineae"},
+ {id:"d7c17", t:"Chordae Tendineae", f:["strings", "cords", "heart", "valve", "anchor"], c:"Which muscles do they attach to?", a:"The papillary muscles"},
+ {id:"d7c18", t:"Papillary Muscle", f:["bump", "cone", "inside", "ventricle", "cord"], c:"What happens if one ruptures?", a:"The cusp everts and blood regurgitates back into the atrium"},
+ {id:"d7c19", t:"Aortic Semilunar Valve", f:["aorta", "moon", "three", "exit", "cusps"], c:"Which vessels arise just above it?", a:"The right and left coronary arteries"},
+ {id:"d7c20", t:"Coronary Artery", f:["heart", "supply", "blockage", "heart attack", "feed"], c:"Name the two branches of the left one.", a:"The anterior interventricular, the LAD, and the circumflex"},
+ {id:"d7c21", t:"Tunica Media", f:["middle", "layer", "smooth muscle", "vessel", "wall"], c:"In which vessel type is it thickest?", a:"In arteries, especially muscular arteries"},
+ {id:"d7c22", t:"Capillary", f:["smallest", "tiny", "exchange", "thin", "one cell"], c:"Name the three structural types.", a:"Continuous, fenestrated and sinusoidal"},
+ {id:"d7c23", t:"Vein", f:["back to the heart", "blue", "thin", "valves", "return"], c:"Which of its three tunics is the thickest?", a:"The tunica externa"},
+ {id:"d7c24", t:"Venous Valve", f:["backflow", "one way", "leg", "flap", "pocket"], c:"What develops when they fail?", a:"Varicose veins"},
+ {id:"d7c25", t:"Erythrocyte", f:["red blood cell", "red", "oxygen", "disc", "hemoglobin"], c:"What does it lack that almost every other cell has?", a:"A nucleus and organelles"},
+ {id:"d7c26", t:"Leukocyte", f:["white blood cell", "white", "immune", "infection", "defend"], c:"Which one is the most numerous in normal blood?", a:"The neutrophil"},
+ {id:"d7c27", t:"Neutrophil", f:["most common", "bacteria", "multi lobed", "first", "white cell"], c:"What is it also called, from the shape of its nucleus?", a:"A polymorphonuclear cell, a PMN"},
+ {id:"d7c28", t:"Platelet", f:["clot", "clotting", "fragment", "small", "bleeding"], c:"Which large cell do they break off from?", a:"The megakaryocyte"},
+ {id:"d7c29", t:"Hemoglobin", f:["oxygen", "carry", "red", "iron", "protein"], c:"How many oxygen molecules can one of them hold?", a:"Four"},
+ {id:"d7c30", t:"Plasma", f:["liquid", "fluid", "blood", "yellow", "matrix"], c:"What is it called once the clotting proteins are taken out?", a:"Serum"}
+]},
+{ id:"d8", builtIn:true, name:"Module 4: Respiratory, Digestive & Urinary", cards:[
+ {id:"d8c01", t:"Nasal Conchae", f:["turbinate", "scroll", "nose", "swirl", "curl"], c:"What do they do to inhaled air?", a:"Make it tumble, so it is warmed, humidified and filtered"},
+ {id:"d8c02", t:"Pharynx", f:["throat", "swallow", "tube", "back", "passage"], c:"Name its three regions.", a:"Nasopharynx, oropharynx and laryngopharynx"},
+ {id:"d8c03", t:"Epiglottis", f:["flap", "cover", "swallow", "choke", "lid"], c:"Which cartilage type is it?", a:"Elastic cartilage"},
+ {id:"d8c04", t:"Thyroid Cartilage", f:["Adams apple", "bump", "neck", "shield", "throat"], c:"An emergency airway is cut just below it. Name the membrane cut through.", a:"The cricothyroid membrane, above the cricoid cartilage"},
+ {id:"d8c05", t:"Trachea", f:["windpipe", "tube", "airway", "rings", "throat"], c:"Why are its cartilage rings incomplete on the posterior side?", a:"So the esophagus can expand into that space when swallowing"},
+ {id:"d8c06", t:"Primary Bronchus", f:["branch", "tube", "lung", "airway", "split"], c:"Which one is wider and more vertical, and why does that matter?", a:"The right, so an aspirated object usually lodges there"},
+ {id:"d8c07", t:"Alveolus", f:["air sac", "sac", "balloon", "exchange", "tiny"], c:"Name the cell that makes surfactant.", a:"The type II alveolar cell, the septal cell"},
+ {id:"d8c08", t:"Visceral Pleura", f:["cover", "lung", "membrane", "surface", "lining"], c:"What sits in the space between it and the parietal pleura?", a:"Pleural fluid"},
+ {id:"d8c09", t:"Hilum", f:["root", "entry", "doorway", "middle", "vessels"], c:"Name three structures passing through it.", a:"The main bronchus, the pulmonary artery and the pulmonary veins"},
+ {id:"d8c10", t:"Hard Palate", f:["roof", "mouth", "top", "bony", "front"], c:"Which two bones form it?", a:"The maxillae and the palatine bones"},
+ {id:"d8c11", t:"Esophagus", f:["food tube", "swallow", "tube", "pipe", "throat"], c:"Name the sphincter at its inferior end.", a:"The lower esophageal sphincter, the cardiac sphincter"},
+ {id:"d8c12", t:"Rugae", f:["folds", "wrinkles", "stomach", "stretch", "ridges"], c:"What happens to them as the organ fills?", a:"They flatten out"},
+ {id:"d8c13", t:"Pyloric Sphincter", f:["valve", "exit", "stomach", "ring", "opening"], c:"What does it empty into?", a:"The duodenum"},
+ {id:"d8c14", t:"Duodenum", f:["first", "small intestine", "C shape", "short", "after the stomach"], c:"Name the two ducts that empty into it.", a:"The common bile duct and the main pancreatic duct"},
+ {id:"d8c15", t:"Villi", f:["finger", "projections", "absorb", "surface area", "small intestine"], c:"Name the lymphatic vessel inside one.", a:"A lacteal"},
+ {id:"d8c16", t:"Haustra", f:["pouches", "pockets", "large intestine", "colon", "bulges"], c:"Which muscle bands gather the wall into them?", a:"The teniae coli"},
+ {id:"d8c17", t:"Ileocecal Valve", f:["junction", "opening", "small to large", "flap", "entry"], c:"Which structure hangs from the cecum just below it?", a:"The vermiform appendix"},
+ {id:"d8c18", t:"Falciform Ligament", f:["liver", "divide", "lobes", "attach", "sickle"], c:"Name the fetal remnant running along its free edge.", a:"The round ligament, the ligamentum teres"},
+ {id:"d8c19", t:"Gallbladder", f:["bile", "store", "sac", "green", "stones"], c:"Name the duct leaving it.", a:"The cystic duct"},
+ {id:"d8c20", t:"Pancreas", f:["enzymes", "insulin", "sugar", "gland", "behind the stomach"], c:"Name its three regions.", a:"Head, body and tail"},
+ {id:"d8c21", t:"Renal Cortex", f:["outer", "kidney", "layer", "edge", "surface"], c:"Which part of the nephron sits here?", a:"The renal corpuscle, the glomerulus with its capsule"},
+ {id:"d8c22", t:"Renal Medulla", f:["inner", "kidney", "pyramids", "deep", "middle"], c:"Name the cone-shaped divisions it is made of.", a:"The renal pyramids"},
+ {id:"d8c23", t:"Renal Pelvis", f:["funnel", "basin", "kidney", "collect", "center"], c:"What does it drain into?", a:"The ureter"},
+ {id:"d8c24", t:"Nephron", f:["unit", "filter", "kidney", "smallest", "urine"], c:"Name its two main parts.", a:"The renal corpuscle and the renal tubule"},
+ {id:"d8c25", t:"Glomerulus", f:["ball", "capillaries", "filter", "tuft", "knot"], c:"Name the capsule around it.", a:"The glomerular capsule, the Bowman capsule"},
+ {id:"d8c26", t:"Ureter", f:["tube", "kidney to bladder", "drain", "pipe", "urine"], c:"Which epithelium lines it?", a:"Transitional epithelium, urothelium"},
+ {id:"d8c27", t:"Trigone", f:["triangle", "bladder", "three", "floor", "smooth"], c:"Which three orifices mark its corners?", a:"The two ureteric orifices and the internal urethral orifice"},
+ {id:"d8c28", t:"Seminiferous Tubule", f:["sperm", "coiled", "testis", "tube", "make"], c:"Name the cell that nourishes the developing cells inside it.", a:"The sustentacular cell, the Sertoli cell"},
+ {id:"d8c29", t:"Epididymis", f:["coiled", "storage", "testis", "mature", "cap"], c:"What does it empty into?", a:"The ductus deferens, the vas deferens"},
+ {id:"d8c30", t:"Uterine Tube", f:["fallopian", "egg", "travel", "ovary", "carry"], c:"Name the finger-like projections at its lateral end.", a:"The fimbriae"},
+ {id:"d8c31", t:"Endometrium", f:["lining", "uterus", "shed", "period", "inner"], c:"Name its two layers.", a:"The stratum functionalis and the stratum basalis"},
+ {id:"d8c32", t:"Lymph Node", f:["gland", "swollen", "filter", "immune", "bean"], c:"Name the vessels that bring lymph into it.", a:"Afferent lymphatic vessels"},
+ {id:"d8c33", t:"Thymus", f:["gland", "chest", "shrink", "child", "immune"], c:"Which cells mature there?", a:"T lymphocytes"},
+ {id:"d8c34", t:"Spleen", f:["filter", "blood", "left", "organ", "upper"], c:"Name its two tissue types.", a:"White pulp and red pulp"}
+]},
+{ id:"d9", builtIn:true, name:"Module 5: Nervous System & Senses", cards:[
+ {id:"d9c01", t:"Gyrus", f:["fold", "bump", "ridge", "brain", "wrinkle"], c:"What is the groove between two of them called?", a:"A sulcus"},
+ {id:"d9c02", t:"Central Sulcus", f:["groove", "divide", "middle", "front", "back"], c:"Which two gyri does it separate?", a:"The precentral and the postcentral gyri"},
+ {id:"d9c03", t:"Precentral Gyrus", f:["motor", "movement", "front", "ridge", "control"], c:"What is the body map along it called?", a:"The motor homunculus"},
+ {id:"d9c04", t:"Corpus Callosum", f:["bridge", "connect", "halves", "band", "across"], c:"Which class of fiber tract is it?", a:"A commissural tract"},
+ {id:"d9c05", t:"Thalamus", f:["relay", "station", "sensory", "pass", "middle"], c:"Which sense does not report to it first?", a:"Olfaction, smell"},
+ {id:"d9c06", t:"Hypothalamus", f:["control", "temperature", "hunger", "thirst", "below"], c:"Which gland hangs from it on a stalk?", a:"The pituitary gland"},
+ {id:"d9c07", t:"Cerebellum", f:["little brain", "balance", "coordination", "back", "small"], c:"Name the branching white matter pattern seen in a midsagittal cut.", a:"The arbor vitae"},
+ {id:"d9c08", t:"Medulla Oblongata", f:["brainstem", "breathing", "heart rate", "bottom", "vital"], c:"Name the crossing of motor fibers on its anterior surface.", a:"The decussation of the pyramids"},
+ {id:"d9c09", t:"Pons", f:["bridge", "brainstem", "middle", "breathing", "between"], c:"Which cranial nerve emerges from it, the largest of the twelve?", a:"The trigeminal nerve, CN V"},
+ {id:"d9c10", t:"Midbrain", f:["top", "brainstem", "reflex", "middle", "short"], c:"Name the four bumps on its posterior surface.", a:"The corpora quadrigemina, the superior and inferior colliculi"},
+ {id:"d9c11", t:"Dura Mater", f:["tough", "outer", "cover", "hard", "leather"], c:"Name the fold that dips down between the cerebral hemispheres.", a:"The falx cerebri"},
+ {id:"d9c12", t:"Arachnoid Mater", f:["spider", "web", "middle", "layer", "cobweb"], c:"Name the projections that return CSF to the venous blood.", a:"The arachnoid granulations, arachnoid villi"},
+ {id:"d9c13", t:"Subarachnoid Space", f:["fluid", "under", "gap", "cushion", "cavity"], c:"What fills it?", a:"Cerebrospinal fluid"},
+ {id:"d9c14", t:"Choroid Plexus", f:["make", "CSF", "produce", "capillaries", "ventricle"], c:"Which cell type covers it and does the secreting?", a:"Ependymal cells"},
+ {id:"d9c15", t:"Lateral Ventricle", f:["cavity", "fluid", "space", "brain", "largest"], c:"Which opening connects it to the third ventricle?", a:"The interventricular foramen"},
+ {id:"d9c16", t:"Cauda Equina", f:["horse tail", "tail", "bundle", "nerves", "bottom"], c:"Why is a lumbar puncture done below L2?", a:"The spinal cord itself has already ended, so only these roots are there"},
+ {id:"d9c17", t:"Conus Medullaris", f:["end", "tip", "cone", "cord", "taper"], c:"Name the fibrous strand anchoring it to the coccyx.", a:"The filum terminale"},
+ {id:"d9c18", t:"Dorsal Root Ganglion", f:["bump", "sensory", "cell bodies", "back", "swelling"], c:"What kind of neuron cell bodies sit inside it?", a:"Unipolar sensory neuron cell bodies"},
+ {id:"d9c19", t:"Gray Matter", f:["cell bodies", "dark", "butterfly", "unmyelinated", "inner"], c:"In the spinal cord, which horn holds the motor neurons?", a:"The anterior horn, the ventral horn"},
+ {id:"d9c20", t:"White Matter", f:["myelin", "tracts", "light", "outer", "fatty"], c:"What gives it its colour?", a:"Myelin"},
+ {id:"d9c21", t:"Synapse", f:["gap", "junction", "signal", "neurons", "message"], c:"Name the space the messenger crosses.", a:"The synaptic cleft"},
+ {id:"d9c22", t:"Node of Ranvier", f:["gap", "myelin", "jump", "space", "sheath"], c:"What is the type of conduction it makes possible?", a:"Saltatory conduction"},
+ {id:"d9c23", t:"Oligodendrocyte", f:["myelin", "brain", "wrap", "glial", "sheath"], c:"What is its equivalent in the peripheral nervous system?", a:"The Schwann cell"},
+ {id:"d9c24", t:"Optic Chiasm", f:["cross", "X", "optic nerve", "vision", "meet"], c:"Which fibers cross there?", a:"The fibers from the nasal, medial, half of each retina"},
+ {id:"d9c25", t:"Cornea", f:["clear", "front", "dome", "transparent", "window"], c:"Why does it carry no blood vessels?", a:"So it stays transparent. It is fed by tears and aqueous humour"},
+ {id:"d9c26", t:"Retina", f:["back", "layer", "light", "image", "screen"], c:"Name the point of sharpest vision.", a:"The fovea centralis, in the macula lutea"},
+ {id:"d9c27", t:"Optic Disc", f:["blind spot", "exit", "nerve", "hole", "spot"], c:"Why is there no vision at that point?", a:"There are no photoreceptors where the axons leave"},
+ {id:"d9c28", t:"Tympanic Membrane", f:["eardrum", "drum", "vibrate", "thin", "ear"], c:"Which ossicle attaches to it?", a:"The malleus"},
+ {id:"d9c29", t:"Cochlea", f:["snail", "spiral", "hearing", "coil", "inner ear"], c:"Name the receptor organ inside it.", a:"The spiral organ, the organ of Corti"},
+ {id:"d9c30", t:"Semicircular Canals", f:["balance", "loops", "three", "spin", "dizzy"], c:"What kind of head movement do they detect?", a:"Rotational, angular, acceleration"}
+]}
+];
+
+/* ============================================================
+   STATE
+   ============================================================ */
+var STORE_KEY = "bio004-taboo-v1";
+/* Bump when decks are added to BUILT_IN. A returning instructor has her
+   own saved copy, so new built-in decks are merged in by id rather than
+   overwriting anything she has edited or written herself. */
+var BUILT_IN_V = 3;
+/* Cards pulled from the built-in set. A saved copy keeps its own decks,
+   so retired ids are cleared on upgrade. Anything she wrote herself has
+   a generated id and is never in this list. */
+var RETIRED = ["d2c26"];
+var decks = [];
+var deckId = null;      /* the deck the builder is editing */
+var selDecks = [];      /* ids of the topics ticked for play */
+var mode = "teams";     /* teams | practice */
+var gotCount = 0;
+var missedCount = 0;
+var queue = [];
+var resolved = [];
+var current = null;
+var revealed = false;
+var round = 1;
+var teams = [];
+var activeTeam = 0;
+var editingCardId = null;
+
+var timerLen = 90;
+var remaining = 90;
+var ticking = false;
+var tickHandle = null;
+var timeUp = false;
+var challengeOpen = false;
+var awarded = false;
+var turnLive = false;      /* a team's turn is running */
+var turnScore = 0;         /* cards cleared this turn */
+var lastCorrect = null;    /* the card the end of turn challenge comes from */
+var challengeCard = null;
+
+var STOPWORDS = ["of","the","and","a","an","or","to","in","on","with","for"];
+
+/* ============================================================
+   HELPERS
+   ============================================================ */
+function $(id){ return document.getElementById(id); }
+function uid(){ return "c" + Math.random().toString(36).slice(2,9); }
+function esc(s){
+  return String(s).replace(/[&<>"']/g, function(ch){
+    return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[ch];
+  });
+}
+function deepCopy(o){ return JSON.parse(JSON.stringify(o)); }
+
+function autoBanned(target){
+  return String(target).split(/[^A-Za-z]+/).filter(function(w){
+    return w.length > 2 && STOPWORDS.indexOf(w.toLowerCase()) === -1;
+  });
+}
+
+function save(){
+  try{ localStorage.setItem(STORE_KEY, JSON.stringify({v:BUILT_IN_V, decks:decks})); }
+  catch(e){ /* storage unavailable, the session still works */ }
+}
+function load(){
+  try{
+    var raw = localStorage.getItem(STORE_KEY);
+    if(raw){
+      var parsed = JSON.parse(raw);
+      if(parsed && parsed.decks && parsed.decks.length){
+        var have = {};
+        parsed.decks.forEach(function(d){ have[d.id] = true; });
+        var merged = parsed.decks.slice();
+        if(parsed.v !== BUILT_IN_V){
+          merged.forEach(function(d){
+            d.cards = d.cards.filter(function(c){ return RETIRED.indexOf(c.id) < 0; });
+          });
+        }
+        var added = 0;
+        deepCopy(BUILT_IN).forEach(function(d){
+          if(!have[d.id]){ merged.push(d); added += 1; }
+        });
+        if(added || parsed.v !== BUILT_IN_V){
+          try{ localStorage.setItem(STORE_KEY, JSON.stringify({v:BUILT_IN_V, decks:merged})); }catch(e){}
+        }
+        return merged;
+      }
+    }
+  }catch(e){}
+  return null;
+}
+
+/* The deck the instructor builder is pointed at. Play uses the pool below. */
+function currentDeck(){
+  for(var i=0;i<decks.length;i++){ if(decks[i].id === deckId) return decks[i]; }
+  return decks[0];
+}
+
+/* THE POOL.
+   Play draws from every ticked topic at once, shuffled together, rather
+   than from one deck at a time. One topic ticked behaves exactly as a
+   single deck did. */
+function playDecks(){
+  var out = decks.filter(function(d){ return selDecks.indexOf(d.id) >= 0; });
+  return out.length ? out : (decks.length ? [decks[0]] : []);
+}
+function poolCards(){
+  var all = [];
+  playDecks().forEach(function(d){
+    d.cards.forEach(function(c){ all.push(c); });
+  });
+  return all;
+}
+function poolTotal(){ return poolCards().length; }
+function cardById(id){
+  var found = null;
+  decks.forEach(function(d){
+    d.cards.forEach(function(c){ if(c.id === id) found = c; });
+  });
+  return found;
+}
+function poolLabel(){
+  var d = playDecks();
+  var n = poolTotal();
+  if(!d.length) return "No topics ticked";
+  if(d.length === 1) return d[0].name + ", " + n + " cards";
+  return d.length + " topics, " + n + " cards";
+}
+
+function shuffle(arr){
+  var a = arr.slice();
+  for(var i=a.length-1;i>0;i--){
+    var j = Math.floor(Math.random()*(i+1));
+    var t = a[i]; a[i] = a[j]; a[j] = t;
+  }
+  return a;
+}
+
+/* ============================================================
+   SOUND
+   ============================================================ */
+var audioCtx = null;
+function ctx(){
+  if(!$("optSound").checked) return null;
+  try{
+    if(!audioCtx){
+      var AC = window.AudioContext || window.webkitAudioContext;
+      if(!AC) return null;
+      audioCtx = new AC();
+    }
+    if(audioCtx.state === "suspended"){ audioCtx.resume(); }
+    return audioCtx;
+  }catch(e){ return null; }
+}
+function tone(freq, start, dur, type, peak){
+  var c = audioCtx;
+  var osc = c.createOscillator();
+  var gain = c.createGain();
+  osc.type = type || "sine";
+  osc.frequency.setValueAtTime(freq, c.currentTime + start);
+  gain.gain.setValueAtTime(0.0001, c.currentTime + start);
+  gain.gain.exponentialRampToValueAtTime(peak || 0.25, c.currentTime + start + 0.02);
+  gain.gain.exponentialRampToValueAtTime(0.0001, c.currentTime + start + dur);
+  osc.connect(gain); gain.connect(c.destination);
+  osc.start(c.currentTime + start);
+  osc.stop(c.currentTime + start + dur + 0.05);
+}
+function playBuzz(){
+  if(!ctx()) return;
+  tone(150, 0, 0.85, "square", 0.22);
+  tone(98, 0, 0.85, "sawtooth", 0.18);
+}
+function playDing(){
+  if(!ctx()) return;
+  tone(880, 0, 0.22, "sine", 0.2);
+  tone(1318.5, 0.13, 0.32, "sine", 0.2);
+}
+function playBonus(){
+  if(!ctx()) return;
+  tone(659.3, 0, 0.14, "triangle", 0.2);
+  tone(880, 0.11, 0.14, "triangle", 0.2);
+  tone(1174.7, 0.22, 0.3, "triangle", 0.2);
+}
+function playTick(){
+  if(!ctx()) return;
+  tone(1046.5, 0, 0.06, "square", 0.08);
+}
+
+/* ============================================================
+   RENDER
+   ============================================================ */
+function setStatus(msg, alert){
+  var el = $("status");
+  el.textContent = msg;
+  el.className = alert ? "status alert" : "status";
+  syncStage();
+}
+
+function renderDeckPick(){
+  /* The ticked-topic list inside the collapsible picker. */
+  var box = $("deckChecks");
+  box.innerHTML = "";
+  decks.forEach(function(d){
+    var id = "dk-" + d.id;
+    var row = document.createElement("div");
+    row.className = "deckcheck";
+
+    var inp = document.createElement("input");
+    inp.type = "checkbox";
+    inp.id = id;
+    inp.value = d.id;
+    inp.checked = selDecks.indexOf(d.id) >= 0;
+    inp.addEventListener("change", function(){
+      if(inp.checked){
+        if(selDecks.indexOf(d.id) < 0) selDecks.push(d.id);
+      }else{
+        selDecks = selDecks.filter(function(x){ return x !== d.id; });
+      }
+      if(!selDecks.length){
+        setStatus("Tick at least one topic. Playing the first one for now.", true);
+      }
+      resetGame();
+    });
+
+    var lab = document.createElement("label");
+    lab.setAttribute("for", id);
+    lab.innerHTML = esc(d.name) + ' <span class="cnt">(' + d.cards.length + ')</span>';
+
+    row.appendChild(inp);
+    row.appendChild(lab);
+    box.appendChild(row);
+  });
+
+  $("deckSummary").textContent = poolLabel();
+  $("deckSub").textContent = poolLabel();
+
+  var sel = $("editDeckPick");
+  sel.innerHTML = "";
+  decks.forEach(function(d){
+    var o = document.createElement("option");
+    o.value = d.id;
+    o.textContent = d.name + " (" + d.cards.length + ")";
+    if(d.id === deckId) o.selected = true;
+    sel.appendChild(o);
+  });
+}
+
+function renderTeams(){
+  var board = $("teamBoard");
+  board.innerHTML = "";
+  teams.forEach(function(t, i){
+    var wrap = document.createElement("div");
+    wrap.className = "team" + (i === activeTeam ? " active" : "");
+    var flag = i === activeTeam ? '<span class="turnflag">Their turn</span><br>' : "";
+    wrap.innerHTML = flag +
+      '<span class="tname">' + esc(t.name) + '</span>' +
+      '<div class="tscore">' + t.score + '</div>' +
+      '<div class="adj">' +
+        '<button type="button" data-team="' + i + '" data-delta="1" aria-label="Add a point to ' + esc(t.name) + '">+1</button>' +
+        '<button type="button" data-team="' + i + '" data-delta="-1" aria-label="Take a point from ' + esc(t.name) + '">-1</button>' +
+      '</div>';
+    board.appendChild(wrap);
+  });
+  var names = $("teamNames");
+  names.innerHTML = "";
+  teams.forEach(function(t, i){
+    var id = "tn" + i;
+    var row = document.createElement("div");
+    row.className = "namerow";
+
+    var chip = document.createElement("span");
+    chip.className = "nn";
+    chip.setAttribute("aria-hidden", "true");
+    chip.textContent = (i + 1);
+
+    var lab = document.createElement("label");
+    lab.setAttribute("for", id);
+    lab.className = "visually-hidden";
+    lab.textContent = "Name for team " + (i + 1);
+
+    var inp = document.createElement("input");
+    inp.type = "text";
+    inp.id = id;
+    inp.value = t.name;
+    inp.setAttribute("placeholder", "Examples: Team " + (i + 1));
+    inp.addEventListener("input", function(){
+      teams[i].name = inp.value.trim() || ("Team " + (i + 1));
+      renderTeamBoardOnly();
+    });
+
+    row.appendChild(chip);
+    row.appendChild(lab);
+    row.appendChild(inp);
+    names.appendChild(row);
+  });
+}
+
+var NAME_SETS = {
+  space:   ["Nebula","Pulsar","Quasar","Neptune","Orion","Romulan","Vega","Andromeda"],
+  leaves:  ["Ginkgo","Maple","Aspen","Birch","Elm","Hickory","Willow","Cedar"],
+  success: ["Ambition","Momentum","Impact","Discovery","Peak Performers","Collaborators","Persistence","Focus"],
+  numbered:["Team 1","Team 2","Team 3","Team 4","Team 5","Team 6","Team 7","Team 8"]
+};
+
+function fillNames(key){
+  var set = NAME_SETS[key];
+  if(!set) return;
+  teams.forEach(function(t, i){ t.name = set[i] || ("Team " + (i + 1)); });
+  renderTeams();
+  setStatus("Team names filled from the " + (key === "numbered" ? "numbered" : key) + " set. Edit any of them by typing.");
+}
+function renderTeamBoardOnly(){
+  var board = $("teamBoard");
+  board.innerHTML = "";
+  teams.forEach(function(t, i){
+    var wrap = document.createElement("div");
+    wrap.className = "team" + (i === activeTeam ? " active" : "");
+    var flag = i === activeTeam ? '<span class="turnflag">Their turn</span><br>' : "";
+    wrap.innerHTML = flag +
+      '<span class="tname">' + esc(t.name) + '</span>' +
+      '<div class="tscore">' + t.score + '</div>' +
+      '<div class="adj">' +
+        '<button type="button" data-team="' + i + '" data-delta="1" aria-label="Add a point to ' + esc(t.name) + '">+1</button>' +
+        '<button type="button" data-team="' + i + '" data-delta="-1" aria-label="Take a point from ' + esc(t.name) + '">-1</button>' +
+      '</div>';
+    board.appendChild(wrap);
+  });
+  syncStage();
+}
+
+function renderCounter(){
+  var total = poolTotal();
+  $("cTotal").textContent = total;
+  $("cCompleted").textContent = resolved.length;
+  $("cLeft").textContent = Math.max(0, total - resolved.length);
+  $("cRound").textContent = round;
+
+  if(mode === "practice"){
+    var tries = gotCount + missedCount;
+    $("pGot").textContent = gotCount;
+    $("pMissed").textContent = missedCount;
+    $("pPct").textContent = tries ? Math.round(gotCount / tries * 100) + "%" : "0%";
+  }
+  syncStage();
+}
+
+function renderCard(){
+  var face = $("cardFace");
+  var cover = $("cover");
+  if(current && revealed){
+    face.hidden = false;
+    cover.style.display = "none";
+    $("targetTerm").textContent = current.t;
+    var ul = $("forbiddenList");
+    ul.innerHTML = "";
+    current.f.forEach(function(w){
+      var li = document.createElement("li");
+      li.textContent = w;
+      ul.appendChild(li);
+    });
+    var banned = autoBanned(current.t);
+    $("autoBan").innerHTML = "Also blocked, because they are inside the term: <b>" + esc(banned.join(", ")) + "</b>";
+  }else{
+    face.hidden = true;
+    cover.style.display = "flex";
+  }
+  syncStage();
+}
+
+function renderClock(){
+  var el = $("clock");
+  if(timerLen === 0){
+    el.textContent = "No timer";
+    el.className = "clock";
+    $("trackFill").style.width = "100%";
+    return;
+  }
+  var m = Math.floor(remaining/60);
+  var s = remaining % 60;
+  el.textContent = m + ":" + (s < 10 ? "0" : "") + s;
+  el.className = "clock" + (remaining === 0 ? " done" : (remaining <= 10 ? " warn" : ""));
+  $("trackFill").style.width = (timerLen ? (remaining/timerLen*100) : 100) + "%";
+  syncStage();
+}
+
+function renderMode(){
+  var practice = mode === "practice";
+  $("teamCountField").hidden = practice;
+  $("teamBoard").hidden = practice;
+  $("practiceBoard").hidden = !practice;
+  $("btnMissed").hidden = !practice;
+  $("btnSkip").hidden = practice;
+  $("teamHeading").textContent = practice ? "How the round is going" : "Scores";
+  $("nameHeading").textContent = practice ? "Team name" : "Team names";
+  $("nameHint").textContent = practice
+    ? "Name yourselves if you want to. It is only used in the messages on screen."
+    : "Hand the keyboard around and let each team type their own name, or fill a set and edit from there.";
+  $("nameSets").hidden = practice;
+  $("btnCorrect").textContent = practice ? "Got it" : "Correct, plus 1";
+  $("practiceNote").hidden = !practice;
+  $("teamNote").hidden = practice;
+  $("coverLine").textContent = practice
+    ? "Press Start turn. The clock runs for the whole round."
+    : "Guesser turns their chair away from the board, then press Start turn.";
+}
+
+function renderControls(){
+  var live = turnLive && revealed && !challengeOpen;
+  $("btnCorrect").disabled = !live;
+  $("btnSkip").disabled = !live;
+  $("btnMissed").disabled = !live;
+  $("btnNext").disabled = challengeOpen || (!turnLive && !revealed && !current);
+  $("btnPause").disabled = !turnLive || timerLen === 0;
+  $("btnTimerReset").disabled = timerLen === 0;
+  $("btnPause").textContent = ticking ? "Pause" : "Resume";
+  $("btnStart").textContent = current ? "Start turn" : "Start game";
+  $("btnStart").disabled = turnLive || challengeOpen;
+  $("turnLine").textContent = turnLive || turnScore
+    ? ("Cleared this turn: " + turnScore)
+    : "The clock runs for the whole turn. Correct and Skip pull the next card.";
+  syncStage();
+}
+
+/* ============================================================
+   PRESENT MODE
+   One screen for the room. The stage reads the same state the
+   instructor panel does, so there is nothing to keep in sync by hand
+   and nothing that can drift apart mid game.
+   ============================================================ */
+var presenting = false;
+
+function syncStage(){
+  if(!presenting) return;
+
+  $("stDeck").textContent = poolLabel();
+
+  if(mode === "practice"){
+    $("stTeam").innerHTML = "Practice round";
+  }else{
+    $("stTeam").innerHTML = "Up now: <b>" + esc(teams[activeTeam] ? teams[activeTeam].name : "") + "</b>";
+  }
+
+  /* card */
+  var face = $("stFace");
+  if(current && revealed){
+    face.hidden = false;
+    $("stCover").hidden = true;
+    $("stTarget").textContent = current.t;
+    var ul = $("stForbidden");
+    ul.innerHTML = "";
+    current.f.forEach(function(w){
+      var li = document.createElement("li");
+      li.textContent = w;
+      ul.appendChild(li);
+    });
+    $("stAuto").innerHTML = "Also blocked, inside the term: <b>" + esc(autoBanned(current.t).join(", ")) + "</b>";
+  }else{
+    face.hidden = true;
+    $("stCover").hidden = false;
+    $("stCover").textContent = current
+      ? (mode === "practice"
+          ? "Press Start turn. The clock runs for the whole round."
+          : teams[activeTeam].name + ", turn your guesser's chair around, then press Start turn.")
+      : "Press Start turn to begin.";
+  }
+  $("stCover").parentNode.classList.toggle("correct", $("playcard").classList.contains("correct"));
+
+  /* clock */
+  $("stClock").textContent = $("clock").textContent;
+  $("stClock").className = "stage-clock" + (timerLen && remaining === 0 ? " done" : (timerLen && remaining <= 10 ? " warn" : ""));
+  $("stTrack").style.width = $("trackFill").style.width || "100%";
+
+  /* counter and status */
+  $("stCount").textContent = mode === "practice"
+    ? (resolved.length + " of " + poolTotal() + " cleared, " + missedCount + " came back")
+    : (resolved.length + " of " + poolTotal() + " cards done");
+  $("stStatus").textContent = $("status").textContent;
+  $("stTurnScore").textContent = (turnLive || turnScore) ? ("Cleared this turn: " + turnScore) : "";
+
+  /* scores */
+  var box = $("stScores");
+  box.innerHTML = "";
+  if(mode === "practice"){
+    [["Got it", gotCount], ["Came back around", missedCount],
+     ["First try", (gotCount + missedCount) ? Math.round(gotCount/(gotCount+missedCount)*100) + "%" : "0%"]]
+      .forEach(function(pair, i){
+        var d = document.createElement("div");
+        d.className = "s" + (i === 0 ? " on" : "");
+        d.innerHTML = '<span class="n">' + esc(pair[0]) + '</span><span class="v">' + esc(String(pair[1])) + '</span>';
+        box.appendChild(d);
+      });
+  }else{
+    teams.forEach(function(t, i){
+      var d = document.createElement("div");
+      d.className = "s" + (i === activeTeam ? " on" : "");
+      d.innerHTML = '<span class="n">' + esc(t.name) + '</span><span class="v">' + t.score + '</span>';
+      box.appendChild(d);
+    });
+  }
+
+  /* challenge, mirrored so the room can read the question */
+  var chOpen = !$("challengePanel").hidden && !!$("challengeQ").textContent;
+  $("stChallenge").hidden = !chOpen;
+  if(chOpen){
+    $("stChQ").textContent = $("challengeQ").textContent;
+    $("stChA").hidden = $("challengeA").hidden;
+    $("stChA").textContent = $("challengeA").textContent;
+  }
+
+  /* the stage buttons mirror the panel buttons exactly */
+  [["stStart","btnStart"],["stCorrect","btnCorrect"],["stMissed","btnMissed"],
+   ["stSkip","btnSkip"],["stNext","btnNext"],
+   ["stChShow","btnChallengeShow"],["stChReveal","btnChallengeReveal"],
+   ["stChWin","btnChallengeWin"],["stChMiss","btnChallengeMiss"]].forEach(function(pair){
+    var src = $(pair[1]);
+    var dst = $(pair[0]);
+    dst.disabled = src.disabled;
+    dst.hidden = src.hidden;
+  });
+  /* The challenge buttons live inside the panel on the instructor side,
+     so their own hidden flag says nothing while the panel is shut. On the
+     stage they sit in the open control bar and need the panel's state. */
+  if($("challengePanel").hidden){
+    ["stChShow","stChReveal","stChWin","stChMiss"].forEach(function(id){ $(id).hidden = true; });
+  }
+  $("stCorrect").textContent = mode === "practice" ? "Got it" : "Correct";
+}
+
+function enterPresent(){
+  presenting = true;
+  $("stage").hidden = false;
+  document.querySelector(".wrap").hidden = true;
+  try{
+    if(document.documentElement.requestFullscreen){ document.documentElement.requestFullscreen(); }
+  }catch(e){}
+  syncStage();
+  $("stStart").focus();
+}
+
+function exitPresent(){
+  presenting = false;
+  $("stage").hidden = true;
+  document.querySelector(".wrap").hidden = false;
+  try{
+    if(document.fullscreenElement && document.exitFullscreen){ document.exitFullscreen(); }
+  }catch(e){}
+  $("btnPresent").focus();
+}
+
+function renderAll(){
+  renderDeckPick();
+  renderTeams();
+  renderCounter();
+  renderCard();
+  renderClock();
+  renderControls();
+  renderBuilder();
+}
+
+/* ============================================================
+   GAME FLOW
+   ============================================================ */
+function buildQueue(){
+  queue = shuffle(poolCards().map(function(c){ return c.id; }));
+}
+
+function newRound(){
+  round += 1;
+  resolved = [];
+  buildQueue();
+  setStatus("Every card has been played. The deck reshuffled for pass " + round + ".", true);
+}
+
+function drawCard(keepClock){
+  if(!queue.length){
+    if(round === 1 && resolved.length === 0){ buildQueue(); }
+    else { newRound(); }
+  }
+  var id = queue.shift();
+  current = cardById(id);
+  revealed = false;
+  timeUp = false;
+  challengeOpen = false;
+  awarded = false;
+  if(!keepClock){
+    $("challengePanel").hidden = true;
+    $("playcard").classList.remove("correct");
+    stopTimer();
+    remaining = timerLen;
+  }
+  renderCard(); renderClock(); renderControls(); renderCounter();
+}
+
+function startTurn(){
+  if(!current){ drawCard(); }
+  revealed = true;
+  turnLive = true;
+  turnScore = 0;
+  lastCorrect = null;
+  timeUp = false;
+  $("playcard").classList.remove("correct");
+  renderCard();
+  if(timerLen > 0){ startTimer(); }
+  setStatus(mode === "practice"
+    ? "Go. Clear as many as you can."
+    : teams[activeTeam].name + " is up. Describe the term.");
+  renderControls();
+}
+
+/* CONTINUOUS PLAY.
+   Inside a turn the clock never stops. Correct, Skip and Missed all pull
+   the next card straight onto the screen, so a team gets through as many
+   as they can rather than one card per turn. The cover screen belongs to
+   the start of a turn, when the guesser needs a moment to turn around,
+   and it is the only place it appears. */
+function advanceCard(){
+  drawCard(true);
+  revealed = true;
+  renderCard();
+  renderControls();
+}
+
+function flashCorrect(){
+  var el = $("playcard");
+  el.classList.add("correct");
+  setTimeout(function(){ el.classList.remove("correct"); }, 380);
+}
+
+function startTimer(){
+  if(timerLen === 0) return;
+  if(ticking) return;
+  ticking = true;
+  tickHandle = setInterval(function(){
+    remaining -= 1;
+    if(remaining <= 5 && remaining > 0){ playTick(); }
+    if(remaining <= 0){
+      remaining = 0;
+      stopTimer();
+      timeUp = true;
+      playBuzz();
+      timeExpired();
+    }
+    renderClock();
+    renderControls();
+  }, 1000);
+  renderControls();
+}
+function stopTimer(){
+  ticking = false;
+  if(tickHandle){ clearInterval(tickHandle); tickHandle = null; }
+}
+
+/* The card on screen when the clock runs out was never answered, so it
+   goes back in the deck and comes off the screen. Leaving it up lets the
+   team keep reading it after their time. */
+function returnCurrentToDeck(){
+  if(!current) return;
+  var pos = queue.length ? Math.floor(Math.random()*queue.length) + 1 : 0;
+  queue.splice(Math.min(pos, queue.length), 0, current.id);
+}
+
+function timeExpired(){
+  turnLive = false;
+  returnCurrentToDeck();
+  revealed = false;
+  renderCard();
+  setStatus(mode === "practice"
+    ? "Time. " + turnScore + " cleared that round. Press Next round to go again."
+    : "Time. " + teams[activeTeam].name + " cleared " + turnScore + ". Press Next round.", true);
+  renderControls();
+}
+
+function markResolved(){
+  if(current && resolved.indexOf(current.id) === -1){ resolved.push(current.id); }
+}
+
+/* In practice there is only one team, so nothing rotates. */
+function rotateTeam(){
+  if(mode === "practice") return;
+  if(teams.length){ activeTeam = (activeTeam + 1) % teams.length; }
+}
+
+function correct(){
+  if(!current || !revealed || !turnLive || challengeOpen) return;
+  teams[activeTeam].score += 1;
+  turnScore += 1;
+  if(mode === "practice"){ gotCount += 1; }
+  if($("optChallenge").checked && current.c){ lastCorrect = current; }
+  playDing();
+  flashCorrect();
+  markResolved();
+  renderTeamBoardOnly(); renderCounter();
+  advanceCard();
+  setStatus(mode === "practice"
+    ? "Got it. Keep going, " + turnScore + " so far."
+    : "Correct. " + teams[activeTeam].name + " on " + turnScore + " this turn.");
+}
+
+/* PRACTICE ONLY.
+   A missed card goes back into the deck rather than counting as done, so
+   the round is not over until the team has cleared every card once. */
+function missed(){
+  if(!current || !revealed || !turnLive || challengeOpen) return;
+  missedCount += 1;
+  returnCurrentToDeck();
+  playBuzz();
+  advanceCard();
+  renderCounter();
+  setStatus("That one comes back around later.");
+}
+
+function skip(){
+  if(!current || !revealed || !turnLive || challengeOpen) return;
+  returnCurrentToDeck();
+  advanceCard();
+  setStatus("Skipped. That card goes back into the deck.");
+}
+
+/* END OF TURN.
+   Called by Next round and after the challenge is settled. */
+function openChallenge(){
+  challengeCard = lastCorrect;
+  challengeOpen = true;
+  $("challengeQ").textContent = "";
+  $("challengeA").textContent = "";
+  $("challengeA").hidden = true;
+  $("btnChallengeShow").hidden = false;
+  $("btnChallengeReveal").hidden = true;
+  $("btnChallengeWin").hidden = true;
+  $("btnChallengeMiss").hidden = true;
+  $("challengePanel").hidden = false;
+  setStatus(mode === "practice"
+    ? "Challenge question for the round."
+    : "Challenge for " + teams[activeTeam].name + ", one bonus point.");
+  renderControls();
+}
+
+function finishTurn(){
+  challengeOpen = false;
+  challengeCard = null;
+  lastCorrect = null;
+  $("challengePanel").hidden = true;
+  rotateTeam();
+  timeUp = false;
+  remaining = timerLen;
+  turnScore = 0;
+  var beforeRound = round;
+  drawCard();
+  renderTeamBoardOnly();
+  if(round !== beforeRound){
+    setStatus("Every card has been played. The deck reshuffled for pass " + round + ".", true);
+  }else{
+    setStatus(mode === "practice"
+      ? "Ready. Press Start turn."
+      : teams[activeTeam].name + " is up. Turn your chair around, then press Start turn.");
+  }
+}
+
+function nextCard(){
+  if(challengeOpen) return;
+  stopTimer();
+  if(turnLive){
+    returnCurrentToDeck();
+    revealed = false;
+    turnLive = false;
+    renderCard();
+  }
+  if($("optChallenge").checked && lastCorrect){ openChallenge(); return; }
+  finishTurn();
+}
+
+function resetGame(){
+  stopTimer();
+  round = 1;
+  resolved = [];
+  current = null;
+  revealed = false;
+  timeUp = false;
+  challengeOpen = false;
+  awarded = false;
+  turnLive = false;
+  turnScore = 0;
+  lastCorrect = null;
+  challengeCard = null;
+  activeTeam = 0;
+  gotCount = 0;
+  missedCount = 0;
+  teams.forEach(function(t){ t.score = 0; });
+  buildQueue();
+  remaining = timerLen;
+  $("challengePanel").hidden = true;
+  $("playcard").classList.remove("correct");
+  setStatus("Game reset. Press Start game to begin.");
+  renderAll();
+}
+
+function setTeams(n){
+  var defaults = ["Team 1","Team 2","Team 3","Team 4","Team 5","Team 6","Team 7","Team 8"];
+  if(mode === "practice"){
+    n = 1;
+    defaults = ["Our team"];
+    /* A leftover "Team 1" from team play is not a name anyone chose. */
+    if(teams[0] && /^Team \d$/.test(teams[0].name)){ teams[0].name = "Our team"; }
+  }
+  var next = [];
+  for(var i=0;i<n;i++){
+    next.push({ name: teams[i] ? teams[i].name : defaults[i], score: teams[i] ? teams[i].score : 0 });
+  }
+  teams = next;
+  if(activeTeam >= teams.length) activeTeam = 0;
+  renderTeams();
+}
+
+/* ============================================================
+   BUILDER
+   ============================================================ */
+function renderBuilder(){
+  var d = currentDeck();
+  var rows = $("cardRows");
+  rows.innerHTML = "";
+  $("deckCount").textContent = d ? d.cards.length : 0;
+  if(!d) return;
+  d.cards.forEach(function(c){
+    var tr = document.createElement("tr");
+    tr.innerHTML =
+      '<td class="tgt">' + esc(c.t) + '</td>' +
+      '<td>' + esc(c.f.join(", ")) + '</td>' +
+      '<td><div class="btn-row" style="gap:.35rem">' +
+        '<button type="button" class="btn btn-ghost btn-sm" data-edit="' + c.id + '">Edit</button>' +
+        '<button type="button" class="btn btn-ghost btn-sm" data-del="' + c.id + '">Delete</button>' +
+      '</div></td>';
+    rows.appendChild(tr);
+  });
+}
+
+function clearCardForm(){
+  editingCardId = null;
+  $("fTarget").value = "";
+  ["fF1","fF2","fF3","fF4","fF5"].forEach(function(id){ $(id).value = ""; });
+  $("fChallenge").value = "";
+  $("fAnswer").value = "";
+  $("btnCardSave").textContent = "Add card";
+}
+
+function saveCard(){
+  var d = currentDeck();
+  if(!d) return;
+  var t = $("fTarget").value.trim();
+  var f = ["fF1","fF2","fF3","fF4","fF5"].map(function(id){ return $(id).value.trim(); }).filter(Boolean);
+  if(!t){ setStatus("A card needs a target term.", true); $("fTarget").focus(); return; }
+  if(f.length < 1){ setStatus("Add at least one forbidden word.", true); $("fF1").focus(); return; }
+  var c = $("fChallenge").value.trim();
+  var a = $("fAnswer").value.trim();
+  if(editingCardId){
+    d.cards.forEach(function(card){
+      if(card.id === editingCardId){ card.t = t; card.f = f; card.c = c; card.a = a; }
+    });
+    setStatus("Card updated.");
+  }else{
+    d.cards.push({ id: uid(), t: t, f: f, c: c, a: a });
+    setStatus("Card added to " + d.name + ".");
+  }
+  save();
+  clearCardForm();
+  buildQueue();
+  renderAll();
+}
+
+function editCard(id){
+  var d = currentDeck();
+  if(!d) return;
+  d.cards.forEach(function(card){
+    if(card.id === id){
+      editingCardId = id;
+      $("fTarget").value = card.t;
+      for(var i=0;i<5;i++){ $("fF" + (i+1)).value = card.f[i] || ""; }
+      $("fChallenge").value = card.c || "";
+      $("fAnswer").value = card.a || "";
+      $("btnCardSave").textContent = "Save changes";
+      $("fTarget").focus();
+    }
+  });
+}
+
+function deleteCard(id){
+  var d = currentDeck();
+  if(!d) return;
+  var card = null;
+  d.cards.forEach(function(c){ if(c.id === id) card = c; });
+  if(!card) return;
+  if(!window.confirm('Delete the card "' + card.t + '"?')) return;
+  d.cards = d.cards.filter(function(c){ return c.id !== id; });
+  save();
+  buildQueue();
+  clearCardForm();
+  renderAll();
+  setStatus("Card deleted.");
+}
+
+function newDeck(){
+  var name = window.prompt("Name the new deck", "Module 2: Skeletal System");
+  if(!name) return;
+  var d = { id: uid(), name: name.trim(), cards: [] };
+  decks.push(d);
+  deckId = d.id;
+  save();
+  resetGame();
+  setStatus('Deck "' + d.name + '" created. Add cards below.');
+}
+
+function renameDeck(){
+  var d = currentDeck();
+  if(!d) return;
+  var name = window.prompt("Rename this deck", d.name);
+  if(!name) return;
+  d.name = name.trim();
+  save();
+  renderAll();
+}
+
+function deleteDeck(){
+  var d = currentDeck();
+  if(!d) return;
+  if(decks.length === 1){ setStatus("Keep at least one deck.", true); return; }
+  if(!window.confirm('Delete the deck "' + d.name + '" and all ' + d.cards.length + ' of its cards?')) return;
+  decks = decks.filter(function(x){ return x.id !== d.id; });
+  selDecks = selDecks.filter(function(x){ return x !== d.id; });
+  if(!selDecks.length){ selDecks = [decks[0].id]; }
+  deckId = decks[0].id;
+  save();
+  resetGame();
+}
+
+function exportDecks(){
+  $("importBox").value = JSON.stringify({ decks: decks });
+  $("importBox").focus();
+  $("importBox").select();
+  setStatus("Deck data is in the box below. Copy it somewhere safe.");
+}
+
+function importDecks(){
+  var raw = $("importBox").value.trim();
+  if(!raw){ setStatus("Paste deck data into the box first.", true); return; }
+  try{
+    var parsed = JSON.parse(raw);
+    var incoming = parsed.decks || parsed;
+    if(!Array.isArray(incoming)) throw new Error("shape");
+    incoming.forEach(function(d){
+      if(!d.name || !Array.isArray(d.cards)) throw new Error("shape");
+      d.id = d.id || uid();
+      d.cards.forEach(function(c){ c.id = c.id || uid(); c.f = c.f || []; c.a = c.a || ""; });
+    });
+    decks = incoming;
+    deckId = decks[0].id;
+    selDecks = [decks[0].id];
+    save();
+    resetGame();
+    setStatus("Imported " + decks.length + " decks.");
+  }catch(e){
+    setStatus("That did not look like deck data. Check the paste and try again.", true);
+  }
+}
+
+function restoreBuiltIn(){
+  if(!window.confirm("Restore the built in decks? Decks you created stay, built in decks are replaced with the original cards.")) return;
+  var custom = decks.filter(function(d){ return !d.builtIn; });
+  decks = deepCopy(BUILT_IN).concat(custom);
+  deckId = decks[0].id;
+  selDecks = [decks[0].id];
+  save();
+  resetGame();
+  setStatus("Built in decks restored.");
+}
+
+/* ============================================================
+   PRINT SHEETS
+   ============================================================ */
+function buildPrint(){
+  var html = '<div class="sheet">';
+  playDecks().forEach(function(d){
+    d.cards.forEach(function(c){
+      html += '<div class="pcard"><div class="pt">' + esc(c.t) + '</div><ul class="pf">';
+      c.f.forEach(function(w){ html += "<li>" + esc(w) + "</li>"; });
+      html += '</ul><div class="pd">' + esc(d.name) + ' &middot; BIO 004 Human Anatomy</div></div>';
+    });
+  });
+  html += "</div>";
+  $("printArea").innerHTML = html;
+}
+
+/* ============================================================
+   EVENTS
+   ============================================================ */
+$("btnStart").addEventListener("click", function(){
+  if(!current){ buildQueue(); drawCard(); }
+  startTurn();
+});
+$("btnPause").addEventListener("click", function(){
+  if(ticking){ stopTimer(); setStatus("Paused."); }
+  else { startTimer(); setStatus("Back on the clock."); }
+  renderControls();
+});
+$("btnTimerReset").addEventListener("click", function(){
+  stopTimer();
+  timeUp = false;
+  remaining = timerLen;
+  renderClock(); renderControls();
+  setStatus("Timer reset.");
+});
+$("btnCorrect").addEventListener("click", correct);
+$("btnSkip").addEventListener("click", skip);
+$("btnNext").addEventListener("click", nextCard);
+$("btnBuzz").addEventListener("click", function(){
+  playBuzz();
+  setStatus("Buzzed. That clue does not count.", true);
+});
+$("btnResetGame").addEventListener("click", resetGame);
+$("btnPrint").addEventListener("click", function(){ buildPrint(); window.print(); });
+
+/* CHALLENGE.
+   Not a second description of the same card. It is one hard recall
+   question off the same material, whose answer is a term the team has
+   to produce, so the bonus point rewards remembering rather than
+   talking around the word again. Whole team may answer. */
+$("btnChallengeShow").addEventListener("click", function(){
+  $("challengeQ").textContent = challengeCard && challengeCard.c ? challengeCard.c : "";
+  $("btnChallengeShow").hidden = true;
+  $("btnChallengeReveal").hidden = false;
+  $("btnChallengeWin").hidden = false;
+  $("btnChallengeMiss").hidden = false;
+  setStatus("Challenge question is up. The whole team can answer.");
+  $("btnChallengeReveal").focus();
+});
+$("btnChallengeReveal").addEventListener("click", function(){
+  $("challengeA").textContent = challengeCard && challengeCard.a ? challengeCard.a : "No answer saved for this card.";
+  $("challengeA").hidden = false;
+  $("btnChallengeReveal").hidden = true;
+  syncStage();
+  $("btnChallengeWin").focus();
+});
+$("btnChallengeWin").addEventListener("click", function(){
+  teams[activeTeam].score += 1;
+  playBonus();
+  renderTeamBoardOnly();
+  finishTurn();
+});
+$("btnChallengeMiss").addEventListener("click", function(){
+  finishTurn();
+});
+
+$("teamBoard").addEventListener("click", function(e){
+  var b = e.target.closest("button[data-team]");
+  if(!b) return;
+  var i = parseInt(b.getAttribute("data-team"), 10);
+  var delta = parseInt(b.getAttribute("data-delta"), 10);
+  teams[i].score += delta;
+  renderTeamBoardOnly();
+  setStatus(teams[i].name + (delta > 0 ? " gains" : " loses") + " a point. Score is now " + teams[i].score + ".");
+});
+
+$("cardRows").addEventListener("click", function(e){
+  var ed = e.target.closest("button[data-edit]");
+  var dl = e.target.closest("button[data-del]");
+  if(ed){ editCard(ed.getAttribute("data-edit")); }
+  if(dl){ deleteCard(dl.getAttribute("data-del")); }
+});
+
+$("btnMissed").addEventListener("click", missed);
+
+/* PRESENT MODE WIRING.
+   The stage buttons call the same functions the panel does rather than
+   forwarding clicks, so there is one code path per action. */
+function themeNow(){
+  return document.documentElement.getAttribute("data-theme") === "dusk" ? "dusk" : "maroon";
+}
+function renderTheme(){
+  var next = themeNow() === "dusk" ? "maroon" : "dusk";
+  $("btnTheme").textContent = "Switch to " + next;
+  $("stTheme").textContent = "Switch to " + next;
+}
+function toggleTheme(){
+  var next = themeNow() === "dusk" ? "maroon" : "dusk";
+  if(next === "dusk"){ document.documentElement.setAttribute("data-theme", "dusk"); }
+  else { document.documentElement.removeAttribute("data-theme"); }
+  try{ localStorage.setItem("bio004-game-theme", next); }catch(e){}
+  renderTheme();
+  setStatus(next === "dusk" ? "Dusk colours." : "Maroon colours.");
+}
+$("btnTheme").addEventListener("click", toggleTheme);
+$("stTheme").addEventListener("click", toggleTheme);
+
+$("btnPresent").addEventListener("click", enterPresent);
+$("stExit").addEventListener("click", exitPresent);
+$("stStart").addEventListener("click", function(){ $("btnStart").click(); });
+$("stCorrect").addEventListener("click", correct);
+$("stMissed").addEventListener("click", missed);
+$("stSkip").addEventListener("click", skip);
+$("stNext").addEventListener("click", nextCard);
+$("stBuzz").addEventListener("click", function(){ $("btnBuzz").click(); });
+$("stChShow").addEventListener("click", function(){ $("btnChallengeShow").click(); });
+$("stChReveal").addEventListener("click", function(){ $("btnChallengeReveal").click(); });
+$("stChWin").addEventListener("click", function(){ $("btnChallengeWin").click(); });
+$("stChMiss").addEventListener("click", function(){ $("btnChallengeMiss").click(); });
+document.addEventListener("fullscreenchange", function(){
+  /* Leaving fullscreen with the browser's own Escape should leave the
+     stage too, otherwise the room is looking at a stuck screen. */
+  if(!document.fullscreenElement && presenting){ exitPresent(); }
+});
+
+$("deckToggle").addEventListener("click", function(){
+  var list = $("deckList");
+  var open = list.hasAttribute("hidden");
+  if(open){ list.removeAttribute("hidden"); } else { list.setAttribute("hidden", ""); }
+  $("deckToggle").setAttribute("aria-expanded", open ? "true" : "false");
+  $("deckToggle").querySelector(".pchev").textContent = open ? "−" : "+";
+});
+$("deckAll").addEventListener("click", function(){
+  selDecks = decks.map(function(d){ return d.id; });
+  resetGame();
+  setStatus("All topics in play, " + poolTotal() + " cards.");
+});
+$("deckNone").addEventListener("click", function(){
+  selDecks = [decks[0].id];
+  resetGame();
+  setStatus("Back to one topic, " + poolTotal() + " cards.");
+});
+
+$("editDeckPick").addEventListener("change", function(){
+  deckId = $("editDeckPick").value;
+  clearCardForm();
+  renderBuilder();
+});
+
+$("modePick").addEventListener("change", function(){
+  mode = $("modePick").value;
+  renderMode();
+  setTeams(mode === "practice" ? 1 : parseInt($("teamCount").value, 10));
+  resetGame();
+  setStatus(mode === "practice"
+    ? "One team practising. Clear the deck, and anything you miss comes back."
+    : "Team play. Press Start game to begin.");
+});
+$("teamNames").parentNode.addEventListener("click", function(e){
+  var b = e.target.closest("button[data-theme]");
+  if(!b) return;
+  fillNames(b.getAttribute("data-theme"));
+});
+$("teamCount").addEventListener("change", function(){
+  setTeams(parseInt($("teamCount").value, 10));
+});
+$("timerLen").addEventListener("change", function(){
+  timerLen = parseInt($("timerLen").value, 10);
+  stopTimer();
+  timeUp = false;
+  remaining = timerLen;
+  renderClock(); renderControls();
+});
+
+$("btnCardSave").addEventListener("click", saveCard);
+$("btnCardClear").addEventListener("click", function(){ clearCardForm(); setStatus("Form cleared."); });
+$("btnDeckNew").addEventListener("click", newDeck);
+$("btnDeckRename").addEventListener("click", renameDeck);
+$("btnDeckDelete").addEventListener("click", deleteDeck);
+$("btnExport").addEventListener("click", exportDecks);
+$("btnImport").addEventListener("click", importDecks);
+$("btnRestore").addEventListener("click", restoreBuiltIn);
+
+$("builder").addEventListener("toggle", function(){
+  $("builderSummary").setAttribute("aria-expanded", $("builder").open ? "true" : "false");
+  $("builderSummary").querySelector(".chev").textContent = $("builder").open ? "−" : "+";
+});
+
+document.addEventListener("keydown", function(e){
+  var tag = (e.target.tagName || "").toLowerCase();
+  if(tag === "input" || tag === "textarea" || tag === "select") return;
+  if(e.metaKey || e.ctrlKey || e.altKey) return;
+  var k = e.key.toLowerCase();
+  if(e.key === "Escape" && presenting){ e.preventDefault(); exitPresent(); return; }
+  if(e.key === " " || e.code === "Space"){
+    e.preventDefault();
+    if(!current || !revealed){ $("btnStart").click(); }
+    else if(!$("btnPause").disabled){ $("btnPause").click(); }
+  }
+  else if(k === "c" && !$("btnCorrect").disabled){ e.preventDefault(); correct(); }
+  else if(k === "m" && mode === "practice" && !$("btnMissed").disabled){ e.preventDefault(); missed(); }
+  else if(k === "s" && mode !== "practice" && !$("btnSkip").disabled){ e.preventDefault(); skip(); }
+  else if(k === "n" && !$("btnNext").disabled){ e.preventDefault(); nextCard(); }
+  else if(k === "b"){ e.preventDefault(); $("btnBuzz").click(); }
+});
+
+/* ============================================================
+   BOOT
+   ============================================================ */
+function boot(){
+  var stored = load();
+  decks = stored ? stored : deepCopy(BUILT_IN);
+  decks.forEach(function(d){
+    d.id = d.id || uid();
+    d.cards.forEach(function(c){ c.id = c.id || uid(); });
+  });
+  deckId = decks[0].id;
+  selDecks = [decks[0].id];
+  mode = $("modePick").value;
+  timerLen = parseInt($("timerLen").value, 10);
+  remaining = timerLen;
+  setTeams(parseInt($("teamCount").value, 10));
+  renderMode();
+  renderTheme();
+  buildQueue();
+  renderAll();
+}
+boot();
+
+/* ============================================================
+   IFRAME HEIGHT SENDER
+   ============================================================ */
+(function(){
+  var FRAME_ID = "bio004-taboo";
+  function sendHeight(){
+    var h = Math.max(
+      document.body.scrollHeight,
+      document.documentElement.scrollHeight,
+      document.body.offsetHeight,
+      document.documentElement.offsetHeight
+    );
+    try{
+      window.parent.postMessage({ id: FRAME_ID, frameId: FRAME_ID, height: h, frameHeight: h }, "*");
+    }catch(e){}
+  }
+  window.addEventListener("load", sendHeight);
+  window.addEventListener("resize", sendHeight);
+  if(window.ResizeObserver){
+    try{ new ResizeObserver(sendHeight).observe(document.body); }catch(e){}
+  }
+  setTimeout(sendHeight, 400);
+})();
+
+})();
+</script>
+</body>
+</html>
