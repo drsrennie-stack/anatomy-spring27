@@ -14,8 +14,9 @@ OLD = [(257, 146, 658, 146), (325, 227, 590, 227), (407, 300, 538, 300), (391, 3
        (1389, 238, 906, 242), (1488, 310, 1004, 314), (1445, 387, 1044, 387), (1418, 617, 944, 617), (1470, 692, 997, 692)]
 cell = paint_out(im, line_mask(im, OLD, 7))
 
-p = Pic("nuc", cell, (640, 470, 1240, 800), "Close-up of the nucleus on the lab cell model with three numbered arrows", up=3)
-p.arrow(12, (680, 545), (806, 560), k=.7), p.arrow(13, (1205, 745), (976, 713), k=.7), p.arrow(14, (1205, 560), (955, 600), k=.7)
+p = Pic("nuc", cell, (640, 470, 1240, 800), "Close-up of the nucleus on the lab cell model", up=3)
+for n in (12, 13, 14):  # the page draws these arrows from the white strip beside the picture (see spec_l02.py)
+    p.num(n, 640, 470)
 p.save()
 # packet pictures hold every number for the stop; the screen splits the first one in two
 A = {18: ((340, 640), (724, 575)), 19: ((340, 215), (640, 240)), 20: ((1500, 160), (925, 238)), 21: ((1500, 270), (1012, 316)),

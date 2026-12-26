@@ -1,10 +1,10 @@
 """Made by l02-figures/closeups.py. Model photos, packet number positions and on-screen close-ups."""
 IMAGES = {'mem': ('zoom-mem.jpg', 2680, 1890, 'Lab cell model with numbered arrows at the organelles'),
  'nonmem': ('zoom-nonmem.jpg', 2680, 1280, 'Lab cell model with numbered arrows at the ribosomes, centrosome and cytosol'),
- 'nuc': ('zoom-nuc.jpg', 1800, 990, 'Close-up of the nucleus on the lab cell model with three numbered arrows')}
-MARKS = {12: {'img': 'nuc', 'x': 6.7, 'y': 22.7},
- 13: {'img': 'nuc', 'x': 94.2, 'y': 83.3},
- 14: {'img': 'nuc', 'x': 94.2, 'y': 27.3},
+ 'nuc': ('zoom-nuc.jpg', 1800, 990, 'Close-up of the nucleus on the lab cell model')}
+MARKS = {12: {'img': 'nuc', 'x': 0.0, 'y': 0.0},
+ 13: {'img': 'nuc', 'x': 0.0, 'y': 0.0},
+ 14: {'img': 'nuc', 'x': 0.0, 'y': 0.0},
  18: {'img': 'mem', 'x': 6.7, 'y': 67.7},
  19: {'img': 'mem', 'x': 6.7, 'y': 22.8},
  20: {'img': 'mem', 'x': 93.3, 'y': 16.9},

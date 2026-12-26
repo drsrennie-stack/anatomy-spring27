@@ -63,7 +63,7 @@ p.arrow(14, (820, 175), (1070, 262)), p.arrow(15, (820, 270), (1106, 300)), p.ar
 p.save()
 p = Pic("chest", SRC["regions-front"], (690, 370, 1490, 870), "Shoulders and chest, front view, with five numbered arrows")
 p.arrow(18, (735, 410), (962, 436)), p.arrow(19, (735, 510), (888, 510)), p.arrow(20, (735, 640), (934, 598))
-p.arrow(21, (1138, 420), (1138, 572)), p.arrow(22, (1450, 420), (1255, 575))
+p.arrow(21, (1340, 400), (1145, 565)), p.arrow(22, (1465, 455), (1255, 580))
 p.save()
 p = Pic("arm", SRC["regions-front"], (-60, 190, 460, 575), "Right arm from shoulder to fingers, front view, with five numbered arrows", up=3)
 p.arrow(23, (20, 262), (188, 300), k=.75), p.arrow(24, (20, 332), (181, 358), k=.75), p.arrow(25, (20, 402), (170, 425), k=.75)
@@ -116,5 +116,26 @@ for key, marks in (("dirs-a", {61: (280, 34), 62: (280, 884), 63: (1220, 34), 64
     Pic.IMAGES[key] = (key + ".jpg", 1560, 940, "Sketch figures with arrows for the directional terms")
     for n, (x, y) in marks.items():
         Pic.MARKS[n] = {"img": key, "x": round(x / 15.6, 1), "y": round(y / 9.4, 1)}
+
+# the page draws these arrows itself, from white space to the tip
+Pic.MARKS[68].update(x=66, y=25, arrow={"x": 51.2, "y": 33.2})
+Pic.MARKS[70]["more"] = [{"x": 68, "y": 63, "arrow": {"x": 57.6, "y": 58.5}}]
+Pic.MARKS[71].update(x=65, y=52.5, more=[{"x": 56, "y": 92}])
+
+# quadrants: the slide photo without its arrows; the page draws them from the margins
+OLDQ = [(44, 510, 490, 510), (50, 738, 520, 738), (1123, 488, 728, 488), (1204, 752, 754, 752)]
+
+
+def clean_quadrants(src, dst):
+    q = cv2.imread(src)
+    m = line_mask(q, OLDQ, 22, heads=False)
+    for x1, y, x2, _ in OLDQ:
+        s = 1 if x2 > x1 else -1
+        cv2.fillPoly(m, [np.int32([(x2 + 8 * s, y), (x2 - 44 * s, y - 28), (x2 - 44 * s, y + 28)])], 255)
+        cv2.circle(m, (x1, y), 12, 255, -1)
+    cv2.imwrite(dst, paint_out(q, m), [cv2.IMWRITE_JPEG_QUALITY, 90])
+
+
+clean_quadrants(IMG + "quadrants.jpg", IMG + "quadrants-clean.jpg")
 
 write_marks(os.path.join(HERE, "../l01_closeups.py"), "Made by l01-figures/closeups.py. Close-up pictures and number positions for the on-screen walkthrough.")

@@ -69,7 +69,7 @@ main{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(300px,1fr);gap:2
 .imgcol{position:sticky;top:10px}
 .side{position:sticky;top:10px;display:flex;flex-direction:column}
 .side .card{flex:1 1 auto;overflow-y:auto;padding-right:6px}
-@media(max-width:700px){main{grid-template-columns:minmax(0,1fr);gap:12px}.imgcol{top:0;z-index:5;background:#fff;padding-top:4px}.side{position:static;max-height:none;min-height:0}.side .card{overflow:visible}.controls{position:sticky;bottom:0;background:#fff;padding:8px 0;border-top:1px solid var(--line)}}
+@media(max-width:700px){main{grid-template-columns:minmax(0,1fr);gap:12px}.imgcol{top:0;z-index:5;background:#fff;padding-top:4px}.zoombar .tip{display:none}.side{position:static;max-height:none;min-height:0}.side .card{overflow:visible}.controls{position:sticky;bottom:0;background:#fff;padding:8px 0;border-top:1px solid var(--line)}}
 .stage{position:relative;aspect-ratio:16/10;background:#fff;border:1px solid var(--line);overflow:hidden}
 .view{position:absolute;overflow:hidden}
 .stage.zoomed .view{cursor:grab}.stage.dragging .view{cursor:grabbing}
@@ -439,6 +439,7 @@ figure{margin:0 0 10px;position:relative}
 figure{text-align:center}
 figure .fr{position:relative;display:inline-block;max-width:100%}
 figure.big img{max-height:560px}
+.shots{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 14px}.shots figure{margin:0}.shots figure img{max-height:235px;max-width:340px}
 figure img{display:block;max-width:100%;max-height:290px;width:auto;filter:grayscale(1) contrast(.95) brightness(1.08)}
 figure svg.arr{display:block;max-width:100%;height:auto}figure svg.arr image{filter:grayscale(1) contrast(.95) brightness(1.08)}figure svg.arr text{font-weight:800;font-size:11.5px;letter-spacing:-.03em}
 figure .m{position:absolute;transform:translate(-50%,-50%);background:#fff;border:1.5px solid #111;font-weight:800;font-size:11.5px;letter-spacing:-.03em;border-radius:50%;width:25px;height:25px;display:flex;align-items:center;justify-content:center}
@@ -459,7 +460,7 @@ h2{break-after:avoid}
 h2.part{font-size:21px;border-bottom:1.5px solid #111;margin:26px 0 6px;break-before:page}h2.part.first{break-before:auto;margin-top:0}
 .next{border-left:0;font-size:13px;margin:10px 0 0;break-inside:avoid;break-before:avoid}
 .qs{margin:0;padding-left:22px;font-size:13px}.qs li{break-inside:avoid;margin:0 0 9px}.qs .wl{border-bottom:1px solid #999;height:21px}
-h3.lec{font-size:15px;margin-top:18px}.keep.lec{margin:0 0 10px}
+h3.lec{font-size:15px;margin-top:18px}.keep.lec{margin:0 0 10px}.box.wide .line.full{grid-column:1/-1}.lec .line{margin-top:10px}
 h3{font-size:14px;margin:14px 0 6px;break-after:avoid}
 .draw{border:1px solid #777;padding:6px 8px;min-height:265px;margin-top:8px;break-inside:avoid}
 .toolbar{max-width:820px;margin:16px auto 0;padding:0 24px;display:flex;gap:10px;flex-wrap:wrap}
@@ -515,15 +516,17 @@ def lecture_notes(sp, stop, used):
     notes = [s for s in sp.STEPS if s["stop"] == stop["id"] and s.get("kind") == "notes"]
     if not notes:
         return ""
-    out = '<h3 class="lec">Lecture notes</h3><p class="how">Know this for lecture. You do not need to identify it in lab.</p>'
+    head = '<h3 class="lec">Lecture notes</h3><p class="how">Know this for lecture. You do not need to identify it in lab.</p>'
+    out = ""
     for s in notes:
         fig = ""
         if s["img"] not in used:
             used.add(s["img"])
             fn, w, h, alt = sp.IMAGES[s["img"]]
             fig = f'<figure><div class="fr"><img src="../{sp.LESSON["img_dir"]}/{fn}" alt="{html.escape(alt)}"></div></figure>'
-        lines = "".join(f'<div class="line{" tall" if len(r[1]) > 70 else ""}"><b>{html.escape(r[0])}</b><span></span></div>' for r in s.get("rows", []))
-        out += f'<div class="keep lec">{fig}<div class="box wide"><div class="bh"><span>{html.escape(s["name"])}</span></div><div class="ls">{lines}</div></div></div>'
+        # long answers get the full width of the box
+        lines = "".join(f'<div class="line{" full" if len(r[0] + r[1]) > 62 else ""}"><b>{html.escape(r[0])}</b><span></span></div>' for r in s.get("rows", []))
+        out += f'<div class="keep lec">{head if not out else ""}{fig}<div class="box wide"><div class="bh"><span>{html.escape(s["name"])}</span></div><div class="ls">{lines}</div></div></div>'
     return out
 
 
@@ -538,10 +541,15 @@ def build_packet(sp):
         if stop.get("part"):
             secs.append(f'<h2 class="part{" first" if not secs else ""}">{html.escape(stop["part"])}</h2><p class="how">{md(stop.get("part_note", ""))}</p>')
         figs = []
+        images = sp.IMAGES
+        if stop.get("closeups"):  # print the on-screen close-ups: several pictures with a few numbers each
+            images, screen = on_screen(sp)
+            nums = {s["n"] for s in steps}
+            steps = [s for s in screen if s.get("n") in nums]
         for img_key in dict.fromkeys(s["img"] for s in steps):
-            fn, w, h, alt = sp.IMAGES[img_key]
+            fn, w, h, alt = images[img_key]
             ps = [p for s in steps if s["img"] == img_key for p in pins(s)]
-            big = len(ps) > 10
+            big = sum(s["img"] == img_key for s in steps) > 10
             if any(p["tips"] for p in ps):
                 pic = arrow_figure(f'../{L["img_dir"]}/{fn}', w, h, alt, ps, big)
             else:
@@ -557,6 +565,9 @@ def build_packet(sp):
             head = (f'<span>{html.escape(s["name"])}</span></div>' if s.get("given")
                     else '<span>Name:</span></div><div class="line"><b>&nbsp;</b><span></span></div>')
             boxes.setdefault(s["img"], []).append(f'<div class="box{" wide" if s.get("wide") else ""}"><div class="bh"><span class="bn">{s["n"]}</span>{head}<div class="ls">{lines}</div></div>')
+        if stop.get("closeups"):
+            figs = [f'<div class="shots">{"".join(figs)}</div>']
+            boxes = {"all": [b for _, b in sorted((s["n"], b) for img in boxes for s, b in zip([s for s in steps if s["img"] == img], boxes[img]))]}
         # each picture is followed by its own boxes
         cls = "boxes c3" if stop.get("cols") == 3 else "boxes"
         h2 = f'<h2>Stop {sp.STOPS.index(stop)} · {html.escape(stop["name"])}</h2>'
@@ -576,7 +587,7 @@ def build_packet(sp):
     chk_html = ""
     if chk:
         chk_html = "".join(f'<div class="box"><b>{html.escape(g[0])}</b>' + "".join(f'<div class="line" style="align-items:flex-start"><b style="font-size:15px">&#9744;</b><div style="font-size:12.5px">{md(c)}</div></div>' for c in g[1]) + '</div>' for g in chk["checks"])
-        chk_html = f'<h2 style="margin-top:14px">{html.escape(chk["name"])}</h2><p class="how">{md(chk["lead"])}</p><div class="boxes">{chk_html}</div>'
+        chk_html = f'<div class="keep"><h2 style="margin-top:14px">{html.escape(chk["name"])}</h2><p class="how">{md(chk["lead"])}</p><div class="boxes">{chk_html}</div></div>'
     secs.append(f'<section><h2>{html.escape(end["name"])}</h2><p class="how">{md(end["lead"])}</p>{draws}{chk_html}</section>')
     title = f'{L["title"]} {L["accent"]}'
     out = f"""<!DOCTYPE html>
