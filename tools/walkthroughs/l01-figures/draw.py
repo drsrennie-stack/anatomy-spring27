@@ -5,6 +5,7 @@ import os,sys
 sys.path.insert(0,os.path.join(os.path.dirname(os.path.abspath(__file__)),".."))
 from figkit import *
 from figkit import G_
+import cavities
 STOM="M-8 -92 C-4 -60 -10 -48 -2 -40 C2 -70 40 -78 58 -48 C78 -8 62 40 20 58 C-10 70 -44 60 -62 50 L-60 30 C-36 38 -14 32 -4 14 C4 -4 -12 -24 -24 -44 C-28 -60 -24 -80 -24 -92 Z"
 def stomach(fill="#E9C9BF"): return P(STOM,fill)
 def text(x,y,s,z=24,w=600): return TX(x,y,s,z,w=w)
@@ -57,10 +58,8 @@ b+=P(f"M{cx+84} {cy-84} L{cx+196} {cy-196}",w=8,st=K)+P(f"M{cx+196} {cy-196} l-3
 b+=L(cx+196,cy-196,1370,cy-196,w=2)+L(cx+216,cy+196,1370,cy+196,w=2)
 b+=TX(cx-150,cy-90,"muscle",24,"#fff")+TX(cx,cy+7,"bone",20)+TX(cx,cy+345,"Section through the thigh",24)+TX(cx-292,cy-262,"skin",24)+L(cx-270,cy-252,cx-214,cy-206,w=2)
 svg("directions2",1500,900,b)
-# 4 cavities ----------------------------------------------------------
-b='<image href="src-cav-side.jpg" x="60" y="0" width="640" height="719"/><rect x="0" y="215" width="294" height="90" fill="#fff"/>'
-b+='<image href="src-cav-front.jpg" x="730" y="0" width="760" height="719"/><rect x="770" y="466" width="284" height="68" fill="#fff"/>'+L(1000,484,1056,484,"#231F20",1.6)
-svg("cavities",1500,719,b)
+# 4 cavities and serous membranes: line drawings in cavities.py ------
+cavities.draw_all()
 # 5 mediastinum photo + borders ---------------------------------------
 b='<image href="src-med.jpg" x="134" y="20" width="632" height="606"/>'
 svg("mediastinum",900,646,b)
@@ -123,10 +122,10 @@ MK={O:"mo",K:"a",G:"mg"}
 b0='<defs>'+"".join(f'<marker id="{i}" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="3.6" markerHeight="3.6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="{c}"/></marker>' for i,c in (("mo",O),("mg","#8A6A1F"),("mk",K)))+'</defs>'
 MK={O:"mo",K:"mk","#8A6A1F":"mg"}; GD="#8A6A1F"
 F1=G_(FX,30,.95,front()); F2=f'<g transform="translate({SX},880) rotate(-90)">{side("supine")}</g>'; F3=G_(TX_,30,.95,front())
-AR={"sup":two(FX-270,75,FX-270,840,K),"med":two(FX-6,315,FX-178,315,O),"ceph":two(SX+150,75,SX+150,415,K),"ant":two(SX-180,330,SX+48,330,O),
+AR={"sup":two(FX-270,75,FX-270,840,K),"mid":L(FX,4,FX,890,K,5,'stroke-dasharray="20 12"'),"med":two(FX-16,315,FX-178,315,O),"ceph":two(SX+150,75,SX+150,415,K),"ant":two(SX-180,330,SX+48,330,O),
     "prox":two(TX_+160,205,TX_+205,425,GD)+two(TX_+120,540,TX_+108,810,GD)}
-SH={"dirs-a":220,"dirs-b":260,"dirs-c":-520}
-for name,fig_,ar in (("dirs-all",F1+F2+F3,AR),("dirs-a",F1+F2,("sup","ceph")),("dirs-b",F1+F2,("med","ant")),("dirs-c",F3,("prox",))):
+SH={"dirs-a":220,"dirs-b":0,"dirs-d":450,"dirs-c":-520}
+for name,fig_,ar in (("dirs-all",F1+F2+F3,AR),("dirs-a",F1+F2,("sup","ceph")),("dirs-b",F2,("ant",)),("dirs-d",F1,("mid","med")),("dirs-c",F3,("prox",))):
     svg(name,1560,940,b0+f'<g transform="translate({SH.get(name,0)},0)">'+fig_+"".join(AR[k] for k in ar)+"</g>")
 # 10 planes ------------------------------------------------------------
 # Each figure stands in a glass sheet. dep = one step toward the back, drawn up and to the right.
