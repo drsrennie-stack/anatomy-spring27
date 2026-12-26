@@ -897,7 +897,7 @@ body[data-view="progress"] #s-dumps,body[data-view="progress"] #s-loops{display:
   <section class="block" id="s-dash" aria-labelledby="h-dash">
     <div class="wrap">
       <div class="sec-head">
-        <div><p class="eyebrow">Section 2</p><h2 id="h-dash">Mastery Dashboard</h2><p class="lead">Where you are strong, and where you are exposed.</p></div>
+        <div><p class="eyebrow">Section 2</p><h2 id="h-dash">Mastery Dashboard</h2><p class="lead">Your progress on each topic.</p></div>
       </div>
       <div id="tickerWrap"><!-- JS: the mastery ticker --></div>
       <div class="grid g4" id="dashGrid"><!-- JS --></div>
@@ -931,7 +931,7 @@ body[data-view="progress"] #s-dumps,body[data-view="progress"] #s-loops{display:
   <section class="block" id="s-recall" aria-labelledby="h-recall" tabindex="-1">
     <div class="wrap">
       <h2 id="h-recall">Recall cards</h2>
-      <p class="note note-short">Say how sure you are before you look. Sure and wrong is the gap that costs marks.</p>
+      <p class="note note-short">Say how sure you are before you check the answer. Cards you were sure about and got wrong show you what to study.</p>
       <div id="recallMount"></div>
     </div>
   </section>
@@ -959,7 +959,7 @@ body[data-view="progress"] #s-dumps,body[data-view="progress"] #s-loops{display:
   <section class="block" id="s-flow" aria-labelledby="h-flow">
     <div class="wrap">
       <div class="sec-head">
-        <div><p class="eyebrow">Section 5</p><h2 id="h-flow">Self-Tutoring Workflow</h2><p class="lead">The same six steps every session, until running them is a habit.</p></div>
+        <div><p class="eyebrow">Section 5</p><h2 id="h-flow">How to run a study session</h2><p class="lead">Follow these six steps each time you study.</p></div>
         <button class="btn" data-goview="today">Go to Today</button>
       </div>
       <div class="flow" id="flowWrap"><!-- JS --></div>
@@ -970,7 +970,7 @@ body[data-view="progress"] #s-dumps,body[data-view="progress"] #s-loops{display:
   <section class="block" id="s-evidence" aria-labelledby="h-ev">
     <div class="wrap">
       <div class="sec-head">
-        <div><p class="eyebrow">Section 6</p><h2 id="h-ev">Evidence of Mastery</h2><p class="lead">Mastery moves only when you prove it. Pick how you will demonstrate it today.</p></div>
+        <div><p class="eyebrow">Section 6</p><h2 id="h-ev">Evidence of Mastery</h2><p class="lead">Pick how you want to show what you know today.</p></div>
       </div>
       <div class="grid g3" id="evGrid"><!-- JS --></div>
     </div>
@@ -980,7 +980,7 @@ body[data-view="progress"] #s-dumps,body[data-view="progress"] #s-loops{display:
   <section class="block" id="s-skills" aria-labelledby="h-sk">
     <div class="wrap">
       <div class="sec-head">
-        <div><p class="eyebrow">Section 7</p><h2 id="h-sk">Learning Skills Dashboard</h2><p class="lead">How you learn, not only what you know. These are the transferable skills.</p></div>
+        <div><p class="eyebrow">Section 7</p><h2 id="h-sk">Learning Skills Dashboard</h2><p class="lead">The study habits you are building.</p></div>
       </div>
       <div class="card" style="padding:8px 22px"><div id="skillWrap"></div></div>
     </div>
@@ -990,7 +990,7 @@ body[data-view="progress"] #s-dumps,body[data-view="progress"] #s-loops{display:
   <section class="block" id="s-coach" aria-labelledby="h-co">
     <div class="wrap">
       <div class="sec-head">
-        <div><p class="eyebrow">Section 8</p><h2 id="h-co">AI Mastery Coach</h2><p class="lead">Meet Hootie the Knowfish. He reads your progress and points you at one action.</p></div>
+        <div><p class="eyebrow">Section 8</p><h2 id="h-co">Study coach</h2><p class="lead">Hootie looks at your progress and suggests one thing to do next.</p></div>
       </div>
       <div class="card coach"><!-- keep -->
         <div class="coach-hdr"><span class="coach-ava" role="img" aria-label="Hootie the Knowfish">🐡</span><div><strong>Hootie the Knowfish</strong><span>Your Mastery Coach, DPhil (Anatomy)</span></div></div>
@@ -1009,7 +1009,7 @@ body[data-view="progress"] #s-dumps,body[data-view="progress"] #s-loops{display:
   <section class="block" id="s-together" aria-labelledby="h-tog">
     <div class="wrap">
       <div class="sec-head">
-        <div><p class="eyebrow">Section 9</p><h2 id="h-tog">Study Together</h2><p class="lead">Mastery is social. Compete, cooperate, teach, and race. Working single-device prototypes built on your own question bank.</p></div>
+        <div><p class="eyebrow">Section 9</p><h2 id="h-tog">Study Together</h2><p class="lead">Games to play with classmates on one device, using the course questions.</p></div>
       </div>
       <div class="grid g3" id="togetherGrid"><!-- JS --></div>
     </div>
@@ -1017,7 +1017,7 @@ body[data-view="progress"] #s-dumps,body[data-view="progress"] #s-loops{display:
 
   <div class="foot wrap">
     <p style="max-width:74ch;margin:0 auto 12px;line-height:1.6">Mastery OS is a study aid, not a substitute for your lectures, labs, the structure list, or the syllabus. It cannot cover everything you are responsible for, and using it does not guarantee any particular grade. Your results depend on many factors, some of them unrelated to this tool. Always study from your primary course materials as well.</p>
-    <p>Mastery OS prototype with sample data. <span class="sig">Dr. Sharilyn Rennie</span></p>
+    <p><span class="sig">Dr. Sharilyn Rennie</span></p>
   </div>
 </main>
 
@@ -3078,8 +3078,8 @@ function drHeadline(due,lec,lab,over){
   }
   if(over>0) return {h:'You are '+over+' day'+(over>1?'s':'')+' behind. This clears it.',
     p:'Your cards have already absorbed most of it. One missed exercise is folded in below, in third place, so tonight still starts on today.'};
-  if(exam>0&&exam<=6) return {h:esc(S.course.examName||'The exam')+' is in '+exam+' day'+(exam>1?'s':'')+'. This is the run-in.',
-    p:'Weak spots first, then recall. Nothing new is being started this close in.'};
+  if(exam>0&&exam<=6) return {h:esc(S.course.examName||'The exam')+' is in '+exam+' day'+(exam>1?'s':'')+'.',
+    p:'Work on your weak spots first, then review cards. No new material this close to the exam.'};
   if(lab.length){
     var ln=lab[0].c.name;
     return {h: ln.length<=34 ? ('Tonight sets up '+esc(ln)+' in lab.') : 'Tonight sets up tomorrow’s lab.',

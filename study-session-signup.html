@@ -304,7 +304,7 @@
     <p class="eyebrow">BIO 004 &middot; Human Anatomy &middot; Solano Community College</p>
     <h1>Study <span class="h1-terra">With Me</span></h1>
     <div class="rule" aria-hidden="true"></div>
-    <p class="subhead">Host a session or claim a seat, online or in person.</p>
+    <p class="subhead">Host a study session or sign up for one, online or in person.</p>
     <p class="usage">Pick a time below and sign up, or offer to host your own session. Hosting can be easy and fun: create and play a Kahoot together, quiz each other on model identification, or work through a practice exam with an AI tutor and talk out the questions and answers. The possibilities are open, so get creative. Each host runs their own session, on their own Zoom or in person, and can post a recording afterward so classmates who miss it can catch up. No host yet? Offer to host and your classmates can join you.</p>
 
     <div class="toolbar">
@@ -455,7 +455,7 @@
                   <span class="money-sign" aria-hidden="true">$</span>
                   <input id="h-rate" name="rate" type="number" min="1" max="400" step="1" placeholder="40">
                 </div>
-                <p class="hint" id="rateHint">Your rate, your call. Whatever you charge per hour is split between everyone who turns up.</p>
+                <p class="hint" id="rateHint">You set the hourly rate. It is split between everyone who comes.</p>
               </div>
 
               <div class="field">
@@ -528,7 +528,7 @@
       <div class="field">
         <label for="h-cap">Seats</label>
         <input id="h-cap" name="capacity" type="number" min="1" max="100" placeholder="No limit">
-        <p class="hint">Leave it blank for no limit. Cap it and students see how many seats are left, which moves them.</p>
+        <p class="hint">Leave it blank for no limit. If you set a limit, students see how many seats are left.</p>
       </div>
       <div class="field">
         <label for="h-dur">Length (min)</label>
@@ -589,7 +589,7 @@
   <form method="dialog" class="dlg-inner" id="wrapForm">
     <p class="dlg-eyebrow">Host wrap-up</p>
     <h2 class="dlg-title" id="wrapTitle">Submit recording and attendance</h2>
-    <p class="dlg-sub" id="wrapSub">Hosts: you ran it, you recorded it, you get the credit. Add your recording link and paste your Zoom attendance report so everyone gets tracked.</p>
+    <p class="dlg-sub" id="wrapSub">Hosts: add your recording link and paste your Zoom attendance report so everyone who came gets credit.</p>
     <p class="dlg-err" id="wrapErr" role="alert"></p>
     <div class="field">
       <label for="w-email">Your host email <span class="req" aria-hidden="true">*</span></label>
@@ -1369,7 +1369,7 @@ function openWrap(id){
   $("#wrapForm").reset();
   const s = rawSessions.find(x => x.id === id);
   $("#wrapSub").textContent = s
-    ? ('For "' + s.topic + '" on ' + fmtDate(s.date) + '. You ran it and recorded it, so you get the credit. Add the recording link and paste your Zoom attendance report.')
+    ? ('For "' + s.topic + '" on ' + fmtDate(s.date) + '. Add the recording link and paste your Zoom attendance report.')
     : "Add the recording link and paste your Zoom attendance report.";
   wrapDialog.showModal();
 }

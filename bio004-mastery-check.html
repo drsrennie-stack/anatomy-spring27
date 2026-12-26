@@ -225,13 +225,13 @@ td.n,th.n{text-align:right;white-space:nowrap}
 <main id="main">
 <div class="wrap">
   <p class="eyebrow">BIO 004 &middot; Human Anatomy &middot; Mastery Check</p>
-  <h1>Check it, find the gap, fix it, prove it.</h1>
-  <p class="lede">This is not mainly about your score. It is about learning what to do when you cannot answer a question. You will take a short closed-notes check, find the competencies behind your misses, fix them with your group, then prove the fix on new questions.</p>
+  <h1>Mastery <span class="ls-acc">Check</span></h1>
+  <p class="lede">A short quiz on one module, taken with your notes closed. When you finish, it shows which competencies you missed and links to the notes for each one. Study those, then take a new quiz to see if you have them.</p>
 
   <div class="panel">
-    <p class="eyebrow">The whole method, in four moves</p>
-    <p class="board" aria-label="Check, then find the gap, then fix it, then prove it"><span class="w">CHECK</span><span class="arr" aria-hidden="true">&rarr;</span><span class="w">FIND THE GAP</span><span class="arr" aria-hidden="true">&rarr;</span><span class="w">FIX IT</span><span class="arr" aria-hidden="true">&rarr;</span><span class="w">PROVE IT</span></p>
-    <p class="small" style="margin:6px 0 0">Do it today, again tomorrow, and again the day after. Every run saves in this browser, so you can see whether your gaps are closing before the exam.</p>
+    <p class="eyebrow">How it works</p>
+    <ol class="small" style="margin:6px 0 0;padding-left:20px;line-height:1.6"><li><b>Take the quiz</b> with your notes closed.</li><li><b>See what you missed</b>, listed by competency.</li><li><b>Study those competencies</b> with the linked notes.</li><li><b>Take a new quiz</b> to check that you know them now.</li></ol>
+    <p class="small" style="margin:6px 0 0">Try it on three days in a row. Your results save in this browser, so you can see your progress before the exam.</p>
   </div>
 
   <div class="card" id="setup">
@@ -257,22 +257,22 @@ td.n,th.n{text-align:right;white-space:nowrap}
   </div>
 
   <div class="card">
-    <h2>Save my repair plan</h2>
-    <p>Your repair plan lists your results, your red flags with the correct idea for each one, your three gaps with the steps and links to fix them, and what is still left on the module checklist. Print it, save it as a PDF, download it or copy it as text, and keep it next to you while you study. Upload it in Canvas if your assignment asks for it.</p>
+    <h2>Save my study plan</h2>
+    <p>Your study plan lists your results, your red flags with the correct idea for each one, your three gaps with the steps and links to fix them, and what is still left on the module checklist. Print it, save it as a PDF, download it or copy it as text, and keep it next to you while you study. Upload it in Canvas if your assignment asks for it.</p>
     <div class="field" style="max-width:380px">
       <label for="rname">Your name, for the top of the plan</label>
       <input type="text" id="rname" autocomplete="name">
       <p class="hint">Your name goes on the printed plan only. It is never saved.</p>
     </div>
     <div class="actions">
-      <button type="button" class="btn" id="plan">Show my repair plan</button>
+      <button type="button" class="btn" id="plan">Show my study plan</button>
       <span id="planmsg" class="small" aria-live="polite"></span>
     </div>
   </div>
 
   <div id="planwrap" hidden>
     <div class="card" id="planbar">
-      <h2 id="planhead" tabindex="-1">Your repair plan is below</h2>
+      <h2 id="planhead" tabindex="-1">Your study plan is below</h2>
       <p>Choose whichever way works on your device.</p>
       <div class="actions">
         <button type="button" class="btn" id="planprint">Print or save as PDF</button>
