@@ -50,7 +50,7 @@ STEPS = [
      "lead": "Today we follow one route: **surface to depth**, then the structures that cross all three layers.",
      "list": ["The three layers", "Zoom in: the epidermis and its five strata",
               "Zoom in: the dermis and its two layers", "Glands and sensory receptors", "Zoom in: one hair follicle"],
-     "write": "Open your walkthrough packet to page 1. Every number on the screen matches a numbered box in the packet.",
+     "write": "Fill in your note packet as you watch. Every number on the screen matches a numbered box in the packet.",
      "note": "Entry ticket first: worksheet and drawing packet out on the desk. Warm-up (3 min, from memory): draw a block of skin and label its three layers. Then start the walkthrough."},
 
     # ---------- Stop 1: three layers ----------
@@ -190,11 +190,11 @@ STEPS = [
               ["Look for:", "Large coils with wide openings, deep in the dermis."]],
      "note": "Newer texts describe its release as merocrine; the name comes from the old pinching-off idea."},
     {"stop": "glands", "n": 19, "img": "acc", "name": "Eccrine sweat gland",
-     "ring": {"x": 67, "y": 50, "r": 4}, "mark": {"x": 72, "y": 8},
+     "ring": {"x": 67, "y": 50, "r": 4}, "mark": {"x": 72, "y": 8}, "more": [{"x": 41.5, "y": 3.5}],
      "rows": [["Where:", "Most of the body, especially forehead, palms and soles."],
               ["Duct opens:", "Onto the **skin surface** (a pore)."],
               ["Release mode:", "**Merocrine**. Exocytosis, the cell is unharmed."],
-              ["Look for:", "A small white coil with a duct running straight up."]],
+              ["Look for:", "A small white coil with a duct running straight up. Both 19s on the picture are eccrine glands."]],
      "note": "Ask: which sweat gland cools you during a run? (Eccrine.)"},
     {"stop": "glands", "n": 20, "img": "acc", "name": "Lamellated (Pacinian) corpuscle",
      "ring": {"x": 89, "y": 83, "r": 4.5}, "mark": {"x": 97.5, "y": 38},
