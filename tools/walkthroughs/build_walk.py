@@ -7,6 +7,7 @@ Writes walkthroughs/<file>.html (the walkthrough) and walkthroughs/<file>-packet
 import html
 import importlib
 import json
+import math
 import os
 import re
 import sys
@@ -70,7 +71,19 @@ main{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(300px,1fr);gap:2
 .side .card{flex:1 1 auto;overflow-y:auto;padding-right:6px}
 @media(max-width:700px){main{grid-template-columns:minmax(0,1fr);gap:12px}.imgcol{top:0;z-index:5;background:#fff;padding-top:4px}.side{position:static;max-height:none;min-height:0}.side .card{overflow:visible}.controls{position:sticky;bottom:0;background:#fff;padding:8px 0;border-top:1px solid var(--line)}}
 .stage{position:relative;aspect-ratio:16/10;background:#fff;border:1px solid var(--line);overflow:hidden}
+.view{position:absolute;overflow:hidden}
+.stage.zoomed .view{cursor:grab}.stage.dragging .view{cursor:grabbing}
+.stage{touch-action:pan-y}.stage.zoomed{touch-action:none}
+.over{position:absolute;inset:0;pointer-events:none;transition:opacity .2s ease}
+.over svg{position:absolute;inset:0;width:100%;height:100%}
+.zoombar{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:8px}
+.zoombar button{font:inherit;font-weight:700;font-size:15px;min-width:44px;min-height:44px;padding:6px 14px;background:#fff;color:var(--ox);border:1px solid var(--ox);cursor:pointer}
+.zoombar button:hover{background:var(--tint)}.zoombar button:disabled{opacity:.4;cursor:default}
+.zoombar .lvl{font-size:14px;color:var(--gray);min-width:3.4em;text-align:center}
+.zoombar .tip{font-size:13px;color:var(--gray)}
 .frame{position:absolute;transform-origin:0 0;transition:transform .7s ease,opacity .35s ease}
+.frame.still{transition:opacity .35s ease}
+.frame img{-webkit-user-drag:none;user-select:none}
 .frame img{display:block;width:100%;height:100%}
 .ring{position:absolute;border-radius:50%;border:3px solid var(--gold);box-shadow:0 0 0 2px #fff,0 0 0 9999px rgba(27,27,29,.38);transform:translate(-50%,-50%);transition:all .45s ease;pointer-events:none}
 .band{position:absolute;border:3px solid var(--gold);box-shadow:0 0 0 2px #fff,0 0 0 9999px rgba(27,27,29,.38);transition:all .45s ease;pointer-events:none}
@@ -92,6 +105,7 @@ main{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(300px,1fr);gap:2
 .chk legend{font-family:'Plus Jakarta Sans',system-ui,sans-serif;font-weight:800;color:var(--ox);padding:0;margin-bottom:4px}
 .chk label{display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid var(--line);cursor:pointer;font-size:15px;min-height:44px}
 .chk input{flex:none;width:20px;height:20px;margin-top:2px;accent-color:var(--ox)}
+.fromlec{margin:0 0 12px;padding:0 0 10px;border-bottom:1px solid var(--line);font-size:14.5px;color:var(--gray)}
 .tnote{display:none;margin:14px 0 0;padding:10px 12px;background:var(--tint);font-size:14.5px}
 .tnote b{color:var(--ox)}
 body.teach .tnote{display:block}
@@ -120,8 +134,8 @@ WALK_JS = r"""
 {
 const D=JSON.parse(document.getElementById('walk-data').textContent);
 const $=id=>document.getElementById(id);
-const stage=$('stage'),frame=$('frame'),img=$('img'),ring=$('ring'),band=$('band'),mark=$('mark');
-let i=0,revealed=false,curImg=null,zoomed=null;
+const stage=$('stage'),frame=$('frame'),img=$('img'),ring=$('ring'),band=$('band'),view=$('view'),over=$('over');
+let i=0,revealed=false,curImg=null;
 const reduce=()=>matchMedia('(prefers-reduced-motion: reduce)').matches||document.body.classList.contains('calm');
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const md=s=>esc(s).replace(/\*\*(.+?)\*\*/g,'<strong>$1</strong>');
@@ -134,23 +148,71 @@ $('route').addEventListener('click',e=>{const b=e.target.closest('button');if(!b
 function sideFit(){const sd=document.querySelector('.side');if(innerWidth<=700){sd.style.height='';return;}
   const top=sd.getBoundingClientRect().top+scrollY;sd.style.height=Math.max(380,innerHeight-Math.max(10,top-scrollY)-14)+'px';}
 addEventListener('scroll',sideFit,{passive:true});addEventListener('resize',sideFit);
-function fit(){ sideFit(); // size the frame to the image inside the fixed stage
-  const s=D.steps[i],im=D.images[s.img],W=stage.clientWidth,H=stage.clientHeight;
+// Zoom the student controls: z = times the step's own view, cx/cy = image point (0 to 1) at the center.
+let Z={z:1,cx:null,cy:null},V=null;
+const clamp=(v,lo,hi)=>Math.min(hi,Math.max(lo,v)),MAXZ=6;
+function fit(){ sideFit(); // size the frame to the image, then place the numbers in stage pixels so they never grow
+  const s=D.steps[i],im=D.images[s.img],SW=stage.clientWidth,SH=stage.clientHeight,pins=s.pins||[];
+  // numbers with a "side" sit in a white strip beside the picture
+  const has=d=>pins.some(p=>p.side===d),gx=SW<480?42:62,gy=SW<480?42:54;
+  const L=has('left')?gx:0,R=has('right')?gx:0,T=has('top')?gy:0,B=has('bottom')?gy:0,W=SW-L-R,H=SH-T-B;
+  Object.assign(view.style,{left:L+'px',top:T+'px',width:W+'px',height:H+'px'});
   const ar=im[1]/im[2];let w=W,h=W/ar;if(h>H){h=H;w=H*ar;}
   frame.style.width=w+'px';frame.style.height=h+'px';
-  const ox=(W-w)/2,oy=(H-h)/2,z=s.zoom;
-  if(z){const sc=z.s;let tx=W/2-sc*(z.x/100)*w,ty=H/2-sc*(z.y/100)*h;
-    tx=Math.min(0,Math.max(W-sc*w,tx));ty=Math.min(0,Math.max(H-sc*h,ty));
-    frame.style.transform=`translate(${tx}px,${ty}px) scale(${sc})`;}
-  else frame.style.transform=`translate(${ox}px,${oy}px)`;
-  // overlays in frame space
+  const base=s.zoom?s.zoom.s:1,sc=base*Z.z;
+  const cx=Z.cx??(s.zoom?s.zoom.x/100:.5),cy=Z.cy??(s.zoom?s.zoom.y/100:.5);
+  const place=(c,size,box)=>size*sc<=box?(box-size*sc)/2:clamp(box/2-c*size*sc,box-size*sc,0);
+  const tx=place(cx,w,W),ty=place(cy,h,H);
+  frame.style.transform=`translate(${tx}px,${ty}px) scale(${sc})`;
+  V={w,h,W,H,L,T,sc,tx,ty};
   if(s.ring){ring.hidden=false;const r=s.ring.r/100*w*2;Object.assign(ring.style,{left:s.ring.x+'%',top:s.ring.y+'%',width:r+'px',height:r+'px'});}else ring.hidden=true;
   if(s.band){band.hidden=false;Object.assign(band.style,{left:s.band.x+'%',top:s.band.y+'%',width:s.band.w+'%',height:s.band.h+'%'});}else band.hidden=true;
-  const ms=$('marks');ms.innerHTML=(s.marks||[]).concat(s.n?(s.more||[]).map(m=>({n:s.n,x:m.x,y:m.y})):[]).map(m=>{const mx=Math.min(100-1500/w,Math.max(1500/w,m.x)),my=Math.min(100-1500/h,Math.max(1500/h,m.y));return `<span class="mark" style="left:${mx}%;top:${my}%">${m.n}</span>`;}).join('');
-  if(s.mark&&s.n){mark.hidden=false;mark.textContent=s.n;
-    const mx=Math.min(100-1500/w,Math.max(1500/w,s.mark.x)),my=Math.min(100-1500/h,Math.max(1500/h,s.mark.y));
-    mark.style.left=mx+'%';mark.style.top=my+'%';}else mark.hidden=true;
+  const px=x=>L+tx+x/100*w*sc,py=y=>T+ty+y/100*h*sc,shown=(x,y)=>x>=L-1&&x<=L+W+1&&y>=T-1&&y<=T+H+1;
+  const P=pins.map(p=>({...p,t:(p.tips||[]).map(q=>[px(q.x),py(q.y)])}));
+  const x0=L+Math.max(0,tx),x1=L+Math.min(W,tx+w*sc),y0=T+Math.max(0,ty),y1=T+Math.min(H,ty+h*sc);
+  for(const d of ['left','right','top','bottom']){ // line up beside the tips, at least 38 px apart
+    const g=P.filter(p=>p.side===d),v=d==='left'||d==='right',max=v?SH:SW,k=v?1:0;if(!g.length)continue;
+    g.forEach(p=>p.c=clamp(p.t.reduce((a,q)=>a+q[k],0)/p.t.length,18,max-18));g.sort((a,b)=>a.c-b.c);
+    for(let j=1;j<g.length;j++)g[j].c=Math.max(g[j].c,g[j-1].c+38);
+    let lim=max-18;for(let j=g.length-1;j>=0;j--){g[j].c=Math.min(g[j].c,lim);lim=g[j].c-38;}
+    g.forEach(p=>{if(v){p.y=p.c;p.x=d==='left'?Math.max(18,x0-gx/2):Math.min(SW-18,x1+gx/2);}else{p.x=p.c;p.y=d==='top'?Math.max(18,y0-gy/2):Math.min(SH-18,y1+gy/2);}});
+  }
+  P.filter(p=>!p.side).forEach(p=>{let x=px(p.x),y=py(p.y);
+    x=clamp(x,L+tx+15,L+tx+w*sc-15);y=clamp(y,T+ty+15,T+ty+h*sc-15);
+    if(Z.z===1){x=clamp(x,L+15,L+W-15);y=clamp(y,T+15,T+H-15);}
+    p.x=x;p.y=y;p.off=!shown(x,y);});
+  let lines='';
+  P.forEach(p=>{if(!p.off)p.t.forEach(q=>{if(!shown(q[0],q[1]))return;const a=Math.atan2(q[1]-p.y,q[0]-p.x),c=Math.cos(a),n=Math.sin(a),e=[q[0]-9*c,q[1]-9*n];
+    const dd=`M${p.x+17*c} ${p.y+17*n}L${e[0]} ${e[1]}`,hd=`M${q[0]} ${q[1]}L${q[0]-13*c+5.5*n} ${q[1]-13*n-5.5*c}L${q[0]-13*c-5.5*n} ${q[1]-13*n+5.5*c}Z`;
+    lines+=`<path d="${dd}" stroke="#fff" stroke-width="5.5"/><path d="${hd}" fill="#1B1B1D" stroke="#fff" stroke-width="3.5" paint-order="stroke"/><path d="${dd}" stroke="#1B1B1D" stroke-width="2.4"/>`;});});
+  over.innerHTML=`<svg aria-hidden="true">${lines}</svg>`+P.filter(p=>!p.off).map(p=>`<span class="mark" style="left:${p.x}px;top:${p.y}px">${p.n}</span>`).join('');
+  stage.classList.toggle('zoomed',Z.z>1);
+  $('zin').disabled=Z.z>=MAXZ;$('zout').disabled=$('zfit').disabled=Z.z<=1;$('zlvl').textContent=Math.round(Z.z*100)+'%';
 }
+function center(){return {x:(V.W/2-V.tx)/(V.w*V.sc),y:(V.H/2-V.ty)/(V.h*V.sc)};}
+function zoomTo(z,p,keep){ // p = image point; keep = stage spot that should stay under the pointer
+  z=clamp(z,1,MAXZ);frame.classList.toggle('still',!!keep);
+  if(z===1){Z={z:1,cx:null,cy:null};fit();return;}
+  if(!p){const s=D.steps[i],q=(s.pins||[]).flatMap(m=>m.tips||[]);
+    p=Z.z>1?center():s.kind!=='overview'&&q.length?{x:q[0].x/100,y:q[0].y/100}:s.ring?{x:s.ring.x/100,y:s.ring.y/100}:center();}
+  const base=V.sc/Z.z;Z.z=z;
+  if(keep){Z.cx=p.x+(V.W/2-keep.x)/(V.w*base*z);Z.cy=p.y+(V.H/2-keep.y)/(V.h*base*z);}else{Z.cx=p.x;Z.cy=p.y;}
+  fit();const c=center();Z.cx=c.x;Z.cy=c.y;
+}
+function pan(dx,dy,still){if(Z.z<=1)return;frame.classList.toggle('still',!!still);const c=center();Z.cx=c.x+dx/(V.w*V.sc);Z.cy=c.y+dy/(V.h*V.sc);fit();const d=center();Z.cx=d.x;Z.cy=d.y;}
+const spot=e=>{const r=stage.getBoundingClientRect(),x=e.clientX-r.left-stage.clientLeft-V.L,y=e.clientY-r.top-stage.clientTop-V.T;return {x,y,p:{x:(x-V.tx)/(V.w*V.sc),y:(y-V.ty)/(V.h*V.sc)}};};
+$('zin').addEventListener('click',()=>zoomTo(Z.z*1.5));
+$('zout').addEventListener('click',()=>zoomTo(Z.z/1.5<1.05?1:Z.z/1.5));
+$('zfit').addEventListener('click',()=>{zoomTo(1);$('zin').focus();});
+stage.addEventListener('wheel',e=>{if(!e.ctrlKey&&!e.metaKey)return;e.preventDefault();const q=spot(e);zoomTo(Z.z*Math.exp(-e.deltaY/200),q.p,q);},{passive:false});
+{const pt=new Map();let moved=0,pinch=null;
+stage.addEventListener('pointerdown',e=>{if(e.button)return;pt.set(e.pointerId,e);if(pt.size===1){moved=0;pinch=null;}stage.setPointerCapture(e.pointerId);});
+stage.addEventListener('pointermove',e=>{const o=pt.get(e.pointerId);if(!o)return;const dx=e.clientX-o.clientX,dy=e.clientY-o.clientY;pt.set(e.pointerId,e);
+  if(pt.size===2){const [a,b]=[...pt.values()],d=Math.hypot(a.clientX-b.clientX,a.clientY-b.clientY);moved=99;const q=spot({clientX:(a.clientX+b.clientX)/2,clientY:(a.clientY+b.clientY)/2});if(pinch)zoomTo(Z.z*d/pinch,q.p,q);pinch=d;return;}
+  moved+=Math.abs(dx)+Math.abs(dy);if(moved>5&&Z.z>1){stage.classList.add('dragging');pan(-dx,-dy,true);}});
+const up=e=>{if(!pt.delete(e.pointerId))return;stage.classList.remove('dragging');pinch=null;
+  if(e.type==='pointerup'&&moved<=5&&!pt.size){const q=spot(e);if(q.p.x>=0&&q.p.x<=1&&q.p.y>=0&&q.p.y<=1)zoomTo(Z.z>1?Z.z:2,q.p);}};
+stage.addEventListener('pointerup',up);stage.addEventListener('pointercancel',up);}
 
 function card(){
   const s=D.steps[i],st=D.stops[stopIdx(s.stop)],hide=$('practice').checked&&s.n&&!revealed;
@@ -160,12 +222,14 @@ function card(){
   h+='</div>';
   if(hide){h+=`<p class="lead">Say it or write it first, then check.</p><button type="button" class="reveal" id="reveal">Show the name and facts</button>`;}
   else{
+    if(s.kind==='notes')h+='<p class="fromlec">Know this for lecture. You do not need to identify it in lab.</p>';
     if(s.lead)h+=`<p class="lead">${md(s.lead)}</p>`;
     if(s.list)h+='<ul>'+s.list.map(x=>`<li>${md(x)}</li>`).join('')+'</ul>';
     if(s.checks)h+=s.checks.map((g,gi)=>`<fieldset class="chk"><legend>${esc(g[0])}</legend>`+g[1].map((c,ci)=>`<label for="c${gi}-${ci}"><input type="checkbox" id="c${gi}-${ci}"><span>${md(c)}</span></label>`).join('')+'</fieldset>').join('')+'<p class="write" id="chkcount" aria-live="polite"></p>';
     if(s.marks)h+='<dl>'+s.marks.filter((m,k,a)=>a.findIndex(x=>x.n===m.n)===k).map(m=>`<dt>${m.n}</dt><dd>${$('practice').checked?'Name it':esc(m.name)}</dd>`).join('')+'</dl>';
     if(s.rows)h+='<dl>'+s.rows.map(r=>`<dt>${md(r[0])}</dt><dd>${md(r[1])}</dd>`).join('')+'</dl>';
     if(s.n)h+=`<p class="write">Write it in packet box ${s.n}.</p>`;
+    if(s.kind==='notes')h+='<p class="write">Write it under Lecture notes in your packet.</p>';
     if(s.write)h+=`<p class="write">${md(s.write)}</p>`;
   }
   if(s.note)h+=`<p class="tnote"><b>Teaching note.</b> ${md(s.note)}</p>`;
@@ -176,11 +240,11 @@ function card(){
 
 function go(k,focusCard){
   if(k<0||k>=D.steps.length)return;
-  const prev=D.steps[i];i=k;revealed=false;const s=D.steps[i],im=D.images[s.img];
+  const prev=D.steps[i];i=k;revealed=false;Z={z:1,cx:null,cy:null};frame.classList.remove('still');const s=D.steps[i],im=D.images[s.img];
   if(curImg!==s.img){
-    const swap=()=>{img.src=D.dir+'/'+im[0];img.alt=im[3];curImg=s.img;fit();frame.style.opacity=1;};
-    if(curImg&&!reduce()){frame.style.opacity=0;setTimeout(swap,300);}else swap();
-  } else fit();
+    const swap=()=>{img.src=D.dir+'/'+im[0];img.alt=im[3];curImg=s.img;frame.classList.add('still');fit();frame.style.opacity=1;over.style.opacity=1;};
+    if(curImg&&!reduce()){frame.style.opacity=0;over.style.opacity=0;setTimeout(swap,300);}else swap();
+  } else {const was=V&&V.sc;fit();if(!reduce()&&was!==V.sc){over.style.opacity=0;setTimeout(()=>{over.style.opacity=1;},650);}}
   card();
   $('back').disabled=i===0;$('next').textContent=i===D.steps.length-1?'Back to start':'Next';
   $('count').textContent=`Step ${i+1} of ${D.steps.length}`;
@@ -197,6 +261,11 @@ $('practice').addEventListener('change',()=>{revealed=false;card();});
 $('teach').addEventListener('change',e=>document.body.classList.toggle('teach',e.target.checked));
 document.addEventListener('keydown',e=>{
   if(e.target.matches('input,textarea,select'))return;
+  if(e.ctrlKey||e.metaKey||e.altKey)return;
+  if(e.key==='+'||e.key==='='){e.preventDefault();zoomTo(Z.z*1.5);return;}
+  if(e.key==='-'){e.preventDefault();zoomTo(Z.z/1.5<1.05?1:Z.z/1.5);return;}
+  if(e.key==='0'){e.preventDefault();zoomTo(1);return;}
+  if(document.activeElement===stage&&Z.z>1&&e.key.startsWith('Arrow')){e.preventDefault();pan({ArrowLeft:-80,ArrowRight:80}[e.key]||0,{ArrowUp:-80,ArrowDown:80}[e.key]||0);return;}
   if(e.key==='ArrowRight'||e.key==='PageDown'){e.preventDefault();go(i+1);}
   else if(e.key==='ArrowLeft'||e.key==='PageUp'){e.preventDefault();go(i-1);}
 });
@@ -206,6 +275,31 @@ const h=parseInt(location.hash.slice(1),10);
 go(h>0&&h<=D.steps.length?h-1:0);
 }
 """
+
+
+def pins(s):
+    """Where a step's number goes. Each of the step's "mark" and "more" entries is one number.
+
+    mark/more: {"x", "y"}            the number sits here (percent of the picture; use white space)
+    arrow: {"x", "y"} or a list      draw an arrow from the number to this point (the arrow tip)
+    side: "left|right|top|bottom"    put the number in a white strip beside the picture, level with
+                                     the arrow tip; no x and y needed. Use this for photos with no margin.
+    The step itself can carry arrow and side for its main number; entries in "more" carry their own.
+    """
+    if not s.get("n"):
+        return []
+    main = {**s.get("mark", {}), **{k: s[k] for k in ("arrow", "side") if k in s}}
+    out = []
+    for m in [main] + s.get("more", []):
+        a = m.get("arrow", [])
+        p = {"n": s["n"], "tips": a if isinstance(a, list) else [a]}
+        if m.get("side"):
+            assert p["tips"], f'box {s["n"]}: side needs an arrow'
+            p["side"] = m["side"]
+        else:
+            p["x"], p["y"] = m["x"], m["y"]
+        out.append(p)
+    return out
 
 
 def with_overviews(steps):
@@ -220,9 +314,9 @@ def with_overviews(steps):
             group = steps[k:j]
             if len(group) >= 2:
                 out.append({"stop": s["stop"], "kind": "overview", "img": s["img"],
-                            "name": "On this image", "marks": [{"n": g["n"], "x": m["x"], "y": m["y"], "name": g["name"]} for g in group for m in [g["mark"]] + g.get("more", [])],
+                            "name": "On this image", "marks": [{"n": g["n"], "name": g["name"]} for g in group], "pins": [p for g in group for p in pins(g)],
                             "lead": "Here is everything we will name on this image. Find each number in your packet, then we take them one at a time."})
-            out.extend(group)
+            out.extend({**g, "pins": pins(g)} for g in group)
             k = j
         else:
             out.append(s)
@@ -237,10 +331,13 @@ def on_screen(sp):
     for s in sp.STEPS:
         m = marks.get(s.get("n"))
         if m:
-            drop = ("zoom", "ring", "band", "more") if "x" in m else ()
+            own = "x" in m or "arrow" in m
+            drop = ("zoom", "ring", "band", "more", "mark", "arrow", "side") if own else ()
             s = {**{k: v for k, v in s.items() if k not in drop}, "img": m["img"]}
             if "x" in m:
                 s["mark"] = {"x": m["x"], "y": m["y"]}
+            if own:
+                s.update({k: m[k] for k in ("arrow", "side", "more", "zoom") if k in m})
         steps.append(s)
     return {**sp.IMAGES, **getattr(sp, "WALK_IMAGES", {})}, steps
 
@@ -285,10 +382,15 @@ def build_walk(sp):
 <nav class="route" aria-label="Walkthrough route"><ol id="route"></ol></nav>
 <main>
   <div class="imgcol">
-    <div class="stage" id="stage">
-      <div class="frame" id="frame"><img id="img" alt="">
-        <div class="band" id="band" hidden></div><div class="ring" id="ring" hidden></div><span class="mark" id="mark" aria-hidden="true" hidden></span><div id="marks" aria-hidden="true"></div>
-      </div>
+    <div class="stage" id="stage" tabindex="0" role="group" aria-label="Picture. Press plus or minus to zoom. When zoomed in, use the arrow keys to move around.">
+      <div class="view" id="view"><div class="frame" id="frame"><img id="img" alt="" draggable="false">
+        <div class="band" id="band" hidden></div><div class="ring" id="ring" hidden></div>
+      </div></div>
+      <div class="over" id="over" aria-hidden="true"></div>
+    </div>
+    <div class="zoombar" role="group" aria-label="Zoom the picture">
+      <button type="button" id="zout" aria-label="Zoom out">&minus;</button><span class="lvl" id="zlvl" role="status">100%</span><button type="button" id="zin" aria-label="Zoom in">+</button><button type="button" id="zfit">Whole picture</button>
+      <span class="tip optional">Click the picture to zoom in there. Drag to move it.</span>
     </div>
   </div>
   <div class="side">
@@ -300,7 +402,7 @@ def build_walk(sp):
   </div>
   </div>
 </main>
-<p class="keys optional">Keyboard: right and left arrow keys move through the steps.</p>
+<p class="keys optional">Keyboard: right and left arrow keys move through the steps. Plus and minus zoom the picture, and 0 shows all of it.</p>
 <nav class="links optional" aria-label="Related pages">{''.join(f'<a href="{h}" target="_top">{html.escape(t)}</a>' for h, t in links)}</nav>
 </div>
 <script type="application/json" id="walk-data">{json.dumps(data, ensure_ascii=False)}</script>
@@ -338,6 +440,7 @@ figure{text-align:center}
 figure .fr{position:relative;display:inline-block;max-width:100%}
 figure.big img{max-height:560px}
 figure img{display:block;max-width:100%;max-height:290px;width:auto;filter:grayscale(1) contrast(.95) brightness(1.08)}
+figure svg.arr{display:block;max-width:100%;height:auto}figure svg.arr image{filter:grayscale(1) contrast(.95) brightness(1.08)}figure svg.arr text{font-weight:800;font-size:11.5px;letter-spacing:-.03em}
 figure .m{position:absolute;transform:translate(-50%,-50%);background:#fff;border:1.5px solid #111;font-weight:800;font-size:11.5px;letter-spacing:-.03em;border-radius:50%;width:25px;height:25px;display:flex;align-items:center;justify-content:center}
 figure.big .m{width:21px;height:21px;font-size:10px;border-width:1.2px}
 .boxes{display:grid;grid-template-columns:1fr 1fr;gap:8px}
@@ -356,6 +459,7 @@ h2{break-after:avoid}
 h2.part{font-size:21px;border-bottom:1.5px solid #111;margin:26px 0 6px;break-before:page}h2.part.first{break-before:auto;margin-top:0}
 .next{border-left:0;font-size:13px;margin:10px 0 0;break-inside:avoid;break-before:avoid}
 .qs{margin:0;padding-left:22px;font-size:13px}.qs li{break-inside:avoid;margin:0 0 9px}.qs .wl{border-bottom:1px solid #999;height:21px}
+h3.lec{font-size:15px;margin-top:18px}.keep.lec{margin:0 0 10px}
 h3{font-size:14px;margin:14px 0 6px;break-after:avoid}
 .draw{border:1px solid #777;padding:6px 8px;min-height:265px;margin-top:8px;break-inside:avoid}
 .toolbar{max-width:820px;margin:16px auto 0;padding:0 24px;display:flex;gap:10px;flex-wrap:wrap}
@@ -367,24 +471,83 @@ h3{font-size:14px;margin:14px 0 6px;break-after:avoid}
 """
 
 
+SVG_R = 12.5
+
+
+def arrow_figure(src, w, h, alt, ps, big):
+    """A packet picture whose numbers sit off the tissue, with arrows. Sizes are printed pixels."""
+    side = {d: 34 if any(p.get("side") == d for p in ps) else 0 for d in ("left", "right", "top", "bottom")}
+    k = min((560 if big else 290) / h, (760 - side["left"] - side["right"]) / w)
+    W, H = w * k, h * k
+    TW, TH = W + side["left"] + side["right"], H + side["top"] + side["bottom"]
+    X, Y = (lambda x: side["left"] + x / 100 * W), (lambda y: side["top"] + y / 100 * H)
+    ps = [{**p, "t": [(X(q["x"]), Y(q["y"])) for q in p["tips"]]} for p in ps]
+    for d in side:
+        g, v = [p for p in ps if p.get("side") == d], d in ("left", "right")
+        top = (TH if v else TW) - SVG_R - 1
+        for p in g:
+            p["c"] = min(top, max(SVG_R + 1, sum(q[v] for q in p["t"]) / len(p["t"])))
+        g.sort(key=lambda p: p["c"])
+        for a, b in zip(g, g[1:]):
+            b["c"] = max(b["c"], a["c"] + 28)
+        for p in reversed(g):
+            p["c"] = min(p["c"], top)
+            top = p["c"] - 28
+            p["at"] = {"left": (14, p["c"]), "right": (TW - 14, p["c"]), "top": (p["c"], 14), "bottom": (p["c"], TH - 14)}[d]
+    out = f'<image href="{src}" x="{side["left"]}" y="{side["top"]}" width="{W:.1f}" height="{H:.1f}"/>'
+    for p in ps:
+        x, y = p.get("at") or (min(TW - SVG_R - 1, max(SVG_R + 1, X(p["x"]))), min(TH - SVG_R - 1, max(SVG_R + 1, Y(p["y"]))))
+        for tx, ty in p["t"]:
+            a = math.atan2(ty - y, tx - x)
+            c, n = math.cos(a), math.sin(a)
+            line = f'M{x:.1f} {y:.1f}L{tx - 7 * c:.1f} {ty - 7 * n:.1f}'
+            head = f'M{tx:.1f} {ty:.1f}L{tx - 10 * c + 4.5 * n:.1f} {ty - 10 * n - 4.5 * c:.1f}L{tx - 10 * c - 4.5 * n:.1f} {ty - 10 * n + 4.5 * c:.1f}Z'
+            out += (f'<path d="{line}" stroke="#fff" stroke-width="4.5"/><path d="{head}" stroke="#fff" stroke-width="3" fill="#111"/>'
+                    f'<path d="{line}" stroke="#111" stroke-width="1.7"/><path d="{head}" fill="#111"/>')
+        out += (f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{SVG_R}" fill="#fff" stroke="#111" stroke-width="1.5"/>'
+                f'<text x="{x:.1f}" y="{y + 4:.1f}" text-anchor="middle">{p["n"]}</text>')
+    return (f'<svg class="arr" role="img" aria-label="{html.escape(alt)}" viewBox="0 0 {TW:.1f} {TH:.1f}" '
+            f'width="{TW:.0f}" height="{TH:.0f}">{out}</svg>')
+
+
+def lecture_notes(sp, stop, used):
+    """Lecture-only material for a stop (steps with kind "notes"): not identified in lab, still written down."""
+    notes = [s for s in sp.STEPS if s["stop"] == stop["id"] and s.get("kind") == "notes"]
+    if not notes:
+        return ""
+    out = '<h3 class="lec">Lecture notes</h3><p class="how">Know this for lecture. You do not need to identify it in lab.</p>'
+    for s in notes:
+        fig = ""
+        if s["img"] not in used:
+            used.add(s["img"])
+            fn, w, h, alt = sp.IMAGES[s["img"]]
+            fig = f'<figure><div class="fr"><img src="../{sp.LESSON["img_dir"]}/{fn}" alt="{html.escape(alt)}"></div></figure>'
+        lines = "".join(f'<div class="line{" tall" if len(r[1]) > 70 else ""}"><b>{html.escape(r[0])}</b><span></span></div>' for r in s.get("rows", []))
+        out += f'<div class="keep lec">{fig}<div class="box wide"><div class="bh"><span>{html.escape(s["name"])}</span></div><div class="ls">{lines}</div></div></div>'
+    return out
+
+
 def build_packet(sp):
     L = sp.LESSON
     # which lines a box gets: the row labels of the step (answers are never printed)
     secs = []
     for stop in sp.STOPS:
         steps = [s for s in sp.STEPS if s["stop"] == stop["id"] and s.get("n")]
-        if not steps:
+        if not steps and not any(s.get("kind") == "notes" for s in sp.STEPS if s["stop"] == stop["id"]):
             continue
         if stop.get("part"):
             secs.append(f'<h2 class="part{" first" if not secs else ""}">{html.escape(stop["part"])}</h2><p class="how">{md(stop.get("part_note", ""))}</p>')
         figs = []
         for img_key in dict.fromkeys(s["img"] for s in steps):
             fn, w, h, alt = sp.IMAGES[img_key]
-            marks = "".join(
-                f'<span class="m" style="left:{min(97,max(3,m["x"]))}%;top:{min(96,max(4,m["y"]))}%">{s["n"]}</span>'
-                for s in steps if s["img"] == img_key for m in [s["mark"]] + s.get("more", []))
-            nm = sum(1 + len(s.get("more", [])) for s in steps if s["img"] == img_key)
-            figs.append(f'<figure{" class=\"big\"" if nm > 10 else ""}><div class="fr"><img src="../{L["img_dir"]}/{fn}" alt="{html.escape(alt)}">{marks}</div></figure>')
+            ps = [p for s in steps if s["img"] == img_key for p in pins(s)]
+            big = len(ps) > 10
+            if any(p["tips"] for p in ps):
+                pic = arrow_figure(f'../{L["img_dir"]}/{fn}', w, h, alt, ps, big)
+            else:
+                marks = "".join(f'<span class="m" style="left:{min(97, max(3, p["x"]))}%;top:{min(96, max(4, p["y"]))}%">{p["n"]}</span>' for p in ps)
+                pic = f'<img src="../{L["img_dir"]}/{fn}" alt="{html.escape(alt)}">{marks}'
+            figs.append(f'<figure{" class=\"big\"" if big else ""}><div class="fr">{pic}</div></figure>')
         boxes = {}
         for s in steps:
             lines = "".join(
@@ -399,6 +562,7 @@ def build_packet(sp):
         h2 = f'<h2>Stop {sp.STOPS.index(stop)} · {html.escape(stop["name"])}</h2>'
         body = "".join(f'<div class="keep">{h2 if k == 0 else ""}{figs[k]}</div><div class="{cls}">{"".join(b)}</div>'
                        for k, b in enumerate(boxes.values()))
+        body += lecture_notes(sp, stop, set(boxes))
         nxt = f'<p class="next"><b>Draw it next:</b> {md(stop["dump"])}</p>' if stop.get("dump") else ""
         secs.append(f'<section>{body}'
                     f'<div class="notes"><b>My notes</b></div>{nxt}</section>')
