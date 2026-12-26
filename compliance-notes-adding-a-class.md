@@ -2,7 +2,7 @@
 
 ## 1. Project
 
-- Project: Directions for students hoping to add BIO 004 or BIO 005, Spring 2027
+- Project: Directions for students hoping to add BIOL 004 or BIOL 005, Spring 2027
 - File covered: adding-a-class.html
 - Date: December 26, 2026
 
