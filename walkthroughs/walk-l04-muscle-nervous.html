@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Muscle and nervous tissue · Image walkthrough · BIO 004</title>
+<meta name="claude:search" content="An image walkthrough for a human anatomy class. Students step through model and microscope images one structure at a time, with a spotlight on each structure, short facts, and a numbered box to fill in a printed note packet. White page with dark red accents and thin gold lines.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Outfit:wght@200&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap">
+<style>@font-face{font-family:'Plain Digits';src:url(../fonts/plain-digits-400.ttf) format('truetype');font-weight:100 599;unicode-range:U+30-39;size-adjust:94%;font-display:block}@font-face{font-family:'Plain Digits';src:url(../fonts/plain-digits-700.ttf) format('truetype');font-weight:600 900;unicode-range:U+30-39;size-adjust:94%;font-display:block}</style>
+<style>
+:root{color-scheme:light;--ink:#1B1B1D;--ox:#8B3A2E;--oxd:#6F2D23;--gold:#C9A14A;--gray:#4A4A4F;--line:#E5E5E7;--tint:#F4F4F5}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html{background:#fff}
+body{margin:0;background:#fff;color:var(--ink);font:16px/1.55 'Plain Digits','Atkinson Hyperlegible',system-ui,sans-serif;font-style:normal}
+em,i{font-style:normal;font-weight:600}
+h1,h2,h3,.eyebrow,.stopname,.num,.mark,.btn,.count,summary,.wk,.tag,.rhythm b,.bn,.m{font-family:'Plus Jakarta Sans',system-ui,sans-serif}
+a{color:var(--ox)}
+.skip{position:absolute;left:-999px;top:8px}.skip:focus{left:12px;background:var(--ink);color:#fff;padding:10px 14px;z-index:60}
+.wrap{max-width:1240px;margin:0 auto;padding:18px max(16px,3vw) 40px}
+header{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:10px 24px;padding-bottom:14px;border-bottom:1px solid var(--gold)}
+.eyebrow{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--ox);margin:0 0 4px}
+h1{font-size:clamp(26px,3.4vw,38px);line-height:1.05;font-weight:800;letter-spacing:-.02em;margin:0}
+h1 .acc{font-family:'Outfit',system-ui,sans-serif;font-weight:200;color:var(--ox);font-style:normal;letter-spacing:0}
+.toggles{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;color:var(--gray)}
+.toggles label{display:inline-flex;align-items:center;gap:8px;min-height:44px;cursor:pointer}
+.toggles input{width:20px;height:20px;accent-color:var(--ox)}
+nav.route{margin:12px 0 14px}
+nav.route ol{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:4px 2px}
+nav.route button{font:inherit;font-size:14px;font-weight:600;color:var(--gray);background:none;border:0;border-bottom:2px solid transparent;padding:8px 10px;min-height:44px;cursor:pointer}
+nav.route button:hover{color:var(--ink)}
+nav.route button[aria-current="step"]{color:var(--ox);border-bottom-color:var(--ox)}
+nav.route button.done{color:var(--ink)}
+nav.route .k{font-weight:800;margin-right:6px}
+main{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(300px,1fr);gap:22px;align-items:start}
+.imgcol{position:sticky;top:10px}
+.side{position:sticky;top:10px;display:flex;flex-direction:column}
+.side .card{flex:1 1 auto;overflow-y:auto;padding-right:6px}
+@media(max-width:700px){main{grid-template-columns:minmax(0,1fr);gap:12px}.imgcol{top:0;z-index:5;background:#fff;padding-top:4px}.zoombar .tip{display:none}.side{position:static;max-height:none;min-height:0}.side .card{overflow:visible}.controls{position:sticky;bottom:0;background:#fff;padding:8px 0;border-top:1px solid var(--line)}}
+.stage{position:relative;aspect-ratio:16/10;background:#fff;border:1px solid var(--line);overflow:hidden}
+.view{position:absolute;overflow:hidden}
+.stage.zoomed .view{cursor:grab}.stage.dragging .view{cursor:grabbing}
+.stage{touch-action:pan-y}.stage.zoomed{touch-action:none}
+.over{position:absolute;inset:0;pointer-events:none;transition:opacity .2s ease}
+.over svg{position:absolute;inset:0;width:100%;height:100%}
+.zoombar{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:8px}
+.zoombar button{font:inherit;font-weight:700;font-size:15px;min-width:44px;min-height:44px;padding:6px 14px;background:#fff;color:var(--ox);border:1px solid var(--ox);cursor:pointer}
+.zoombar button:hover{background:var(--tint)}.zoombar button:disabled{opacity:.4;cursor:default}
+.zoombar .lvl{font-size:14px;color:var(--gray);min-width:3.4em;text-align:center}
+.zoombar .tip{font-size:13px;color:var(--gray)}
+.frame{position:absolute;transform-origin:0 0;transition:transform .7s ease,opacity .35s ease}
+.frame.still{transition:opacity .35s ease}
+.frame img{-webkit-user-drag:none;user-select:none}
+.frame img{display:block;width:100%;height:100%}
+.ring{position:absolute;border-radius:50%;border:3px solid var(--gold);box-shadow:0 0 0 2px #fff,0 0 0 9999px rgba(27,27,29,.38);transform:translate(-50%,-50%);transition:all .45s ease;pointer-events:none}
+.band{position:absolute;border:3px solid var(--gold);box-shadow:0 0 0 2px #fff,0 0 0 9999px rgba(27,27,29,.38);transition:all .45s ease;pointer-events:none}
+.mark{position:absolute;transform:translate(-50%,-50%);background:var(--ox);color:#fff;font-weight:800;font-size:14px;letter-spacing:-.02em;border-radius:50%;width:32px;height:32px;display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 2px #fff}
+.card{border-top:1px solid var(--gold);padding-top:12px}
+.card .stopname{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--ox);margin:0 0 8px}
+.card .head{display:flex;align-items:center;gap:12px;margin:0 0 10px}
+.card .num{flex:none;background:var(--ox);color:#fff;font-weight:800;font-size:17px;letter-spacing:-.02em;border-radius:50%;width:42px;height:42px;display:flex;align-items:center;justify-content:center}
+.card h2{font-size:clamp(22px,2.4vw,28px);line-height:1.15;font-weight:800;margin:0;letter-spacing:-.01em}
+.card .lead{margin:0 0 12px}
+.card dl{margin:0;display:grid;grid-template-columns:minmax(0,max-content) minmax(0,1fr);gap:0 14px}
+.card dt{font-weight:700;color:var(--ox);padding:9px 0;border-bottom:1px solid var(--line);font-size:15px}
+.card dd{margin:0;padding:9px 0;border-bottom:1px solid var(--line);font-size:15.5px}
+@media(max-width:480px){.card dl{grid-template-columns:minmax(0,1fr)}.card dt{border-bottom:0;padding-bottom:0}}
+.card ul{margin:0 0 12px;padding-left:20px}.card li{margin:4px 0}
+.write{margin:14px 0 0;padding:10px 0 0;border-top:1px solid var(--line);font-weight:600}
+.reveal{font:inherit;font-weight:700;font-size:15px;background:#fff;color:var(--ox);border:1px solid var(--ox);padding:10px 14px;min-height:44px;cursor:pointer}
+.chk{border:0;margin:0 0 14px;padding:0}
+.chk legend{font-family:'Plus Jakarta Sans',system-ui,sans-serif;font-weight:800;color:var(--ox);padding:0;margin-bottom:4px}
+.chk label{display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid var(--line);cursor:pointer;font-size:15px;min-height:44px}
+.chk input{flex:none;width:20px;height:20px;margin-top:2px;accent-color:var(--ox)}
+.fromlec{margin:0 0 12px;padding:0 0 10px;border-bottom:1px solid var(--line);font-size:14.5px;color:var(--gray)}
+.tnote{display:none;margin:14px 0 0;padding:10px 12px;background:var(--tint);font-size:14.5px}
+.tnote b{color:var(--ox)}
+body.teach .tnote{display:block}
+.controls{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:12px;flex:none}
+.controls .btn{padding:10px 18px}
+.btn{font:inherit;font-weight:700;font-size:16px;min-height:48px;padding:10px 22px;border:1px solid var(--ox);cursor:pointer}
+.btn.primary{background:var(--ox);color:#fff}.btn.primary:hover{background:var(--oxd)}
+.btn.ghost{background:#fff;color:var(--ox)}.btn.ghost:hover{background:var(--tint)}
+.btn:disabled{opacity:.4;cursor:default}
+.count{font-size:14px;color:var(--gray);text-align:center}
+.bar{height:3px;background:var(--line);margin-top:6px}.bar i{display:block;height:100%;background:var(--ox);transition:width .3s ease}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.links{margin-top:28px;padding-top:12px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:8px 22px;font-size:15px}
+.links a{font-weight:700;text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
+.links a:hover{text-decoration:underline}
+.keys{font-size:13px;color:var(--gray);margin-top:8px}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+body.calm{line-height:1.85;letter-spacing:.01em;word-spacing:.04em}
+body.calm *{transition:none!important;animation:none!important}
+body.calm .optional{display:none!important}
+.calmsw{display:inline-flex;align-items:center;gap:8px;min-height:44px;cursor:pointer;font-size:14px;color:#4A4A4F}
+.calmsw input{width:20px;height:20px;accent-color:#8B3A2E}
+</style>
+</head>
+<body>
+<a class="skip" href="#card">Skip to the current step</a>
+<div class="wrap">
+<header>
+  <div>
+    <p class="eyebrow">BIO 004 · Walkthrough · Mon Feb 1</p>
+    <h1>Muscle and nervous <span class="acc">tissue</span></h1>
+  </div>
+  <div class="toggles">
+    <label class="calmsw" for="calm"><input type="checkbox" id="calm"> Calm mode</label>
+    <label for="practice"><input type="checkbox" id="practice"> Practice: hide the names</label>
+    <label for="teach"><input type="checkbox" id="teach"> Teaching notes</label>
+  </div>
+</header>
+<nav class="route" aria-label="Walkthrough route"><ol id="route"></ol></nav>
+<main>
+  <div class="imgcol">
+    <div class="stage" id="stage" tabindex="0" role="group" aria-label="Picture. Press plus or minus to zoom. When zoomed in, use the arrow keys to move around.">
+      <div class="view" id="view"><div class="frame" id="frame"><img id="img" alt="" draggable="false">
+        <div class="band" id="band" hidden></div><div class="ring" id="ring" hidden></div>
+      </div></div>
+      <div class="over" id="over" aria-hidden="true"></div>
+    </div>
+    <div class="zoombar" role="group" aria-label="Zoom the picture">
+      <button type="button" id="zout" aria-label="Zoom out">&minus;</button><span class="lvl" id="zlvl" role="status">100%</span><button type="button" id="zin" aria-label="Zoom in">+</button><button type="button" id="zfit">Whole picture</button>
+      <span class="tip optional">Click the picture to zoom in there. Drag to move it.</span>
+    </div>
+  </div>
+  <div class="side">
+  <section class="card" id="card" aria-live="polite" tabindex="-1"></section>
+  <div class="controls">
+    <button type="button" class="btn ghost" id="back">Back</button>
+    <div style="flex:1;max-width:320px"><div class="count" id="count"></div><div class="bar" aria-hidden="true"><i id="barfill"></i></div></div>
+    <button type="button" class="btn primary" id="next">Next</button>
+  </div>
+  </div>
+</main>
+<p class="keys optional">Keyboard: right and left arrow keys move through the steps. Plus and minus zoom the picture, and 0 shows all of it.</p>
+<nav class="links optional" aria-label="Related pages"><a href="walk-l04-muscle-nervous-packet.html" target="_top">Note packet (print this)</a><a href="../learning-guide.html" target="_top">Learning Guide</a><a href="../course-map.html" target="_top">Course map</a></nav>
+</div>
+<script type="application/json" id="walk-data">{"dir": "../img/walk/l04", "images": {"mn": ["mn.jpg", 1920, 1080, "Four micrographs: skeletal muscle, cardiac muscle with an arrow at an intercalated disc, smooth muscle, and a large neuron among small glial nuclei"]}, "stops": [{"id": "start", "name": "Start"}, {"id": "muscle", "name": "Three muscle tissues", "dump": "brain dump sheet **19** (Muscle tissue identification)."}, {"id": "nerve", "name": "Nervous tissue", "dump": "brain dump sheet **20** (Nervous tissue identification)."}, {"id": "end", "name": "Check it"}], "steps": [{"stop": "start", "kind": "intro", "img": "mn", "name": "Muscle or nerve: what do you see?", "lead": "Four tissues on one slide. For each one, ask: **Are there stripes? What shape are the cells? How many nuclei, and where?**", "list": ["Muscle: look for **striations**, the **cell shape** and the **number and position of nuclei**", "Nervous tissue: find the **large neuron** and the many **small glial nuclei** around it"], "write": "Fill in your note packet as you watch. Every number on the screen matches a numbered box in the packet. After each topic, draw it on the brain dump sheet named in the packet.", "note": "Pre-work for TBL 2 on Monday, February 1."}, {"stop": "muscle", "kind": "overview", "img": "mn", "name": "On this image", "marks": [{"n": 1, "name": "Skeletal muscle"}, {"n": 2, "name": "Cardiac muscle"}, {"n": 3, "name": "Smooth muscle"}, {"n": 4, "name": "Striations"}, {"n": 5, "name": "Nuclei of a skeletal muscle fiber"}, {"n": 6, "name": "Intercalated disc"}, {"n": 7, "name": "Nucleus of a smooth muscle cell"}], "pins": [{"n": 1, "tips": [], "x": 9.5, "y": 10}, {"n": 2, "tips": [], "x": 89, "y": 10}, {"n": 3, "tips": [], "x": 9.5, "y": 58}, {"n": 4, "tips": [{"x": 36.5, "y": 24.5}], "x": 44.5, "y": 25}, {"n": 4, "tips": [{"x": 82.5, "y": 39.5}], "x": 89, "y": 39.5}, {"n": 5, "tips": [{"x": 32.6, "y": 17.4}], "x": 44.5, "y": 17.5}, {"n": 6, "tips": [], "x": 63.3, "y": 19.2}, {"n": 7, "tips": [{"x": 35.9, "y": 66.3}], "x": 44.5, "y": 66.5}], "lead": "Here is everything we will name on this image. Find each number in your packet, then we take them one at a time."}, {"stop": "muscle", "n": 1, "img": "mn", "name": "Skeletal muscle", "mark": {"x": 9.5, "y": 10}, "zoom": {"x": 26.6, "y": 27.7, "s": 2.4}, "rows": [["Look:", "Long, **cylindrical** fibers, **striated**, **many nuclei** at the edge"], ["Control:", "**Voluntary**"], ["Job:", "Movement, posture, heat"], ["Where:", "Attached to bones (and to the skin in the face)"]], "note": "Ask: why does one skeletal muscle fiber have many nuclei? (It forms from many cells that fuse.)", "pins": [{"n": 1, "tips": [], "x": 9.5, "y": 10}]}, {"stop": "muscle", "n": 2, "img": "mn", "name": "Cardiac muscle", "mark": {"x": 89, "y": 10}, "zoom": {"x": 75.8, "y": 27.7, "s": 2.4}, "rows": [["Look:", "**Branching** cells, **striated**, usually **one central nucleus**, joined end to end by **intercalated discs**"], ["Control:", "**Involuntary**"], ["Job:", "Pumps blood"], ["Where:", "Heart wall only"]], "pins": [{"n": 2, "tips": [], "x": 89, "y": 10}]}, {"stop": "muscle", "n": 3, "img": "mn", "name": "Smooth muscle", "mark": {"x": 9.5, "y": 58}, "zoom": {"x": 26.5, "y": 75.8, "s": 2.4}, "rows": [["Look:", "**Spindle-shaped** cells (thick in the middle, tapered ends), **no striations**, **one central nucleus**"], ["Control:", "**Involuntary**"], ["Job:", "Moves substances through hollow organs"], ["Where:", "Walls of hollow organs: intestines, bladder, uterus, blood vessels"]], "pins": [{"n": 3, "tips": [], "x": 9.5, "y": 58}]}, {"stop": "muscle", "n": 4, "img": "mn", "name": "Striations", "mark": {"x": 44.5, "y": 25}, "arrow": {"x": 36.5, "y": 24.5}, "more": [{"x": 89, "y": 39.5, "arrow": {"x": 82.5, "y": 39.5}}], "rows": [["What:", "Light and dark **bands** across the fiber, made by contractile proteins lined up in rows"], ["Seen in:", "**Skeletal** and **cardiac** muscle. **Never smooth.**"], ["On the picture:", "Both 4s: one in skeletal muscle, one in cardiac muscle"]], "note": "Have students find the bands in both panels before moving on.", "pins": [{"n": 4, "tips": [{"x": 36.5, "y": 24.5}], "x": 44.5, "y": 25}, {"n": 4, "tips": [{"x": 82.5, "y": 39.5}], "x": 89, "y": 39.5}]}, {"stop": "muscle", "n": 5, "img": "mn", "name": "Nuclei of a skeletal muscle fiber", "mark": {"x": 44.5, "y": 17.5}, "arrow": {"x": 32.6, "y": 17.4}, "zoom": {"x": 26.6, "y": 27.7, "s": 2.4}, "rows": [["Look:", "**Many** flat nuclei per fiber, pushed to the **edge**, just under the cell membrane"], ["Compare:", "Cardiac and smooth muscle cells have **one** nucleus in the **center**"]], "pins": [{"n": 5, "tips": [{"x": 32.6, "y": 17.4}], "x": 44.5, "y": 17.5}]}, {"stop": "muscle", "n": 6, "img": "mn", "name": "Intercalated disc", "mark": {"x": 63.3, "y": 19.2}, "zoom": {"x": 75.8, "y": 27.7, "s": 2.4}, "rows": [["What:", "The dark line where **two cardiac cells join** end to end"], ["Made of:", "Desmosomes and gap junctions"], ["Job:", "Holds the cells together and lets the impulse spread from cell to cell"], ["Seen in:", "**Cardiac muscle only**"]], "note": "Her arrow on the slide points to this disc.", "pins": [{"n": 6, "tips": [], "x": 63.3, "y": 19.2}]}, {"stop": "muscle", "n": 7, "img": "mn", "name": "Nucleus of a smooth muscle cell", "mark": {"x": 44.5, "y": 66.5}, "arrow": {"x": 35.9, "y": 66.3}, "zoom": {"x": 26.5, "y": 75.8, "s": 2.4}, "rows": [["Look:", "**One**, **central**, long and **cigar-shaped**"], ["Tip:", "Each nucleus sits in the thick middle of its spindle-shaped cell"]], "pins": [{"n": 7, "tips": [{"x": 35.9, "y": 66.3}], "x": 44.5, "y": 66.5}]}, {"stop": "muscle", "kind": "notes", "img": "mn", "name": "Tell the three muscle tissues apart", "rows": [["Striated, many nuclei at the edge, voluntary:", "Skeletal"], ["Striated, branching, one central nucleus, intercalated discs:", "Cardiac"], ["No striations, spindle cells, one central nucleus:", "Smooth"]]}, {"stop": "nerve", "kind": "overview", "img": "mn", "name": "On this image", "marks": [{"n": 8, "name": "Nervous tissue"}, {"n": 9, "name": "Cell body of the neuron"}, {"n": 10, "name": "Nucleus with its nucleolus"}, {"n": 11, "name": "Dendrite"}, {"n": 12, "name": "Neuroglia (nuclei)"}], "pins": [{"n": 8, "tips": [], "x": 57.5, "y": 93}, {"n": 9, "tips": [{"x": 78.5, "y": 75}], "x": 93.5, "y": 77}, {"n": 10, "tips": [{"x": 76.3, "y": 72}], "x": 93.5, "y": 69.5}, {"n": 11, "tips": [{"x": 74, "y": 62.5}], "x": 57.5, "y": 63}, {"n": 12, "tips": [{"x": 83.5, "y": 71.6}], "x": 93.5, "y": 62}], "lead": "Here is everything we will name on this image. Find each number in your packet, then we take them one at a time."}, {"stop": "nerve", "n": 8, "img": "mn", "name": "Nervous tissue", "mark": {"x": 57.5, "y": 93}, "zoom": {"x": 75.5, "y": 75.8, "s": 2.4}, "rows": [["Look:", "**Large neurons** with long branching processes, surrounded by many **small glial nuclei**"], ["Two cell types:", "**Neurons** carry signals. **Neuroglia** support them."], ["Job:", "Detects change and carries electrical signals"], ["Where:", "Brain, spinal cord, nerves"]], "pins": [{"n": 8, "tips": [], "x": 57.5, "y": 93}]}, {"stop": "nerve", "n": 9, "img": "mn", "name": "Cell body of the neuron", "mark": {"x": 93.5, "y": 77}, "arrow": {"x": 78.5, "y": 75}, "zoom": {"x": 75.5, "y": 75.8, "s": 2.4}, "rows": [["What:", "The wide central part of the neuron (also called the soma)"], ["Holds:", "The **nucleus**"], ["Connects to:", "The dendrites and the axon both leave from it"]], "pins": [{"n": 9, "tips": [{"x": 78.5, "y": 75}], "x": 93.5, "y": 77}]}, {"stop": "nerve", "n": 10, "img": "mn", "name": "Nucleus with its nucleolus", "mark": {"x": 93.5, "y": 69.5}, "arrow": {"x": 76.3, "y": 72}, "zoom": {"x": 75.5, "y": 75.8, "s": 2.4}, "rows": [["Look:", "A large, pale, round **nucleus** with one dark dot inside, the **nucleolus**"], ["Tip:", "A visible nucleolus is a clue that you are looking at a neuron, not a glial cell"]], "pins": [{"n": 10, "tips": [{"x": 76.3, "y": 72}], "x": 93.5, "y": 69.5}]}, {"stop": "nerve", "n": 11, "img": "mn", "name": "Dendrite", "mark": {"x": 57.5, "y": 63}, "arrow": {"x": 74, "y": 62.5}, "zoom": {"x": 75.5, "y": 75.8, "s": 2.4}, "rows": [["Look:", "**Short, branching** processes coming off the cell body"], ["Direction:", "Carry signals **toward** the cell body"], ["How many:", "A multipolar neuron has **many** dendrites and **one** axon"]], "pins": [{"n": 11, "tips": [{"x": 74, "y": 62.5}], "x": 57.5, "y": 63}]}, {"stop": "nerve", "n": 12, "img": "mn", "name": "Neuroglia (nuclei)", "mark": {"x": 93.5, "y": 62}, "arrow": {"x": 83.5, "y": 71.6}, "zoom": {"x": 75.5, "y": 75.8, "s": 2.4}, "rows": [["Look:", "The many **small dark dots** around the neuron are glial nuclei"], ["Number:", "Much **smaller** and far **more numerous** than neurons"], ["Job:", "Support, protect and nourish neurons. They do **not** carry signals."]], "note": "The dots are glial nuclei; the glial cell bodies themselves barely show in this stain.", "pins": [{"n": 12, "tips": [{"x": 83.5, "y": 71.6}], "x": 93.5, "y": 62}]}, {"stop": "nerve", "kind": "notes", "img": "mn", "name": "Parts of a multipolar neuron", "rows": [["Cell body:", "Holds the nucleus with its prominent nucleolus"], ["Dendrites:", "Short branching processes that carry signals toward the cell body"], ["Axon hillock:", "The cone-shaped region where the axon leaves the cell body"], ["Axon:", "The single long process that carries signals away from the cell body; it can be up to about a meter long"], ["Axon terminals:", "The branched endings that pass the signal to the next cell"]]}, {"stop": "end", "kind": "outro", "img": "mn", "dumps": true, "name": "Check your brain dump sheets", "lead": "Compare each brain dump sheet with this packet. Add anything you missed in a second color.", "list": ["All 12 numbered boxes in your packet are filled in", "The lecture notes boxes are filled in", "Brain dump sheets 19 and 20 are drawn", "The questions at the end of the packet are answered"], "write": "Due Monday, February 1, before TBL 2. Bring your packet and brain dump sheets to class."}, {"stop": "end", "kind": "check", "img": "mn", "name": "What each sheet should show", "lead": "Tick each box only if it is on your sheet **and** in the right place.", "checks": [["Sheet 19: muscle tissue", ["Did you draw **skeletal** muscle as long parallel fibers with **striations** and **many nuclei at the edge**?", "Did you draw **cardiac** muscle as **branching** striated cells with **one central nucleus** and an **intercalated disc**?", "Did you draw **smooth** muscle as **spindle-shaped** cells with **no striations** and **one central nucleus**?", "Did you write **voluntary** or **involuntary** and one place for each?"]], ["Sheet 20: nervous tissue", ["Did you draw a **multipolar neuron** with a **cell body**, a **nucleus with a nucleolus**, **many dendrites** and **one axon**?", "Did you label the **axon hillock** and the **axon terminals**?", "Did you draw small **glial nuclei** around the neuron and label them **neuroglia**?", "Did you add arrows showing signals going **toward** the cell body in dendrites and **away** in the axon?"]]], "note": "Have students trade sheets and check a partner's with this list."}]}</script>
+<script>
+{
+const D=JSON.parse(document.getElementById('walk-data').textContent);
+const $=id=>document.getElementById(id);
+const stage=$('stage'),frame=$('frame'),img=$('img'),ring=$('ring'),band=$('band'),view=$('view'),over=$('over');
+let i=0,revealed=false,curImg=null;
+const reduce=()=>matchMedia('(prefers-reduced-motion: reduce)').matches||document.body.classList.contains('calm');
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const md=s=>esc(s).replace(/\*\*(.+?)\*\*/g,'<strong>$1</strong>');
+const stopIdx=id=>D.stops.findIndex(s=>s.id===id);
+
+// route
+$('route').innerHTML=D.stops.map((s,k)=>`<li><button type="button" data-stop="${esc(s.id)}"><span class="k">${k}</span>${esc(s.name)}</button></li>`).join('');
+$('route').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const k=D.steps.findIndex(s=>s.stop===b.dataset.stop);if(k>-1)go(k,true);});
+
+function sideFit(){const sd=document.querySelector('.side');if(innerWidth<=700){sd.style.height='';return;}
+  const top=sd.getBoundingClientRect().top+scrollY;sd.style.height=Math.max(380,innerHeight-Math.max(10,top-scrollY)-14)+'px';}
+addEventListener('scroll',sideFit,{passive:true});addEventListener('resize',sideFit);
+// Zoom the student controls: z = times the step's own view, cx/cy = image point (0 to 1) at the center.
+let Z={z:1,cx:null,cy:null},V=null;
+const clamp=(v,lo,hi)=>Math.min(hi,Math.max(lo,v)),MAXZ=6;
+function fit(){ sideFit(); // size the frame to the image, then place the numbers in stage pixels so they never grow
+  const s=D.steps[i],im=D.images[s.img],SW=stage.clientWidth,SH=stage.clientHeight,pins=s.pins||[];
+  // numbers with a "side" sit in a white strip beside the picture
+  const has=d=>pins.some(p=>p.side===d),gx=SW<480?42:62,gy=SW<480?42:54;
+  const L=has('left')?gx:0,R=has('right')?gx:0,T=has('top')?gy:0,B=has('bottom')?gy:0,W=SW-L-R,H=SH-T-B;
+  Object.assign(view.style,{left:L+'px',top:T+'px',width:W+'px',height:H+'px'});
+  const ar=im[1]/im[2];let w=W,h=W/ar;if(h>H){h=H;w=H*ar;}
+  frame.style.width=w+'px';frame.style.height=h+'px';
+  const base=s.zoom?s.zoom.s:1,sc=base*Z.z;
+  const cx=Z.cx??(s.zoom?s.zoom.x/100:.5),cy=Z.cy??(s.zoom?s.zoom.y/100:.5);
+  const place=(c,size,box)=>size*sc<=box?(box-size*sc)/2:clamp(box/2-c*size*sc,box-size*sc,0);
+  const tx=place(cx,w,W),ty=place(cy,h,H);
+  frame.style.transform=`translate(${tx}px,${ty}px) scale(${sc})`;
+  V={w,h,W,H,L,T,sc,tx,ty};
+  if(s.ring){ring.hidden=false;const r=s.ring.r/100*w*2;Object.assign(ring.style,{left:s.ring.x+'%',top:s.ring.y+'%',width:r+'px',height:r+'px'});}else ring.hidden=true;
+  if(s.band){band.hidden=false;Object.assign(band.style,{left:s.band.x+'%',top:s.band.y+'%',width:s.band.w+'%',height:s.band.h+'%'});}else band.hidden=true;
+  const px=x=>L+tx+x/100*w*sc,py=y=>T+ty+y/100*h*sc,shown=(x,y)=>x>=L-1&&x<=L+W+1&&y>=T-1&&y<=T+H+1;
+  const P=pins.map(p=>({...p,t:(p.tips||[]).map(q=>[px(q.x),py(q.y)])}));
+  const x0=L+Math.max(0,tx),x1=L+Math.min(W,tx+w*sc),y0=T+Math.max(0,ty),y1=T+Math.min(H,ty+h*sc);
+  for(const d of ['left','right','top','bottom']){ // line up beside the tips, at least 38 px apart
+    const g=P.filter(p=>p.side===d),v=d==='left'||d==='right',max=v?SH:SW,k=v?1:0;if(!g.length)continue;
+    g.forEach(p=>p.c=clamp(p.t.reduce((a,q)=>a+q[k],0)/p.t.length,18,max-18));g.sort((a,b)=>a.c-b.c);
+    for(let j=1;j<g.length;j++)g[j].c=Math.max(g[j].c,g[j-1].c+38);
+    let lim=max-18;for(let j=g.length-1;j>=0;j--){g[j].c=Math.min(g[j].c,lim);lim=g[j].c-38;}
+    g.forEach(p=>{if(v){p.y=p.c;p.x=d==='left'?Math.max(18,x0-gx/2):Math.min(SW-18,x1+gx/2);}else{p.x=p.c;p.y=d==='top'?Math.max(18,y0-gy/2):Math.min(SH-18,y1+gy/2);}});
+  }
+  P.filter(p=>!p.side).forEach(p=>{let x=px(p.x),y=py(p.y);
+    x=clamp(x,L+tx+15,L+tx+w*sc-15);y=clamp(y,T+ty+15,T+ty+h*sc-15);
+    if(Z.z===1){x=clamp(x,L+15,L+W-15);y=clamp(y,T+15,T+H-15);}
+    p.x=x;p.y=y;p.off=!shown(x,y);});
+  let lines='';
+  P.forEach(p=>{if(!p.off)p.t.forEach(q=>{if(!shown(q[0],q[1]))return;const a=Math.atan2(q[1]-p.y,q[0]-p.x),c=Math.cos(a),n=Math.sin(a),e=[q[0]-9*c,q[1]-9*n];
+    const dd=`M${p.x+17*c} ${p.y+17*n}L${e[0]} ${e[1]}`,hd=`M${q[0]} ${q[1]}L${q[0]-13*c+5.5*n} ${q[1]-13*n-5.5*c}L${q[0]-13*c-5.5*n} ${q[1]-13*n+5.5*c}Z`;
+    lines+=`<path d="${dd}" stroke="#fff" stroke-width="5.5"/><path d="${hd}" fill="#1B1B1D" stroke="#fff" stroke-width="3.5" paint-order="stroke"/><path d="${dd}" stroke="#1B1B1D" stroke-width="2.4"/>`;});});
+  over.innerHTML=`<svg aria-hidden="true">${lines}</svg>`+P.filter(p=>!p.off).map(p=>`<span class="mark" style="left:${p.x}px;top:${p.y}px">${p.n}</span>`).join('');
+  stage.classList.toggle('zoomed',Z.z>1);
+  $('zin').disabled=Z.z>=MAXZ;$('zout').disabled=$('zfit').disabled=Z.z<=1;$('zlvl').textContent=Math.round(Z.z*100)+'%';
+}
+function center(){return {x:(V.W/2-V.tx)/(V.w*V.sc),y:(V.H/2-V.ty)/(V.h*V.sc)};}
+function zoomTo(z,p,keep){ // p = image point; keep = stage spot that should stay under the pointer
+  z=clamp(z,1,MAXZ);frame.classList.toggle('still',!!keep);
+  if(z===1){Z={z:1,cx:null,cy:null};fit();return;}
+  if(!p){const s=D.steps[i],q=(s.pins||[]).flatMap(m=>m.tips||[]);
+    p=Z.z>1?center():s.kind!=='overview'&&q.length?{x:q[0].x/100,y:q[0].y/100}:s.ring?{x:s.ring.x/100,y:s.ring.y/100}:center();}
+  const base=V.sc/Z.z;Z.z=z;
+  if(keep){Z.cx=p.x+(V.W/2-keep.x)/(V.w*base*z);Z.cy=p.y+(V.H/2-keep.y)/(V.h*base*z);}else{Z.cx=p.x;Z.cy=p.y;}
+  fit();const c=center();Z.cx=c.x;Z.cy=c.y;
+}
+function pan(dx,dy,still){if(Z.z<=1)return;frame.classList.toggle('still',!!still);const c=center();Z.cx=c.x+dx/(V.w*V.sc);Z.cy=c.y+dy/(V.h*V.sc);fit();const d=center();Z.cx=d.x;Z.cy=d.y;}
+const spot=e=>{const r=stage.getBoundingClientRect(),x=e.clientX-r.left-stage.clientLeft-V.L,y=e.clientY-r.top-stage.clientTop-V.T;return {x,y,p:{x:(x-V.tx)/(V.w*V.sc),y:(y-V.ty)/(V.h*V.sc)}};};
+$('zin').addEventListener('click',()=>zoomTo(Z.z*1.5));
+$('zout').addEventListener('click',()=>zoomTo(Z.z/1.5<1.05?1:Z.z/1.5));
+$('zfit').addEventListener('click',()=>{zoomTo(1);$('zin').focus();});
+stage.addEventListener('wheel',e=>{if(!e.ctrlKey&&!e.metaKey)return;e.preventDefault();const q=spot(e);zoomTo(Z.z*Math.exp(-e.deltaY/200),q.p,q);},{passive:false});
+{const pt=new Map();let moved=0,pinch=null;
+stage.addEventListener('pointerdown',e=>{if(e.button)return;pt.set(e.pointerId,e);if(pt.size===1){moved=0;pinch=null;}stage.setPointerCapture(e.pointerId);});
+stage.addEventListener('pointermove',e=>{const o=pt.get(e.pointerId);if(!o)return;const dx=e.clientX-o.clientX,dy=e.clientY-o.clientY;pt.set(e.pointerId,e);
+  if(pt.size===2){const [a,b]=[...pt.values()],d=Math.hypot(a.clientX-b.clientX,a.clientY-b.clientY);moved=99;const q=spot({clientX:(a.clientX+b.clientX)/2,clientY:(a.clientY+b.clientY)/2});if(pinch)zoomTo(Z.z*d/pinch,q.p,q);pinch=d;return;}
+  moved+=Math.abs(dx)+Math.abs(dy);if(moved>5&&Z.z>1){stage.classList.add('dragging');pan(-dx,-dy,true);}});
+const up=e=>{if(!pt.delete(e.pointerId))return;stage.classList.remove('dragging');pinch=null;
+  if(e.type==='pointerup'&&moved<=5&&!pt.size){const q=spot(e);if(q.p.x>=0&&q.p.x<=1&&q.p.y>=0&&q.p.y<=1)zoomTo(Z.z>1?Z.z:2,q.p);}};
+stage.addEventListener('pointerup',up);stage.addEventListener('pointercancel',up);}
+
+function card(){
+  const s=D.steps[i],st=D.stops[stopIdx(s.stop)],hide=$('practice').checked&&s.n&&!revealed;
+  let h=`<p class="stopname">Stop ${stopIdx(s.stop)} &middot; ${esc(st.name)}</p><div class="head">`;
+  if(s.n)h+=`<span class="num" aria-label="Packet box ${s.n}">${s.n}</span>`;
+  h+= hide?`<h2 id="cardtitle">Name number ${s.n}</h2>`:`<h2 id="cardtitle">${esc(s.name)}</h2>`;
+  h+='</div>';
+  if(hide){h+=`<p class="lead">Say it or write it first, then check.</p><button type="button" class="reveal" id="reveal">Show the name and facts</button>`;}
+  else{
+    if(s.kind==='notes')h+='<p class="fromlec">Know this for lecture. You do not need to identify it in lab.</p>';
+    if(s.lead)h+=`<p class="lead">${md(s.lead)}</p>`;
+    if(s.list)h+='<ul>'+s.list.map(x=>`<li>${md(x)}</li>`).join('')+'</ul>';
+    if(s.checks)h+=s.checks.map((g,gi)=>`<fieldset class="chk"><legend>${esc(g[0])}</legend>`+g[1].map((c,ci)=>`<label for="c${gi}-${ci}"><input type="checkbox" id="c${gi}-${ci}"><span>${md(c)}</span></label>`).join('')+'</fieldset>').join('')+'<p class="write" id="chkcount" aria-live="polite"></p>';
+    if(s.marks)h+='<dl>'+s.marks.filter((m,k,a)=>a.findIndex(x=>x.n===m.n)===k).map(m=>`<dt>${m.n}</dt><dd>${$('practice').checked?'Name it':esc(m.name)}</dd>`).join('')+'</dl>';
+    if(s.rows)h+='<dl>'+s.rows.map(r=>`<dt>${md(r[0])}</dt><dd>${md(r[1])}</dd>`).join('')+'</dl>';
+    if(s.n)h+=`<p class="write">Write it in packet box ${s.n}.</p>`;
+    if(s.kind==='notes')h+='<p class="write">Write it under Lecture notes in your packet.</p>';
+    if(s.write)h+=`<p class="write">${md(s.write)}</p>`;
+  }
+  if(s.note)h+=`<p class="tnote"><b>Teaching note.</b> ${md(s.note)}</p>`;
+  $('card').innerHTML=h;
+  if(s.checks){const all=[...document.querySelectorAll('.chk input')],upd=()=>{const n=all.filter(x=>x.checked).length;$('chkcount').textContent=`${n} of ${all.length} checked.`+(n===all.length?' Nice work.':' Add anything missing in a second color.');};all.forEach(x=>x.addEventListener('change',upd));upd();}
+  const rv=$('reveal');if(rv)rv.addEventListener('click',()=>{revealed=true;card();$('cardtitle').focus();});
+}
+
+function go(k,focusCard){
+  if(k<0||k>=D.steps.length)return;
+  const prev=D.steps[i];i=k;revealed=false;Z={z:1,cx:null,cy:null};frame.classList.remove('still');const s=D.steps[i],im=D.images[s.img];
+  if(curImg!==s.img){
+    const swap=()=>{img.src=D.dir+'/'+im[0];img.alt=im[3];curImg=s.img;frame.classList.add('still');fit();frame.style.opacity=1;over.style.opacity=1;};
+    if(curImg&&!reduce()){frame.style.opacity=0;over.style.opacity=0;setTimeout(swap,300);}else swap();
+  } else {const was=V&&V.sc;fit();if(!reduce()&&was!==V.sc){over.style.opacity=0;setTimeout(()=>{over.style.opacity=1;},650);}}
+  card();
+  $('back').disabled=i===0;$('next').textContent=i===D.steps.length-1?'Back to start':'Next';
+  $('count').textContent=`Step ${i+1} of ${D.steps.length}`;
+  $('barfill').style.width=((i+1)/D.steps.length*100)+'%';
+  const cur=stopIdx(s.stop);
+  document.querySelectorAll('#route button').forEach((b,k2)=>{if(k2===cur)b.setAttribute('aria-current','step');else b.removeAttribute('aria-current');b.classList.toggle('done',k2<cur);});
+  if(location.hash!=='#'+(i+1))history.replaceState(null,'','#'+(i+1));
+  if(focusCard)$('cardtitle').focus();
+}
+
+$('next').addEventListener('click',()=>go(i===D.steps.length-1?0:i+1));
+$('back').addEventListener('click',()=>go(i-1));
+$('practice').addEventListener('change',()=>{revealed=false;card();});
+$('teach').addEventListener('change',e=>document.body.classList.toggle('teach',e.target.checked));
+document.addEventListener('keydown',e=>{
+  if(e.target.matches('input,textarea,select'))return;
+  if(e.ctrlKey||e.metaKey||e.altKey)return;
+  if(e.key==='+'||e.key==='='){e.preventDefault();zoomTo(Z.z*1.5);return;}
+  if(e.key==='-'){e.preventDefault();zoomTo(Z.z/1.5<1.05?1:Z.z/1.5);return;}
+  if(e.key==='0'){e.preventDefault();zoomTo(1);return;}
+  if(document.activeElement===stage&&Z.z>1&&e.key.startsWith('Arrow')){e.preventDefault();pan({ArrowLeft:-80,ArrowRight:80}[e.key]||0,{ArrowUp:-80,ArrowDown:80}[e.key]||0);return;}
+  if(e.key==='ArrowRight'||e.key==='PageDown'){e.preventDefault();go(i+1);}
+  else if(e.key==='ArrowLeft'||e.key==='PageUp'){e.preventDefault();go(i-1);}
+});
+new ResizeObserver(()=>fit()).observe(stage);
+addEventListener('hashchange',()=>{const n=parseInt(location.hash.slice(1),10);if(n>0&&n<=D.steps.length&&n-1!==i)go(n-1);});
+const h=parseInt(location.hash.slice(1),10);
+go(h>0&&h<=D.steps.length?h-1:0);
+}
+</script>
+<script>
+{const k='bio004-calm',c=document.getElementById('calm');let on=false;try{on=localStorage.getItem(k)==='1';}catch(e){}
+const set=v=>{document.body.classList.toggle('calm',v);c.checked=v;try{localStorage.setItem(k,v?'1':'0');}catch(e){}};set(on);c.addEventListener('change',()=>set(c.checked));}
+</script>
+<script>
+(function(){var ID='walk-l04-muscle-nervous';function s(){try{parent.postMessage({type:'resize',id:ID,height:document.documentElement.scrollHeight},'*');}catch(e){}}
+window.addEventListener('load',s);window.addEventListener('resize',s);if(window.ResizeObserver)new ResizeObserver(s).observe(document.body);})();
+</script>
+</body>
+</html>
