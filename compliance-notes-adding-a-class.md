@@ -12,6 +12,7 @@ Target: WCAG 2.2 AA, with AAA contrast for text.
 
 | Criterion | Status |
 |---|---|
+| 1.1.1 Non-text content | Met. The photo has a text description. |
 | 1.3.1 Info and relationships | Met. One h1, ordered h2 and h3 headings, real lists, labeled sections. |
 | 1.4.3 / 1.4.6 Contrast | Met at AAA. See audit below. |
 | 1.4.10 Reflow | Met. No sideways scrolling at 320 px wide. |
