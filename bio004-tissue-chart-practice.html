@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tissue Chart Practice &middot; BIO 004 Human Anatomy &middot; Spring 2027</title>
+<meta name="description" content="The interactive tissue chart: pictures from the Loops slides with what it looks like, location, function, and special structures. Hide a column, recall, then reveal.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Outfit:wght@200;300&family=Plus+Jakarta+Sans:wght@200;300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* ============================================================
+   TISSUE CHART PRACTICE
+   The interactive twin of Study Protocol Steps 1 and 2. Students
+   BUILD their own chart first, on paper; this page is the drill
+   afterwards. Pick what to hide (names, looks, locations,
+   functions, special structures), recall, then reveal cell by
+   cell. The Looks column also takes their own typed description
+   before the reveal, so they produce before they compare.
+   Pictures come straight from the Loops tissues slides.
+   ============================================================ */
+  :root{
+    --navy:#141416; --maroon:#8B3A2E; --tint:#F4F4F5;
+    --gold:#D9BC82; --line:#E5E5E7; --page:#FFFFFF; --card:#FFFFFF;
+    --f:'Plus Jakarta Sans',system-ui,sans-serif;
+    --fe:'Plus Jakarta Sans',system-ui,sans-serif;
+  }
+  *{box-sizing:border-box}
+  [hidden]{display:none !important}
+  html,body{margin:0}
+  body{background:var(--page);color:var(--navy);font-family:var(--f);line-height:1.5;font-size:16px}
+  .skip{position:absolute;left:-9999px}
+  .skip:focus{left:12px;top:12px;background:var(--card);padding:10px 14px;border-radius:6px;z-index:20;outline:3px solid var(--navy)}
+  .wrap{max-width:1220px;margin:0 auto;padding:30px 20px 80px}
+  .hero{max-width:900px}
+  .logo-figures{display:flex;gap:8px;align-items:flex-end;margin:0 0 16px}
+  .logo-figures svg{width:32px;height:auto}
+  .course-line{font-family:var(--fe);font-size:12px;font-weight:700;letter-spacing:.14em;
+    text-transform:uppercase;color:var(--maroon);margin:0 0 8px}
+  h1{font-size:clamp(27px,4.6vw,38px);font-weight:800;letter-spacing:-.02em;margin:0;line-height:1.08}
+  .hero .sub{margin:8px 0 0;font-size:17px;color:#4A4A4F;max-width:60ch}
+  .callout{margin:18px 0 0;background:var(--card);border:1px solid var(--line);
+    border-radius:12px;padding:14px 18px;font-size:15px;max-width:76ch;
+    box-shadow:0 1px 3px rgba(27,27,29,.10)}
+  .callout b{color:var(--maroon)}
+
+  .bar{position:sticky;top:10px;z-index:10;margin-top:22px;
+    background:var(--card);border:1px solid var(--line);border-radius:16px;
+    padding:12px 18px;display:flex;flex-wrap:wrap;gap:10px 26px;align-items:center;
+    box-shadow:0 6px 18px -10px rgba(27,27,29,.25);font-size:14px}
+
+  /* the mode switch */
+  .switch{display:inline-flex;align-items:center;gap:10px;cursor:pointer;font-weight:800;font-size:14px}
+  .switch input{position:absolute;opacity:0;width:1px;height:1px}
+  .sw-track{width:46px;height:26px;border-radius:999px;background:var(--navy);position:relative;
+    flex:none;transition:background 180ms ease}
+  .sw-knob{position:absolute;top:3px;left:3px;width:20px;height:20px;border-radius:50%;background:#fff;
+    transition:transform 180ms ease}
+  .switch input:checked ~ .sw-track .sw-knob{transform:translateX(20px)}
+  .switch input:focus-visible ~ .sw-track{outline:3px solid var(--maroon);outline-offset:2px}
+  .sw-side{color:#6E6E73}
+  .switch input:not(:checked) ~ .sw-track ~ .sw-side, .switch #swChart{color:#6E6E73}
+  .switch:has(input:not(:checked)) #swChart{color:var(--navy)}
+  .switch:has(input:checked) #swFocus{color:var(--navy)}
+  .switch:has(input:not(:checked)) #swRead{color:var(--navy)}
+  .switch:has(input:checked) #swRecall{color:var(--navy)}
+  @media (prefers-reduced-motion:reduce){ .sw-track,.sw-knob{transition:none} }
+
+  /* the family dropdown */
+  .famsel{display:inline-flex;align-items:center;gap:8px;font-weight:800;font-size:14px}
+  .famsel select{font:700 14px var(--f);color:var(--navy);background:var(--card);
+    border:1px solid var(--line);border-radius:8px;padding:7px 10px;cursor:pointer}
+  .famsel select:hover{border-color:var(--gold)}
+
+  /* hide-and-recall checkboxes */
+  .hides{border:0;margin:0;padding:0;display:inline-flex;flex-wrap:wrap;gap:6px 16px;align-items:center}
+  .hides legend{float:left;padding:0;margin-right:4px;font-weight:800;font-size:14px}
+  .hides label{display:inline-flex;align-items:center;gap:6px;font-size:13.5px;font-weight:600;cursor:pointer}
+  .hides input{width:16px;height:16px;accent-color:var(--navy);cursor:pointer}
+
+  /* the two quiet actions */
+  .acts{display:inline-flex;align-items:center;gap:8px;color:#B4B4B9}
+  .txt{font:700 13.5px var(--f);color:var(--maroon);background:none;border:0;cursor:pointer;
+    padding:4px 2px;text-decoration:underline;text-underline-offset:3px}
+  .txt:hover{color:var(--navy)}
+
+  a:focus-visible,button:focus-visible,textarea:focus-visible{outline:3px solid var(--maroon);outline-offset:2px}
+  #pnote{position:absolute;left:-9999px}
+
+  .tblwrap{overflow-x:auto;margin-top:18px;border:1px solid var(--line);border-radius:16px;background:var(--card);
+    box-shadow:0 1px 3px rgba(27,27,29,.10)}
+  table{border-collapse:collapse;width:100%;min-width:1080px}
+  caption{text-align:left;padding:14px 16px 4px;font-weight:800;font-size:15px}
+  th{font-family:var(--fe);font-size:11.5px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;
+    color:var(--maroon);text-align:left;padding:12px 12px 8px;border-bottom:1px solid var(--line);background:var(--card)}
+  td{padding:14px 12px;border-bottom:1px solid var(--line);vertical-align:top;font-size:14.5px;line-height:1.55}
+  tr:last-child td{border-bottom:0}
+  tr[data-fam]{background:var(--card)}
+  tr[data-fam]:hover td{background:#FFFFFF}
+  .fam-row td{font-family:var(--fe);font-size:12px;font-weight:700;letter-spacing:.14em;
+    text-transform:uppercase;color:var(--maroon);background:var(--card);padding:18px 12px 6px}
+  td.pic{width:190px}
+  td.pic img{width:176px;height:auto;border-radius:10px;border:1px solid var(--line);display:block;
+    box-shadow:0 1px 3px rgba(27,27,29,.12)}
+  td.name b{font-size:15.5px}
+  .cw .ans{display:block}
+  .cw .veil, .cw .desc{display:none}
+  /* practicing: the veil replaces the answer until opened */
+  .cw.practice .ans{display:none}
+  .cw.practice .veil{display:inline-block;font:700 13px var(--f);cursor:pointer;
+    border:1.5px dashed var(--maroon);color:var(--maroon);background:var(--card);
+    border-radius:9px;padding:8px 14px}
+  .cw.practice .veil:hover{border-color:var(--gold);border-style:solid}
+  .cw.practice .desc{display:block;width:100%;min-height:52px;margin:0 0 8px;font:inherit;font-size:13.5px;
+    border:1px solid var(--line);border-radius:8px;padding:8px;resize:vertical;background:#fff;color:var(--navy)}
+  .cw.practice.open .ans{display:block;border:1px solid var(--gold);border-radius:8px;padding:8px 10px;cursor:pointer}
+  .cw.practice.open .veil{display:none}
+  .rehide-hint{font-size:11.5px;color:#4A4A4F;display:none}
+  .cw.practice.open .rehide-hint{display:block;margin-top:4px}
+  td.pic .cw.practice .veil{width:176px;height:120px}
+  .sp b{color:var(--maroon)}
+  /* ---- one at a time: big picture left, the chart's answers right ---- */
+  .focus{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:22px;margin-top:18px;align-items:start}
+  @media (max-width:900px){ .focus{grid-template-columns:1fr} }
+  .f-img{position:sticky;top:74px}
+  @media (max-width:900px){ .f-img{position:static} }
+  .f-img img{width:100%;height:auto;max-height:68vh;object-fit:contain;background:#fff;
+    border:1px solid var(--line);border-radius:16px;box-shadow:0 14px 34px -18px rgba(27,27,29,.35)}
+  .f-nav{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+  .chip{font:700 13px var(--f);cursor:pointer;padding:8px 15px;border-radius:999px;
+    border:1px solid var(--navy);background:var(--card);color:var(--navy)}
+  .chip:hover{border-color:var(--gold)}
+  .chip.ghost{border-style:dashed;color:#4A4A4F;border-color:#B4B4B9}
+  .chip.ghost:hover{border-style:solid;border-color:var(--gold);color:var(--navy)}
+  .f-count{font-family:var(--fe);font-size:12px;font-weight:700;letter-spacing:.1em;
+    text-transform:uppercase;color:var(--maroon);margin:0 0 10px}
+  .f-card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:13px 16px;margin-bottom:10px;
+    box-shadow:0 1px 3px rgba(27,27,29,.08)}
+  .f-card .k{font-family:var(--fe);font-size:11px;font-weight:700;letter-spacing:.1em;
+    text-transform:uppercase;color:var(--maroon);display:block;margin-bottom:6px}
+  #fRevealAll{margin-top:4px}
+  .chip.gold{background:var(--gold);border-color:var(--gold);color:var(--navy);font-weight:800}
+  .chip.gold:hover{border-color:var(--navy)}
+  @media print{
+    .bar,.skip{display:none}
+    .cw .ans{display:block !important}.cw .veil,.cw .desc{display:none !important}
+    .tblwrap{overflow:visible;border:0}
+  }
+  footer.foot{border-top:1px solid var(--line);margin-top:34px;padding-top:14px;font-size:13.5px}
+  /* click a slide to enlarge it; click again (or Esc) to put it back */
+  td.pic .cw:not(.practice) img, .f-img img{cursor:zoom-in}
+  .lightbox{position:fixed;inset:0;z-index:200;background:rgba(20,20,22,.9);display:none;
+    align-items:center;justify-content:center;padding:22px;cursor:zoom-out}
+  .lightbox.on{display:flex}
+  .lightbox img{max-width:94vw;max-height:92vh;width:auto;height:auto;border-radius:10px;background:#fff;
+    box-shadow:0 40px 90px -30px rgba(0,0,0,.8)}
+  .lb-close{position:fixed;top:16px;right:16px;width:46px;height:46px;border-radius:50%;cursor:pointer;
+    background:none;border:1.5px solid rgba(244,244,245,.5);color:#F4F4F5;font-size:18px;line-height:1;
+    display:flex;align-items:center;justify-content:center}
+  .lb-close:hover{border-color:var(--gold);color:#fff}
+  .lb-close:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+</style>
+
+<style id="ls-brand">@font-face{font-family:"Plain Digits";font-weight:100 599;size-adjust:94%;unicode-range:U+30-39;src:url(fonts/plain-digits-400.ttf) format("truetype")}@font-face{font-family:"Plain Digits";font-weight:600 900;size-adjust:94%;unicode-range:U+30-39;src:url(fonts/plain-digits-700.ttf) format("truetype")}/* Launch Studio brand, Dec 21 picks: Outfit thin accent, Atkinson Hyperlegible body, white pages, Calm mode. No italics anywhere. */html,body{background:#FFFFFF!important}em,cite,dfn,address,var{font-style:normal}em{font-weight:700}h1{font-weight:800!important;letter-spacing:-.03em!important}h2{font-weight:700!important;letter-spacing:-.02em}body,body *:not(h1,h2,h3,h4,h5,h6,:is(h1,h2,h3,h4,h5,h6) *,code,pre,kbd,.ls-acc){font-family:"Plain Digits","Atkinson Hyperlegible",Verdana,system-ui,sans-serif!important}.ls-acc{font-family:"Outfit",system-ui,sans-serif!important;font-weight:200!important;letter-spacing:-.01em!important;color:#8B3A2E}#ls-calm-bar{display:flex;justify-content:flex-end;padding:6px 14px 0;background:#FFFFFF}#ls-calm{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:6px 12px;background:#FFFFFF;color:#1B1B1D;border:1px solid #1B1B1D;border-radius:0;font:700 14px/1.2 "Atkinson Hyperlegible",Verdana,sans-serif;cursor:pointer}#ls-calm:hover{background:#1B1B1D;color:#FFFFFF}#ls-calm:focus-visible{outline:3px solid #8B3A2E;outline-offset:3px}#ls-calm[aria-pressed="true"]{background:#8B3A2E;border-color:#8B3A2E;color:#FFFFFF}html.ls-calm *,html.ls-calm *::before,html.ls-calm *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}html.ls-calm body p,html.ls-calm body li,html.ls-calm body td,html.ls-calm body dd,html.ls-calm body label,html.ls-calm body blockquote{line-height:1.9!important;letter-spacing:.012em!important;word-spacing:.08em!important}html.ls-calm .ls-optional{display:none!important}@media print{#ls-calm-bar{display:none!important}}</style><script id="ls-calm-init">try{if(localStorage.getItem("ls-calm")==="1")document.documentElement.classList.add("ls-calm")}catch(e){}</script>
+</head>
+<body data-no-reading-mode>
+<a class="skip" href="#chart">Skip to the chart</a>
+<div id="ls-calm-bar"><button type="button" id="ls-calm" aria-pressed="false">Calm mode: Off</button></div><script id="ls-calm-js">(function(){var b=document.getElementById("ls-calm"),h=document.documentElement;function set(on){h.classList.toggle("ls-calm",on);b.setAttribute("aria-pressed",on?"true":"false");b.textContent="Calm mode: "+(on?"On":"Off");try{localStorage.setItem("ls-calm",on?"1":"0")}catch(e){}document.querySelectorAll("video[autoplay]").forEach(function(v){if(on)v.pause()});}set(h.classList.contains("ls-calm"));b.addEventListener("click",function(){set(!h.classList.contains("ls-calm"))});})();</script>
+<div class="wrap">
+  <header class="hero">
+    <div class="logo-figures" aria-hidden="true">
+      <svg viewBox="0 0 40 52" aria-hidden="true"><circle cx="20" cy="12" r="9" fill="#141416" stroke="#FFFFFF" stroke-width="2.4"/><path d="M20 19 C9 19 6 32 6 48 L34 48 C34 32 31 19 20 19 Z" fill="#141416" stroke="#FFFFFF" stroke-width="2.4"/></svg>
+      <svg viewBox="0 0 40 52" aria-hidden="true"><circle cx="20" cy="12" r="9" fill="#8B3A2E"/><path d="M20 19 C9 19 6 32 6 48 L34 48 C34 32 31 19 20 19 Z" fill="#8B3A2E"/></svg>
+      <svg viewBox="0 0 40 52" aria-hidden="true"><circle cx="20" cy="12" r="9" fill="#D9BC82"/><path d="M20 19 C9 19 6 32 6 48 L34 48 C34 32 31 19 20 19 Z" fill="#D9BC82"/></svg>
+    </div>
+    <p class="course-line">BIO 004 &middot; Human Anatomy &middot; Spring 2027</p>
+    <h1>Tissue Chart Practice</h1>
+    <p class="sub">Every lab tissue, its picture, and everything an exam can ask, behind reveal boxes.</p>
+    <div class="callout">
+      <b>Build your own chart first.</b> Steps 1 and 2 of the Study Protocol, on paper, are where the
+      learning happens. This page is the drill for after: hide a column, say the answer out loud or
+      type your description, then reveal and check yourself. Same pictures as the lab slides.
+    </div>
+  </header>
+
+  <div class="bar">
+    <label class="switch" for="modeSwitch">
+      <span class="sw-side" id="swChart">Whole chart</span>
+      <input type="checkbox" id="modeSwitch" role="switch" aria-label="Switch between the whole chart and one tissue at a time">
+      <span class="sw-track" aria-hidden="true"><span class="sw-knob"></span></span>
+      <span class="sw-side" id="swFocus">One at a time</span>
+    </label>
+
+    <label class="famsel">Show
+      <select id="famSel">
+        <option value="all">All tissues</option>
+        <option value="ep">Epithelial</option>
+        <option value="ct">Connective</option>
+        <option value="mn">Muscle and nervous</option>
+      </select>
+    </label>
+
+    <fieldset class="hides">
+      <legend>Include</legend>
+      <label><input type="checkbox" data-col="pic" checked> Pictures</label>
+      <label><input type="checkbox" data-col="name" checked> Names</label>
+      <label><input type="checkbox" data-col="fam" checked> Tissue types</label>
+      <label><input type="checkbox" data-col="look" checked> Looks</label>
+      <label><input type="checkbox" data-col="loc" checked> Locations</label>
+      <label><input type="checkbox" data-col="func" checked> Functions</label>
+      <label><input type="checkbox" data-col="sp" checked> Special structures</label>
+    </fieldset>
+
+    <label class="switch chartonly" for="practiceSwitch">
+      <span class="sw-side" id="swRead">Read</span>
+      <input type="checkbox" id="practiceSwitch" role="switch" aria-label="Turn recall practice on: included fields hide behind reveal boxes">
+      <span class="sw-track" aria-hidden="true"><span class="sw-knob"></span></span>
+      <span class="sw-side" id="swRecall">Recall</span>
+    </label>
+
+    <span class="acts chartonly">
+      <button type="button" class="txt" id="shuffleBtn">Shuffle</button>
+      <span aria-hidden="true">&middot;</span>
+      <button type="button" class="txt" id="resetBtn">Show everything</button>
+    </span>
+  </div>
+  <p id="pnote" aria-live="polite"></p>
+
+  <div class="focus" id="focusView" hidden>
+    <div class="f-img">
+      <img id="fImg" src="" alt="" tabindex="0" role="button">
+      <div class="f-nav">
+        <button type="button" class="chip gold" id="fRandom">Random tissue</button>
+        <button type="button" class="chip ghost" id="fPrev">&#8592; Previous</button>
+        <button type="button" class="chip ghost" id="fNext">Next &#8594;</button>
+      </div>
+    </div>
+    <div class="f-panel">
+      <p class="f-count" id="fCount"></p>
+      <div id="fCards"></div>
+      <button type="button" class="chip" id="fRevealAll">Reveal everything on this one</button>
+    </div>
+  </div>
+
+  <div class="tblwrap" id="chart">
+    <table>
+      <caption>One row per tissue. Simple squamous appears twice on purpose: it looks different in the
+      alveoli than in Bowman&#39;s capsule, and the lab exam can show either.</caption>
+      <thead><tr>
+        <th scope="col" data-col="pic">Picture</th><th scope="col" data-col="name">Tissue</th><th scope="col" data-col="fam">Tissue type</th><th scope="col" data-col="look">What it looks like</th>
+        <th scope="col" data-col="loc">Location</th><th scope="col" data-col="func">Function</th><th scope="col" data-col="sp">Special structures</th>
+      </tr></thead>
+      <tbody id="tbody"></tbody>
+    </table>
+  </div>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Enlarged slide">
+    <button type="button" class="lb-close" id="lbClose" aria-label="Close the enlarged slide">&#10005;</button>
+    <img id="lbImg" src="" alt="">
+  </div>
+
+  <footer class="foot">
+    <p>BIO 004 Human Anatomy &middot; Spring 2027 &middot; Solano Community College<br>Dr. Sharilyn Rennie</p>
+  </footer>
+</div>
+
+<script>
+(function () {
+  'use strict';
+  var IMG = 'https://drsrennie-stack.github.io/loops/images/tissues/';
+  function f(n){ return IMG + 's' + (n < 10 ? '0' + n : n) + '.jpg'; }
+  function esc(s){ return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
+
+  /* One row per tissue. sp entries: [structure, what it does]. */
+  var FAMS = { ep:'Epithelial tissue', ct:'Connective tissue', mn:'Muscle and nervous tissue' };
+  var ROWS = [
+    { fam:'ep', img:16, name:'Simple Squamous Epithelium',
+      look:'Very thin flat cells in a single layer. Air sac walls look like thin lace, with flattened nuclei that bulge like fried eggs.',
+      loc:'Alveoli of the lungs', func:'Gas exchange by diffusion',
+      sp:[['Thin single layer','So thin that gases cross easily']] },
+    { fam:'ep', img:8, name:'Simple Squamous Epithelium',
+      look:'A single flat layer wrapping the glomerulus as a thin capsule; a rim of flattened nuclei around the capillary tuft.',
+      loc:'Bowman&#39;s capsule of the kidney', func:'Filtration',
+      sp:[['Parietal layer of the renal corpuscle','Forms the capsule around the glomerulus']] },
+    { fam:'ep', img:12, name:'Simple Cuboidal Epithelium',
+      look:'One layer of square cells with large round central nuclei, often forming rings around a tube.',
+      loc:'Renal tubules of the kidney; glands', func:'Absorption and secretion',
+      sp:[['Round central nucleus','The giveaway when you compare it to squamous or columnar']] },
+    { fam:'ep', img:22, name:'Simple Columnar Epithelium',
+      look:'One layer of tall column shaped cells; oval nuclei lined up near the base.',
+      loc:'Stomach or intestines', func:'Absorption and secretion',
+      sp:[['Microvilli','Increase surface area for increased absorption'],
+          ['Goblet cells','Production and secretion of mucus']] },
+    { fam:'ep', img:14, name:'Pseudostratified Ciliated Columnar Epithelium',
+      look:'Looks layered because nuclei sit at different heights, but every cell touches the basement membrane. Cilia fringe the free surface.',
+      loc:'Upper respiratory tract', func:'Moves mucus, with trapped debris, out of the airway',
+      sp:[['Cilia','Move substances along the surface of the tissue'],
+          ['Goblet cells','Production and secretion of mucus']] },
+    { fam:'ep', img:2, name:'Keratinized Stratified Squamous Epithelium',
+      look:'Many layers, flattened toward the surface; the top layers are dead, without nuclei, under a band of keratin.',
+      loc:'Skin (epidermis)', func:'Protection from abrasion and water loss',
+      sp:[['Keratin','Tough waterproofing protein at the surface'],
+          ['Dead surface cells','No nuclei in the top layers']] },
+    { fam:'ep', img:20, name:'Non-Keratinized Stratified Squamous Epithelium',
+      look:'Many layers, flattened at the surface, but the surface cells are alive and keep their nuclei. Always moist.',
+      loc:'Mouth, esophagus, vagina', func:'Protection from abrasion or trauma',
+      sp:[['Living surface cells','Nuclei visible all the way to the top']] },
+    { fam:'ep', img:4, name:'Stratified Cuboidal Epithelium',
+      look:'Two or more layers of cube shaped cells wrapped around an open central space.',
+      loc:'Ducts of sweat glands and other large glands', func:'Protects the duct it lines',
+      sp:[['Lumen','The free (apical) surface at the center of the ring']] },
+    { fam:'ep', img:6, name:'Transitional Epithelium',
+      look:'Layered, with dome shaped surface cells when the organ is relaxed; the whole sheet flattens when stretched.',
+      loc:'Urinary bladder and ureters', func:'Accommodates stretch',
+      sp:[['Dome cells','Rounded surface cells that flatten with filling']] },
+
+    { fam:'ct', img:42, name:'Loose Areolar Connective Tissue',
+      look:'An open, loose weave of fibers in ground substance with scattered cells and lots of empty looking space.',
+      loc:'Under epithelia; around organs, nerves and vessels', func:'Cushions, binds, and holds tissue fluid',
+      sp:[['Elastic fibers','Thin dark branching fibers that let it recoil'],
+          ['Collagen fibers','Thicker pink fibers for strength'],
+          ['Fibroblasts and mast cells','The resident cells scattered through it']] },
+    { fam:'ct', img:40, name:'Adipose Tissue',
+      look:'Chicken wire: large empty looking cells packed together, each nucleus squeezed to the edge.',
+      loc:'Around vital organs; behind the eyeball; under the skin', func:'Energy storage, insulation, cushioning',
+      sp:[['Single giant fat droplet','Fills each cell and pushes the nucleus aside']] },
+    { fam:'ct', img:28, name:'Reticular Connective Tissue',
+      look:'A net of fine dark branching fibers crowded with small round cells.',
+      loc:'Spleen, lymph nodes, tonsils', func:'Supportive framework (stroma) for lymphoid organs',
+      sp:[['Reticular fibers','The fine branching net itself']] },
+    { fam:'ct', img:38, name:'Dense Regular Connective Tissue',
+      look:'Wavy bundles of collagen all running the SAME direction, with flattened nuclei squeezed between them in rows.',
+      loc:'Tendons and ligaments', func:'Withstands strong pull in one direction; attaches muscle to bone',
+      sp:[['Parallel collagen fibers','All one direction; that is what makes it regular']] },
+    { fam:'ct', img:32, name:'Dense Irregular Connective Tissue',
+      look:'Thick collagen bundles woven in every direction.',
+      loc:'Dermis of the skin', func:'Strength against pull from many directions',
+      sp:[['Fiber direction','Every which way; the difference from dense regular']] },
+    { fam:'ct', img:36, name:'Elastic Connective Tissue',
+      look:'Wavy dark elastic sheets stacked in layers through the wall.',
+      loc:'Muscular arteries; the aorta', func:'Stretch and recoil with every heartbeat',
+      sp:[['Elastic lamellae','The stacked wavy sheets']] },
+    { fam:'ct', img:30, name:'Compact Bone Tissue',
+      look:'Tree rings: osteons, each with a central canal surrounded by rings of small dark lacunae.',
+      loc:'Shafts and surfaces of bones', func:'Structural support; serum calcium regulation',
+      sp:[['Central canal','Carries vessels and nerves through the osteon'],
+          ['Lacunae with osteocytes','The small dark spaces in the rings'],
+          ['Canaliculi','Hairline channels connecting the lacunae']] },
+
+    { fam:'mn', img:56, name:'Skeletal Muscle Tissue',
+      look:'Long parallel fibers with clear striations and many nuclei pushed to the edges.',
+      loc:'Attached to the skeleton', func:'Voluntary movement',
+      sp:[['Striations','The banding pattern across every fiber'],
+          ['Multiple peripheral nuclei','Many per fiber, at the edge']] },
+    { fam:'mn', img:60, name:'Cardiac Muscle Tissue',
+      look:'Branching striated fibers with one central nucleus each, joined by dark stepping lines.',
+      loc:'Wall of the heart', func:'Involuntary pumping of blood',
+      sp:[['Intercalated discs','The dark junction lines that couple the cells']] },
+    { fam:'mn', img:58, name:'Smooth Muscle Tissue',
+      look:'Spindle shaped cells with a single central nucleus and NO striations.',
+      loc:'Walls of hollow organs and blood vessels', func:'Involuntary movement: peristalsis, vessel tone',
+      sp:[['No striations','The giveaway next to skeletal and cardiac']] },
+    { fam:'mn', img:49, name:'Nervous Tissue',
+      look:'Large neuron cell bodies with processes, surrounded by many smaller glial nuclei. The spinal cord shows gray matter (a butterfly) inside white matter.',
+      loc:'Brain, spinal cord, nerves', func:'Carries and processes electrical signals',
+      sp:[['Neurons','The signaling cells with long processes'],
+          ['Glial cells','Support cells; their small nuclei fill the field'],
+          ['Gray matter and the dorsal horn','Cell body regions of the spinal cord']] },
+  ];
+
+  function typeOf(r) {
+    if (r.fam === 'ep') return 'Epithelial tissue';
+    if (r.fam === 'ct') return 'Connective tissue';
+    return /nervous/i.test(r.name) ? 'Nervous tissue' : 'Muscle tissue';
+  }
+  function cw(col, inner, describe) {
+    return '<div class="cw" data-col="' + col + '">'
+      + (describe ? '<textarea class="desc" placeholder="Type your own description first, from memory" aria-label="Your own description, typed from memory"></textarea>' : '')
+      + '<button type="button" class="veil">Reveal</button>'
+      + '<div class="ans">' + inner
+      + '<span class="rehide-hint">Click the answer to hide it again</span></div></div>';
+  }
+  function rowHtml(r, i) {
+    var sp = r.sp.map(function (p) { return '<b>' + p[0] + ':</b> ' + p[1]; }).join('<br>');
+    return '<tr data-fam="' + r.fam + '" data-i="' + i + '">'
+      + '<td class="pic">' + cw('pic', '<img src="' + f(r.img) + '" tabindex="0" role="button" alt="Micrograph: ' + esc(r.name.replace(/&#39;/g, "'")) + '. Press Enter to enlarge.">') + '</td>'
+      + '<td class="name">' + cw('name', '<b>' + r.name + '</b>') + '</td>'
+      + '<td>' + cw('fam', typeOf(r)) + '</td>'
+      + '<td>' + cw('look', r.look, true) + '</td>'
+      + '<td>' + cw('loc', r.loc) + '</td>'
+      + '<td>' + cw('func', r.func) + '</td>'
+      + '<td class="sp">' + cw('sp', sp) + '</td>'
+      + '</tr>';
+  }
+  function famRow(fam) { return '<tr class="fam-row" data-famrow="' + fam + '"><td colspan="7">' + FAMS[fam] + '</td></tr>'; }
+
+  var order = ROWS.map(function (_, i) { return i; });
+  function render() {
+    var out = '', lastFam = null;
+    order.forEach(function (i) {
+      var r = ROWS[i];
+      if (r.fam !== lastFam) { out += famRow(r.fam); lastFam = r.fam; }
+      out += rowHtml(r, i);
+    });
+    document.getElementById('tbody').innerHTML = out;
+    applyCols(); applyFam();
+  }
+
+  /* The checkboxes pick what is INCLUDED in the chart. The Read /
+     Recall switch is the memory tool: in Recall, every included field
+     except the picture hides behind a reveal box. One at a time always
+     drills the included fields against the big picture. */
+  var COLS = ['pic','name','fam','look','loc','func','sp'];
+  var INC = {}; COLS.forEach(function (c) { INC[c] = true; });
+  var PRACTICE = false;
+  function applyCols() {
+    COLS.forEach(function (col) {
+      var inc = !!INC[col];
+      document.querySelectorAll('th[data-col="' + col + '"]').forEach(function (th) { th.hidden = !inc; });
+      document.querySelectorAll('#tbody .cw[data-col="' + col + '"]').forEach(function (c) {
+        var td = c.closest('td'); if (td) td.hidden = !inc;
+        var prac = PRACTICE && inc && col !== 'pic';
+        if (!prac) c.classList.remove('open');
+        c.classList.toggle('practice', prac);
+      });
+      document.querySelectorAll('#fCards .cw[data-col="' + col + '"]').forEach(function (c) {
+        var card = c.closest('.f-card'); if (card) card.hidden = !inc;
+        if (!inc) c.classList.remove('open');
+        c.classList.toggle('practice', inc);
+      });
+    });
+    /* in Recall the family header rows would give the type away */
+    document.querySelectorAll('#tbody tr[data-famrow]').forEach(function (tr) {
+      tr.style.display = (PRACTICE && INC.fam) ? 'none' : '';
+    });
+  }
+  document.querySelectorAll('.hides input').forEach(function (c) {
+    c.addEventListener('change', function () {
+      INC[c.getAttribute('data-col')] = c.checked;
+      applyCols();
+      document.getElementById('pnote').textContent =
+        c.parentElement.textContent.trim() + (c.checked ? ' included.' : ' left out.');
+    });
+  });
+  var practiceSwitch = document.getElementById('practiceSwitch');
+  practiceSwitch.addEventListener('change', function () {
+    PRACTICE = practiceSwitch.checked;
+    applyCols();
+    document.getElementById('pnote').textContent = PRACTICE
+      ? 'Recall is on. Say each answer, then reveal it.'
+      : 'Reading mode. Everything included is shown.';
+  });
+
+  /* family filter */
+  var FAM = 'all';
+  function applyFam() {
+    document.querySelectorAll('#tbody tr[data-fam]').forEach(function (tr) {
+      tr.hidden = (FAM !== 'all' && tr.getAttribute('data-fam') !== FAM);
+    });
+    document.querySelectorAll('#tbody tr[data-famrow]').forEach(function (tr) {
+      tr.hidden = (FAM !== 'all' && tr.getAttribute('data-famrow') !== FAM);
+    });
+  }
+  document.getElementById('famSel').addEventListener('change', function () {
+    FAM = this.value;
+    applyFam();
+    if (MODE === 'focus') { fPos = 0; renderFocus(); }
+  });
+
+  /* reveal and re-hide, one cell at a time */
+  document.getElementById('tbody').addEventListener('click', function (e) {
+    var v = e.target.closest('.veil');
+    if (v) { v.closest('.cw').classList.add('open'); return; }
+    var a = e.target.closest('.cw.practice.open .ans');
+    if (a && !e.target.closest('a')) { a.closest('.cw').classList.remove('open'); }
+  });
+
+  document.getElementById('shuffleBtn').addEventListener('click', function () {
+    for (var i = order.length - 1; i > 0; i--) {
+      var j = Math.floor(Math.random() * (i + 1));
+      var t = order[i]; order[i] = order[j]; order[j] = t;
+    }
+    /* keep families grouped so the header rows stay honest */
+    var rank = { ep: 0, ct: 1, mn: 2 };
+    order.sort(function (a, b) { return rank[ROWS[a].fam] - rank[ROWS[b].fam]; });
+    render();
+    document.getElementById('pnote').textContent = 'Rows shuffled within each family.';
+  });
+  document.getElementById('resetBtn').addEventListener('click', function () {
+    COLS.forEach(function (c) { INC[c] = true; });
+    PRACTICE = false;
+    document.getElementById('practiceSwitch').checked = false;
+    document.querySelectorAll('.hides input').forEach(function (c) { c.checked = true; });
+    applyCols();
+    document.getElementById('pnote').textContent = 'Everything included and shown.';
+  });
+
+  render();
+
+  /* ---- one at a time: the toggle her way. Big picture, everything
+     else behind reveal boxes, one tissue in focus. ---- */
+  var MODE = 'chart', fPool = [], fPos = 0;
+  function famPool() {
+    var p = [];
+    ROWS.forEach(function (r, i) { if (FAM === 'all' || r.fam === FAM) p.push(i); });
+    return p;
+  }
+  function renderFocus() {
+    fPool = famPool();
+    if (!fPool.length) { FAM = 'all'; fPool = famPool(); }
+    if (fPos >= fPool.length) fPos = 0;
+    var r = ROWS[fPool[fPos]];
+    var img = document.getElementById('fImg');
+    img.src = f(r.img);
+    img.alt = 'Micrograph to identify. Reveal the cards for the answer.';
+    document.getElementById('fCount').textContent =
+      'Tissue ' + (fPos + 1) + ' of ' + fPool.length;
+    var sp = r.sp.map(function (p) { return '<b>' + p[0] + ':</b> ' + p[1]; }).join('<br>');
+    document.getElementById('fCards').innerHTML =
+        '<div class="f-card"><span class="k">Tissue type</span>' + cw('fam', typeOf(r)) + '</div>'
+      + '<div class="f-card"><span class="k">Tissue</span>' + cw('name', '<b>' + r.name + '</b>') + '</div>'
+      + '<div class="f-card"><span class="k">What it looks like</span>' + cw('look', r.look, true) + '</div>'
+      + '<div class="f-card"><span class="k">Location</span>' + cw('loc', r.loc) + '</div>'
+      + '<div class="f-card"><span class="k">Function</span>' + cw('func', r.func) + '</div>'
+      + '<div class="f-card"><span class="k">Special structures</span>' + cw('sp', sp) + '</div>';
+    /* the same checkboxes decide what is hidden here */
+    applyCols();
+  }
+  function setMode(m) {
+    MODE = m;
+    document.getElementById('modeSwitch').checked = (m === 'focus');
+    var focus = (m === 'focus');
+    document.getElementById('focusView').hidden = !focus;
+    document.getElementById('chart').hidden = focus;
+    document.querySelectorAll('.chartonly').forEach(function (el) { el.hidden = focus; });
+    if (focus) renderFocus();
+    document.getElementById('pnote').textContent = focus
+      ? 'One tissue at a time. Recall each field, then reveal it.'
+      : 'The whole chart.';
+  }
+  var modeSwitch = document.getElementById('modeSwitch');
+  modeSwitch.addEventListener('change', function () {
+    setMode(modeSwitch.checked ? 'focus' : 'chart');
+  });
+  document.getElementById('fRandom').addEventListener('click', function () {
+    if (fPool.length > 1) {
+      var n; do { n = Math.floor(Math.random() * fPool.length); } while (n === fPos);
+      fPos = n;
+    }
+    renderFocus();
+  });
+  document.getElementById('fNext').addEventListener('click', function () { fPos = (fPos + 1) % fPool.length; renderFocus(); });
+  document.getElementById('fPrev').addEventListener('click', function () { fPos = (fPos - 1 + fPool.length) % fPool.length; renderFocus(); });
+  document.getElementById('fRevealAll').addEventListener('click', function () {
+    document.querySelectorAll('#fCards .cw.practice').forEach(function (c) { c.classList.add('open'); });
+  });
+  document.getElementById('focusView').addEventListener('click', function (e) {
+    var v = e.target.closest('.veil');
+    if (v) { v.closest('.cw').classList.add('open'); return; }
+    var a = e.target.closest('.cw.practice.open .ans');
+    if (a) a.closest('.cw').classList.remove('open');
+  });
+
+  /* ---- click a slide, see it big; any click or Esc puts it back ---- */
+  var lb = document.getElementById('lightbox');
+  var lbImg = document.getElementById('lbImg');
+  var lbLast = null;
+  function lbOpen(img) {
+    lbImg.src = img.src;
+    lbImg.alt = 'Enlarged: ' + (img.alt || 'slide');
+    lb.classList.add('on');
+    lbLast = img;
+    document.getElementById('lbClose').focus();
+  }
+  function lbShut() {
+    lb.classList.remove('on');
+    lbImg.src = '';
+    if (lbLast && lbLast.focus) lbLast.focus();
+  }
+  function zoomable(t) {
+    return t.closest && (t.closest('td.pic .cw:not(.practice) img') || t.closest('.f-img img'));
+  }
+  document.addEventListener('click', function (e) {
+    if (lb.classList.contains('on')) { if (e.target.closest('#lightbox')) lbShut(); return; }
+    var img = zoomable(e.target);
+    if (img) lbOpen(img);
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && lb.classList.contains('on')) { lbShut(); return; }
+    if ((e.key === 'Enter' || e.key === ' ') && zoomable(e.target)) {
+      e.preventDefault(); lbOpen(e.target);
+    }
+  });
+
+  /* height sender for embeds */
+  var FRAME_ID = 'bio004-tissue-chart-practice';
+  function sendHeight() {
+    var h = document.body.scrollHeight;
+    if (window.parent && window.parent !== window) parent.postMessage({type: 'resize', id: FRAME_ID, height: h}, '*');
+  }
+  window.addEventListener('load', sendHeight);
+  window.addEventListener('resize', sendHeight);
+  if (window.ResizeObserver) new ResizeObserver(sendHeight).observe(document.body);
+  [200, 600, 1200].forEach(function (t) { setTimeout(sendHeight, t); });
+})();
+</script>
+</body>
+</html>

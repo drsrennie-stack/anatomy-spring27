@@ -38,7 +38,7 @@ CSS = """
 :root{color-scheme:light;--ink:#1B1B1D;--ox:#8B3A2E;--oxd:#6F2D23;--gold:#C9A14A;--gray:#4A4A4F;--line:#E5E5E7;--tint:#F4F4F5}
 *{box-sizing:border-box;min-width:0}
 [hidden]{display:none!important}
-body{margin:0;background:#fff;color:var(--ink);font:16px/1.55 'Atkinson Hyperlegible',system-ui,sans-serif}
+body{margin:0;background:#fff;color:var(--ink);font:16px/1.55 'Plain Digits','Atkinson Hyperlegible',system-ui,sans-serif}
 em,i{font-style:normal;font-weight:600}
 h1,h2,h3,.eyebrow,.stopname,.num,.mark,.btn,.count,summary,.wk,.tag,.rhythm b,.bn,.m{font-family:'Plus Jakarta Sans',system-ui,sans-serif}
 a{color:var(--ox)}
@@ -91,8 +91,8 @@ summary .now{font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:
 .legend2 span{display:inline-flex;align-items:center;gap:8px}
 .legend2 i{width:12px;height:12px;display:inline-block;border-radius:50%}
 .week{border-top:1px solid var(--line);padding:16px 0 18px}
-.week h3.wkh{font-family:'Atkinson Hyperlegible',Verdana,system-ui,sans-serif!important;font-size:clamp(34px,5vw,48px);font-weight:300!important;line-height:1;letter-spacing:normal;margin:0 0 12px;display:flex;flex-wrap:wrap;gap:4px 12px;align-items:baseline}
-.week h3.wkh .dates{font-size:17px;letter-spacing:normal;font-weight:400;color:var(--gray);font-family:'Atkinson Hyperlegible',system-ui,sans-serif}
+.week h3.wkh{font-family:'Plain Digits','Atkinson Hyperlegible',Verdana,system-ui,sans-serif!important;font-size:clamp(34px,5vw,48px);font-weight:300!important;line-height:1;letter-spacing:normal;margin:0 0 12px;display:flex;flex-wrap:wrap;gap:4px 12px;align-items:baseline}
+.week h3.wkh .dates{font-size:17px;letter-spacing:normal;font-weight:400;color:var(--gray);font-family:'Plain Digits','Atkinson Hyperlegible',system-ui,sans-serif}
 .flow{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;align-items:stretch;row-gap:14px}
 .flow li{display:flex;align-items:center}
 .flow li+li::before{content:'';width:24px;height:1px;background:#C8C8CC;flex:none}
