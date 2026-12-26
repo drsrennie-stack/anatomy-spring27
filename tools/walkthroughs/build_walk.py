@@ -326,15 +326,22 @@ figure .m{position:absolute;transform:translate(-50%,-50%);background:#fff;borde
 .line b{white-space:nowrap;font-weight:700}
 .line span{flex:1;border-bottom:1px solid #999;height:15px}
 .line.tall span{height:30px}
-.notes{border:1px solid #777;padding:6px 8px;min-height:90px;margin-top:8px;break-inside:avoid}
+.notes{border:1px solid #777;padding:6px 8px;min-height:58px;margin-top:8px;break-inside:avoid}
 .notes b{font-size:12.5px}
-.draw{border:1px solid #777;padding:6px 8px;min-height:300px;margin-top:8px;break-inside:avoid}
+.boxes.c3{grid-template-columns:1fr 1fr 1fr}.boxes+.keep,.boxes+figure{margin-top:14px}.box.wide{grid-column:1/-1}.box.wide .ls{display:grid;grid-template-columns:1fr 1fr;column-gap:22px}
+.keep{break-inside:avoid}
+h2{break-after:avoid}
+h2.part{font-size:21px;border-bottom:1.5px solid #111;margin:26px 0 6px;break-before:page}h2.part.first{break-before:auto;margin-top:0}
+.next{border-left:0;font-size:13px;margin:10px 0 0;break-inside:avoid;break-before:avoid}
+.qs{margin:0;padding-left:22px;font-size:13px}.qs li{break-inside:avoid;margin:0 0 9px}.qs .wl{border-bottom:1px solid #999;height:21px}
+h3{font-size:14px;margin:14px 0 6px;break-after:avoid}
+.draw{border:1px solid #777;padding:6px 8px;min-height:265px;margin-top:8px;break-inside:avoid}
 .toolbar{max-width:820px;margin:16px auto 0;padding:0 24px;display:flex;gap:10px;flex-wrap:wrap}
 .toolbar button,.toolbar a{font:inherit;font-weight:700;font-size:15px;min-height:44px;padding:10px 16px;border:1px solid #8B3A2E;background:#8B3A2E;color:#fff;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center}
 .toolbar a{background:#fff;color:#8B3A2E}
 :focus-visible{outline:3px solid #C9A14A;outline-offset:2px}
-@media(max-width:600px){.boxes{grid-template-columns:1fr}}
-@media print{.toolbar{display:none}.page{padding:0;max-width:none}section{break-before:auto}@page{margin:12mm}}
+@media screen and (max-width:600px){.line b{white-space:normal}.boxes,.boxes.c3,.box.wide .ls{grid-template-columns:1fr}}
+@media print{.toolbar{display:none}.page{padding:0 1px;max-width:none}section{break-before:auto}@page{margin:12mm}}
 """
 
 
@@ -346,6 +353,8 @@ def build_packet(sp):
         steps = [s for s in sp.STEPS if s["stop"] == stop["id"] and s.get("n")]
         if not steps:
             continue
+        if stop.get("part"):
+            secs.append(f'<h2 class="part{" first" if not secs else ""}">{html.escape(stop["part"])}</h2><p class="how">{md(stop.get("part_note", ""))}</p>')
         figs = []
         for img_key in dict.fromkeys(s["img"] for s in steps):
             fn, w, h, alt = sp.IMAGES[img_key]
@@ -354,23 +363,35 @@ def build_packet(sp):
                 for s in steps if s["img"] == img_key for m in [s["mark"]] + s.get("more", []))
             nm = sum(1 + len(s.get("more", [])) for s in steps if s["img"] == img_key)
             figs.append(f'<figure{" class=\"big\"" if nm > 10 else ""}><div class="fr"><img src="../{L["img_dir"]}/{fn}" alt="{html.escape(alt)}">{marks}</div></figure>')
-        boxes = []
+        boxes = {}
         for s in steps:
             lines = "".join(
                 f'<div class="line{" tall" if len(r[1]) > 70 else ""}"><b>{html.escape(r[0])}</b><span></span></div>'
                 for r in s.get("rows", []))
-            boxes.append(f'<div class="box"><div class="bh"><span class="bn">{s["n"]}</span><span>Name:</span></div>'
-                         f'<div class="line"><b>&nbsp;</b><span></span></div>{lines}</div>')
-        secs.append(f'<section><h2>Stop {sp.STOPS.index(stop)} · {html.escape(stop["name"])}</h2>{"".join(figs)}'
-                    f'<div class="boxes">{"".join(boxes)}</div><div class="notes"><b>My notes</b></div></section>')
+            # "given" boxes print their title (a set of facts, not a structure to name)
+            head = (f'<span>{html.escape(s["name"])}</span></div>' if s.get("given")
+                    else '<span>Name:</span></div><div class="line"><b>&nbsp;</b><span></span></div>')
+            boxes.setdefault(s["img"], []).append(f'<div class="box{" wide" if s.get("wide") else ""}"><div class="bh"><span class="bn">{s["n"]}</span>{head}<div class="ls">{lines}</div></div>')
+        # each picture is followed by its own boxes
+        cls = "boxes c3" if stop.get("cols") == 3 else "boxes"
+        h2 = f'<h2>Stop {sp.STOPS.index(stop)} · {html.escape(stop["name"])}</h2>'
+        body = "".join(f'<div class="keep">{h2 if k == 0 else ""}{figs[k]}</div><div class="{cls}">{"".join(b)}</div>'
+                       for k, b in enumerate(boxes.values()))
+        nxt = f'<p class="next"><b>Draw it next:</b> {md(stop["dump"])}</p>' if stop.get("dump") else ""
+        secs.append(f'<section>{body}'
+                    f'<div class="notes"><b>My notes</b></div>{nxt}</section>')
     end = next(s for s in sp.STEPS if s.get("kind") == "outro")
-    draws = "".join(f'<div class="draw"><b>{html.escape(x.split(":")[0])}</b><div style="font-size:12.5px">{html.escape(x.split(":",1)[1].strip()[:1].upper() + x.split(":",1)[1].strip()[1:])}</div></div>' for x in end["list"])
+    draws = "".join(f'<div class="draw"><b>{html.escape(x.split(":")[0])}</b><div style="font-size:12.5px">{md(x.split(":",1)[1].strip()[:1].upper() + x.split(":",1)[1].strip()[1:])}</div></div>' for x in end["list"]) if not end.get("dumps") else ""
+    for title, qs in getattr(sp, "QUESTIONS", []):
+        if title == getattr(sp, "QUESTIONS")[0][0]:
+            secs.append('<h2>Use it</h2><p class="how">Answer these with your packet closed. Then open it and correct yourself in a second color.</p>')
+        secs.append(f'<h3>{html.escape(title)}</h3><ol class="qs">' + "".join(f'<li>{md(q)}' + '<div class="wl"></div>' * k + '</li>' for q, k in qs) + '</ol>')
     chk = next((s for s in sp.STEPS if s.get("kind") == "check"), None)
     chk_html = ""
     if chk:
         chk_html = "".join(f'<div class="box"><b>{html.escape(g[0])}</b>' + "".join(f'<div class="line" style="align-items:flex-start"><b style="font-size:15px">&#9744;</b><div style="font-size:12.5px">{md(c)}</div></div>' for c in g[1]) + '</div>' for g in chk["checks"])
-        chk_html = f'<h2 style="margin-top:14px">Check your drawings</h2><p class="how">{md(chk["lead"])}</p><div class="boxes">{chk_html}</div>'
-    secs.append(f'<section><h2>Draw it from memory</h2><p class="how">{md(end["lead"])}</p>{draws}{chk_html}</section>')
+        chk_html = f'<h2 style="margin-top:14px">{html.escape(chk["name"])}</h2><p class="how">{md(chk["lead"])}</p><div class="boxes">{chk_html}</div>'
+    secs.append(f'<section><h2>{html.escape(end["name"])}</h2><p class="how">{md(end["lead"])}</p>{draws}{chk_html}</section>')
     title = f'{L["title"]} {L["accent"]}'
     out = f"""<!DOCTYPE html>
 <html lang="en">
@@ -378,7 +399,7 @@ def build_packet(sp):
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{html.escape(title)} · Walkthrough note packet · BIO 004</title>
-<meta name="claude:search" content="A printable note packet for a human anatomy image walkthrough. Grayscale model and slide images with numbered markers, and a box for each numbered structure with leading words to fill in during class. Ends with two draw-from-memory boxes.">
+<meta name="claude:search" content="A printable note packet for a human anatomy image walkthrough. Grayscale model and slide images with numbered markers, and a box for each numbered structure with leading words to fill in while watching the lecture video. Ends with two draw-from-memory boxes.">
 {FONTS}
 <style>{PACKET_CSS}</style>
 </head>
@@ -386,7 +407,7 @@ def build_packet(sp):
 <div class="toolbar"><button type="button" id="print">Print this packet</button><a href="{L["file"]}.html" target="_top">Open the walkthrough</a></div>
 <main class="page">
 <div class="top"><div><p class="eyebrow">{html.escape(L["eyebrow"].replace("Walkthrough", "Walkthrough note packet"))}</p><h1>{html.escape(title)}</h1></div><div class="name">Name ____________________</div></div>
-<div class="how"><b>How to use this packet.</b><ol><li>You get this packet on paper in class.</li><li>When a number lights up on the screen, find the same number here.</li><li>Write the name, then fill each line in your own words.</li></ol></div>
+<div class="how"><b>How to use this packet.</b><ol><li>Do this before class, while you watch the lecture video.</li><li>When a number comes up on the screen, find the same number here.</li><li>Write the name, then fill each line in your own words.</li></ol></div>
 {''.join(secs)}
 <p style="font-size:12px;margin-top:20px">Dr. Sharilyn Rennie · BIO 004 Human Anatomy · Spring 2027 · Competencies {L["competencies"]} · {L["exam"]}</p>
 </main>

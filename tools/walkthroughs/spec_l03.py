@@ -41,7 +41,7 @@ INTRO = [
      "list": ["Epithelium: count the **layers** (simple or stratified), then name the **shape** of the top cells",
               "Connective tissue proper: look at the **fibers** and how tightly they pack",
               "Cartilage and bone: look at the **matrix** and the cells in their **lacunae**"],
-     "write": "Your note packet is handed out in class. Every number on the screen matches a numbered box in the packet."},
+     "write": "Fill in your note packet as you watch. Every number on the screen matches a numbered box in the packet."},
 ]
 
 STEPS_BODY = [{'stop': 'simple',

@@ -50,7 +50,7 @@ STEPS = [
      "lead": "Today we follow one route: **surface to depth**, then the structures that cross all three layers.",
      "list": ["The three layers", "Zoom in: the epidermis and its five strata",
               "Zoom in: the dermis and its two layers", "Glands and sensory receptors", "Zoom in: one hair follicle"],
-     "write": "Open your walkthrough packet to page 1. Every number on the screen matches a numbered box in the packet.",
+     "write": "Fill in your note packet as you watch. Every number on the screen matches a numbered box in the packet.",
      "note": "Entry ticket first: worksheet and drawing packet out on the desk. Warm-up (3 min, from memory): draw a block of skin and label its three layers. Then start the walkthrough."},
 
     # ---------- Stop 1: three layers ----------
