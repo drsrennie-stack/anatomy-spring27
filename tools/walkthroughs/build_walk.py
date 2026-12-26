@@ -35,6 +35,15 @@ def md(s):
     return re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", s)
 
 
+def notes_line(L):
+    return L.get("notes_line", "Know this for lecture. You do not need to identify it in lab.")
+
+
+def course(L):
+    """Short name and footer line. LESSON["course"] = (short, footer) and LESSON["root"] build a lesson for another course."""
+    return L.get("course") or ("BIO 004", f'BIO 004 Human Anatomy · Spring 2027 · Competencies {L.get("competencies")} · {L.get("exam")}')
+
+
 def load(name):
     return importlib.import_module(name)
 
@@ -222,7 +231,7 @@ function card(){
   h+='</div>';
   if(hide){h+=`<p class="lead">Say it or write it first, then check.</p><button type="button" class="reveal" id="reveal">Show the name and facts</button>`;}
   else{
-    if(s.kind==='notes')h+='<p class="fromlec">Know this for lecture. You do not need to identify it in lab.</p>';
+    if(s.kind==='notes')h+=`<p class="fromlec">${esc(D.notesLine)}</p>`;
     if(s.lead)h+=`<p class="lead">${md(s.lead)}</p>`;
     if(s.list)h+='<ul>'+s.list.map(x=>`<li>${md(x)}</li>`).join('')+'</ul>';
     if(s.checks)h+=s.checks.map((g,gi)=>`<fieldset class="chk"><legend>${esc(g[0])}</legend>`+g[1].map((c,ci)=>`<label for="c${gi}-${ci}"><input type="checkbox" id="c${gi}-${ci}"><span>${md(c)}</span></label>`).join('')+'</fieldset>').join('')+'<p class="write" id="chkcount" aria-live="polite"></p>';
@@ -345,22 +354,21 @@ def on_screen(sp):
 def build_walk(sp):
     L = sp.LESSON
     images, steps = on_screen(sp)
-    data = {"dir": "../" + L["img_dir"], "images": images, "stops": sp.STOPS, "steps": with_overviews(steps)}
+    data = {"dir": "../" + L["img_dir"], "images": images, "notesLine": notes_line(L), "stops": sp.STOPS, "steps": with_overviews(steps)}
     title = f'{L["title"]} {L["accent"]}'
     packet = L["file"] + "-packet.html"
     links = [
         (packet, "Note packet (print this)"),
         *([(os.path.basename(L["day_page"]), "This class day")] if L.get("day_page") else []),
-        ("../learning-guide.html", "Learning Guide"),
-        ("../course-map.html", "Course map"),
+        *([] if L.get("course") else [("../learning-guide.html", "Learning Guide"), ("../course-map.html", "Course map")]),
     ]
     out = f"""<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{html.escape(title)} · Image walkthrough · BIO 004</title>
-<meta name="claude:search" content="An image walkthrough for a human anatomy class. Students step through model and microscope images one structure at a time, with a spotlight on each structure, short facts, and a numbered box to fill in a printed note packet. White page with dark red accents and thin gold lines.">
+<title>{html.escape(title)} · Image walkthrough · {course(L)[0]}</title>
+<meta name="claude:search" content="An image walkthrough for a college class. Students step through model and microscope images one structure at a time, with a spotlight on each structure, short facts, and a numbered box to fill in a printed note packet. White page with dark red accents and thin gold lines.">
 {FONTS}
 {ZERO}
 <style>{WALK_CSS}</style>
@@ -415,7 +423,7 @@ const set=v=>{{document.body.classList.toggle('calm',v);c.checked=v;try{{localSt
 </body>
 </html>
 """
-    path = os.path.join(ROOT, "walkthroughs", L["file"] + ".html")
+    path = os.path.join(L.get("root", ROOT), "walkthroughs", L["file"] + ".html")
     open(path, "w").write(out)
     return path
 
@@ -516,7 +524,10 @@ def lecture_notes(sp, stop, used):
     notes = [s for s in sp.STEPS if s["stop"] == stop["id"] and s.get("kind") == "notes"]
     if not notes:
         return ""
-    head = '<h3 class="lec">Lecture notes</h3><p class="how">Know this for lecture. You do not need to identify it in lab.</p>'
+    # a stop with no numbered boxes still needs its own heading
+    numbered = any(s.get("n") for s in sp.STEPS if s["stop"] == stop["id"])
+    head = ('<h3 class="lec">Lecture notes</h3>' if numbered else f'<h2>Stop {sp.STOPS.index(stop)} · {html.escape(stop["name"])}</h2>')
+    head += '<p class="how">' + html.escape(notes_line(sp.LESSON)) + "</p>"
     out = ""
     for s in notes:
         fig = ""
@@ -595,8 +606,8 @@ def build_packet(sp):
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{html.escape(title)} · Walkthrough note packet · BIO 004</title>
-<meta name="claude:search" content="A printable note packet for a human anatomy image walkthrough. Grayscale model and slide images with numbered markers, and a box for each numbered structure with leading words to fill in while watching the lecture video. Ends with two draw-from-memory boxes.">
+<title>{html.escape(title)} · Walkthrough note packet · {course(L)[0]}</title>
+<meta name="claude:search" content="A printable note packet for an image walkthrough. Grayscale model and slide images with numbered markers, and a box for each numbered structure with leading words to fill in while watching the lecture video. Ends with two draw-from-memory boxes.">
 {FONTS}
 {ZERO}
 <style>{PACKET_CSS}</style>
@@ -607,14 +618,14 @@ def build_packet(sp):
 <div class="top"><div><p class="eyebrow">{html.escape(L["eyebrow"].replace("Walkthrough", "Walkthrough note packet"))}</p><h1>{html.escape(title)}</h1></div><div class="name">Name ____________________</div></div>
 <div class="how"><b>How to use this packet.</b><ol><li>{f"This packet is due {L['due']}. Do it while you watch the lecture video." if L.get("due") else "Do this before class, while you watch the lecture video."}</li><li>When a number comes up on the screen, find the same number here.</li><li>Write the name, then fill each line in your own words.</li></ol></div>
 {''.join(secs)}
-<p style="font-size:12px;margin-top:20px">Dr. Sharilyn Rennie · BIO 004 Human Anatomy · Spring 2027 · Competencies {L["competencies"]} · {L["exam"]}</p>
+<p style="font-size:12px;margin-top:20px">Dr. Sharilyn Rennie · {course(L)[1]}</p>
 </main>
 <script>{{const b=document.getElementById('print');b.addEventListener('click',()=>{{try{{window.print();}}catch(e){{}}}});}}</script>
 {HEIGHT_SENDER % (L["file"] + "-packet")}
 </body>
 </html>
 """
-    path = os.path.join(ROOT, "walkthroughs", L["file"] + "-packet.html")
+    path = os.path.join(L.get("root", ROOT), "walkthroughs", L["file"] + "-packet.html")
     open(path, "w").write(out)
     return path
 
