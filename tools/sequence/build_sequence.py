@@ -149,13 +149,13 @@ FIRST_DAY = "2027-01-20"  # first class meeting: no entry ticket, no warm-up
 def in_class(k, r):
     items = IN_CLASS[k]
     if r["Date"] == FIRST_DAY:
-        items = [x for x in items if not x.startswith(("Entry ticket", "Warm-up"))]
+        items = ["Image walkthrough", "Get your Intro to Anatomy packet and Cell packet. Both are due Monday, January 25."]
     return items
 
 
 def run_note(k, r):
     if r["Date"] == FIRST_DAY and k == "Walkthrough":
-        return "First day: no entry ticket and no warm-up. Hand out the printed note packets. Run the walkthrough page in teaching-notes mode. End with the two draw-from-memory prompts."
+        return "First day: no entry ticket and no warm-up. Run the walkthrough page in teaching-notes mode. Assign the Intro and Cell packets, both due Monday, January 25."
     return INST_RUN[k]
 
 
@@ -219,7 +219,7 @@ def day_html(r, instructor):
     h.append(f"<h3>{title}</h3>")
     dl = []
     if k in ("TBL", "Walkthrough"):
-        prep = [p.strip() for p in r["Before class"].split(";") if p.strip()]
+        prep = [p.strip() for p in r["Before class"].split(";") if p.strip()] or ["Nothing due. This is the first class."]
         if BEFORE_STUDENT[k]: prep.append(BEFORE_STUDENT[k])
         dl.append(("Before class", "<ol>" + "".join(f"<li>{esc(p)}</li>" for p in prep) + "</ol>"))
         dl.append(("In class", "<ol>" + "".join(f"<li>{esc(p)}</li>" for p in in_class(k, r)) + "</ol>"))
@@ -283,7 +283,7 @@ def nodes_for_day(r, instructor, uid):
     if k == "Off":
         return [("off", f"{day} {d.strftime('%b')} {d.day}", "No class", "")]
     if k in ("TBL", "Walkthrough"):
-        prep = [p.strip() for p in r["Before class"].split(";") if p.strip()]
+        prep = [p.strip() for p in r["Before class"].split(";") if p.strip()] or ["Nothing due. This is the first class."]
         if BEFORE_STUDENT[k]: prep.append(BEFORE_STUDENT[k])
         panel = "<dl><dt>Do before " + fmt(d) + "</dt><dd><ol>" + "".join(f"<li>{esc(p)}</li>" for p in prep) + "</ol></dd></dl>"
         out.append(("prep", "Pre-work", short(prep[0], 40) + (f" + {len(prep) - 2} more" if len(prep) > 2 else ""), panel))

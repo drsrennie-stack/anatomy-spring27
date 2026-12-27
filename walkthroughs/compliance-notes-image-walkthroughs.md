@@ -9,3 +9,28 @@
 7. **Reviewer**: Claude (build check), pending Dr. Rennie's review.
 
 Addendum, Dec 21: js/view-choice.js (week view chooser on course-sequence.html and course-map.html). Native dialog element (focus moves to the first choice, Escape closes and keeps the current view), both previews have alt text, choice buttons and the Week view switch are real buttons with aria-pressed, 40 to 44px targets, focus ring oxblood 3px. Course sequence now uses the same Launch Studio brand block and Calm mode button (key ls-calm) as course-map.html.
+
+Addendum, Dec 26: L01 packet and walkthrough rebuilt to cover competencies 1 to 10 (119 numbered boxes, 9 new figures, 19 questions). Files: walk-l01-introduction.html, walk-l01-introduction-packet.html, plus the shared packet layout in L03 and L05. axe-core (WCAG 2.0 to 2.2 A and AA rules) found 0 violations on the L01 walkthrough and the L01, L03 and L05 packets at 1280 and 360 px wide. No sideways scroll on L01 or L03; L05 packet scrolls 2 px sideways at 360 px. Every new figure has alt text. Colors are unchanged, so the contrast table above still applies. Known limits: the packet is for print or handwriting on a tablet and has no typed form fields; no live screen reader test yet. Reviewer: Claude (build check), pending Dr. Rennie's review.
+
+
+Addendum, Dec 26 (second pass): new files walk-l02-cell.html and walk-l02-cell-packet.html (35 numbered boxes, 14 questions). On screen, crowded pictures in L01 are split into close-ups with 2 to 6 numbers each (the nine-region grid keeps 10), and no two numbers overlap on any step in L01, L02 or L03. Number markers are circles, white on oxblood 8.1:1. The slashed zero is replaced with a plain zero. 3D bodies are replaced with line sketches. axe-core (WCAG 2.0 to 2.2 A and AA rules) found 0 violations on all eight pages (L01, L02, L03, L05, walkthrough and packet) at 1280 and 360 px wide. No sideways scroll except the L05 packet, 2 px at 360 px. Known limits: in the printed L01 packet, some numbers on the two full-body pictures still touch each other. No live screen reader test yet. Reviewer: Claude (build check), pending Dr. Rennie's review.
+
+Addendum, Dec 26 (third pass, L01): midline added before medial and lateral; body cavities, serous membranes and the peritoneum are now line drawings (no publisher art), with every number in the margin and a line to the structure; the peritoneum stop covers construction and definitions only. axe-core WCAG 2.0 to 2.2 A/AA: 0 violations on both pages at 1280 and 360 px. No numbers overlap on screen. BIO004-M1-Note-Sheet-Packet.html: wording of sheets 2, 4, 8, 9 and 10 changed to match the checklist at the end of the walkthrough; layout and colors unchanged.
+
+Addendum, Dec 26 (fourth pass, L01 and L02): the picture can be zoomed with buttons, by clicking a spot, by pinching, or with the plus, minus and 0 keys, and moved by dragging, by clicking, or with the arrow keys while the picture has focus (2.1.1, 2.5.1, 2.5.7). Buttons are 44px. Numbers stay one size at every zoom level and sit in white space, with an arrow to the structure; the picture moves without animation when reduced motion or Calm mode is on. L02 adds 8 lecture figures and 11 lecture-note steps, each with alt text. The printed L01 packet now uses the close-ups, so numbers no longer touch. axe-core WCAG 2.0 to 2.2 A/AA: 0 violations on all four L01 and L02 pages at 1280 and 360 px, no sideways scroll. Every numbered step was checked by eye. No live screen reader test yet. Reviewer: Claude (build check), pending Dr. Rennie's review.
+
+Addendum, Dec 26 (fifth pass, L02): the lecture notes in L02 now cover structure only (one phospholipid, the fluid mosaic model, chromatin and the nuclear lamina, inside a mitochondrion and the Golgi faces, microtubule pattern). Function detail moved to the physiology course. 35 numbered boxes, 5 lecture notes boxes, 15 questions, 12 packet pages. axe-core (WCAG 2.0 to 2.2 A and AA rules): 0 violations on both pages at 1280 and 360 px, no sideways scroll. Every step was viewed.
+
+## Addendum, December 26, 2026: L03 review fixes and new L04
+
+Files: walk-l03-tissues.html and -packet.html, walk-l05-integumentary.html and -packet.html, walk-l04-muscle-nervous.html and -packet.html (new).
+
+- Numbers never sit on the tissue: each sits in white space or a side strip, with an arrow to the structure. Arrow strokes are charcoal #1B1B1D with a white halo, so they read on light and dark tissue (non-text contrast above 3:1 on both).
+- Number circles: white Plus Jakarta numerals on oxblood #8B3A2E (7.6:1, AAA).
+- New images carry alt text naming every panel (squamous.jpg: lung alveoli and glomerular capsule; mn.jpg: skeletal, cardiac, smooth muscle and a neuron).
+- Keyboard: the same Back/Next, zoom (+, -, 0) and step controls as the other walkthroughs; checked in Chromium with Tab only. No page errors on load or on any step (Playwright).
+- Screen reader: built by the same builder as L01 and L02; landmarks, live region on the step card and button names unchanged. Not re-tested with a screen reader for this addendum.
+- Iframe height-sender present; internal links use target="_top".
+- Known limitation: the two zoomed steps per panel rely on the photo; students who cannot see the image get the structure name and the leading words in the card.
+
+Reviewer: Claude, for Dr. Sharilyn Rennie.
