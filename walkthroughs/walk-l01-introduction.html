@@ -190,7 +190,7 @@ function fit(){ sideFit(); // size the frame to the image, then place the number
   }
   P.filter(p=>!p.side).forEach(p=>{let x=px(p.x),y=py(p.y);
     x=clamp(x,L+tx+15,L+tx+w*sc-15);y=clamp(y,T+ty+15,T+ty+h*sc-15);
-    if(Z.z===1){x=clamp(x,L+15,L+W-15);y=clamp(y,T+15,T+H-15);}
+    if(Z.z===1){const e=MR+4;x=clamp(x,L+e,L+W-e);y=clamp(y,T+e,T+H-e);} // keep the whole circle inside the frame
     p.x=x;p.y=y;p.off=!shown(x,y);});
   // numbers never cover each other: slide a touching pair apart, straight up and down
   const Q=P.filter(p=>!p.off),ND=2*MR+4;
