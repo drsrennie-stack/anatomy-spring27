@@ -56,6 +56,7 @@ main{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(300px,1fr);gap:2
 .ring{position:absolute;border-radius:50%;border:3px solid var(--gold);box-shadow:0 0 0 2px #fff,0 0 0 9999px rgba(27,27,29,.38);transform:translate(-50%,-50%);transition:all .45s ease;pointer-events:none}
 .band{position:absolute;border:3px solid var(--gold);box-shadow:0 0 0 2px #fff,0 0 0 9999px rgba(27,27,29,.38);transition:all .45s ease;pointer-events:none}
 .mark{position:absolute;transform:translate(-50%,-50%);background:var(--ox);color:#fff;font-weight:800;font-size:14px;letter-spacing:-.02em;border-radius:50%;width:32px;height:32px;display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 2px #fff}
+.stage.small .mark{width:24px;height:24px;font-size:12px}
 .card{border-top:1px solid var(--gold);padding-top:12px}
 .card .stopname{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--ox);margin:0 0 8px}
 .card .head{display:flex;align-items:center;gap:12px;margin:0 0 10px}
@@ -163,6 +164,7 @@ const clamp=(v,lo,hi)=>Math.min(hi,Math.max(lo,v)),MAXZ=6;
 function fit(){ sideFit(); // size the frame to the image, then place the numbers in stage pixels so they never grow
   const s=D.steps[i],im=D.images[s.img],SW=stage.clientWidth,SH=stage.clientHeight,pins=s.pins||[];
   // numbers with a "side" sit in a white strip beside the picture
+  const MR=SW<480?12:16,GAP=2*MR+6;stage.classList.toggle('small',SW<480); // smaller numbers on a phone
   const has=d=>pins.some(p=>p.side===d),gx=SW<480?42:62,gy=SW<480?42:54;
   const L=has('left')?gx:0,R=has('right')?gx:0,T=has('top')?gy:0,B=has('bottom')?gy:0,W=SW-L-R,H=SH-T-B;
   Object.assign(view.style,{left:L+'px',top:T+'px',width:W+'px',height:H+'px'});
@@ -179,20 +181,25 @@ function fit(){ sideFit(); // size the frame to the image, then place the number
   const px=x=>L+tx+x/100*w*sc,py=y=>T+ty+y/100*h*sc,shown=(x,y)=>x>=L-1&&x<=L+W+1&&y>=T-1&&y<=T+H+1;
   const P=pins.map(p=>({...p,t:(p.tips||[]).map(q=>[px(q.x),py(q.y)])}));
   const x0=L+Math.max(0,tx),x1=L+Math.min(W,tx+w*sc),y0=T+Math.max(0,ty),y1=T+Math.min(H,ty+h*sc);
-  for(const d of ['left','right','top','bottom']){ // line up beside the tips, at least 38 px apart
+  for(const d of ['left','right','top','bottom']){ // line up beside the tips, never touching
     const g=P.filter(p=>p.side===d),v=d==='left'||d==='right',max=v?SH:SW,k=v?1:0;if(!g.length)continue;
     g.forEach(p=>p.c=clamp(p.t.reduce((a,q)=>a+q[k],0)/p.t.length,18,max-18));g.sort((a,b)=>a.c-b.c);
-    for(let j=1;j<g.length;j++)g[j].c=Math.max(g[j].c,g[j-1].c+38);
-    let lim=max-18;for(let j=g.length-1;j>=0;j--){g[j].c=Math.min(g[j].c,lim);lim=g[j].c-38;}
+    for(let j=1;j<g.length;j++)g[j].c=Math.max(g[j].c,g[j-1].c+GAP);
+    let lim=max-18;for(let j=g.length-1;j>=0;j--){g[j].c=Math.min(g[j].c,lim);lim=g[j].c-GAP;}
     g.forEach(p=>{if(v){p.y=p.c;p.x=d==='left'?Math.max(18,x0-gx/2):Math.min(SW-18,x1+gx/2);}else{p.x=p.c;p.y=d==='top'?Math.max(18,y0-gy/2):Math.min(SH-18,y1+gy/2);}});
   }
   P.filter(p=>!p.side).forEach(p=>{let x=px(p.x),y=py(p.y);
     x=clamp(x,L+tx+15,L+tx+w*sc-15);y=clamp(y,T+ty+15,T+ty+h*sc-15);
     if(Z.z===1){x=clamp(x,L+15,L+W-15);y=clamp(y,T+15,T+H-15);}
     p.x=x;p.y=y;p.off=!shown(x,y);});
+  // numbers never cover each other: slide a touching pair apart, straight up and down
+  const Q=P.filter(p=>!p.off),ND=2*MR+4;
+  for(let r=0;r<40;r++){let moved=false;for(let a=0;a<Q.length;a++)for(let b=a+1;b<Q.length;b++){const p=Q[a],q=Q[b],dx=q.x-p.x,dy=q.y-p.y;
+    if(Math.hypot(dx,dy)>=ND-.5)continue;const add=(Math.sqrt(Math.max(0,ND*ND-dx*dx))-Math.abs(dy))/2+.2,s=dy<0?-1:1;
+    p.y=clamp(p.y-s*add,MR+2,SH-MR-2);q.y=clamp(q.y+s*add,MR+2,SH-MR-2);moved=true;}if(!moved)break;}
   let lines='';
   P.forEach(p=>{if(!p.off)p.t.forEach(q=>{if(!shown(q[0],q[1]))return;const a=Math.atan2(q[1]-p.y,q[0]-p.x),c=Math.cos(a),n=Math.sin(a),e=[q[0]-9*c,q[1]-9*n];
-    const dd=`M${p.x+17*c} ${p.y+17*n}L${e[0]} ${e[1]}`,hd=`M${q[0]} ${q[1]}L${q[0]-13*c+5.5*n} ${q[1]-13*n-5.5*c}L${q[0]-13*c-5.5*n} ${q[1]-13*n+5.5*c}Z`;
+    const dd=`M${p.x+(MR+1)*c} ${p.y+(MR+1)*n}L${e[0]} ${e[1]}`,hd=`M${q[0]} ${q[1]}L${q[0]-13*c+5.5*n} ${q[1]-13*n-5.5*c}L${q[0]-13*c-5.5*n} ${q[1]-13*n+5.5*c}Z`;
     lines+=`<path d="${dd}" stroke="#fff" stroke-width="5.5"/><path d="${hd}" fill="#1B1B1D" stroke="#fff" stroke-width="3.5" paint-order="stroke"/><path d="${dd}" stroke="#1B1B1D" stroke-width="2.4"/>`;});});
   over.innerHTML=`<svg aria-hidden="true">${lines}</svg>`+P.filter(p=>!p.off).map(p=>`<span class="mark" style="left:${p.x}px;top:${p.y}px">${p.n}</span>`).join('');
   stage.classList.toggle('zoomed',Z.z>1);
