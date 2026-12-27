@@ -34,3 +34,10 @@ Files: walk-l03-tissues.html and -packet.html, walk-l05-integumentary.html and -
 - Known limitation: the two zoomed steps per panel rely on the photo; students who cannot see the image get the structure name and the leading words in the card.
 
 Reviewer: Claude, for Dr. Sharilyn Rennie.
+
+## Addendum, December 27, 2026: number markers
+
+- Files: all five Module 1 walkthroughs (L01 to L05) and their packets.
+- Every number marker is a circle. Numbers no longer cover each other at 1280, 768 or 390 px wide. All steps and packet figures were measured with a script, and the L04 and L05 (epidermis) overview pictures were checked by eye.
+- On narrow screens the circles are 24 px wide with 12 px numbers. They are labels, not buttons. White on oxblood (#8B3A2E) is about 7.7:1.
+- Not tested: a live screen reader.
