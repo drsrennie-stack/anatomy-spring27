@@ -207,10 +207,14 @@ def rows_links(items):
 def load():
     g = json.load(open(os.path.join(OUT, "guide-days.json")))
     days = g["days"]
-    # her call Dec 28: Chapter 6 (bone) moves from Midterm I to Midterm II. Until PR 9's schedule data says so.
+    # her calls Dec 28: bone (Ch 6) on Midterm II, muscle (Ch 10, 11) on Midterm III. Exam names from the schedule CSV.
+    ex = {r["Date"]: r for r in csv.DictReader(open(os.path.join(ROOT, "bio004-solano-spring2027-schedule.csv")))}
     for d in days:
-        d["lec"] = (d.get("lec") or "").replace("(Chapters 1, 2, 4, 5 and 6)", "(Chapters 1, 2, 4 and 5)").replace(
-            "(Chapters 9, 10, 11, 18 and 19)", "(Chapters 6, 9, 10, 11, 18 and 19)")
+        r = ex.get(d["date"], {})
+        for col in r:
+            v = r[col] or ""
+            if v.startswith("MIDTERM EXAM") and (d.get("lec") or "").startswith("MIDTERM EXAM"):
+                d["lec"] = v
     sched = {r["Date"]: r for r in csv.DictReader(open(os.path.join(ROOT, "bio004-solano-spring2027-schedule.csv")))}
     comps = list(csv.DictReader(open(os.path.join(OUT, "competencies.csv"))))
     for d in days:
@@ -350,6 +354,9 @@ def class_day(d, n0, shell, first, carry, show_todo=True):
 
     day_head = (f'<h2 style="margin: 34px 0 4px; font-size: 26px; font-weight: 800; color: {INK};">{esc(longd(date))}</h2>'
                 f'<p style="margin: 0 0 6px; color: {GRAY}; font-size: 15px;">{esc(fmt + ": " if fmt else "")}{esc(lec)}</p>')
+    if lesson in ("L08", "L09"):
+        day_head += (f'<p style="margin: 8px 0 6px; padding: 12px 14px; border: 1px solid {INK}; color: {INK}; font-size: 15px;">'
+                     f'<strong>Muscle is Module 3.</strong> It is tested on Midterm III, not Midterm II.</p>')
     if lesson == "L06":
         day_head += (f'<p style="margin: 8px 0 6px; padding: 12px 14px; border: 1px solid {INK}; color: {INK}; font-size: 15px;">'
                      f'<strong>Bone today is Module 2.</strong> {BONE_NOTE_L06}</p>')
