@@ -28,8 +28,8 @@ body = (
     f'<span style="font-weight: 300; color: {OX};">all semester</span></p>'
     f'<p style="margin: 0 0 18px; font-size: 18px; color: {INK};">You use these every week, all semester.</p>'
     f'<div style="border: 1px solid {INK}; padding: 14px 16px; margin: 0 0 18px; font-size: 16px; color: {INK}; line-height: 1.6;">'
-    f'<strong>I give you the first printed copy.</strong> Keep it in your binder and bring it to class. '
-    f'<strong>If you lose it, print the replacement yourself</strong> from the links on this page.</div>'
+    f'<strong>I give you the first printed copy</strong> of each item below, in class. Keep it in your binder and bring it to class. '
+    f'<strong>If you lose it, or you miss the class when it is handed out, print it yourself</strong> from the links on this page.</div>'
     + sec("Lab structure list", "Every structure on all five lab practicals, in one list.", [
         row("Lab structure list, all five practicals (PDF)", "16 pages", SP + "lab-packets/BIO004-Lab-Structure-List-All-Practicals.pdf")])
     + sec("Lab packets", "One packet for each practical. You get Practical I on the first day, Wed Jan 20. Bring the current one to every class.", [
@@ -39,6 +39,11 @@ body = (
     + sec("Study guides", "One study guide for each module.", [
         row("Module 1 study guide (PDF)", "43 pages. Foundations, the cell, tissues, skin and bone, plus three blood competencies.", SP + "study-guide-unit-1.pdf"),
         todo("Study guides for Modules 2 to 5 are not built yet. Add them here when they are.")])
+    + sec("Lecture notes packets", "One notes packet for each module. Use them as reference while you study.", [
+        row(f"Module {m} lecture notes packet (PDF)", f"{pp} pages. {t}", SP + f"packets/BIO004-Unit{m}-Lecture-Notes-Packet.pdf")
+        for m, pp, t in [(1, 24, "Foundations, cell, tissues, skin, bone."), (2, 23, "Joints, muscle, blood, heart."),
+                         (3, 70, "Vessels, lymphatic, respiratory, digestive."), (4, 51, "Endocrine, urinary, reproductive."),
+                         (5, 92, "Nervous tissue, brain, spinal cord, nerves, autonomic nervous system.")]])
     + f'<p style="margin: 22px 0 0; font-size: 13px; color: {GRAY};">Links open in a new tab.</p></div>')
 assert "\u2014" not in body and "answers" not in body and "KEY" not in body
 json.dump({"title": "Print and keep all semester", "body": body}, open(os.path.join(HERE, "weekly", "keep-page.json"), "w"))
