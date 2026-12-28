@@ -336,7 +336,7 @@ html.ls-calm .todo .hint{font-size:15px}
     var preNote = isFirst ? 'Nothing is due before the first class.' : 'Nothing to turn in before this class.';
     // 2 in class
     var cls = [];
-    if (isFirst) cls.push({n:'Come to class. The first day is required.', hint:'If you miss it, you can be dropped.'});
+    if (isFirst) cls.push({n:'Come to class. The first day is required.', hint:'If you miss it, you will be dropped.'});
     if (lecExam && !finalInLab) cls.push({n:examName, hint:'Lecture exam'});
     else if (finalInLab) cls.push({n:nextC.lec||'Lecture review', hint:'Review before the final'});
     if (!lecExam) {
