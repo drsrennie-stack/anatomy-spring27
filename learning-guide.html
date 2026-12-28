@@ -346,7 +346,8 @@ html.ls-calm .todo .hint{font-size:15px}
     // 1 pre-work
     var pre = [];
     (nextC.pk||[]).forEach(function(p){ var nm=p[1].replace(/^The /,'').replace(/ packet$/,''); pre.push({n:nm+': watch the video, fill in the packet', hint:'Write in your printed packet as you watch. Open the packet page for the pictures.', links:[['bio004-videos.html', nm+' video'],['SP:'+p[0], nm+' packet']]}); });
-    if ((nextC.pk||[]).length) pre.push({h:'SP:packets/BIO004-Unit'+UNIT+'-Note-Sheet-Packet.pdf', n:'Draw your brain dump note sheets from memory', hint:'Do these last, without looking', t:'rec', i:'pen'});
+    var MODN = nextC.mod || UNIT;
+    if ((nextC.pk||[]).length) pre.push({h:'SP:note-sheets-module-'+MODN+'.html', n:'Draw your brain dump note sheets from memory', hint:'Do these last, without looking', t:'rec', i:'pen'});
     if (!(nextC.pk||[]).length && (isTBL || nextC.wp)) pre.push({h:'bio004-videos.html', t:'vid', i:'cam', n:'Watch the lecture videos', hint:'Topic: '+nextC.lec+(isTBL?'. The TBL quiz is on this.':'')});
     if (/PRACTICAL EXAM/i.test(nextC.lab||'')) pre.push({h:'SP:lab-packets/BIO004-Lab-Structure-List-All-Practicals.pdf', n:'Study for '+nextC.lab.replace(/;.*$/,'').replace(/PRACTICAL EXAM/i,'Practical Exam'), hint:'Name every structure on the list', t:'exm', i:'list'});
     if (lecExam) pre.push({h:'SP:bio004-competency-packet.html', n:'Study for '+examName, hint:'The competency list shows everything it covers', t:'exm', i:'target'});
@@ -382,7 +383,7 @@ html.ls-calm .todo .hint{font-size:15px}
           var early = due.pk.map(function(p){ var nm=p[1].replace(/^The /,'').replace(/ packet$/,''); return {n:nm+': watch the video, start the packet', hint:'', links:[['bio004-videos.html', nm+' video'],['SP:'+p[0], nm+' packet']]}; });
           return '<p class="none"><b>Optional head start.</b> These are due '+nice(due.date)+', not before the first class. Start early if you want to.</p>'+DO(1, early, '');
         })() : DO(1, pre, preNote), 'At home')
-      + '<p class="afterline">Reference, if you need it: <a href="'+url('SP:packets/BIO004-Unit'+UNIT+'-Lecture-Notes-Packet.pdf')+'" target="_top">Module '+UNIT+' lecture notes</a>. Not required.</p>'
+      + '<p class="afterline">Reference, if you need it: <a href="'+url('SP:notes/module-'+MODN+'.html')+'" target="_top">Module '+MODN+' lecture notes</a>. Not required.</p>'
       + BLOCK(2, 'In class', 'Lecture, 5:30 pm.', DO(2, cls, 'Come to class.'), nice(nextC.date))
       + BLOCK(3, 'In lab', 'Your section\'s lab time is in the syllabus.', DO(3, lab, 'No lab this day.'), nice(nextC.date))
       + (afterC ? '<p class="afterline">'+days.filter(function(d){ return d.date > nextC.date && d.date < afterC.date && d.kind !== 'class'; }).map(function(h){ return 'No class '+nice(h.date)+'. '; }).join('')+'Then: <b>'+nice(afterC.date)+'</b>. <a href="course-map.html" target="_top">See the whole week</a></p>' : '');

@@ -15,7 +15,7 @@ Print rules (Dec 28, 2026, her asks)
   - Black and gray ink only. Concept video links and QR codes point to the Spring site.
 Run: python3 packets/build_notes_spring.py [module numbers]
 """
-import sys, re, io, html, pathlib, base64
+import json, sys, re, io, html, pathlib, base64
 import pikepdf, qrcode, qrcode.image.svg
 from bs4 import BeautifulSoup
 from weasyprint import HTML
@@ -57,6 +57,7 @@ tr{break-inside:avoid}
 .term,dt{font-weight:700!important}
 tbody th[scope=row],.notes tbody td:first-child{font-weight:700!important}
 b,strong{font-weight:700!important}
+.emptycell{color:#4A4A4F}
 """
 
 def page_css(foot):
@@ -165,6 +166,11 @@ def topic_chapter(kind, name, mod):
         for bx in main.select(".clin, .memory"):
             if "clin" in bx.get("class", []) or len(bx.get_text()) > 260:
                 bx["class"] = bx.get("class", []) + ["wide"]
+        # an empty table cell gets no tag in the PDF, which breaks the table structure: give it hidden text
+        for c in main.find_all(["th", "td"]):
+            if not c.get_text(strip=True) and not c.find(["img", "svg"]):
+                sp = soup.new_tag("span", attrs={"class": "emptycell"}); sp.string = "Feature" if c.name == "th" else "none"
+                c.append(sp)
         keep_groups(soup, main)
         # a wide table spans both columns: pull its heading into the same span
         for w in main.select(".wide"):
@@ -259,10 +265,148 @@ header.top p{font-weight:300!important;font-size:9.5pt!important}
 a{color:#111!important;text-decoration:none!important}
 """
 
+# ---------- accessible web copy of every chapter (her rule, Dec 28: students get an accessible
+# web page; the PDF is only for printing). Same content as the printed packet.
+WEB_DIR = SP / "notes"
+SCREEN_CSS = """
+@media screen{
+ html,body{background:#fff!important}
+ body{margin:0!important;padding:0!important;color:#1B1B1D!important}
+ #lsw-main{padding:0 20px 60px;max-width:46rem;margin:0 auto;font-size:17px;line-height:1.6}
+ #lsw-main *{columns:auto!important;column-count:auto!important;column-span:none!important;max-width:100%;text-shadow:none!important}
+ #lsw-main,#lsw-main *:not(h1,h2,h3,h4,h5,h1 *,h2 *,h3 *,h4 *,.ls-acc,svg,svg *){font-family:"Plain Digits","Atkinson Hyperlegible",Verdana,system-ui,sans-serif!important;color:#1B1B1D}
+ #lsw-main p,#lsw-main li,#lsw-main dd,#lsw-main dt,#lsw-main td,#lsw-main th,#lsw-main .sub,#lsw-main .bl,#lsw-main .ql,#lsw-main .u,#lsw-main caption,#lsw-main figcaption,#lsw-main label{font-size:1rem!important;line-height:1.6!important;font-weight:400}
+ #lsw-main b,#lsw-main strong,#lsw-main .term,#lsw-main th[scope=row],#lsw-main tbody td:first-child,#lsw-main caption,#lsw-main .bl{font-weight:700!important}
+ #lsw-main thead th{font-size:.82rem!important;letter-spacing:.05em!important;text-transform:uppercase;font-weight:700!important}
+ #lsw-main tbody th[scope=row]{text-transform:none!important;letter-spacing:0!important;font-size:.95rem!important}
+ #lsw-main h1,#lsw-main h2,#lsw-main h3,#lsw-main h4,#lsw-main h5,#lsw-main h1 *,#lsw-main h2 *,#lsw-main h3 *,#lsw-main h4 *{font-family:"Plain Digits","Plus Jakarta Sans",system-ui,sans-serif!important;color:#1B1B1D!important;line-height:1.25!important;letter-spacing:-.015em!important;text-transform:none!important}
+ #lsw-main h1{font-weight:800!important;font-size:2.1rem!important;letter-spacing:-.03em!important;border:0!important;margin:.3rem 0 .6rem!important}
+ #lsw-main h2{font-weight:700!important;font-size:1.45rem!important;margin:2.2rem 0 .6rem!important;padding-top:.9rem!important;border-top:1px solid #D9D9DC!important;border-bottom:0!important}
+ #lsw-main h3{font-weight:700!important;font-size:1.18rem!important;margin:1.6rem 0 .4rem!important}
+ #lsw-main h4{font-weight:700!important;font-size:1.02rem!important}
+ #lsw-main .eb,#lsw-main .eyebrow{font-size:.8rem!important;letter-spacing:.14em!important;text-transform:uppercase;color:#6F2D23!important;font-weight:700!important}
+ #lsw-main table{width:100%!important;border-collapse:collapse!important;margin:.4rem 0 1.2rem!important;display:table!important}
+ #lsw-main th,#lsw-main td{padding:.45rem .5rem!important;vertical-align:top!important;border:0!important;border-bottom:1px solid #D9D9DC!important;text-align:left!important;background:#fff!important}
+ #lsw-main thead th{border-bottom:2px solid #1B1B1D!important}
+ #lsw-main caption{text-align:left!important;caption-side:top!important;padding:.3rem 0!important}
+ #lsw-main .clin,#lsw-main .memory,#lsw-main .box,#lsw-main .use,#lsw-main .q{border:1px solid #1B1B1D!important;padding:.8rem 1rem!important;margin:1rem 0!important;background:#fff!important}
+ #lsw-main figure svg,#lsw-main figure img{max-width:100%!important;height:auto!important;max-height:none!important}
+ #lsw-main .qr{display:flex;gap:14px;align-items:center}
+ #lsw-main .qr img{width:110px!important;height:110px!important}
+ #lsw-main a{color:#8B3A2E!important;text-decoration:underline}
+ #lsw-main header,#lsw-main header *{background:#fff!important}
+}
+a:focus-visible,button:focus-visible{outline:3px solid #8B3A2E!important;outline-offset:3px!important}
+.lsw-skip{position:absolute;left:-9999px;top:0;background:#1B1B1D;color:#fff!important;padding:10px 14px;z-index:99}
+.lsw-skip:focus{left:10px}
+.lsw-bar{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;justify-content:space-between;max-width:46rem;margin:0 auto;padding:14px 20px;border-bottom:1px solid #D9D9DC}
+.lsw-bar a{font:700 15px/1.3 "Plain Digits","Atkinson Hyperlegible",Verdana,sans-serif;color:#1B1B1D!important;text-decoration:none}
+.lsw-bar a.pdf{border:1px solid #8B3A2E;color:#8B3A2E!important;padding:8px 12px}
+.lsw-bar a:hover{text-decoration:underline}
+#ls-calm-bar{display:flex;justify-content:flex-end;padding:6px 14px 0}
+#ls-calm{min-height:40px;padding:6px 12px;background:#fff;color:#1B1B1D;border:1px solid #1B1B1D;font:700 14px/1.2 "Plain Digits","Atkinson Hyperlegible",Verdana,sans-serif;cursor:pointer}
+#ls-calm[aria-pressed="true"]{background:#8B3A2E;border-color:#8B3A2E;color:#fff}
+html.ls-calm *{animation:none!important;transition:none!important}
+html.ls-calm body p,html.ls-calm body li,html.ls-calm body td{line-height:1.9!important;letter-spacing:.012em!important;word-spacing:.08em!important}
+@media print{.lsw-skip,.lsw-bar,#ls-calm-bar{display:none!important}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+"""
+CALM = ('<div id="ls-calm-bar"><button type="button" id="ls-calm" aria-pressed="false">Calm mode: Off</button></div>'
+        '<script>(function(){var b=document.getElementById("ls-calm"),h=document.documentElement;try{if(localStorage.getItem("ls-calm")==="1")h.classList.add("ls-calm")}catch(e){}'
+        'function set(on){h.classList.toggle("ls-calm",on);b.setAttribute("aria-pressed",on?"true":"false");b.textContent="Calm mode: "+(on?"On":"Off");try{localStorage.setItem("ls-calm",on?"1":"0")}catch(e){}}'
+        'set(h.classList.contains("ls-calm"));b.addEventListener("click",function(){set(!h.classList.contains("ls-calm"))});})();</script>')
+HEIGHT = ('<script>/* iframe height sender for Canvas and Kajabi embeds */(function(){var ID="bio004-notes-%s";'
+          'function send(){var h=Math.max(document.body.scrollHeight,document.documentElement.scrollHeight);try{window.parent.postMessage({id:ID,type:"resize",height:h},"*")}catch(e){}}'
+          'window.addEventListener("load",send);window.addEventListener("resize",send);if("ResizeObserver" in window)new ResizeObserver(send).observe(document.body);send();})();</script>')
+WFONTS = ('<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Outfit:wght@200&'
+          'family=Plus+Jakarta+Sans:wght@400;700;800&display=swap" rel="stylesheet">')
+DIGITS = ''.join('@font-face{font-family:"Plain Digits";font-weight:%s;size-adjust:94%%;unicode-range:U+30-39;src:url(../fonts/plain-digits-%s.ttf) format("truetype")}'
+                 % (w, f) for w, f in (('100 499', '400'), ('500 599', '700'), ('600 900', '800')))
+
+def web_page(mod, name, title, h, page):
+    soup = BeautifulSoup(h, "lxml")
+    soup.html["lang"] = "en"
+    for sc in soup.find_all("script"): sc.decompose()
+    for st in soup.select('link[href$="fonts-jakarta.css"]'): st.decompose()
+    t = re.sub(r"\s+", " ", title).strip().rstrip(".")
+    if soup.title: soup.title.string = "%s · Module %d notes · BIO 004 Human Anatomy" % (t, mod)
+    head = soup.head
+    head.append(BeautifulSoup('<meta name="viewport" content="width=device-width, initial-scale=1">' + WFONTS
+                              + '<style id="lsw">' + DIGITS + SCREEN_CSS + '</style>', "lxml").head.extract())
+    # links: same-folder names point at the Spring site when the page exists there, otherwise the Fall site
+    base = "https://drsrennie-stack.github.io/new-build-bio4-solano/" + ("site/" if name.startswith("bio004-") else "")
+    for a in soup.find_all("a", href=True):
+        href = a["href"]
+        if href.startswith(("http", "#", "mailto:", "data:")): 
+            if href.startswith("http") and "drsrennie-stack.github.io/anatomy-spring27" not in href:
+                a["target"] = "_blank"; a["rel"] = "noopener"
+            else:
+                a["target"] = "_top"
+            continue
+        f = href.split("#")[0]
+        a["href"] = ("../" + href) if (SP / f).exists() else base + href
+        a["target"] = "_top" if (SP / f).exists() else "_blank"
+        if a["target"] == "_blank": a["rel"] = "noopener"
+    body = soup.body
+    main = soup.new_tag("main", id="lsw-main")
+    for c in list(body.contents): main.append(c.extract())
+    for m in main.find_all("main"): m.name = "div"
+    pdf = "../packets/chapters/%s.pdf" % name   # tagged chapter PDF; the merged packet is print-only
+    top = BeautifulSoup('<a class="lsw-skip" href="#lsw-main">Skip to the notes</a>' + CALM +
+                        '<nav class="lsw-bar" aria-label="Course"><a href="../learning-guide.html" target="_top">BIO 004 Human Anatomy · Learning Guide</a>'
+                        '<a class="pdf" href="%s" target="_top">Print (PDF)</a></nav>' % pdf, "lxml").body
+    for c in list(top.contents): body.append(c.extract())
+    body.append(main)
+    body.append(BeautifulSoup(HEIGHT % name, "lxml").head.extract() if False else BeautifulSoup(HEIGHT % name, "html.parser"))
+    # one h1 per page
+    h1s = main.find_all("h1")
+    for x in h1s[1:]: x.name = "h2"
+    WEB_DIR.mkdir(exist_ok=True)
+    (WEB_DIR / (name + ".html")).write_text("<!DOCTYPE html>\n" + str(soup.html))
+
+def module_index(mod, sub, exam, starts):
+    """notes/module-N.html: the chapters of one module, each an accessible web page, plus the print PDF."""
+    li = "".join('<li><a href="%s.html" target="_top">%s</a> <span aria-hidden="true">·</span> <a href="../packets/chapters/%s.pdf" target="_top" aria-label="Print %s (PDF)">Print (PDF)</a></li>'
+                 % (nm, html.escape(t), nm, html.escape(t)) for nm, (t, pg) in starts.items())
+    doc = ('<!DOCTYPE html>\n<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">'
+           '<title>Module %d lecture notes · BIO 004 Human Anatomy</title>%s<style>%s%s'
+           '#lsw-main ol{padding-left:1.4rem}#lsw-main ol li{margin:.5rem 0;font-size:1.1rem!important}</style></head><body>'
+           '<a class="lsw-skip" href="#lsw-main">Skip to the notes</a>%s'
+           '<nav class="lsw-bar" aria-label="Course"><a href="../learning-guide.html" target="_top">BIO 004 Human Anatomy · Learning Guide</a>'
+           '</nav>'
+           '<main id="lsw-main"><p class="eb">BIO 004 Human Anatomy · Spring 2027 · Dr. Sharilyn Rennie</p>'
+           '<h1>Module %d <span class="ls-acc">lecture notes</span></h1><p>%s. %s</p>'
+           '<h2>Chapters</h2><ol>%s</ol>'
+           '<p>Each chapter opens as a web page that works with a screen reader and with Calm mode. Each Print (PDF) link is the same chapter, set up for printing.</p>'
+           '</main>%s</body></html>') % (mod, WFONTS, DIGITS, SCREEN_CSS + "#lsw-main h1 .ls-acc{font-family:Outfit,system-ui,sans-serif!important;font-weight:200!important;color:#8B3A2E!important}",
+                                         CALM, mod, html.escape(sub.replace(" · ", ", ")), html.escape(exam), li, HEIGHT % ("module-%d" % mod))
+    WEB_DIR.mkdir(exist_ok=True)
+    (WEB_DIR / ("module-%d.html" % mod)).write_text(doc)
+
+def save_chapter(mod, name, title, pdf):
+    """One tagged PDF per chapter (Chrome tags headings, tables, lists, figures).
+    The merged module packet loses its tags in the merge, so these are the
+    accessible copies the video pages link to."""
+    d = OUT / "chapters"; d.mkdir(exist_ok=True)
+    c = pikepdf.open(io.BytesIO(pdf))
+    c.Root.Lang = pikepdf.String("en-US")
+    c.Root.ViewerPreferences = pikepdf.Dictionary(DisplayDocTitle=True)
+    c.Root.MarkInfo = pikepdf.Dictionary(Marked=True)
+    with c.open_metadata() as m:
+        m["dc:title"] = "%s · BIO 004 Module %d notes" % (title.rstrip("."), mod)
+        m["dc:creator"] = ["Dr. Sharilyn Rennie"]
+    c.save(d / ("%s.pdf" % name))
+    # PDF/UA finishing (decoration as artifacts, list bodies, figure groups, PDF/UA label): tools/print_pdf.py
+    sys.path.insert(0, str(SP / "tools"))
+    import print_pdf
+    print_pdf.finish(str(d / ("%s.pdf" % name)), "%s · BIO 004 Module %d notes" % (title.rstrip("."), mod), None)
+    sys.path.insert(0, str(OUT)); import pdf_footer_artifacts
+    pdf_footer_artifacts.mark_footers(str(d / ("%s.pdf" % name)))
+
 def build(mod, pw):
     sub, exam, chaps = MODULES[mod]
     b = pw.chromium.launch(executable_path="/opt/pw-browsers/chromium")
-    parts, rows = [], []
+    parts, rows, webs = [], [], []
     for kind, name in chaps:
         p = b.new_page()
         if kind == "W":
@@ -279,15 +423,18 @@ def build(mod, pw):
             p.goto("file://" + str(tmp)); p.wait_for_timeout(1200)
             tmp.unlink()
             comps = []
+        webs.append((name, title, p.content()))
         p.emulate_media(media="print")
         pdf = p.pdf(prefer_css_page_size=True, print_background=False, tagged=True, outline=True)
         p.close()
-        parts.append(pdf); rows.append((title.rstrip("."), comps, len(pikepdf.open(io.BytesIO(pdf)).pages)))
+        save_chapter(mod, name, title, pdf)
+        parts.append(pdf); rows.append((title.rstrip("."), comps, len(pikepdf.open(io.BytesIO(pdf)).pages), name))
     b.close()
     # cover
     page, trs = 2, []
-    for t, c, n in rows:
-        trs.append((t, rng(c), str(page))); page += n
+    starts = {}
+    for t, c, n, nm in rows:
+        trs.append((t, rng(c), str(page))); starts[nm] = (t, page); page += n
     cov = cover(mod, sub, exam, trs)
     out = pikepdf.new()
     for x in [cov] + parts: out.pages.extend(pikepdf.open(io.BytesIO(x)).pages)
@@ -295,6 +442,17 @@ def build(mod, pw):
         m["dc:title"] = "BIO 004 Module %d Lecture Notes · Spring 2027" % mod
         m["dc:description"] = "Lecture notes for Module %d: %s" % (mod, sub)
     out.Root.ViewerPreferences = pikepdf.Dictionary(DisplayDocTitle=True)
+    with out.open_outline() as ol:   # bookmarks, one per chapter
+        for nm, (t, pg) in starts.items():
+            ol.root.append(pikepdf.OutlineItem(t, pg - 1))
+    # chapter start pages, read by the video pages' Notes buttons (#page=N)
+    cj = OUT / "notes-chapters.json"
+    allc = json.loads(cj.read_text()) if cj.exists() else {}
+    for nm, (t, pg) in starts.items(): allc[nm] = {"module": mod, "page": pg, "title": t}
+    cj.write_text(json.dumps(allc, indent=1, sort_keys=True))
+    for name, title, h in webs:
+        web_page(mod, name, title, h, starts[name][1])
+    module_index(mod, sub, exam, starts)
     target = OUT / ("BIO004-Unit%d-Lecture-Notes-Packet.pdf" % mod)
     out.save(target)
     print("Module", mod, len(out.pages), "pages")

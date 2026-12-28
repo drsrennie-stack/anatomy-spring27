@@ -28,7 +28,7 @@ FALL_URL = 'https://drsrennie-stack.github.io/new-build-bio4-solano/'
 UNIT = 1
 EXAM, EXAM_DATE = 'Midterm Exam I', 'Wed Feb 10'
 PRAC, PRAC_DATE = 'Practical Exam I', 'Mon Feb 8'
-TOPICS = 'Foundations, the cell, tissues, skin, and bone, plus three blood competencies that are on Practical Exam I'
+TOPICS = 'Foundations, the cell, tissues, and skin, plus three blood competencies that are on Practical Exam I'
 
 # part, title, competencies, class days, chapter, worksheet, notes page, charts [(notes file, table index)]
 PARTS = [
@@ -40,8 +40,7 @@ PARTS = [
      [('m1-tissues-notes.html', 'Junction, protein, location, function'), ('m1-tissues-notes.html', 'Epithelial types, function, and location'), ('m1-tissues-notes.html', 'Collagen, reticular, and elastic fibers'), ('m1-tissues-notes.html', 'Survey of the remaining tissue types'), ('m1-tissues-notes.html', 'The three muscle tissue types')]),
  (4, 'The skin', range(22, 26), 'Wed Feb 3', 'Chapter 5', 'm1-integumentary-worksheet.html', 'm1-integumentary-notes.html',
      [('m1-integumentary-notes.html', 'Cells of the epidermis'), ('m1-integumentary-notes.html', 'The two principal layers of the dermis'), ('m1-integumentary-notes.html', 'The five glands compared'), ('m1-integumentary-notes.html', 'Structural differences')]),
- (5, 'Cartilage and bone', range(26, 33), 'Mon Feb 8', 'Chapter 6', 'm2-bone-worksheet.html', 'm2-bone-notes.html',
-     [('m2-bone-notes.html', 'Fibers, texture, and where each is found'), ('m2-bone-notes.html', 'Two directions of growth'), ('m2-bone-notes.html', 'Five shapes, with examples'), ('m2-bone-notes.html', 'Cell, job, and where it comes from'), ('m2-bone-notes.html', 'The osteon and what surrounds it')]),
+ # Part 5 (cartilage and bone) moved to Module 2, her call Dec 28: bone is on Midterm II.
  (6, 'Blood, for Practical I', [81, 82, 83], 'Lab on Mon Feb 1, lecture on Mon Mar 1', 'Chapter 18', 'm3-vessels-blood-worksheet.html', 'm1-tissues-notes.html',
      [('LAB:The formed elements, part 1: what it is', 0), ('LAB:Where the cells come from', 0)]),
 ]
@@ -156,13 +155,15 @@ def chart(src, idx):
     return {'title': title, 'head': head, 'rows': rows}
 
 # ---------- page ----------
+# Competencies 26 to 32 (cartilage and bone) count as Module 2 (her call Dec 28)
+MOVE_TO = {n: 2 for n in range(26, 33)}
 UNIT_OF = {'Midterm Exam I': 1, 'Midterm Exam II': 2, 'Midterm Exam III': 3, 'Midterm Exam IV': 4, 'Final Lecture Exam': 5}
 SHORT = {'Midterm Exam I': 'Midterm I', 'Midterm Exam II': 'Midterm II', 'Midterm Exam III': 'Midterm III', 'Midterm Exam IV': 'Midterm IV', 'Final Lecture Exam': 'Final'}
 
 def checklist(P):
     groups = {}
     for n, r in sorted(ROWS.items()):
-        g = UNIT_OF.get(r['Lecture exam'], 6)
+        g = MOVE_TO.get(int(r['Number']), UNIT_OF.get(r['Lecture exam'], 6))
         groups.setdefault(g, []).append(n)
     names = {g: f'Unit {g}' for g in range(1, 6)}; names[6] = 'Lab only (on a practical, not a lecture exam)'
     h = ''
@@ -256,7 +257,7 @@ def page(PR):
 <header class="top">
   <h1>Unit {UNIT} Study Guide</h1>
   <p>{E(TOPICS)}. {EXAM}, {EXAM_DATE}. {PRAC}, {PRAC_DATE}.</p>
-  <p class="btns"><a class="btn solid" href="study-guide-unit-{UNIT}.pdf" target="_top">Print the study guide (PDF)</a><a class="btn" href="study-guide-unit-{UNIT}-answers.html" target="_top">Answer key</a><a class="btn" href="packets/BIO004-Unit{UNIT}-Lecture-Notes-Packet.pdf" target="_top">Lecture notes, Unit {UNIT}</a></p>
+  <p class="btns"><a class="btn solid" href="study-guide-unit-{UNIT}.pdf" target="_top">Print the study guide (PDF)</a><a class="btn" href="study-guide-unit-{UNIT}-answers.html" target="_top">Answer key</a><a class="btn" href="notes/module-{UNIT}.html" target="_top">Lecture notes, Module {UNIT}</a></p>
 </header>
 <main id="main">
 <section class="how" aria-labelledby="howH">
