@@ -360,7 +360,7 @@ html.ls-calm .todo .hint{font-size:15px}
     if (!lecExam) {
       if ((nextC.pk||[]).length) cls.push({n:'Bring your finished packet'+((nextC.pk||[]).length>1?'s':''), hint:'Check them before you come', t:'cls', i:'clip'});
       if (isTBL) cls.push({n:nextC.fmt+' quiz at the start of class', hint:'Team-based learning: a short quiz alone (iRAT), then with your team (tRAT). Topic: '+nextC.lec, t:'rd', i:'people'});
-      else if (nextC.wp) cls.push({h:'SP:'+nextC.wp, n:'Walkthrough: '+nextC.lec, hint:'We work through it together in class', t:'rd', i:'screen'});
+      else if (nextC.wp) cls.push({h:'SP:'+nextC.wp, n:'Walkthrough or active learning activity: '+nextC.lec, hint:'We work through it together in class', t:'rd', i:'screen'});
       else if (nextC.lec) cls.push({n:nextC.lec, hint:'Lecture topic', t:'rd', i:'book'});
     }
     // 3 lab
