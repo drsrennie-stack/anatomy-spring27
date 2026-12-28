@@ -349,6 +349,10 @@ html.ls-calm .todo .hint{font-size:15px}
     var lab = [];
     if (finalInLab) lab.push({h:'SP:bio004-competency-packet.html', n:'Final Lecture Exam', hint:'Held in the lab period. Covers the whole course.'});
     else if (/PRACTICAL EXAM/i.test(nextC.lab||'')) lab.push({h:'SP:lab-packets/BIO004-Lab-Structure-List-All-Practicals.pdf', n:nextC.lab.replace(/;.*$/,'').replace(/PRACTICAL EXAM/i,'Practical Exam'), hint:'Study from the structure list'});
+    else if (isFirst){
+      lab.push({n:'Introduction to the course and microscopes', hint:'Then we start on tissues'});
+      lab.push({h:'SP:lab-packets/BIO004-Practical-'+ROM[PRAC-1]+'-Lab-Packet.pdf', n:'Do the intro concepts in your lab packet at home', hint:'Part of your study time this week, not done in lab'});
+    }
     else if (nextC.lab){
       lab.push({h:'SP:lab-packets/BIO004-Practical-'+ROM[PRAC-1]+'-Lab-Packet.pdf', n:'Bring your lab packet', hint:'Lab topic: '+nextC.lab});
       var lq = (nextC.test||'').match(/Lab quiz \d+/); if (lq) lab.push({n:lq[0], hint:'At the start of lab'});
