@@ -354,7 +354,12 @@ html.ls-calm .todo .hint{font-size:15px}
       var lq = (nextC.test||'').match(/Lab quiz \d+/); if (lq) lab.push({n:lq[0], hint:'At the start of lab'});
     }
     mainHtml = head
-      + BLOCK(1, 'Pre-work', 'Do these at home, in order, before '+nice(nextC.date)+'.', DO(1, pre, preNote))
+      + BLOCK(1, 'Pre-work', isFirst ? 'Nothing is due before the first class.' : 'Do these at home, in order, before '+nice(nextC.date)+'.', isFirst ? (function(){
+          var due = days.filter(function(d){ return d.date > nextC.date && (d.pk||[]).length; })[0];
+          if (!due) return '<p class="none">Nothing to do yet.</p>';
+          var early = [{h:'bio004-videos.html', n:'Watch the Intro and Cell lecture videos', hint:'Fill in the packets as you watch'}].concat(due.pk.map(function(p){ return {h:'SP:'+p[0], n:'Start the '+p[1].replace(/^The /,''), hint:'Open it for the pictures'}; }));
+          return '<p class="none"><b>Optional head start.</b> These are due '+nice(due.date)+', not before the first class. Start early if you want to.</p>'+DO(1, early, '');
+        })() : DO(1, pre, preNote))
       + BLOCK(2, 'In class', nice(nextC.date), DO(2, cls, 'Come to class.'))
       + BLOCK(3, 'In lab', nice(nextC.date), DO(3, lab, 'No lab this day.'))
       + (afterC ? '<p class="afterline">'+days.filter(function(d){ return d.date > nextC.date && d.date < afterC.date && d.kind !== 'class'; }).map(function(h){ return 'No class '+nice(h.date)+'. '; }).join('')+'Then: <b>'+nice(afterC.date)+'</b>. <a href="course-map.html" target="_top">See the whole week</a></p>' : '');
