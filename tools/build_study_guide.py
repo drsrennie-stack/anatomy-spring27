@@ -158,7 +158,7 @@ def chart(src, idx):
 # Competencies 26 to 32 (cartilage and bone) count as Module 2 (her call Dec 28)
 MOVE_TO = {n: 2 for n in range(26, 33)}
 # Competencies 72 to 80 (muscle microanatomy, fascicles, levers) count as Module 3 (her call Dec 28: Midterm III)
-MOVE_TO.update({n: 3 for n in range(72, 81)})
+MOVE_TO.update({n: 3 for n in list(range(72, 81)) + [95, 96]})  # 95, 96: neck and eye muscles, L09
 UNIT_OF = {'Midterm Exam I': 1, 'Midterm Exam II': 2, 'Midterm Exam III': 3, 'Midterm Exam IV': 4, 'Final Lecture Exam': 5}
 SHORT = {'Midterm Exam I': 'Midterm I', 'Midterm Exam II': 'Midterm II', 'Midterm Exam III': 'Midterm III', 'Midterm Exam IV': 'Midterm IV', 'Final Lecture Exam': 'Final'}
 
