@@ -144,6 +144,7 @@ LS_HEAD = open(os.path.join(HERE, "ls_brand_head.html")).read()  # same brand bl
 LS_BAR = open(os.path.join(HERE, "ls_brand_bar.html")).read()  # Calm mode button, key ls-calm
 
 FIRST_DAY = "2027-01-20"  # first class meeting: no entry ticket, no warm-up
+FIRST_LAB_NOTE = "Do the intro concepts in your lab packet at home, as part of your studying."
 FIRST_PREP = ["Nothing due. This is the first class.",
               "Optional: start the Intro and Cell lecture videos early. You need to watch both before Monday, January 25."]
 
@@ -328,6 +329,8 @@ def nodes_for_day(r, instructor, uid):
     if r["Lab"]:
         lab_is_exam = "EXAM" in r["Lab"].upper()
         dl = [("Lab", esc(r["Lab"]))]
+        if r["Date"] == FIRST_DAY:
+            dl.append(("At home", esc(FIRST_LAB_NOTE)))
         if r["Test"]:
             dl.append(("Due or tested", esc(r["Test"])))
         if instructor and r["Lab competencies"]:
