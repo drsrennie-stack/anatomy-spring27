@@ -156,7 +156,7 @@ def shell_page(week, unit, accent, intro, strip, secs, comps, shell):
 
 # ---------- Week 1 ----------
 def week1(shell):
-    LAB = link("Lab packet, Practical I", SP + "lab-packets/practical-i.html", "Bring it to lab")
+    LAB = link("Lab packet, Practical I", SP + "lab-packets/practical-i.html", "You get a printed copy in class on Wed, Jan 20. Bring it to every class after that.")
     STRUCT = link("Structure list (PDF)", SP + "lab-packets/BIO004-Lab-Structure-List-All-Practicals.pdf", "Every structure on all five practicals")
     SHEETS = link("Note sheets, Unit 1 (PDF)", SP + "packets/BIO004-Unit1-Note-Sheet-Packet.pdf", "Draw on these in class")
     NOTES = link("Lecture notes, Unit 1 (PDF)", SP + "packets/BIO004-Unit1-Lecture-Notes-Packet.pdf", "Go with the lecture videos")
@@ -206,7 +206,7 @@ def week1(shell):
 
 # ---------- Week 2 ----------
 def week2(shell):
-    LAB = link("Lab packet, Practical I", SP + "lab-packets/practical-i.html", "Bring it to lab")
+    LAB = link("Lab packet, Practical I", SP + "lab-packets/practical-i.html", "Bring the printed copy you got on Jan 20. Bring it to every class.")
     STRUCT = link("Structure list (PDF)", SP + "lab-packets/BIO004-Lab-Structure-List-All-Practicals.pdf", "Every structure on all five practicals")
     SHEETS = link("Note sheets, Unit 1 (PDF)", SP + "packets/BIO004-Unit1-Note-Sheet-Packet.pdf", "Draw on these in class")
     BRAIN = SP + "BIO004-M1-Note-Sheet-Packet.html"
