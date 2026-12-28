@@ -548,6 +548,13 @@ def lecture_notes(sp, stop, used):
     return out
 
 
+def pdf_link(L):
+    """Link to the tagged PDF (made by tools/print_pdf.py) once it exists."""
+    name = L["file"] + "-packet.pdf"
+    there = os.path.exists(os.path.join(L.get("root", ROOT), "walkthroughs", name))
+    return f'<a href="{name}" target="_blank" rel="noopener">Packet as a PDF</a>' if there else ""
+
+
 def build_packet(sp):
     L = sp.LESSON
     # which lines a box gets: the row labels of the step (answers are never printed)
@@ -627,7 +634,7 @@ def build_packet(sp):
 <style>{PACKET_CSS}</style>
 </head>
 <body>
-<div class="toolbar"><button type="button" id="print">Print this packet</button><a href="{L["file"]}.html" target="_top">Open the walkthrough</a></div>
+<nav class="toolbar" aria-label="Packet tools"><button type="button" id="print">Print this packet</button>{pdf_link(L)}<a href="{L["file"]}.html" target="_top">Open the walkthrough</a></nav>
 <main class="page">
 <div class="top"><div><p class="eyebrow">{html.escape(L["eyebrow"].replace("Walkthrough", "Walkthrough note packet"))}</p><h1>{html.escape(title)}</h1></div><div class="name">Name ____________________</div></div>
 <div class="how"><b>How to use this packet.</b><ol><li>{f"This packet is due {L['due']}. Do it while you watch the lecture video." if L.get("due") else "Do this before class, while you watch the lecture video."}</li><li>When a number comes up on the screen, find the same number here.</li><li>Write the name, then fill each line in your own words.</li></ol></div>

@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BIO 004 Module 2 Note Sheets · Spring 2027</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Plus+Jakarta+Sans:wght@300;600;700&display=swap" rel="stylesheet">
+<style>@font-face{font-family:'Plain Digits';src:url(fonts/plain-digits-400.ttf) format('truetype');font-weight:100 599;unicode-range:U+30-39;size-adjust:94%;font-display:block}
+@font-face{font-family:'Plain Digits';src:url(fonts/plain-digits-700.ttf) format('truetype');font-weight:600 900;unicode-range:U+30-39;size-adjust:94%;font-display:block}</style>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:#1B1B1D;font:17px/1.55 'Plain Digits','Atkinson Hyperlegible',sans-serif}
+h1,h2,h3{font-family:'Plain Digits','Plus Jakarta Sans',sans-serif;margin:0;text-wrap:balance}
+a{color:#6F2D23}a:focus-visible,button:focus-visible,.pdf:focus-visible{outline:3px solid #1B1B1D;outline-offset:3px}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;background:#fff;padding:10px 14px;z-index:9}
+main{max-width:1040px;margin:0 auto;padding:40px 22px 60px}
+.eb{font-size:14px;color:#6F2D23;font-weight:700;margin:0 0 10px}
+h1{font-family:'Plus Jakarta Sans',sans-serif;font-weight:300;font-size:clamp(34px,6vw,52px);line-height:1.08;letter-spacing:-.02em}
+.topics{font-size:19px;margin:12px 0 4px}.sub{color:#4A4A4F;margin:0}
+.pdf{display:inline-block;margin:20px 0 0;padding:11px 18px;border:1.5px solid #1B1B1D;border-radius:8px;color:#1B1B1D;text-decoration:none;font-weight:700}
+.pdf:hover{background:#1B1B1D;color:#fff}
+.cover h2{font-size:20px;font-weight:600;margin:34px 0 8px}
+.how{margin:0;padding-left:24px}.how li{margin:4px 0}
+.toc{columns:2;column-gap:38px;list-style:none;margin:0;padding:0}
+.toc li{break-inside:avoid;border-bottom:1px solid #D4D4D8;margin:0}
+.toc a{display:flex;gap:12px;padding:7px 0;min-height:24px;color:#1B1B1D;text-decoration:none}.toc a:hover{text-decoration:underline}
+.toc b{min-width:34px}
+.sheet{border-top:1px solid #8E8E93;margin-top:44px;padding-top:26px}
+.run{display:flex;justify-content:space-between;gap:20px;font-size:14px;color:#4A4A4F;margin:0 0 14px}
+.nd{display:none}
+.cols{display:grid;grid-template-columns:300px 1fr;gap:22px}
+.topic{font-size:14px;color:#6F2D23;font-weight:700;margin:0 0 4px}
+h2.t{font-size:23px;line-height:1.2;font-weight:600}
+.num{display:inline-block;border:1.5px solid #1B1B1D;border-radius:7px;padding:3px 10px;font-size:17px;font-weight:700;margin:0 0 10px}
+.can{margin:8px 0 14px}
+.pick{font-weight:700;margin:0 0 8px}
+.pr{border:1px solid #55555A;border-radius:8px;padding:12px 14px;margin:0 0 10px}
+.pr h3{font-size:16px;font-weight:700}.pr p{margin:6px 0 0}
+.box{border:1.5px solid #1B1B1D;border-radius:8px;min-height:380px;padding:10px 14px;display:flex;flex-direction:column;justify-content:space-between}
+.box p{margin:0;font-size:14px;color:#4A4A4F}.box p:first-child{font-weight:700;color:#1B1B1D}.box p+p{text-align:right}
+.passes{margin:12px 0 0;font-size:15px}.passes span{display:inline-block;margin-right:16px}.passes i{display:inline-block;width:52px;border-bottom:1.2px solid #1B1B1D}
+.key{margin:12px 0 0}.key svg{display:none}
+.ft{display:none}
+@media(max-width:760px){.cols{grid-template-columns:1fr}.toc{columns:1}.box{min-height:300px}}
+@page{size:letter;margin:.5in .55in .45in}
+@media print{
+ body{font-size:9.6pt;line-height:1.38}main{max-width:none;padding:0}
+ .skip,.pdf{display:none}
+ .cover{height:9.9in;padding-top:.35in}h1{font-size:40pt}.topics{font-size:13pt}
+ .eb,.topic{color:#1B1B1D}.toc{column-gap:.35in}.toc a{padding:3.1pt 0;gap:8pt;min-height:0}.toc.long a{padding:1.6pt 0}.cover h2{margin:18pt 0 5pt;font-size:12.5pt}
+ .sheet{border:0;margin:0;padding:0;break-before:page;height:9.95in;display:flex;flex-direction:column}
+ .run{font-size:8pt;border-bottom:1px solid #1B1B1D;padding-bottom:7pt;margin:0 0 9pt;color:#1B1B1D}
+ .nd{display:block}.nd i{display:inline-block;width:1.25in;border-bottom:1px solid #1B1B1D;margin:0 10pt 0 5pt}
+ .cols{flex:1;grid-template-columns:2.35in 1fr;gap:.17in;min-height:0}
+ .topic{font-size:8pt}.num{font-size:12pt;margin:0 0 6pt}h2.t{font-size:14pt}
+ .can{margin:5pt 0 9pt}.pick{margin:0 0 5pt}
+ .pr{padding:6pt 8pt;margin:0 0 6pt}.pr h3{font-size:9.6pt}.pr p{margin:3pt 0 0}
+ .box{min-height:0;padding:7pt 9pt}.box p{font-size:8pt}
+ .passes{font-size:9pt;margin:8pt 0 0}
+ .key{display:flex;gap:8pt;align-items:center;font-size:8.5pt;margin:9pt 0 0}.key svg{display:block;width:.62in;height:.62in;flex:none}.key a{color:#1B1B1D;text-decoration:none}
+ .long .cols{grid-template-columns:2.6in 1fr}.long .cols>div:first-child{font-size:8.9pt;line-height:1.33}.long .pr h3{font-size:9pt}.long h2.t{font-size:13pt}
+ .longer .cols{grid-template-columns:2.85in 1fr}.longer .cols>div:first-child{font-size:8.6pt;line-height:1.3}
+ .ft{display:flex;justify-content:space-between;font-size:8pt;margin:7pt 0 0;color:#1B1B1D}
+}
+</style></head><body>
+<a class="skip" href="#c26">Skip to the first note sheet</a>
+<main>
+<section class="cover" aria-labelledby="top">
+<p class="eb">BIO 004 · Human Anatomy · Spring 2027</p>
+<h1 id="top">Module 2 Note Sheets</h1>
+<p class="topics">Bone · Joints · Muscle · Blood · Heart</p>
+<p class="sub">One drawing sheet per competency, 37 sheets. Midterm Exam II, Wed Mar 10. Dr. Sharilyn Rennie</p>
+<a class="pdf" href="BIO004-Unit2-Note-Sheet-Packet.pdf" target="_blank" rel="noopener">Print these sheets (PDF)</a>
+<h2>How to use them</h2>
+<ol class="how"><li>Pick one of the two prompts and draw it in the box from your notes, in one color.</li>
+<li>After the concept video, add and fix things in a second color, in the same box.</li><li>Check your drawing against your notes.</li></ol>
+<p class="sub">Draw, do not write sentences. Words go inside the drawing as labels, or in little boxes joined by arrows. Your own paper or a tablet works too.</p>
+<h2>What is inside</h2><ul class="toc"><li><a href="#c26"><b>26</b> Cartilage types and structure</a></li><li><a href="#c27"><b>27</b> Cartilage growth modes</a></li><li><a href="#c28"><b>28</b> Bone classification by shape</a></li><li><a href="#c29"><b>29</b> Gross anatomy of a long bone</a></li><li><a href="#c30"><b>30</b> Compact and spongy bone microanatomy</a></li><li><a href="#c31"><b>31</b> The four bone cells</a></li><li><a href="#c32"><b>32</b> Ossification and growth plate zones</a></li><li><a href="#c50"><b>50</b> Structural and functional joint classification</a></li><li><a href="#c51"><b>51</b> Fibrous and cartilaginous joints</a></li><li><a href="#c52"><b>52</b> Synovial joint structure and accessory parts</a></li><li><a href="#c53"><b>53</b> Movements at synovial joints</a></li><li><a href="#c54"><b>54</b> Six synovial joint types</a></li><li><a href="#c55"><b>55</b> Shoulder and knee joint structure</a></li><li><a href="#c56"><b>56</b> Heart wall layers, pericardium, and internal features</a></li><li><a href="#c57"><b>57</b> Heart chambers and septa</a></li><li><a href="#c58"><b>58</b> Heart valves and what each separates</a></li><li><a href="#c59"><b>59</b> Chordae tendineae and papillary muscles</a></li><li><a href="#c60"><b>60</b> Cardiac muscle tissue and the intercalated disc</a></li><li><a href="#c61"><b>61</b> Pathway of blood through the heart</a></li><li><a href="#c62"><b>62</b> Great vessels and aortic arch</a></li><li><a href="#c63"><b>63</b> Coronary circulation</a></li><li><a href="#c64"><b>64</b> Conduction system components and pathway</a></li><li><a href="#c65"><b>65</b> Nerve supply to the heart</a></li><li><a href="#c72"><b>72</b> Connective tissue coverings</a></li><li><a href="#c73"><b>73</b> Levels of organization</a></li><li><a href="#c74"><b>74</b> Muscle fiber internal structure</a></li><li><a href="#c75"><b>75</b> Sarcomere bands and filaments</a></li><li><a href="#c76"><b>76</b> Myofilament and structural proteins</a></li><li><a href="#c77"><b>77</b> Three muscle tissue types</a></li><li><a href="#c78"><b>78</b> Fascicle arrangement patterns</a></li><li><a href="#c79"><b>79</b> Muscle roles and naming</a></li><li><a href="#c80"><b>80</b> Lever systems</a></li><li><a href="#c81"><b>81</b> Blood composition and plasma</a></li><li><a href="#c82"><b>82</b> Formed elements and leukocytes</a></li><li><a href="#c83"><b>83</b> Hematopoiesis</a></li><li><a href="#c84"><b>84</b> Blood disorders</a></li><li><a href="#c95"><b>95</b> Muscles of the neck</a></li></ul>
+</section>
+<section class="sheet" id="c26" aria-labelledby="h26">
+<div class="run"><span>Module 2 · Note sheet 1 of 37</span><span class="nd">Name<i></i>Date<i></i></span></div>
+<div class="cols"><div>
+<p class="topic">Bone Histology</p><h2 class="t" id="h26">Competency 26: Cartilage types and structure</h2>
+<p class="can"><b>You should be able to:</b> Identify the three cartilage types by fiber content and location and label chondrocytes, lacunae, matrix, and perichondrium.</p>
+<p class="pick">Pick one and draw that one</p><div class="pr"><h3>A. Labeled drawing, three panels</h3><p>Divide the box into three panels, one per cartilage type. In each, draw the tissue as it looks under the microscope and label chondrocytes, lacunae, matrix, and the perichondrium where it exists. Draw the fibers so the three panels look different from each other.</p><p>Then: Under each panel, write one place in the body where you would find it.</p></div><div class="pr"><h3>B. Sorting grid</h3><p>Draw a grid with hyaline, elastic, and fibrocartilage down the side. Across the top: the fiber that dominates, how the matrix looks on a slide, one location, and whether a perichondrium is present. Fill every cell with a word or a tiny sketch, not a sentence.</p><p>Then: Circle the one cell in the grid that lets you tell fibrocartilage from the other two at a glance.</p></div>
+<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
+</div><div class="box"><p>Draw it</p><p>Split the box up however the prompt needs.</p></div></div>
+<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+</section>
+<section class="sheet" id="c27" aria-labelledby="h27">
+<div class="run"><span>Module 2 · Note sheet 2 of 37</span><span class="nd">Name<i></i>Date<i></i></span></div>
+<div class="cols"><div>
+<p class="topic">Bone Histology</p><h2 class="t" id="h27">Competency 27: Cartilage growth modes</h2>
+<p class="can"><b>You should be able to:</b> Distinguish appositional from interstitial cartilage growth by where each begins and the direction of expansion.</p>
+<p class="pick">Pick one and draw that one</p><div class="pr"><h3>A. Split drawing</h3><p>Draw a line down the middle. On the left, a piece of cartilage growing appositionally: show the perichondrium and arrows for where the new matrix is added. On the right, the same piece growing interstitially: show chondrocytes dividing inside the matrix and arrows for the direction it expands.</p><p>Then: Under each half, one line naming where that growth starts.</p></div><div class="pr"><h3>B. Before and after sequence</h3><p>Draw a small block of cartilage three times in a row: before, during, and after growth. Do the row twice, once for appositional and once for interstitial, so the two rows sit one above the other and the difference in where the new tissue appears is obvious.</p><p>Then: Mark on each row the single structure that is the source of the new cartilage.</p></div>
+<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span></p>
+</div><div class="box"><p>Draw it</p><p>Split the box up however the prompt needs.</p></div></div>
+<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+</section>
+<section class="sheet" id="c28" aria-labelledby="h28">
+<div class="run"><span>Module 2 · Note sheet 3 of 37</span><span class="nd">Name<i></i>Date<i></i></span></div>
+<div class="cols"><div>
+<p class="topic">Bone Histology</p><h2 class="t" id="h28">Competency 28: Bone classification by shape</h2>
+<p class="can"><b>You should be able to:</b> Classify a bone as long, short, flat, irregular, or sesamoid and give an example of each.</p>
+<p class="pick">Pick one and draw that one</p><div class="pr"><h3>A. Skeleton map</h3><p>Draw a rough skeleton outline. Pick one bone for each of the five shapes, draw it in place, and label it with the shape it belongs to. Use a different mark for each shape so the five classes stand out.</p><p>Then: Add one more bone for the shape you find hardest to remember.</p></div><div class="pr"><h3>B. Five-column sort</h3><p>Draw five columns headed long, short, flat, irregular, sesamoid. Under each heading, sketch the outline that defines the shape, then list two example bones. For sesamoid, draw the tendon the bone sits inside.</p><p>Then: Put a star beside the one example you think students most often put in the wrong column, and write which column they wrongly choose.</p></div>
+<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span></p>
+</div><div class="box"><p>Draw it</p><p>Split the box up however the prompt needs.</p></div></div>
+<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+</section>
+<section class="sheet" id="c29" aria-labelledby="h29">
+<div class="run"><span>Module 2 · Note sheet 4 of 37</span><span class="nd">Name<i></i>Date<i></i></span></div>
+<div class="cols"><div>
+<p class="topic">Bone Histology</p><h2 class="t" id="h29">Competency 29: Gross anatomy of a long bone</h2>
+<p class="can"><b>You should be able to:</b> Label the diaphysis, epiphysis, metaphysis, medullary cavity, articular cartilage, periosteum, endosteum, epiphyseal line, and marrow regions on a long bone.</p>
+<p class="pick">Pick one and draw that one</p><div class="pr"><h3>A. Labeled section</h3><p>Draw a long bone cut down its length so the inside shows. Label diaphysis, both epiphyses, metaphysis, medullary cavity, articular cartilage, periosteum, endosteum, and the epiphyseal line. Shade compact bone and spongy bone differently and write where red and yellow marrow sit.</p><p>Then: Draw the nutrient foramen and the perforating fibers, and label both.</p></div><div class="pr"><h3>B. Outside-in ladder</h3><p>Draw a ladder that walks from the outside of a long bone to the center of its shaft: periosteum, compact bone, endosteum, medullary cavity, marrow. Then draw a second ladder for the end of the bone: articular cartilage, compact shell, spongy bone, red marrow. Beside each rung, a tiny sketch of what that layer looks like.</p><p>Then: Mark on the second ladder where the epiphyseal line sits and what it used to be.</p></div>
+<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span></p>
+</div><div class="box"><p>Draw it</p><p>Split the box up however the prompt needs.</p></div></div>
+<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+</section>
+<section class="sheet" id="c30" aria-labelledby="h30">
+<div class="run"><span>Module 2 · Note sheet 5 of 37</span><span class="nd">Name<i></i>Date<i></i></span></div>
+<div class="cols"><div>
+<p class="topic">Bone Histology</p><h2 class="t" id="h30">Competency 30: Compact and spongy bone microanatomy</h2>
+<p class="can"><b>You should be able to:</b> Label the parts of an osteon and contrast compact bone with the trabeculae of spongy bone by structure and location.</p>
+<p class="pick">Pick one and draw that one</p><div class="pr"><h3>A. Labeled drawing, one osteon</h3><p>Draw one osteon large in cross section. Central canal in the middle, concentric lamellae as rings, lacunae between the rings with an osteocyte in each, canaliculi as fine lines linking them. Add a perforating canal crossing to a neighboring osteon, and fit interstitial lamellae into the gaps between osteons.</p><p>Then: In the corner, draw a small patch of spongy bone and label a trabecula and the marrow space beside it.</p></div><div class="pr"><h3>B. Side-by-side comparison</h3><p>Draw a line down the middle. Left: compact bone as it looks on a slide. Right: spongy bone on a slide. Under each, write its structural unit, what fills its spaces, and where in a long bone it sits.</p><p>Then: Circle the one structure that appears on the left and never on the right, and name it. That is your slide giveaway.</p></div>
+<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
+</div><div class="box"><p>Draw it</p><p>Split the box up however the prompt needs.</p></div></div>
+<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+</section>
+<section class="sheet" id="c31" aria-labelledby="h31">
+<div class="run"><span>Module 2 · Note sheet 6 of 37</span><span class="nd">Name<i></i>Date<i></i></span></div>
+<div class="cols"><div>
+<p class="topic">Bone Histology</p><h2 class="t" id="h31">Competency 31: The four bone cells</h2>
+<p class="can"><b>You should be able to:</b> Identify the osteogenic cell, osteoblast, osteocyte, and osteoclast and state the role and origin of each.</p>
+<p class="pick">Pick one and draw that one</p><div class="pr"><h3>A. Lineage ladder plus one outsider</h3><p>Draw three rungs for the lineage, osteogenic cell to osteoblast to osteocyte, with a small drawing of each cell on its rung and where it sits in the bone. Draw the osteoclast off to the side, large and multinucleated, with its own arrow showing it comes from a blood cell line.</p><p>Then: Beside each cell write its job in three words or fewer.</p></div><div class="pr"><h3>B. Sorting table with sketches</h3><p>Draw a table with the four cells down the side. Across the top: what it looks like, where in the bone you find it, what it does, and where it comes from. Draw the cell in the first column instead of describing it.</p><p>Then: Put a box around the one row where the origin is different from the other three.</p></div>
+<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
+</div><div class="box"><p>Draw it</p><p>Split the box up however the prompt needs.</p></div></div>
+<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+</section>
+<section class="sheet" id="c32" aria-labelledby="h32">
+<div class="run"><span>Module 2 · Note sheet 7 of 37</span><span class="nd">Name<i></i>Date<i></i></span></div>
+<div class="cols"><div>
+<p class="topic">Bone Histology</p><h2 class="t" id="h32">Competency 32: Ossification and growth plate zones</h2>
+<p class="can"><b>You should be able to:</b> Contrast intramembranous and endochondral ossification and list the five growth plate zones in order from epiphysis to diaphysis.</p>
+<p class="pick">Pick one and draw that one</p><div class="pr"><h3>A. Labeled growth plate</h3><p>Draw the growth plate as a tall column with the epiphysis at the top and the diaphysis at the bottom. Draw the five zones in order and label each: resting cartilage, proliferation, hypertrophy, calcification, ossification. Sketch what the chondrocytes look like in each zone so the zones are visibly different.</p><p>Then: Beside the column, write which zone lies against the epiphysis and which against the diaphysis.</p></div><div class="pr"><h3>B. Two-route split</h3><p>Draw a line down the middle. Left: intramembranous ossification, the tissue it starts from, the bones it builds, and a small drawing of a skull bone. Right: endochondral ossification, the hyaline cartilage model it starts from, the bones it builds, and a small drawing of a long bone.</p><p>Then: Along the bottom, list the five growth plate zones in order as a single arrow from epiphysis to diaphysis.</p></div>
+<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span></p>
+</div><div class="box"><p>Draw it</p><p>Split the box up however the prompt needs.</p></div></div>
+<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+</section>
+<section class="sheet" id="c50" aria-labelledby="h50">
+<div class="run"><span>Module 2 · Note sheet 8 of 37</span><span class="nd">Name<i></i>Date<i></i></span></div>
+<div class="cols"><div>
+<p class="topic">Articulations and Joints</p><h2 class="t" id="h50">Competency 50: Structural and functional joint classification</h2>
+<p class="can"><b>You should be able to:</b> Classify a joint by structure as fibrous, cartilaginous, or synovial and by function as synarthrosis, amphiarthrosis, or diarthrosis and state the criteria for each.</p>
+<p class="pick">Pick one and draw that one</p><div class="pr"><h3>A. Two-axis grid</h3><p>Draw a grid with the three structural classes down the side and the three functional classes across the top. In every cell that exists in the body, draw one example joint and name it. Leave the impossible cells empty and cross them out.</p><p>Then: Write beside the grid the one thing the structural classes are sorted by, and the one thing the functional classes are sorted by.</p></div><div class="pr"><h3>B. Two sorting trees</h3><p>Draw two trees. Tree one starts with the question, what holds the bones together, and branches to fibrous, cartilaginous, synovial, each ending in a small drawing of that joint. Tree two starts with the question, how much does it move, and branches to synarthrosis, amphiarthrosis, diarthrosis, each ending in a body example.</p><p>Then: Draw a line between the two trees for every branch on one tree that always lands on the same branch of the other.</p></div>
+<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span></p>
+</div><div class="box"><p>Draw it</p><p>Split the box up however the prompt needs.</p></div></div>
+<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+</section>
+<section class="sheet" id="c51" aria-labelledby="h51">
+<div class="run"><span>Module 2 · Note sheet 9 of 37</span><span class="nd">Name<i></i>Date<i></i></span></div>
+<div class="cols"><div>
+<p class="topic">Articulations and Joints</p><h2 class="t" id="h51">Competency 51: Fibrous and cartilaginous joints</h2>
+<p class="can"><b>You should be able to:</b> Describe the three fibrous joint types and the two cartilaginous joint types by structure, mobility, and example.</p>
+<p class="pick">Pick one and draw that one</p><div class="pr"><h3>A. Five labeled drawings</h3><p>Draw the five joints as simple cross sections: suture, syndesmosis, gomphosis, synchondrosis, symphysis. In each, draw what sits between the two bones and label it, dense fibrous tissue, a ligament, a periodontal ligament, hyaline cartilage, or fibrocartilage. Write the body example under each.</p><p>Then: Mark each drawing with how much it moves, and circle the one that is a tooth in its socket.</p></div><div class="pr"><h3>B. Sorting table</h3><p>Draw a table with the five joint types down the side, grouped into fibrous and cartilaginous. Across the top: what connects the bones, how much it moves, its functional class, and one example. Draw the connecting tissue in the first column.</p><p>Then: Put a box around the two rows where the connecting tissue is cartilage and write which kind of cartilage each one uses.</p></div>
+<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span></p>
+</div><div class="box"><p>Draw it</p><p>Split the box up however the prompt needs.</p></div></div>
+<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+</section>
+<section class="sheet" id="c52" aria-labelledby="h52">
+<div class="run"><span>Module 2 · Note sheet 10 of 37</span><span class="nd">Name<i></i>Date<i></i></span></div>
+<div class="cols"><div>
+<p class="topic">Articulations and Joints</p><h2 class="t" id="h52">Competency 52: Synovial joint structure and accessory parts</h2>
+<p class="can"><b>You should be able to:</b> Identify the structures of a synovial joint, its accessory structures such as menisci, labra, bursae, and tendon sheaths, and its nerve and blood supply.</p>
+<p class="pick">Pick one and draw that one</p><div class="pr"><h3>A. Labeled cross section</h3><p>Draw a synovial joint cut through the middle. Label the articular cartilage on each bone, the joint cavity, the synovial membrane, the fibrous layer of the capsule, and the synovial fluid. Add a bursa outside the capsule, a tendon sheath around a tendon, and a meniscus inside the cavity, and label all three.</p><p>Then: Draw a nerve and a small artery reaching the capsule, and write which layer each one supplies.</p></div><div class="pr"><h3>B. Inside-out hub</h3><p>Put the joint cavity in the middle of the box. Spoke outward in layers: the fluid, the cartilage, the synovial membrane, the fibrous capsule, the ligaments. Then add a second ring of spokes for the accessory structures, meniscus, labrum, bursa, tendon sheath, each with a tiny drawing of where it sits.</p><p>Then: Write beside each accessory structure one joint in the body where you would find it.</p></div>
+<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span></p>
+</div><div class="box"><p>Draw it</p><p>Split the box up however the prompt needs.</p></div></div>
+<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+</section>
+<section class="sheet" id="c53" aria-labelledby="h53">
+<div class="run"><span>Module 2 · Note sheet 11 of 37</span><span class="nd">Name<i></i>Date<i></i></span></div>
+<div class="cols"><div>
+<p class="topic">Articulations and Joints</p><h2 class="t" id="h53">Competency 53: Movements at synovial joints</h2>
+<p class="can"><b>You should be able to:</b> Demonstrate and name the gliding, angular, rotational, and special movements permitted at synovial joints.</p>
+<p class="pick">Pick one and draw that one</p><div class="pr"><h3>A. Stick figure movement sheet</h3><p>Draw a stick figure for every movement: flexion and extension, abduction and adduction, circumduction, rotation, pronation and supination, dorsiflexion and plantar flexion, inversion and eversion, protraction and retraction, elevation and depression, opposition. Show the starting position and the moved position with an arrow between them, and label each.</p><p>Then: Group the figures into gliding, angular, rotational, and special, and draw a box around each group.</p></div><div class="pr"><h3>B. Paired-opposites table</h3><p>Draw a table with the movement pairs down the side and across the top: the joint where it happens, the plane it moves in, and a tiny stick-figure sketch. Fill the sketch column with drawings, and put the two members of each pair in one row so the opposites sit together.</p><p>Then: Circle the movements that have no opposite and write which joint each belongs to.</p></div>
+<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span></p>
+</div><div class="box"><p>Draw it</p><p>Split the box up however the prompt needs.</p></div></div>
+<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+</section>
+<section class="sheet" id="c54" aria-labelledby="h54">
+<div class="run"><span>Module 2 · Note sheet 12 of 37</span><span class="nd">Name<i></i>Date<i></i></span></div>
+<div class="cols"><div>
+<p class="topic">Articulations and Joints</p><h2 class="t" id="h54">Competency 54: Six synovial joint types</h2>
+<p class="can"><b>You should be able to:</b> Name the six synovial joint types with their axes of movement and give a body example of each.</p>
+<p class="pick">Pick one and draw that one</p><div class="pr"><h3>A. Six labeled joint shapes</h3><p>Draw the six joint types as the shapes of their bone ends: plane, hinge, pivot, condylar, saddle, ball-and-socket. Draw the arrows for the way each one moves, and write the body example under each. Draw them in order from the least movement to the most.</p><p>Then: Mark each shape with how many axes it moves around, and draw the axes as lines through the joint.</p></div><div class="pr"><h3>B. Axes sort</h3><p>Draw three columns headed one axis, two axes, three axes. Put each of the six joint types in the right column with a small drawing of its shape and a body example. Add a fourth column for the one joint type that only glides.</p><p>Then: Beside each example joint, draw a tiny stick figure of the movement it allows.</p></div>
+<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span></p>
+</div><div class="box"><p>Draw it</p><p>Split the box up however the prompt needs.</p></div></div>
+<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+</section>
+<section class="sheet long" id="c55" aria-labelledby="h55">
+<div class="run"><span>Module 2 · Note sheet 13 of 37</span><span class="nd">Name<i></i>Date<i></i></span></div>
+<div class="cols"><div>
+<p class="topic">Articulations and Joints</p><h2 class="t" id="h55">Competency 55: Shoulder and knee joint structure</h2>
+<p class="can"><b>You should be able to:</b> Describe the articulating bones and supporting ligaments of the glenohumeral and tibiofemoral joints and identify the rotator cuff, menisci, and cruciate and collateral ligaments.</p>
+<p class="pick">Pick one and draw that one</p><div class="pr"><h3>A. Two labeled joints</h3><p>Draw the shoulder from the front: the glenoid cavity, the head of the humerus, the labrum, the capsule, and the four rotator cuff tendons wrapping the head. Then draw the knee from the front with the patella removed: the femoral condyles on the tibial plateau, both menisci, the two cruciate ligaments crossing, and the two collateral ligaments on the sides.</p><p>Then: On each joint, circle the structure that holds the joint together most, and write what the joint depends on when that structure is torn.</p></div><div class="pr"><h3>B. Two-joint comparison table</h3><p>Draw a table with shoulder and knee across the top. Rows: the bones that meet, the shape of the joint, what deepens the socket, the ligaments that support it, the cartilage pads inside it, the muscles or tendons that stabilize it, and the direction it most often gives way. Draw the shape row instead of describing it.</p><p>Then: Draw a small side view of the knee under the table and label the cruciate ligaments so their crossing is visible.</p></div>
+<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
+</div><div class="box"><p>Draw it</p><p>Split the box up however the prompt needs.</p></div></div>
+<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+</section>
+<section class="sheet" id="c56" aria-labelledby="h56">
+<div class="run"><span>Module 2 · Note sheet 14 of 37</span><span class="nd">Name<i></i>Date<i></i></span></div>
+<div class="cols"><div>
+<p class="topic">Cardiovascular</p><h2 class="t" id="h56">Competency 56: Heart wall layers, pericardium, and internal features</h2>
+<p class="can"><b>You should be able to:</b> Name the three heart wall layers and the pericardial membranes, and locate internal features such as auricles, pectinate muscles, fossa ovalis, and trabeculae carneae.</p>
+<p class="pick">Pick one and draw that one</p><div class="pr"><h3>A. Wall and sac cross section</h3><p>Draw a wedge of the heart wall with its coverings, from the outside in: fibrous pericardium, parietal serous pericardium, pericardial cavity, visceral serous pericardium (epicardium), myocardium, and endocardium. Then draw the inside of the right atrium and right ventricle and label the auricle, pectinate muscles, fossa ovalis, and trabeculae carneae.</p><p>Then: Mark the one space in your wedge that holds serous fluid.</p></div><div class="pr"><h3>B. Layer ladder</h3><p>Draw a ladder from outside the heart to the blood inside a chamber. Put each layer on a rung: fibrous pericardium, parietal layer, pericardial cavity, visceral layer, myocardium, endocardium. Beside each rung, write the tissue it is made of and draw a tiny sketch. Add a second list of internal features and the chamber where each is found.</p><p>Then: Put a star on the rung that is both part of the pericardium and part of the heart wall.</p></div>
+<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
+</div><div class="box"><p>Draw it</p><p>Split the box up however the prompt needs.</p></div></div>
+<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+</section>
+<section class="sheet" id="c57" aria-labelledby="h57">
+<div class="run"><span>Module 2 · Note sheet 15 of 37</span><span class="nd">Name<i></i>Date<i></i></span></div>
+<div class="cols"><div>
+<p class="topic">Cardiovascular</p><h2 class="t" id="h57">Competency 57: Heart chambers and septa</h2>
+<p class="can"><b>You should be able to:</b> Identify the four heart chambers and the interatrial and interventricular septa, and state what blood each chamber receives and where it sends it.</p>
+<p class="pick">Pick one and draw that one</p><div class="pr"><h3>A. Frontal section</h3><p>Draw the heart cut in a frontal section so all four chambers show. Label the right atrium, right ventricle, left atrium, left ventricle, interatrial septum, and interventricular septum. Draw the left ventricle wall at its true thickness compared with the right.</p><p>Then: Label the vessels that bring blood into each atrium and the vessel that leaves each ventricle.</p></div><div class="pr"><h3>B. Chamber table</h3><p>Draw a table with the four chambers down the side. Across the top: where it receives blood from, where it sends blood to, oxygen-rich or oxygen-poor, relative wall thickness, and a tiny sketch of its shape. Keep each cell to a word or a sketch.</p><p>Then: Circle the chamber with the thickest wall.</p></div>
+<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
+</div><div class="box"><p>Draw it</p><p>Split the box up however the prompt needs.</p></div></div>
+<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+</section>
+<section class="sheet" id="c58" aria-labelledby="h58">
+<div class="run"><span>Module 2 · Note sheet 16 of 37</span><span class="nd">Name<i></i>Date<i></i></span></div>
+<div class="cols"><div>
+<p class="topic">Cardiovascular</p><h2 class="t" id="h58">Competency 58: Heart valves and what each separates</h2>
+<p class="can"><b>You should be able to:</b> Identify the four heart valves by type and location, and state which two chambers or vessels each one separates and where it prevents backflow.</p>
+<p class="pick">Pick one and draw that one</p><div class="pr"><h3>A. Valve plane view</h3><p>Draw the heart from above with the atria removed so the four valves show in one plane. Label the tricuspid, mitral (bicuspid), pulmonary semilunar, and aortic semilunar valves. Draw the correct number of cusps on each.</p><p>Then: Beside each valve, write the two chambers or the chamber and vessel it sits between.</p></div><div class="pr"><h3>B. Valve sort</h3><p>Draw two columns headed atrioventricular valves and semilunar valves. Put each of the four valves in its column. For each valve, sketch its cusps, name what it separates, and draw an arrow for the direction of backflow it prevents.</p><p>Then: Mark the valve with only two cusps and name the valve disorder a stethoscope might pick up if it leaks.</p></div>
+<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
+</div><div class="box"><p>Draw it</p><p>Split the box up however the prompt needs.</p></div></div>
+<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+</section>
+<section class="sheet" id="c59" aria-labelledby="h59">
+<div class="run"><span>Module 2 · Note sheet 17 of 37</span><span class="nd">Name<i></i>Date<i></i></span></div>
+<div class="cols"><div>
+<p class="topic">Cardiovascular</p><h2 class="t" id="h59">Competency 59: Chordae tendineae and papillary muscles</h2>
+<p class="can"><b>You should be able to:</b> Identify the chordae tendineae and papillary muscles and describe how they anchor and hold the atrioventricular valves shut.</p>
+<p class="pick">Pick one and draw that one</p><div class="pr"><h3>A. Ventricle cutaway</h3><p>Draw an opened right or left ventricle. Draw an atrioventricular valve at the top, the chordae tendineae as cords hanging from its cusps, and the papillary muscles rising from the ventricle wall. Label all three and the trabeculae carneae.</p><p>Then: Draw a second small sketch showing what a cusp would do if its chordae tendineae snapped.</p></div><div class="pr"><h3>B. Anchor chain</h3><p>Draw a chain of boxes from the valve cusp to the ventricle wall: cusp, chordae tendineae, papillary muscle, ventricle wall. Under each box, draw a tiny sketch and write what tissue it is. Then draw a semilunar valve beside it with no chain.</p><p>Then: Write one line explaining in structure terms why the semilunar valves do not need this chain.</p></div>
+<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
+</div><div class="box"><p>Draw it</p><p>Split the box up however the prompt needs.</p></div></div>
+<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+</section>
+<section class="sheet" id="c60" aria-labelledby="h60">
+<div class="run"><span>Module 2 · Note sheet 18 of 37</span><span class="nd">Name<i></i>Date<i></i></span></div>
+<div class="cols"><div>
+<p class="topic">Cardiovascular</p><h2 class="t" id="h60">Competency 60: Cardiac muscle tissue and the intercalated disc</h2>
+<p class="can"><b>You should be able to:</b> Describe cardiac muscle tissue and identify the cardiomyocyte, striations, and intercalated disc with its desmosomes and gap junctions.</p>
+<p class="pick">Pick one and draw that one</p><div class="pr"><h3>A. Slide and zoom</h3><p>Draw cardiac muscle as it looks on a slide: branching cells, one or two central nuclei, striations, and intercalated discs. Then draw a zoomed box of one intercalated disc and label the desmosomes and the gap junctions.</p><p>Then: Label one cardiomyocyte from end to end so its boundaries are clear.</p></div><div class="pr"><h3>B. Side-by-side comparison</h3><p>Draw a small patch of cardiac muscle next to a small patch of skeletal muscle. Under them, draw a table with rows for cell shape, nuclei, branching, striations, and cell junctions, and one column for each tissue.</p><p>Then: Circle the row that lets you name cardiac muscle on a slide in one look.</p></div>
+<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
+</div><div class="box"><p>Draw it</p><p>Split the box up however the prompt needs.</p></div></div>
+<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+</section>
+<section class="sheet" id="c61" aria-labelledby="h61">
+<div class="run"><span>Module 2 · Note sheet 19 of 37</span><span class="nd">Name<i></i>Date<i></i></span></div>
+<div class="cols"><div>
+<p class="topic">Cardiovascular</p><h2 class="t" id="h61">Competency 61: Pathway of blood through the heart</h2>
+<p class="can"><b>You should be able to:</b> Trace one drop of blood through the four chambers and four valves of the heart in correct order.</p>
+<p class="pick">Pick one and draw that one</p><div class="pr"><h3>A. Traced heart</h3><p>Draw a frontal view of the heart with the great vessels. Trace one drop of blood with numbered arrows from the venae cavae through every chamber and valve, out to the lungs, back through the pulmonary veins, and out the aorta. Color oxygen-poor and oxygen-rich blood differently.</p><p>Then: Circle the two places where the blood leaves the heart.</p></div><div class="pr"><h3>B. Flow chart</h3><p>Draw a loop of boxes and arrows: venae cavae, right atrium, tricuspid valve, right ventricle, pulmonary valve, pulmonary trunk, lungs, pulmonary veins, left atrium, mitral valve, left ventricle, aortic valve, aorta, body. Draw a tiny sketch of each valve on its arrow.</p><p>Then: Divide the loop into the pulmonary circuit and the systemic circuit with two colors.</p></div>
+<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span></p>
+</div><div class="box"><p>Draw it</p><p>Split the box up however the prompt needs.</p></div></div>
+<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+</section>
+<section class="sheet" id="c62" aria-labelledby="h62">
+<div class="run"><span>Module 2 · Note sheet 20 of 37</span><span class="nd">Name<i></i>Date<i></i></span></div>
+<div class="cols"><div>
+<p class="topic">Cardiovascular</p><h2 class="t" id="h62">Competency 62: Great vessels and aortic arch</h2>
+<p class="can"><b>You should be able to:</b> Identify the great vessels attached to the base of the heart and state which circuit each one serves.</p>
+<p class="pick">Pick one and draw that one</p><div class="pr"><h3>A. Base of the heart</h3><p>Draw the heart from the front with its great vessels. Label the superior vena cava, inferior vena cava, pulmonary trunk with its right and left pulmonary arteries, pulmonary veins, ascending aorta, aortic arch, and descending thoracic aorta. Label the ligamentum arteriosum between the pulmonary trunk and the arch.</p><p>Then: Mark the three branches that leave the top of the aortic arch.</p></div><div class="pr"><h3>B. Vessel table</h3><p>Draw a table with each great vessel down the side. Across the top: artery or vein, the chamber it attaches to, pulmonary or systemic circuit, oxygen-rich or oxygen-poor, and a tiny sketch of where it sits. Keep cells short.</p><p>Then: Circle the arteries that carry oxygen-poor blood and the veins that carry oxygen-rich blood.</p></div>
+<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
+</div><div class="box"><p>Draw it</p><p>Split the box up however the prompt needs.</p></div></div>
+<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+</section>
+<section class="sheet" id="c63" aria-labelledby="h63">
+<div class="run"><span>Module 2 · Note sheet 21 of 37</span><span class="nd">Name<i></i>Date<i></i></span></div>
+<div class="cols"><div>
+<p class="topic">Cardiovascular</p><h2 class="t" id="h63">Competency 63: Coronary circulation</h2>
+<p class="can"><b>You should be able to:</b> Trace coronary circulation from the aorta through the coronary arteries, myocardial capillaries, cardiac veins, and coronary sinus to the right atrium, and identify the major coronary vessels.</p>
+<p class="pick">Pick one and draw that one</p><div class="pr"><h3>A. Anterior and posterior views</h3><p>Draw the heart from the front and from the back. On the front, draw and label the right coronary artery, the left coronary artery, the anterior interventricular artery (LAD), the circumflex artery, the great cardiac vein, and the small cardiac vein. On the back, add the posterior interventricular artery, the middle cardiac vein, and the coronary sinus.</p><p>Then: Draw an arrow showing where the coronary sinus empties.</p></div><div class="pr"><h3>B. Route map</h3><p>Draw a flow of boxes from the aorta to the right atrium: aorta, coronary arteries and their branches, myocardial capillaries, cardiac veins, coronary sinus, right atrium. Under the artery box, list the branches and sketch which part of the heart each one feeds.</p><p>Then: Put a star beside the artery most often blocked in a heart attack and mark the wall it feeds.</p></div>
+<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
+</div><div class="box"><p>Draw it</p><p>Split the box up however the prompt needs.</p></div></div>
+<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+</section>
+<section class="sheet" id="c64" aria-labelledby="h64">
+<div class="run"><span>Module 2 · Note sheet 22 of 37</span><span class="nd">Name<i></i>Date<i></i></span></div>
+<div class="cols"><div>
+<p class="topic">Cardiovascular</p><h2 class="t" id="h64">Competency 64: Conduction system components and pathway</h2>
+<p class="can"><b>You should be able to:</b> Locate each component of the conduction system and trace the pathway in order from the SA node to the Purkinje fibers.</p>
+<p class="pick">Pick one and draw that one</p><div class="pr"><h3>A. Conduction map</h3><p>Draw a frontal section of the heart. Place and label the SA node, the AV node, the AV bundle (bundle of His), the right and left bundle branches, and the Purkinje fibers. Draw numbered arrows showing the order the signal travels.</p><p>Then: Label the chamber wall or septum where each part of the system sits.</p></div><div class="pr"><h3>B. Pathway chain</h3><p>Draw a chain of boxes in order from the SA node to the Purkinje fibers. Under each box, write where in the heart it is located and draw a tiny heart outline with a dot at that spot.</p><p>Then: Circle the part that crosses the fibrous skeleton, the only electrical link between the atria and the ventricles.</p></div>
+<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span></p>
+</div><div class="box"><p>Draw it</p><p>Split the box up however the prompt needs.</p></div></div>
+<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+</section>
+<section class="sheet" id="c65" aria-labelledby="h65">
+<div class="run"><span>Module 2 · Note sheet 23 of 37</span><span class="nd">Name<i></i>Date<i></i></span></div>
+<div class="cols"><div>
+<p class="topic">Cardiovascular</p><h2 class="t" id="h65">Competency 65: Nerve supply to the heart</h2>
+<p class="can"><b>You should be able to:</b> Describe the autonomic nerve supply reaching the heart through the cardiac plexus and name the sympathetic and vagal parasympathetic sources.</p>
+<p class="pick">Pick one and draw that one</p><div class="pr"><h3>A. Nerve supply diagram</h3><p>Draw the heart with the cardiac plexus above it. Draw the vagus nerves coming down from the brainstem and the sympathetic fibers coming from the sympathetic trunk. Label both sources, the cardiac plexus, and the SA and AV nodes the fibers reach.</p><p>Then: Color the parasympathetic pathway and the sympathetic pathway in two different colors.</p></div><div class="pr"><h3>B. Two-source table</h3><p>Draw a table with sympathetic and parasympathetic across the top. Rows: where the fibers come from, the named nerve or trunk they travel in, the plexus they pass through, and the parts of the heart they reach. Add a tiny sketch in each column.</p><p>Then: Name the cranial nerve number for the parasympathetic supply.</p></div>
+<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span></p>
+</div><div class="box"><p>Draw it</p><p>Split the box up however the prompt needs.</p></div></div>
+<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+</section>
+<section class="sheet" id="c72" aria-labelledby="h72">
+<div class="run"><span>Module 2 · Note sheet 24 of 37</span><span class="nd">Name<i></i>Date<i></i></span></div>
+<div class="cols"><div>
+<p class="topic">Muscle Structure</p><h2 class="t" id="h72">Competency 72: Connective tissue coverings</h2>
+<p class="can"><b>You should be able to:</b> Name the epimysium, perimysium, and endomysium and trace how the three sheaths merge into the tendon that anchors muscle to bone.</p>
+<p class="pick">Pick one and draw that one</p><div class="pr"><h3>A. Labeled cross section</h3><p>Draw a whole skeletal muscle cut across. Label the epimysium around the whole muscle, the perimysium around each fascicle, and the endomysium around a single fiber. Then draw the muscle&#x27;s end and show all three sheaths running together into the tendon, and the tendon attaching to bone.</p><p>Then: Color the three sheaths in three different shades so the layers are easy to follow into the tendon.</p></div><div class="pr"><h3>B. Nesting diagram</h3><p>Draw three nested boxes, one inside the other, labeled whole muscle, fascicle, and muscle fiber. Write the name of the connective tissue sheath on the border of each box. Draw arrows from all three borders converging into one tendon at the end, then into bone.</p><p>Then: Name one clinical problem, such as a strain or tendon rupture, and mark on your diagram where it happens.</p></div>
+<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span></p>
+</div><div class="box"><p>Draw it</p><p>Split the box up however the prompt needs.</p></div></div>
+<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+</section>
+<section class="sheet" id="c73" aria-labelledby="h73">
+<div class="run"><span>Module 2 · Note sheet 25 of 37</span><span class="nd">Name<i></i>Date<i></i></span></div>
+<div class="cols"><div>
+<p class="topic">Muscle Structure</p><h2 class="t" id="h73">Competency 73: Levels of organization</h2>
+<p class="can"><b>You should be able to:</b> Order the nested levels of skeletal muscle from whole muscle through fascicle, fiber, and myofibril down to the myofilament.</p>
+<p class="pick">Pick one and draw that one</p><div class="pr"><h3>A. Zoom sequence</h3><p>Draw a row of five pictures, each one a zoom into the one before it: whole muscle, fascicle, muscle fiber, myofibril, and myofilaments. Label each level and draw a dashed box on each picture showing the part that the next picture enlarges.</p><p>Then: Under each picture, write the name of the connective tissue sheath or membrane that wraps that level, or write none.</p></div><div class="pr"><h3>B. Size ladder</h3><p>Draw a ladder with the largest level at the top and the smallest at the bottom: whole muscle, fascicle, fiber, myofibril, sarcomere, myofilament. Beside each rung, draw a tiny sketch of that level and note whether it is an organ, a bundle of cells, one cell, a part inside a cell, or a protein.</p><p>Then: Circle the rung where one structure becomes one cell.</p></div>
+<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span></p>
+</div><div class="box"><p>Draw it</p><p>Split the box up however the prompt needs.</p></div></div>
+<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+</section>
+<section class="sheet" id="c74" aria-labelledby="h74">
+<div class="run"><span>Module 2 · Note sheet 26 of 37</span><span class="nd">Name<i></i>Date<i></i></span></div>
+<div class="cols"><div>
+<p class="topic">Muscle Structure</p><h2 class="t" id="h74">Competency 74: Muscle fiber internal structure</h2>
+<p class="can"><b>You should be able to:</b> Identify the sarcolemma, sarcoplasm, myonuclei, myofibrils, sarcoplasmic reticulum, terminal cisternae, T tubules, and triad of a muscle fiber.</p>
+<p class="pick">Pick one and draw that one</p><div class="pr"><h3>A. Cutaway fiber</h3><p>Draw one skeletal muscle fiber with a wedge cut out so the inside shows. Label the sarcolemma, sarcoplasm, myonuclei at the edge, myofibrils, sarcoplasmic reticulum wrapping the myofibrils, terminal cisternae, T tubules diving in from the surface, and one triad.</p><p>Then: Draw a zoomed box of the triad and label the two terminal cisternae and the one T tubule that make it up.</p></div><div class="pr"><h3>B. Part-to-meaning grid</h3><p>Draw a grid with each fiber part down the side: sarcolemma, sarcoplasm, myonuclei, myofibril, sarcoplasmic reticulum, terminal cisternae, T tubule, triad. Across the top: what it is, where it sits in the fiber, and a tiny sketch. Keep each cell to a word or a picture.</p><p>Then: Put a star beside the two parts that are the same plasma membrane, one on the surface of the fiber and one reaching inward, and name the pair.</p></div>
+<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
+</div><div class="box"><p>Draw it</p><p>Split the box up however the prompt needs.</p></div></div>
+<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+</section>
+<section class="sheet" id="c75" aria-labelledby="h75">
+<div class="run"><span>Module 2 · Note sheet 27 of 37</span><span class="nd">Name<i></i>Date<i></i></span></div>
+<div class="cols"><div>
+<p class="topic">Muscle Structure</p><h2 class="t" id="h75">Competency 75: Sarcomere bands and filaments</h2>
+<p class="can"><b>You should be able to:</b> Diagram a sarcomere and name the Z disc, A band, I band, H zone, M line, and zone of overlap, stating which filaments occupy each region.</p>
+<p class="pick">Pick one and draw that one</p><div class="pr"><h3>A. Labeled sarcomere</h3><p>Draw one sarcomere from Z disc to Z disc with thick and thin filaments in place. Label the Z discs, M line, A band, I band, H zone, and the zone of overlap. Draw the thick filaments and thin filaments differently so a reader can tell them apart.</p><p>Then: Under the drawing, draw the same sarcomere shortened and mark which bands got narrower and which stayed the same.</p></div><div class="pr"><h3>B. Region table</h3><p>Draw a table with the Z disc, M line, A band, I band, H zone, and zone of overlap down the side. Across the top: light or dark on a slide, thick filaments present, thin filaments present, and a tiny sketch of that region. Answer with yes, no, or a mark.</p><p>Then: Circle the one band that keeps the same length when the muscle contracts.</p></div>
+<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
+</div><div class="box"><p>Draw it</p><p>Split the box up however the prompt needs.</p></div></div>
+<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+</section>
+<section class="sheet" id="c76" aria-labelledby="h76">
+<div class="run"><span>Module 2 · Note sheet 28 of 37</span><span class="nd">Name<i></i>Date<i></i></span></div>
+<div class="cols"><div>
+<p class="topic">Muscle Structure</p><h2 class="t" id="h76">Competency 76: Myofilament and structural proteins</h2>
+<p class="can"><b>You should be able to:</b> Distinguish thick from thin filaments by protein and anchor point and identify the roles of titin, nebulin, alpha-actinin, myomesin, and dystrophin.</p>
+<p class="pick">Pick one and draw that one</p><div class="pr"><h3>A. Filament close-up</h3><p>Draw a close-up of half a sarcomere. Show a thick filament anchored at the M line and a thin filament anchored at the Z disc. Label myosin with its heads, actin, titin running from the Z disc to the M line, nebulin along the thin filament, alpha-actinin in the Z disc, and myomesin at the M line.</p><p>Then: Draw a small outline of the fiber&#x27;s edge and place dystrophin where it links the inside of the fiber to the sarcolemma.</p></div><div class="pr"><h3>B. Protein sort</h3><p>Draw two columns headed thick filament side and thin filament side, and a third headed structural and anchoring proteins. Sort myosin, actin, titin, nebulin, alpha-actinin, myomesin, and dystrophin into the columns. Next to each, sketch where it sits in the sarcomere.</p><p>Then: Mark the protein that is missing or defective in Duchenne muscular dystrophy and draw where it would normally be.</p></div>
+<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span></p>
+</div><div class="box"><p>Draw it</p><p>Split the box up however the prompt needs.</p></div></div>
+<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+</section>
+<section class="sheet" id="c77" aria-labelledby="h77">
+<div class="run"><span>Module 2 · Note sheet 29 of 37</span><span class="nd">Name<i></i>Date<i></i></span></div>
+<div class="cols"><div>
+<p class="topic">Muscle Structure</p><h2 class="t" id="h77">Competency 77: Three muscle tissue types</h2>
+<p class="can"><b>You should be able to:</b> Compare skeletal, cardiac, and smooth muscle by location, striations, control, and cell features including intercalated discs.</p>
+<p class="pick">Pick one and draw that one</p><div class="pr"><h3>A. Comparison table</h3><p>Draw a table with skeletal, cardiac, and smooth muscle across the top. Rows: where it is found, cell shape, number and position of nuclei, striations, voluntary or involuntary control, and special cell features such as intercalated discs. Use a word or a tiny sketch in each cell, not a sentence.</p><p>Then: Circle every cell in the cardiac column that is different from both skeletal and smooth muscle.</p></div><div class="pr"><h3>B. Body map</h3><p>Draw a simple body outline. Place one skeletal muscle, the heart, and two organs with smooth muscle in their walls, and label each with the muscle tissue it contains. Beside each label, draw a small sketch of what that tissue&#x27;s cells look like.</p><p>Then: Mark with a star one location where you would find two different muscle tissues close together, such as the esophagus, and name both.</p></div>
+<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
+</div><div class="box"><p>Draw it</p><p>Split the box up however the prompt needs.</p></div></div>
+<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+</section>
+<section class="sheet" id="c78" aria-labelledby="h78">
+<div class="run"><span>Module 2 · Note sheet 30 of 37</span><span class="nd">Name<i></i>Date<i></i></span></div>
+<div class="cols"><div>
+<p class="topic">Fascicle Arrangement</p><h2 class="t" id="h78">Competency 78: Fascicle arrangement patterns</h2>
+<p class="can"><b>You should be able to:</b> Identify parallel, fusiform, circular, convergent, and pennate fascicle patterns and give an example muscle for each, relating architecture to power versus range of motion.</p>
+<p class="pick">Pick one and draw that one</p><div class="pr"><h3>A. Pattern gallery</h3><p>Draw one small muscle for each pattern: parallel, fusiform, circular, convergent, unipennate, bipennate, and multipennate. Draw the fascicles as lines so each pattern&#x27;s direction shows. Label each with its pattern name and one example muscle.</p><p>Then: Mark the pattern that packs in the most fibers and the pattern that shortens the farthest.</p></div><div class="pr"><h3>B. Pattern sorting table</h3><p>Draw a table with the seven fascicle patterns down the side. Across the top: a tiny sketch of the fascicle direction, one example muscle, and whether the design favors power or range of motion. Keep each cell to a word or a sketch.</p><p>Then: Draw an arrow from the pennate rows to a note that says where the tendon runs relative to the fascicles.</p></div>
+<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span></p>
+</div><div class="box"><p>Draw it</p><p>Split the box up however the prompt needs.</p></div></div>
+<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+</section>
+<section class="sheet" id="c79" aria-labelledby="h79">
+<div class="run"><span>Module 2 · Note sheet 31 of 37</span><span class="nd">Name<i></i>Date<i></i></span></div>
+<div class="cols"><div>
+<p class="topic">Fascicle Arrangement</p><h2 class="t" id="h79">Competency 79: Muscle roles and naming</h2>
+<p class="can"><b>You should be able to:</b> Classify agonist, antagonist, synergist, and fixator roles in a movement and decode a muscle name from its direction, size, shape, location, action, origins, or attachments.</p>
+<p class="pick">Pick one and draw that one</p><div class="pr"><h3>A. Movement scene</h3><p>Draw an arm bending at the elbow while holding a cup. Label the agonist, the antagonist, one synergist, and one fixator that steadies the shoulder. Draw arrows showing which way each muscle pulls.</p><p>Then: Under the drawing, write the same four roles for straightening the elbow and show which muscles switch jobs.</p></div><div class="pr"><h3>B. Name decoder</h3><p>Pick six muscle names from this module, such as pectoralis major, extensor carpi radialis longus, and sternocleidomastoid. Draw a table with each name broken into its parts. Across the top: the naming clue used (direction, size, shape, location, action, number of origins, or attachments) and what each part tells you.</p><p>Then: Circle every name in your table that tells you where the muscle attaches, then add sternocleidomastoid if it is not already there.</p></div>
+<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span></p>
+</div><div class="box"><p>Draw it</p><p>Split the box up however the prompt needs.</p></div></div>
+<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+</section>
+<section class="sheet" id="c80" aria-labelledby="h80">
+<div class="run"><span>Module 2 · Note sheet 32 of 37</span><span class="nd">Name<i></i>Date<i></i></span></div>
+<div class="cols"><div>
+<p class="topic">Fascicle Arrangement</p><h2 class="t" id="h80">Competency 80: Lever systems</h2>
+<p class="can"><b>You should be able to:</b> Identify the fulcrum, effort, and load of a lever and classify first-, second-, and third-class levers with a body example of each.</p>
+<p class="pick">Pick one and draw that one</p><div class="pr"><h3>A. Three levers</h3><p>Draw a first class, a second class, and a third class lever as seesaw sketches. Label the fulcrum, effort, and load on each. Under each seesaw, draw the body example: the head nodding on the atlas, standing on tiptoe, and the elbow flexing.</p><p>Then: On each body example, label which structure is the fulcrum, which muscle supplies the effort, and where the load sits.</p></div><div class="pr"><h3>B. Order table</h3><p>Draw a table with first, second, and third class levers down the side. Across the top: what sits in the middle, a tiny seesaw sketch, one body example, and whether it favors force or speed and range. Fill each cell with a word or a sketch.</p><p>Then: Put a star beside the class that is most common in the body.</p></div>
+<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span></p>
+</div><div class="box"><p>Draw it</p><p>Split the box up however the prompt needs.</p></div></div>
+<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+</section>
+<section class="sheet" id="c81" aria-labelledby="h81">
+<div class="run"><span>Module 2 · Note sheet 33 of 37</span><span class="nd">Name<i></i>Date<i></i></span></div>
+<div class="cols"><div>
+<p class="topic">Blood</p><h2 class="t" id="h81">Competency 81: Blood composition and plasma</h2>
+<p class="can"><b>You should be able to:</b> Describe blood as a fluid connective tissue and identify plasma, formed elements, hematocrit, buffy coat, and the plasma proteins albumin, globulins, and fibrinogen.</p>
+<p class="pick">Pick one and draw that one</p><div class="pr"><h3>A. Spun tube</h3><p>Draw a centrifuged tube of blood. Label the plasma layer, the buffy coat, and the red cell layer, and write the approximate percent of each. Beside the plasma layer, draw a pie chart of what plasma holds: water, the plasma proteins albumin, globulins, and fibrinogen, and other solutes.</p><p>Then: Mark the layer you measure to get the hematocrit.</p></div><div class="pr"><h3>B. Composition tree</h3><p>Draw a tree with blood at the top, splitting into plasma and formed elements. Under plasma, branch to water, proteins (albumin, globulins, fibrinogen), and solutes. Under formed elements, branch to erythrocytes, leukocytes, and platelets. Sketch each formed element.</p><p>Then: Circle the one plasma protein that is used up when blood clots.</p></div>
+<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
+</div><div class="box"><p>Draw it</p><p>Split the box up however the prompt needs.</p></div></div>
+<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+</section>
+<section class="sheet" id="c82" aria-labelledby="h82">
+<div class="run"><span>Module 2 · Note sheet 34 of 37</span><span class="nd">Name<i></i>Date<i></i></span></div>
+<div class="cols"><div>
+<p class="topic">Blood</p><h2 class="t" id="h82">Competency 82: Formed elements and leukocytes</h2>
+<p class="can"><b>You should be able to:</b> Identify erythrocytes, platelets, and the five leukocytes on a smear and describe erythrocyte structure and the granulocyte and agranulocyte groups.</p>
+<p class="pick">Pick one and draw that one</p><div class="pr"><h3>A. Blood smear</h3><p>Draw a blood smear with many red cells and one of each: neutrophil, eosinophil, basophil, lymphocyte, monocyte, and a few platelets. Draw each nucleus shape carefully. Label every cell and draw one red cell from the side to show the biconcave shape.</p><p>Then: Group the five white cells into granulocytes and agranulocytes with a bracket.</p></div><div class="pr"><h3>B. Identification table</h3><p>Draw a table with the five leukocytes down the side. Across the top: nucleus shape, granules and their color, granulocyte or agranulocyte, how common it is, and a tiny sketch. Add rows for erythrocyte and platelet.</p><p>Then: Number the five white cells from most to least common.</p></div>
+<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
+</div><div class="box"><p>Draw it</p><p>Split the box up however the prompt needs.</p></div></div>
+<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+</section>
+<section class="sheet" id="c83" aria-labelledby="h83">
+<div class="run"><span>Module 2 · Note sheet 35 of 37</span><span class="nd">Name<i></i>Date<i></i></span></div>
+<div class="cols"><div>
+<p class="topic">Blood</p><h2 class="t" id="h83">Competency 83: Hematopoiesis</h2>
+<p class="can"><b>You should be able to:</b> Explain where blood cells form and identify the hemocytoblast, megakaryocyte, and the myeloid and lymphoid lines of hematopoiesis.</p>
+<p class="pick">Pick one and draw that one</p><div class="pr"><h3>A. Family tree</h3><p>Draw a family tree starting at the hemocytoblast in the red bone marrow. Split it into the myeloid line and the lymphoid line. Draw each line ending in its mature cells, including the megakaryocyte breaking into platelets and the reticulocyte becoming an erythrocyte.</p><p>Then: Circle the only mature cell type that comes from the lymphoid line.</p></div><div class="pr"><h3>B. Where and what</h3><p>Draw a skeleton outline and shade where red bone marrow is found in an adult. Then draw two columns beside it, myeloid line and lymphoid line, and sketch the mature cells that belong in each.</p><p>Then: Draw the megakaryocyte large and label the fragments that come off it.</p></div>
+<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
+</div><div class="box"><p>Draw it</p><p>Split the box up however the prompt needs.</p></div></div>
+<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+</section>
+<section class="sheet" id="c84" aria-labelledby="h84">
+<div class="run"><span>Module 2 · Note sheet 36 of 37</span><span class="nd">Name<i></i>Date<i></i></span></div>
+<div class="cols"><div>
+<p class="topic">Blood</p><h2 class="t" id="h84">Competency 84: Blood disorders</h2>
+<p class="can"><b>You should be able to:</b> Name anemia, sickle cell disease, polycythemia, leukemia, leukopenia, thrombocytopenia, and hemophilia and identify the component each one affects.</p>
+<p class="pick">Pick one and draw that one</p><div class="pr"><h3>A. Disorder map</h3><p>Draw a large circle for blood and divide it into three wedges: red cells, white cells, and platelets and clotting. Place each disorder in the wedge it affects: anemia, sickle cell disease, polycythemia, leukemia, leukopenia, thrombocytopenia, and hemophilia. Draw a tiny sketch of what changes in each.</p><p>Then: Draw a sickled red cell next to a normal one.</p></div><div class="pr"><h3>B. Too much or too little</h3><p>Draw a table with red cells, white cells, platelets, and clotting factors down the side. Across the top: too many, too few, and abnormal. Place each of the seven disorders in the right cell and add a tiny sketch.</p><p>Then: Circle the disorder that is inherited and affects clotting rather than cells.</p></div>
+<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span></p>
+</div><div class="box"><p>Draw it</p><p>Split the box up however the prompt needs.</p></div></div>
+<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+</section>
+<section class="sheet" id="c95" aria-labelledby="h95">
+<div class="run"><span>Module 2 · Note sheet 37 of 37</span><span class="nd">Name<i></i>Date<i></i></span></div>
+<div class="cols"><div>
+<p class="topic">Head and Neck Lab Muscles</p><h2 class="t" id="h95">Competency 95: Muscles of the neck</h2>
+<p class="can"><b>You should be able to:</b> Identify the sternocleidomastoid, the scalenes, and the suprahyoid and infrahyoid muscles of the neck on a specimen or model.</p>
+<p class="pick">Pick one and draw that one</p><div class="pr"><h3>A. Anterior neck map</h3><p>Draw the neck from the front with the hyoid bone and thyroid cartilage as landmarks. Draw and label the sternocleidomastoid, the three scalenes, the suprahyoid muscles above the hyoid, and the infrahyoid muscles below it: sternohyoid, omohyoid, sternothyroid, and thyrohyoid.</p><p>Then: Shade the anterior and posterior triangles of the neck and label the muscle that divides them.</p></div><div class="pr"><h3>B. Above or below the hyoid</h3><p>Draw a large hyoid bone in the middle of the box. Sort every neck muscle in this module into groups around it: above the hyoid, below the hyoid, and lateral neck. For each muscle, sketch a line showing its two attachments.</p><p>Then: Mark the one infrahyoid muscle that has two bellies and write where its middle tendon sits.</p></div>
+<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
+</div><div class="box"><p>Draw it</p><p>Split the box up however the prompt needs.</p></div></div>
+<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+</section>
+</main>
+<script>
+(function(){var id=location.pathname.split('/').pop();function s(){parent.postMessage({id:id,height:document.documentElement.scrollHeight},'*')}
+if(parent!==window){new ResizeObserver(s).observe(document.body);addEventListener('load',s);addEventListener('resize',s)}})();
+</script>
+</body></html>
