@@ -166,6 +166,10 @@ ul.rows .ar{color:var(--terra-dark)}
 
 <style id="ls-brand">@font-face{font-family:"Plain Digits";font-weight:100 499;size-adjust:94%;unicode-range:U+30-39;src:url(fonts/plain-digits-400.ttf) format("truetype")}@font-face{font-family:"Plain Digits";font-weight:500 599;size-adjust:94%;unicode-range:U+30-39;src:url(fonts/plain-digits-700.ttf) format("truetype")}@font-face{font-family:"Plain Digits";font-weight:600 900;size-adjust:94%;unicode-range:U+30-39;src:url(fonts/plain-digits-800.ttf) format("truetype")}/* Launch Studio brand, Dec 21 picks: Outfit thin accent, Atkinson Hyperlegible body, white pages, Calm mode. No italics anywhere. */html,body{background:#FFFFFF!important}em,cite,dfn,address,var{font-style:normal}em{font-weight:700}h1{font-weight:800!important;letter-spacing:-.03em!important}h2{font-weight:700!important;letter-spacing:-.02em}body,body *:not(h1,h2,h3,h4,h5,h6,:is(h1,h2,h3,h4,h5,h6) *,code,pre,kbd,.ls-acc){font-family:"Plain Digits","Atkinson Hyperlegible",Verdana,system-ui,sans-serif!important}.ls-acc{font-family:"Outfit",system-ui,sans-serif!important;font-weight:200!important;letter-spacing:-.01em!important;color:#8B3A2E}#ls-calm-bar{display:flex;justify-content:flex-end;padding:6px 14px 0;background:#FFFFFF}#ls-calm{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:6px 12px;background:#FFFFFF;color:#1B1B1D;border:1px solid #1B1B1D;border-radius:0;font:700 14px/1.2 "Atkinson Hyperlegible",Verdana,sans-serif;cursor:pointer}#ls-calm:hover{background:#1B1B1D;color:#FFFFFF}#ls-calm:focus-visible{outline:3px solid #8B3A2E;outline-offset:3px}#ls-calm[aria-pressed="true"]{background:#8B3A2E;border-color:#8B3A2E;color:#FFFFFF}html.ls-calm *,html.ls-calm *::before,html.ls-calm *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}html.ls-calm body p,html.ls-calm body li,html.ls-calm body td,html.ls-calm body dd,html.ls-calm body label,html.ls-calm body blockquote{line-height:1.9!important;letter-spacing:.012em!important;word-spacing:.08em!important}html.ls-calm .ls-optional{display:none!important}@media print{#ls-calm-bar{display:none!important}}</style><script id="ls-calm-init">try{if(localStorage.getItem("ls-calm")==="1")document.documentElement.classList.add("ls-calm")}catch(e){}</script>
 <style id="lg-todo">
+.rows .nolink{display:flex;align-items:center;gap:14px;padding:10px 0;min-height:56px;color:#1B1B1D}
+.rows .nolink .tx,.rows a .tx{font-weight:700}
+.rows .hint{font-weight:400}
+
 .nextline{font-size:20px;margin:8px 0 18px;color:#1B1B1D}
 .skipline{font-size:15px;color:#4A4A4F;margin:20px 0 0}
 .afterline{font-size:15px;color:#4A4A4F;border-top:1px solid #E5E5E7;padding-top:16px;margin:0 0 8px}
@@ -309,16 +313,24 @@ html.ls-calm .todo .hint{font-size:15px}
   var afterC = nextC ? days.filter(function(d){ return d.date > nextC.date && d.kind === 'class'; })[0] : null;
   function nice(x){ return wd(x)+' '+md(x); }
   function low(t){ return t ? t.charAt(0)+t.slice(1).toLowerCase() : t; }
+  // Each to-do is a row with a colored circle icon, like the How to Study Science guide.
+  // A packet gives two rows side by side: its video, then its packet.
   function DO(n, list, emptyMsg){
     if (!list.length) return '<p class="none">'+emptyMsg+'</p>';
-    return '<ol class="todo">'+list.map(function(o, i){
-      var inner = '<span class="tn" aria-hidden="true">'+(i+1)+'</span><span class="tx"><b>'+o.n+'</b>'+(o.hint?'<span class="hint">'+o.hint+'</span>':'')+(o.ext?EXT:'')+'</span>';
-      if (o.links) return '<li><div class="nolink pair"><span class="tn" aria-hidden="true">'+(i+1)+'</span><span class="tx"><b>'+o.n+'</b>'+(o.hint?'<span class="hint">'+o.hint+'</span>':'')+'</span><span class="pl">'+o.links.map(function(l){ return '<a href="'+url(l[0])+'"'+tgt(l[0])+'>'+l[1]+'</a>'; }).join('')+'</span></div></li>';
-      return '<li>'+(o.h ? '<a href="'+url(o.h)+'"'+tgt(o.h,o.ext)+'>'+inner+'<span class="ar" aria-hidden="true">'+(o.ext?'&#8599;':'&#8594;')+'</span></a>' : '<div class="nolink">'+inner+'</div>')+'</li>';
-    }).join('')+'</ol>';
+    var rows = [];
+    list.forEach(function(o){
+      if (o.links){
+        rows.push({h:o.links[0][0], n:o.links[0][1], hint:'Watch first', t:'vid', i:'cam'});
+        rows.push({h:o.links[1][0], n:o.links[1][1], hint:'Fill it in as you watch', t:'cls', i:'clip'});
+      } else rows.push(o);
+    });
+    return '<ul class="rows">'+rows.map(function(o){
+      var inner = '<span class="c">'+svg(o.i||'doc')+'</span><span class="tx">'+o.n+(o.hint?'<span class="hint">'+o.hint+'</span>':'')+(o.ext?EXT:'')+'</span>';
+      return '<li class="k-'+(o.t||'rd')+'">'+(o.h ? '<a href="'+url(o.h)+'"'+tgt(o.h,o.ext)+'>'+inner+'<span class="ar" aria-hidden="true">'+(o.ext?'&#8599;':'&#8594;')+'</span></a>' : '<div class="nolink">'+inner+'</div>')+'</li>';
+    }).join('')+'</ul>';
   }
-  function BLOCK(n, title, sub, body){
-    return '<section class="step" id="s'+n+'" aria-labelledby="h'+n+'"><div><div class="shd"><span class="sn" aria-hidden="true">'+n+'</span><div><h2 id="h'+n+'">'+title+'</h2></div></div>'+(sub?'<p class="why">'+sub+'</p>':'')+'</div><div class="todo-wrap">'+body+'</div></section>';
+  function BLOCK(n, title, sub, body, eb){
+    return '<section class="step" id="s'+n+'" aria-labelledby="h'+n+'"><div><div class="shd"><span class="sn" aria-hidden="true">'+n+'</span><div>'+(eb?'<span class="eb">'+eb+'</span>':'')+'<h2 id="h'+n+'">'+title+'</h2></div></div>'+(sub?'<p class="why">'+sub+'</p>':'')+'</div><div class="todo-wrap">'+body+'</div></section>';
   }
   var mainHtml = '';
   if (!nextC){
@@ -334,34 +346,34 @@ html.ls-calm .todo .hint{font-size:15px}
     // 1 pre-work
     var pre = [];
     (nextC.pk||[]).forEach(function(p){ var nm=p[1].replace(/^The /,'').replace(/ packet$/,''); pre.push({n:nm+': watch the video, fill in the packet', hint:'Write in your printed packet as you watch. Open the packet page for the pictures.', links:[['bio004-videos.html', nm+' video'],['SP:'+p[0], nm+' packet']]}); });
-    if ((nextC.pk||[]).length) pre.push({h:'SP:packets/BIO004-Unit'+UNIT+'-Note-Sheet-Packet.pdf', n:'Draw your brain dump note sheets from memory', hint:'Do these last, without looking'});
-    if (!(nextC.pk||[]).length && (isTBL || nextC.wp)) pre.push({h:'bio004-videos.html', n:'Watch the lecture videos', hint:'Topic: '+nextC.lec+(isTBL?'. The TBL quiz is on this.':'')});
-    if (/PRACTICAL EXAM/i.test(nextC.lab||'')) pre.push({h:'SP:lab-packets/BIO004-Lab-Structure-List-All-Practicals.pdf', n:'Study for '+nextC.lab.replace(/;.*$/,'').replace(/PRACTICAL EXAM/i,'Practical Exam'), hint:'Name every structure on the list'});
-    if (lecExam) pre.push({h:'SP:bio004-competency-packet.html', n:'Study for '+examName, hint:'The competency list shows everything it covers'});
+    if ((nextC.pk||[]).length) pre.push({h:'SP:packets/BIO004-Unit'+UNIT+'-Note-Sheet-Packet.pdf', n:'Draw your brain dump note sheets from memory', hint:'Do these last, without looking', t:'rec', i:'pen'});
+    if (!(nextC.pk||[]).length && (isTBL || nextC.wp)) pre.push({h:'bio004-videos.html', t:'vid', i:'cam', n:'Watch the lecture videos', hint:'Topic: '+nextC.lec+(isTBL?'. The TBL quiz is on this.':'')});
+    if (/PRACTICAL EXAM/i.test(nextC.lab||'')) pre.push({h:'SP:lab-packets/BIO004-Lab-Structure-List-All-Practicals.pdf', n:'Study for '+nextC.lab.replace(/;.*$/,'').replace(/PRACTICAL EXAM/i,'Practical Exam'), hint:'Name every structure on the list', t:'exm', i:'list'});
+    if (lecExam) pre.push({h:'SP:bio004-competency-packet.html', n:'Study for '+examName, hint:'The competency list shows everything it covers', t:'exm', i:'target'});
     var preNote = isFirst ? 'Nothing is due before the first class.' : 'Nothing to turn in before this class.';
     // 2 in class
     var cls = [];
-    if (isFirst) cls.push({n:'Come to class. The first day is required.', hint:'If you miss it, you will be dropped.'});
-    if (lecExam && !finalInLab) cls.push({n:examName, hint:'Lecture exam'});
-    else if (finalInLab) cls.push({n:nextC.lec||'Lecture review', hint:'Review before the final'});
+    if (isFirst) cls.push({n:'Come to class. The first day is required.', hint:'If you miss it, you will be dropped.', t:'rd', i:'cal'});
+    if (lecExam && !finalInLab) cls.push({n:examName, hint:'Lecture exam', t:'exm', i:'target'});
+    else if (finalInLab) cls.push({n:nextC.lec||'Lecture review', hint:'Review before the final', t:'rd', i:'book'});
     if (!lecExam) {
-      if ((nextC.pk||[]).length) cls.push({n:'Bring your finished packet'+((nextC.pk||[]).length>1?'s':''), hint:''});
-      if (isTBL) cls.push({n:nextC.fmt+' quiz at the start of class', hint:'Team-based learning: a short quiz alone (iRAT), then with your team (tRAT). Topic: '+nextC.lec});
-      else if (nextC.wp) cls.push({h:'SP:'+nextC.wp, n:'Walkthrough: '+nextC.lec, hint:'We work through it together in class'});
-      else if (nextC.lec) cls.push({n:nextC.lec, hint:'Lecture topic'});
+      if ((nextC.pk||[]).length) cls.push({n:'Bring your finished packet'+((nextC.pk||[]).length>1?'s':''), hint:'Check them before you come', t:'cls', i:'clip'});
+      if (isTBL) cls.push({n:nextC.fmt+' quiz at the start of class', hint:'Team-based learning: a short quiz alone (iRAT), then with your team (tRAT). Topic: '+nextC.lec, t:'rd', i:'people'});
+      else if (nextC.wp) cls.push({h:'SP:'+nextC.wp, n:'Walkthrough: '+nextC.lec, hint:'We work through it together in class', t:'rd', i:'screen'});
+      else if (nextC.lec) cls.push({n:nextC.lec, hint:'Lecture topic', t:'rd', i:'book'});
     }
     // 3 lab
     var lab = [];
-    if (finalInLab) lab.push({h:'SP:bio004-competency-packet.html', n:'Final Lecture Exam', hint:'Held in the lab period. Covers the whole course.'});
-    else if (/PRACTICAL EXAM/i.test(nextC.lab||'')) lab.push({h:'SP:lab-packets/BIO004-Lab-Structure-List-All-Practicals.pdf', n:nextC.lab.replace(/;.*$/,'').replace(/PRACTICAL EXAM/i,'Practical Exam'), hint:'Study from the structure list'});
+    if (finalInLab) lab.push({h:'SP:bio004-competency-packet.html', n:'Final Lecture Exam', hint:'Held in the lab period. Covers the whole course.', t:'exm', i:'target'});
+    else if (/PRACTICAL EXAM/i.test(nextC.lab||'')) lab.push({h:'SP:lab-packets/BIO004-Lab-Structure-List-All-Practicals.pdf', n:nextC.lab.replace(/;.*$/,'').replace(/PRACTICAL EXAM/i,'Practical Exam'), hint:'Study from the structure list', t:'exm', i:'list'});
     else if (isFirst){
-      lab.push({n:'Get your lab packet', hint:'It is handed out today. Bring it to every lab after this.'});
-      lab.push({n:'Introduction to the course and microscopes', hint:'Then we start on tissues'});
-      lab.push({h:'SP:lab-packets/BIO004-Practical-'+ROM[PRAC-1]+'-Lab-Packet.pdf', n:'Do the intro concepts in your lab packet at home', hint:'Part of your study time this week, not done in lab'});
+      lab.push({n:'Get your lab packet', hint:'It is handed out today. Bring it to every lab after this.', t:'lab', i:'clip'});
+      lab.push({n:'Introduction to the course and microscopes', hint:'Then we start on tissues', t:'lab', i:'lens'});
+      lab.push({h:'SP:lab-packets/BIO004-Practical-'+ROM[PRAC-1]+'-Lab-Packet.pdf', n:'Do the intro concepts in your lab packet at home', hint:'Part of your study time this week, not done in lab', t:'lab', i:'task'});
     }
     else if (nextC.lab){
-      lab.push({h:'SP:lab-packets/BIO004-Practical-'+ROM[PRAC-1]+'-Lab-Packet.pdf', n:'Bring your lab packet', hint:'Lab topic: '+nextC.lab});
-      var lq = (nextC.test||'').match(/Lab quiz \d+/); if (lq) lab.push({n:lq[0], hint:'At the start of lab'});
+      lab.push({h:'SP:lab-packets/BIO004-Practical-'+ROM[PRAC-1]+'-Lab-Packet.pdf', n:'Bring your lab packet', hint:'Lab topic: '+nextC.lab, t:'lab', i:'clip'});
+      var lq = (nextC.test||'').match(/Lab quiz \d+/); if (lq) lab.push({n:lq[0], hint:'At the start of lab', t:'lab', i:'check'});
     }
     mainHtml = head
       + BLOCK(1, 'Pre-work', isFirst ? 'Nothing is due before the first class.' : 'Do these at home, in order, before '+nice(nextC.date)+'.', isFirst ? (function(){
@@ -369,17 +381,17 @@ html.ls-calm .todo .hint{font-size:15px}
           if (!due) return '<p class="none">Nothing to do yet.</p>';
           var early = due.pk.map(function(p){ var nm=p[1].replace(/^The /,'').replace(/ packet$/,''); return {n:nm+': watch the video, start the packet', hint:'', links:[['bio004-videos.html', nm+' video'],['SP:'+p[0], nm+' packet']]}; });
           return '<p class="none"><b>Optional head start.</b> These are due '+nice(due.date)+', not before the first class. Start early if you want to.</p>'+DO(1, early, '');
-        })() : DO(1, pre, preNote))
+        })() : DO(1, pre, preNote), 'At home')
       + '<p class="afterline">Reference, if you need it: <a href="'+url('SP:packets/BIO004-Unit'+UNIT+'-Lecture-Notes-Packet.pdf')+'" target="_top">Module '+UNIT+' lecture notes</a>. Not required.</p>'
-      + BLOCK(2, 'In class', nice(nextC.date), DO(2, cls, 'Come to class.'))
-      + BLOCK(3, 'In lab', nice(nextC.date), DO(3, lab, 'No lab this day.'))
+      + BLOCK(2, 'In class', 'Lecture, 5:30 pm.', DO(2, cls, 'Come to class.'), nice(nextC.date))
+      + BLOCK(3, 'In lab', 'Your section\'s lab time is in the syllabus.', DO(3, lab, 'No lab this day.'), nice(nextC.date))
       + (afterC ? '<p class="afterline">'+days.filter(function(d){ return d.date > nextC.date && d.date < afterC.date && d.kind !== 'class'; }).map(function(h){ return 'No class '+nice(h.date)+'. '; }).join('')+'Then: <b>'+nice(afterC.date)+'</b>. <a href="course-map.html" target="_top">See the whole week</a></p>' : '');
   }
   document.getElementById('steps').innerHTML = mainHtml
-    + BLOCK(4, 'Need help?', '<b>Office hours</b> are in your syllabus.', ROWS(
+    + BLOCK(4, 'Help with something?', '<b>Office hours</b> are in your syllabus.', ROWS(
       [ {h:'mailto:srennie@solano.edu', n:'Email Dr. Rennie', t:'hlp', i:'mail', hint:'srennie@solano.edu'},
         {h:'SP:study-session-signup.html', n:'Study With Me', t:'hlp', i:'people', hint:'Join or host a study session'},
-        {h:'https://solano.edu/centers/astc/index.php', n:'Free tutoring', t:'hlp', i:'help', hint:'Free, in person or on Zoom', ext:true} ]))
+        {h:'https://solano.edu/centers/astc/index.php', n:'Free tutoring', t:'hlp', i:'help', hint:'Free, in person or on Zoom', ext:true} ]), 'Need')
   + '<div class="more-wrap ls-optional"><button type="button" class="more-btn" id="moreBtn" aria-expanded="false" aria-controls="moreSteps">More practice</button><p class="more-note">Optional and extra. Open it after steps 1 to 3 are done.</p></div><div id="moreSteps" class="ls-optional" hidden>'
   + STEP(5, 'Want to', 'Practice recall?', 'See what you can remember <b>without looking</b>. Pulling it <b>from memory</b> is what makes it stick.',
       [ {h:'SP:mastery-os.html#s-recall', n:'Recall cards', t:'rec', i:'cards', hint:'Answer first, then flip to check'},

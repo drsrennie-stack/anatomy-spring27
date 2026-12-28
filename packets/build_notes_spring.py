@@ -52,8 +52,10 @@ h1,h2,h3,h4,h5,.cap,.bl,.ql,caption{break-after:avoid!important;page-break-after
 .keep{break-inside:avoid!important;page-break-inside:avoid!important}
 table,figure,.box,.memory,.clin,.use,.q,dl>div{break-inside:avoid;page-break-inside:avoid}
 .tw.split,.tw.split table{break-inside:auto}
+.wide.clin,.wide.memory{column-span:all;break-inside:avoid}
 tr{break-inside:avoid}
 .term,dt{font-weight:700!important}
+tbody th[scope=row],.notes tbody td:first-child{font-weight:700!important}
 b,strong{font-weight:700!important}
 """
 
@@ -77,6 +79,7 @@ p{margin:0 0 5pt}ul,ol{margin:0 0 6pt;padding-left:13pt}li{margin:0 0 2pt}
 table{width:100%;border-collapse:collapse;margin:3pt 0 8pt;font-size:7.8pt}
 th,td{text-align:left;vertical-align:top;padding:3pt;border-bottom:.5pt solid #bbb}
 thead th{font-size:6pt;letter-spacing:.12em;text-transform:uppercase;border-bottom:1pt solid #111;padding:2pt 3pt;font-weight:700}
+tbody td:first-child{font-weight:700}
 tbody th{font-weight:700;font-size:7pt;letter-spacing:.04em;text-transform:uppercase}
 .box,.memory,.clin{border:.6pt solid #111;padding:5pt 7pt;margin:6pt 0 8pt}
 .ml,.cl{font-weight:700;font-size:6.5pt;letter-spacing:.14em;text-transform:uppercase;display:block;margin-bottom:2pt}
@@ -86,6 +89,8 @@ tbody th{font-weight:700;font-size:7pt;letter-spacing:.04em;text-transform:upper
 .qr p{margin:0}.qr .t{font-family:'Plus Jakarta Sans';font-weight:500;font-size:10pt}
 .qr .u{font-size:7.4pt;color:#444;word-break:break-all}
 .wide{column-span:all}
+figure{margin:6pt 0 8pt}figure.sh{column-span:all}figure.sh svg{display:block;width:100%;height:auto;max-height:2.3in}
+figcaption{font-size:7.4pt;color:#444;margin-top:2pt}
 a{color:#111;text-decoration:none}
 """
 
@@ -105,7 +110,7 @@ def keep_groups(soup, root):
     for h in list(root.find_all(["h2", "h3", "h4"])):
         grp = [h]
         nxt = h.find_next_sibling()
-        while nxt is not None and nxt.name in ("p",) and len(nxt.get_text(strip=True)) < 90 and nxt.find_next_sibling() is not None \
+        while nxt is not None and nxt.name in ("p",) and len(nxt.get_text(strip=True)) < 170 and nxt.find_next_sibling() is not None \
                 and nxt.find_next_sibling().name in ("table", "div", "ol", "ul", "dl", "figure", "h3", "h4"):
             grp.append(nxt); nxt = nxt.find_next_sibling()
         if nxt is not None and nxt.name in ("h3", "h4"):   # h2 then h3: keep both with the h3's content
@@ -119,6 +124,8 @@ def keep_groups(soup, root):
 
 def topic_chapter(kind, name, mod):
     src = (SP / "packets/notes-src" / (name + ".html")) if kind == "C" else (FALL / (name + "-notes.html"))
+    if kind == "T" and (SP / "packets/notes-src" / (name + "-notes.html")).exists():
+        src = SP / "packets/notes-src" / (name + "-notes.html")   # Spring edit of a Fall page
     soup = BeautifulSoup(src.read_text(), "lxml")
     if kind == "C":
         h1 = soup.h1.get_text(strip=True).rstrip(".")
@@ -154,6 +161,10 @@ def topic_chapter(kind, name, mod):
                 ncol = max((len(r.find_all(["th", "td"])) for r in tb.find_all("tr")), default=0)
                 if ncol >= 4 or "split" in d.get("class", []): d["class"] = d.get("class", []) + ["wide"]
             d.unwrap() if "split" not in d.get("class", []) and "wide" not in d.get("class", []) else None
+        # clinical boxes and long key-point boxes run across the whole page, in one piece (her ask, Dec 28)
+        for bx in main.select(".clin, .memory"):
+            if "clin" in bx.get("class", []) or len(bx.get_text()) > 260:
+                bx["class"] = bx.get("class", []) + ["wide"]
         keep_groups(soup, main)
         # a wide table spans both columns: pull its heading into the same span
         for w in main.select(".wide"):
