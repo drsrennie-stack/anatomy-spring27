@@ -181,6 +181,11 @@ ul.rows .ar{color:var(--terra-dark)}
 .todo .ar{color:#8B3A2E}
 .none{font-size:16px;margin:4px 0;color:#1B1B1D}
 html.ls-calm .todo .hint{font-size:15px}
+.todo .pair .pl{display:flex;gap:8px;flex-wrap:wrap;flex:none}
+.todo .pair .pl a{border:1px solid #8B3A2E;color:#8B3A2E;padding:7px 12px;font-weight:700;font-size:14px;text-decoration:none;min-height:36px;display:inline-flex;align-items:center}
+.todo .pair .pl a:hover{background:#8B3A2E;color:#fff}
+.todo .pair .pl a:focus-visible{outline:3px solid #8B3A2E;outline-offset:2px}
+@media(max-width:640px){.todo .pair{flex-wrap:wrap}.todo .pair .pl{width:100%;padding-left:44px}}
 </style>
 </head>
 <body>
@@ -308,6 +313,7 @@ html.ls-calm .todo .hint{font-size:15px}
     if (!list.length) return '<p class="none">'+emptyMsg+'</p>';
     return '<ol class="todo">'+list.map(function(o, i){
       var inner = '<span class="tn" aria-hidden="true">'+(i+1)+'</span><span class="tx"><b>'+o.n+'</b>'+(o.hint?'<span class="hint">'+o.hint+'</span>':'')+(o.ext?EXT:'')+'</span>';
+      if (o.links) return '<li><div class="nolink pair"><span class="tn" aria-hidden="true">'+(i+1)+'</span><span class="tx"><b>'+o.n+'</b>'+(o.hint?'<span class="hint">'+o.hint+'</span>':'')+'</span><span class="pl">'+o.links.map(function(l){ return '<a href="'+url(l[0])+'"'+tgt(l[0])+'>'+l[1]+'</a>'; }).join('')+'</span></div></li>';
       return '<li>'+(o.h ? '<a href="'+url(o.h)+'"'+tgt(o.h,o.ext)+'>'+inner+'<span class="ar" aria-hidden="true">'+(o.ext?'&#8599;':'&#8594;')+'</span></a>' : '<div class="nolink">'+inner+'</div>')+'</li>';
     }).join('')+'</ol>';
   }
@@ -327,8 +333,8 @@ html.ls-calm .todo .hint{font-size:15px}
     var examName = finalInLab ? 'the Final Lecture Exam' : (((nextC.test||'').match(/(Midterm Exam [IV]+|Final Lecture Exam)/)||[])[1] || 'the exam');
     // 1 pre-work
     var pre = [];
-    if ((nextC.pk||[]).length) pre.push({h:'bio004-videos.html', n:'Watch the lecture videos', hint:'Fill in your printed packets as you watch'});
-    (nextC.pk||[]).forEach(function(p){ pre.push({h:'SP:'+p[0], n:'Finish the '+p[1].replace(/^The /,''), hint:'Open it for the pictures. Write in your printed copy.'}); });
+    (nextC.pk||[]).forEach(function(p){ var nm=p[1].replace(/^The /,'').replace(/ packet$/,''); pre.push({n:nm+': watch the video, fill in the packet', hint:'Write in your printed packet as you watch. Open the packet page for the pictures.', links:[['bio004-videos.html', nm+' video'],['SP:'+p[0], nm+' packet']]}); });
+    if ((nextC.pk||[]).length) pre.push({h:'SP:packets/BIO004-Unit'+UNIT+'-Lecture-Notes-Packet.pdf', n:'Read your Unit '+UNIT+' lecture notes', hint:'The full written notes for this unit. Use them to fill any gaps.'});
     if ((nextC.pk||[]).length) pre.push({h:'SP:packets/BIO004-Unit'+UNIT+'-Note-Sheet-Packet.pdf', n:'Draw your brain dump note sheets from memory', hint:'Do these last, without looking'});
     if (!(nextC.pk||[]).length && (isTBL || nextC.wp)) pre.push({h:'bio004-videos.html', n:'Watch the lecture videos', hint:'Topic: '+nextC.lec+(isTBL?'. The TBL quiz is on this.':'')});
     if (/PRACTICAL EXAM/i.test(nextC.lab||'')) pre.push({h:'SP:lab-packets/BIO004-Lab-Structure-List-All-Practicals.pdf', n:'Study for '+nextC.lab.replace(/;.*$/,'').replace(/PRACTICAL EXAM/i,'Practical Exam'), hint:'Name every structure on the list'});
@@ -362,7 +368,7 @@ html.ls-calm .todo .hint{font-size:15px}
       + BLOCK(1, 'Pre-work', isFirst ? 'Nothing is due before the first class.' : 'Do these at home, in order, before '+nice(nextC.date)+'.', isFirst ? (function(){
           var due = days.filter(function(d){ return d.date > nextC.date && (d.pk||[]).length; })[0];
           if (!due) return '<p class="none">Nothing to do yet.</p>';
-          var early = [{h:'bio004-videos.html', n:'Watch the Intro and Cell lecture videos', hint:'Fill in the packets as you watch'}].concat(due.pk.map(function(p){ return {h:'SP:'+p[0], n:'Start the '+p[1].replace(/^The /,''), hint:'Open it for the pictures'}; }));
+          var early = due.pk.map(function(p){ var nm=p[1].replace(/^The /,'').replace(/ packet$/,''); return {n:nm+': watch the video, start the packet', hint:'', links:[['bio004-videos.html', nm+' video'],['SP:'+p[0], nm+' packet']]}; });
           return '<p class="none"><b>Optional head start.</b> These are due '+nice(due.date)+', not before the first class. Start early if you want to.</p>'+DO(1, early, '');
         })() : DO(1, pre, preNote))
       + BLOCK(2, 'In class', nice(nextC.date), DO(2, cls, 'Come to class.'))
