@@ -140,6 +140,10 @@ def print_pdf(href):
     m = re.fullmatch(r"note-sheets-module-(\d)\.html", path)
     if m: return SP + f"packets/BIO004-Unit{m.group(1)}-Note-Sheet-Packet.pdf"
     if re.fullmatch(r"walkthroughs/walk-l0[1-5]-[a-z-]+-packet\.html", path): return SP + path[:-5] + ".pdf"
+    if path == "BIO004-Structure-List.html": return SP + "lab-packets/BIO004-Lab-Structure-List-All-Practicals.pdf"
+    m = re.fullmatch(r"lab-packets/practical-([iv]+)\.html", path)
+    if m: return SP + f"lab-packets/BIO004-Practical-{m.group(1).upper()}-Lab-Packet.pdf"
+    if path == "study-guide-unit-1.html": return SP + "study-guide-unit-1.pdf"
     return None
 
 
@@ -295,7 +299,7 @@ def class_day(d, n0, shell, first, carry, show_todo=True):
                         SP + f"note-sheets-module-{unit}.html"))
         if prac:
             pi = practical_for(date)
-            pre.append((f"Study for Practical Exam {ROM[pi]}", "Name every structure on the list", SP + "lab-packets/BIO004-Lab-Structure-List-All-Practicals.pdf"))
+            pre.append((f"Study for Practical Exam {ROM[pi]}", "Name every structure on the list", SP + "BIO004-Structure-List.html"))
         if lec_exam or final_in_lab:
             name = "the Final Lecture Exam" if final_in_lab else [t for t in tests if t.startswith("Midterm")][0]
             pre.append((f"Study for {name}", "The competency list shows everything it covers", SP + "bio004-competency-packet.html"))
@@ -326,12 +330,12 @@ def class_day(d, n0, shell, first, carry, show_todo=True):
     # ----- 3 in lab -----
     labs = []
     pi = practical_for(date)
-    lp = SP + f"lab-packets/BIO004-Practical-{ROM[pi]}-Lab-Packet.pdf"
+    lp = SP + f"lab-packets/practical-{ROM[pi].lower()}.html"
     if final_in_lab:
         labs.append(("Final Lecture Exam", "Held in the lab period. Covers the whole course. Phones go on top of your backpack at the front of the room.", SP + "bio004-competency-packet.html"))
     elif prac:
         labs.append((f"Practical Exam {ROM[pi]}", "Study from the structure list. Phones go on top of your backpack at the front of the room.",
-                     SP + "lab-packets/BIO004-Lab-Structure-List-All-Practicals.pdf"))
+                     SP + "BIO004-Structure-List.html"))
         for t in tests:
             if t.lower().startswith("lab quiz"): labs.append((t, "At the start of lab"))
     elif first:
@@ -366,7 +370,7 @@ def ref_line(unit, show_todo=True):
     tc = (f' <span style="border: 1px dashed {GOLD}; padding: 2px 6px; font-size: 13px;"><strong>[TO CONFIRM]</strong> '
           f'Unit 1 notes still include cell physiology that moved to BIO 005. Which file should this link to?</span>') if False else ""
     return (f'<p style="margin: 0 0 4px; padding: 0 0 14px; color: {GRAY}; font-size: 14px;">Reference, if you need it: '
-            f'<a href="{SP}packets/BIO004-Unit{unit}-Lecture-Notes-Packet.pdf" target="_blank" rel="noopener" style="color: {INK};">Module {unit} lecture notes</a>. Not required.{tc}</p>')
+            f'<a href="{SP}notes/module-{unit}.html" target="_blank" rel="noopener" style="color: {INK};">Module {unit} lecture notes</a>. Not required.{tc}</p>')
 
 
 def rng(nums):
@@ -383,7 +387,7 @@ MORE = [
     ("Recall cards", "Answer first, then flip to check", SP + "mastery-os.html#s-recall"),
     ("Brain dumps", "Write all you remember, then check", SP + "mastery-os.html#s-dumps"),
     ("Anatomy games", "Recall practice you can play", SP + "games.html"),
-    ("Structure list", "Every structure you need to name", SP + "lab-packets/BIO004-Lab-Structure-List-All-Practicals.pdf"),
+    ("Structure list", "Every structure you need to name", SP + "BIO004-Structure-List.html"),
     ("Digital Atlas", "Labeled images to study from", "https://drsrennie-stack.github.io/new-digital-atlas/"),
     ("Loops", "Repeat ID practice until it sticks", SP + "mastery-os.html#s-loops"),
     ("Histology help", "Tissues under the microscope, with chart practice", SP + "histology-help.html"),
@@ -403,7 +407,7 @@ WALK_PRACTICE = {1: [("Introduction walkthrough, practice mode", "Turn on Practi
                  3: [("Muscle and nervous tissue walkthrough, practice mode", "Turn on Practice to hide the names", SP + "walkthroughs/walk-l04-muscle-nervous.html"),
                      ("Integumentary walkthrough, practice mode", "Turn on Practice to hide the names", SP + "walkthroughs/walk-l05-integumentary.html"),
                      ("Module 1 study guide, Parts 3 and 4", "Tissues and the skin", SP + "study-guide-unit-1.html#part3")],
-                 4: [("Module 1 study guide, Parts 5 and 6", "Cartilage, bone and blood for Practical I", SP + "study-guide-unit-1.html#part5")]}
+                 4: [("Module 1 study guide, Part 6", "Blood, for Practical I", SP + "study-guide-unit-1.html#part6")]}
 
 
 def week_page(wk, ds, all_days, shell):

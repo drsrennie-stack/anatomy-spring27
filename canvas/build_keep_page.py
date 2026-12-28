@@ -6,10 +6,13 @@ SP = "https://drsrennie-stack.github.io/anatomy-spring27/"
 INK, OX, GRAY, LINE, GOLD = "#1b1b1d", "#8b3a2e", "#4a4a4f", "#D4D4D8", "#C9A14A"
 esc = html.escape
 
-def row(name, hint, href):
+def row(name, hint, href, pdf=None, pdf_label="Print (PDF)"):
+    pr = (f'<br><a href="{pdf}" target="_blank" rel="noopener" aria-label="{esc(pdf_label)}: {esc(name)}, opens in a new tab" '
+          f'style="color: {OX}; font-size: 14px;">{esc(pdf_label)}</a>') if pdf else ""
     return (f'<li style="list-style: none; margin: 0; padding: 14px 0; border-bottom: 1px solid {LINE};">'
             f'<a href="{href}" target="_blank" rel="noopener" style="color: {INK}; font-weight: bold; font-size: 16px;">{esc(name)}</a>'
-            f'<br><span style="color: {GRAY}; font-size: 14px;">{esc(hint)}</span></li>')
+            f'<br><span style="color: {GRAY}; font-size: 14px;">{esc(hint)}</span>{pr}</li>')
+
 
 def todo(text):
     return (f'<li style="list-style: none; margin: 10px 0; padding: 10px 12px; border: 1px dashed {GOLD}; font-size: 15px; color: {INK};">'
@@ -31,17 +34,17 @@ body = (
     f'<strong>I give you the first printed copy</strong> of each item below, in class. Keep it in your binder and bring it to class. '
     f'<strong>If you lose it, or you miss the class when it is handed out, print it yourself</strong> from the links on this page.</div>'
     + sec("Lab structure list", "Every structure on all five lab practicals, in one list.", [
-        row("Lab structure list, all five practicals (PDF)", "16 pages", SP + "lab-packets/BIO004-Lab-Structure-List-All-Practicals.pdf")])
+        row("Lab structure list, all five practicals", "16 pages to print", SP + "BIO004-Structure-List.html", SP + "lab-packets/BIO004-Lab-Structure-List-All-Practicals.pdf")])
     + sec("Lab packets", "One packet for each practical. You get Practical I on the first day, Wed Jan 20. Bring the current one to every class.", [
-        row(f"Lab packet, Practical {r} (PDF)", f"{p} pages", SP + f"lab-packets/BIO004-Practical-{r}-Lab-Packet.pdf")
+        row(f"Lab packet, Practical {r}", f"{p} pages to print", SP + f"lab-packets/practical-{r.lower()}.html", SP + f"lab-packets/BIO004-Practical-{r}-Lab-Packet.pdf")
         for r, p in [("I", 16), ("II", 11), ("III", 18), ("IV", 22), ("V", 40)]] +
         [todo("Do students get a printed copy of each later lab packet (II to V), or only Practical I?")])
     + sec("Study guides", "One study guide for each module.", [
-        row("Module 1 study guide (PDF)", "41 pages.", SP + "study-guide-unit-1.pdf"),
+        row("Module 1 study guide", "41 pages to print", SP + "study-guide-unit-1.html", SP + "study-guide-unit-1.pdf"),
         todo("Study guides for Modules 2 to 5 are not built yet. Add them here when they are.")])
-    + sec("Lecture notes packets", "One notes packet for each module. Use them as reference while you study.", [
-        row(f"Module {m} lecture notes packet (PDF)", f"{pp} pages. {t}", SP + f"packets/BIO004-Unit{m}-Lecture-Notes-Packet.pdf")
-        for m, pp, t in [(1, 21, "Foundations, cell, tissues, skin."), (2, 28, "Bone, joints, muscle, blood, heart."),
+    + sec("Lecture notes packets", "One notes page for each module. Use them as reference while you study. Each chapter on the module page has its own Print (PDF) link.", [
+        row(f"Module {m} lecture notes", t, SP + f"notes/module-{m}.html")
+        for m, pp, t in [(1, 0, "Foundations, cell, tissues, skin."), (2, 0, "Bone, joints, muscle, blood, heart."),
                          (3, 75, "Vessels, lymphatic, respiratory, digestive."), (4, 55, "Endocrine, urinary, reproductive."),
                          (5, 101, "Nervous tissue, brain, spinal cord, nerves, autonomic nervous system.")]])
     + f'<p style="margin: 22px 0 0; font-size: 13px; color: {GRAY};">Links open in a new tab.</p></div>')
