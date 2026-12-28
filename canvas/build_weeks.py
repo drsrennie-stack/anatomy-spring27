@@ -308,7 +308,7 @@ def class_day(d, n0, shell, first, carry, show_todo=True):
             name = "the Final Lecture Exam" if final_in_lab else [t for t in tests if t.startswith("Midterm")][0]
             pre.append((f"Study for {name}", "The competency list shows everything it covers", SP + "bio004-competency-packet.html"))
         pre_html = block(n0, "Pre-work", f"Do these at home, in order, before {mid(date)}.", todo_list(pre, "Nothing to turn in before this class."))
-    pre_html += ref_line(unit, show_todo)
+    pre_html += ref_line(unit, show_todo, (CARRY.get(date, []) + [lesson]) if lesson else ())
 
     # ----- 2 in class -----
     cls = []
@@ -372,7 +372,44 @@ BONE_NOTE_M1 = "Covers Module 1. Bone and cartilage only at the basic level you 
 CARRY_COMPS = {}
 
 
-def ref_line(unit, show_todo=True):
+# Each class day's notes chapter (notes/module-N.html lists them; live since PR 10).
+NOTES = {"L01": [("m1-intro", "The Language of Anatomy"), ("m1-cavities", "Body Cavities and Regions")],
+         "L02": [("m1-cell-anatomy", "Anatomy of the Cell")], "L03": [("m1-tissues", "Histology: The Four Tissue Types")],
+         "L04": [("m1-tissues", "Histology: The Four Tissue Types")], "L05": [("m1-integumentary", "The Integumentary System")],
+         "L06": [("m2-bone", "Bone Tissue and Microanatomy")], "L07": [("m2-joints", "Articulations and Joints")],
+         "L08": [("m3-muscle", "Muscle Structure and Sarcomeres")], "L09": [("m3-fascicles", "Fascicle Arrangement and Lever Systems")],
+         "L10": [("m3-blood", "Blood")], "L11": [("m3-heart", "The Heart")], "L12": [("m3-conduction", "The Cardiac Conduction System")],
+         "L13": [("m3-vessels", "Blood Vessels, Structure and Types"), ("m3-vessel-disorders", "Blood Vessel Disorders and Fetal Circulation")],
+         "L14": [("bio004-m4-lymphatic", "The lymphatic system")], "L15": [("bio004-m4-respiratory", "The respiratory system")],
+         "L16": [("bio004-m4-respiratory", "The respiratory system")],
+         "L17": [("bio004-m4-gi-part-1", "The digestive system, part I"), ("bio004-m4-gi-part-2", "The digestive system, part II")],
+         "L18": [("bio004-m4-gi-part-3", "The digestive system, part III"), ("bio004-m4-blood-flow", "Blood flow of the abdomen and lower limb")],
+         "L19": [("bio004-m4-endocrine", "Endocrine anatomy")], "L20": [("bio004-m4-endocrine", "Endocrine anatomy")],
+         "L21": [("bio004-m5-urinary", "The urinary system")], "L22": [("bio004-m5-male-reproductive", "The male reproductive system")],
+         "L23": [("bio004-m5-female-reproductive", "The female reproductive system"), ("m4-pregnancy", "Pregnancy and Birth")],
+         "L24": [("bio004-m5-nervous-tissue", "Functional organization and nervous tissue"), ("bio004-m5-meninges-csf", "The meninges and cerebrospinal fluid")],
+         "L25": [("bio004-m5-nervous-tissue", "Functional organization and nervous tissue"), ("bio004-m5-meninges-csf", "The meninges and cerebrospinal fluid")],
+         "L26": [("bio004-m5-brain", "The brain"), ("bio004-m5-brainstem", "The brainstem"), ("bio004-m5-integration", "Gross anatomy and neuronal integration")],
+         "L27": [("bio004-m5-cord-pns-cranial-nerves", "The spinal cord, the peripheral nervous system, and the cranial nerves")],
+         "L28": [("bio004-m5-cord-pns-cranial-nerves", "The spinal cord, the peripheral nervous system, and the cranial nerves")],
+         "L29": [("bio004-m5-plexuses-ans", "The nerve plexuses and the autonomic nervous system")]}
+
+
+def ref_line(unit, show_todo=True, lessons=()):
+    ch = []
+    for L in lessons:
+        for c in NOTES.get(L, []):
+            if c not in ch: ch.append(c)
+    if ch:
+        parts = [f'<a href="{SP}notes/{f}.html" target="_blank" rel="noopener" style="color: {INK};">{esc(t)}</a>' for f, t in ch]
+        links = parts[0] if len(parts) == 1 else ", ".join(parts[:-1]) + " and " + parts[-1]
+        return (f'<p style="margin: 0 0 4px; padding: 0 0 14px; color: {GRAY}; font-size: 14px;">Reference, if you need it: '
+                f'{links} (Module {unit} lecture notes, each with a print link). Not required. '
+                f'<a href="{SP}notes/module-{unit}.html" target="_blank" rel="noopener" style="color: {INK};">All Module {unit} notes</a></p>')
+    return _ref_module(unit, show_todo)
+
+
+def _ref_module(unit, show_todo=True):
     """Learning Guide wording: lecture notes are reference, not a step."""
     tc = (f' <span style="border: 1px dashed {GOLD}; padding: 2px 6px; font-size: 13px;"><strong>[TO CONFIRM]</strong> '
           f'Unit 1 notes still include cell physiology that moved to BIO 005. Which file should this link to?</span>') if False else ""
