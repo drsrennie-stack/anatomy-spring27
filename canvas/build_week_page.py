@@ -183,7 +183,7 @@ def week1(shell):
         section(4, "Wednesday, Jan 20", "Walkthrough and lab", "<strong>First day of class.</strong>",
                 [block("In class", OX, "a", "Walkthrough", "Introduction to anatomy. We work through it together. Draw on your note sheets as we go.", rows(
                     link("Introduction walkthrough", W + "walk-l01-introduction.html", "The slides we work through in class"), SHEETS, NOTES)),
-                 block("In lab", INK, "b", "The microscope", "Introduction to the course, the language of anatomy and the microscope.", rows(LAB, STRUCT))]),
+                 block("In lab", INK, "b", "Course intro and microscopes", "Introduction to the course and the microscope, then we start on tissues. The intro concepts in your lab packet you do at home as part of your studying.", rows(LAB, STRUCT))]),
         section("+", "Optional", "More practice", "Nothing here is graded. Pick what helps you.",
                 [block("Study", INK, "a", "Study guide and walkthrough", "Turn on Practice to hide the names.", rows(
                     link("Unit 1 study guide, Part 1: Foundations", GUIDE + "#part1", "Read Chapter 1 first"),
@@ -197,7 +197,7 @@ def week1(shell):
         ("Wednesday lecture", [(1, "Levels of structural organization"), (2, "Anatomical position"), (3, "Anatomical planes and sections"),
                                (4, "Directional terms"), (5, "Regional terms"), (6, "Body cavities"), (7, "Serous membranes"),
                                (8, "Mediastinum"), (9, "Peritoneal relationships"), (10, "Abdominopelvic regions and quadrants")]),
-        ("Wednesday lab", [(3, "Anatomical planes and sections"), (5, "Regional terms"), (6, "Body cavities"),
+        ("Lab packet intro concepts (study these at home)", [(3, "Anatomical planes and sections"), (5, "Regional terms"), (6, "Body cavities"),
                            (7, "Serous membranes"), (8, "Mediastinum"), (10, "Abdominopelvic regions and quadrants")]),
     ])
     intro = "Jan 18 to 20 · Introduction to anatomy"
