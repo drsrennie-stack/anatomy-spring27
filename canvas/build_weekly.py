@@ -28,22 +28,60 @@ STEPS = ["This week", "Before Monday", "Monday", "Before Wednesday",
 esc = html.escape
 
 
-def link(text, href, note=""):
-    tgt = 'target="_blank" rel="noopener"'
+IC = {
+    "play": '<circle cx="12" cy="12" r="9"/><path d="M10 8.5v7l5.5-3.5z"/>',
+    "doc": '<path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/>',
+    "cal": '<rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4M8 14h3"/>',
+    "cards": '<rect x="3" y="7" width="13" height="13" rx="2"/><path d="M8 4h11a2 2 0 0 1 2 2v11"/>',
+    "check": '<circle cx="12" cy="12" r="9"/><path d="M8 12.5l3 3 5-6"/>',
+    "game": '<rect x="3" y="8" width="18" height="10" rx="4"/><path d="M8 11v4M6 13h4M15.5 12h.01M18 14h.01"/>',
+    "pen": '<path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13 7l4 4"/>',
+}
+# fill color, stroke color, ring color for each icon kind (Learning Guide look)
+IC_COL = {"doc": (OX, "#FFFFFF", OX), "play": (INK, "#FFFFFF", INK), "cal": (GOLD, INK, GOLD),
+          "cards": ("#FFFFFF", INK, INK), "check": ("#FFFFFF", INK, INK), "game": ("#FFFFFF", INK, INK),
+          "pen": ("#FFFFFF", INK, INK)}
+
+
+def icon_for(text):
+    t = text.lower()
+    if "video" in t: return "play"
+    if "walkthrough" in t: return "cal"
+    if "brain dump" in t: return "pen"
+    if "loops" in t: return "cards"
+    if "mastery" in t: return "check"
+    if "word dx" in t or "game" in t: return "game"
+    return "doc"
+
+
+def circ(kind):
+    fill, stroke, ring = IC_COL[kind]
+    return (f'<span aria-hidden="true" style="display: inline-block; flex: 0 0 auto; width: 40px; height: 40px; border-radius: 50%; '
+            f'background: {fill}; border: 3px solid #FFFFFF; outline: 1px solid {ring}; text-align: center; margin: 2px 16px 0 2px;">'
+            f'<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="{stroke}" stroke-width="1.8" stroke-linecap="round" '
+            f'stroke-linejoin="round" style="margin-top: 9px;">{IC[kind]}</svg></span>')
+
+
+ROW = f"list-style: none; margin: 0; padding: 14px 0; border-bottom: 1px solid {LINE};"
+
+
+def link(text, href, note="", kind=None):
+    kind = kind or icon_for(text)
     n = f'<br><span style="color: {GRAY}; font-size: 14px;">{esc(note)}</span>' if note else ""
-    return (f'<li style="list-style: none; margin: 0; padding: 10px 0; border-bottom: 1px solid {LINE};">'
-            f'<a style="color: {INK}; text-decoration: underline; font-size: 17px;" href="{href}" {tgt}>{esc(text)}</a>{n}</li>')
+    return (f'<li style="{ROW}"><a href="{href}" target="_blank" rel="noopener" '
+            f'style="display: flex; align-items: flex-start; color: {INK}; text-decoration: none;">{circ(kind)}'
+            f'<span style="flex: 1 1 auto;"><strong style="font-size: 16px; text-decoration: underline; text-decoration-color: {LINE};">{esc(text)}</strong>{n}</span>'
+            f'<span aria-hidden="true" style="color: {OX}; font-size: 18px; padding-left: 12px;">&rarr;</span></a></li>')
 
 
 def item(text, note=""):
     n = f'<br><span style="color: {GRAY}; font-size: 14px;">{esc(note)}</span>' if note else ""
-    return (f'<li style="list-style: none; margin: 0; padding: 10px 0; border-bottom: 1px solid {LINE};">'
-            f'<span style="color: {INK}; font-size: 17px;">{text}</span>{n}</li>')
+    return f'<li style="{ROW}"><span style="color: {INK}; font-size: 16px; line-height: 1.6;">{text}</span>{n}</li>'
 
 
 def todo(text):
     """Placeholder only Dr. Rennie should see before publishing."""
-    return (f'<li style="list-style: none; margin: 8px 0; padding: 10px 12px; border: 1px dashed {GOLD};">'
+    return (f'<li style="list-style: none; margin: 10px 0; padding: 10px 12px; border: 1px dashed {GOLD};">'
             f'<span style="color: {INK}; font-size: 15px;"><strong>[TO CONFIRM]</strong> {esc(text)}</span></li>')
 
 
@@ -55,38 +93,54 @@ def p(text, size=16, color=INK, mb=10):
     return f'<p style="margin: 0 0 {mb}px; color: {color}; font-size: {size}px; line-height: 1.6;">{text}</p>'
 
 
+def eyebrow(text, color=OX):
+    return (f'<p style="margin: 0 0 4px; font-size: 12px; font-weight: bold; letter-spacing: 2px; '
+            f'text-transform: uppercase; color: {color};">{esc(text)}</p>')
+
+
 def row(num, label, title, left_text, right):
-    lt = p(left_text, mb=0) if left_text else ""
-    return (f'<div style="display: flex; flex-wrap: wrap; border-top: 1px solid {LINE}; padding: 26px 0; margin: 0;">'
-            f'<div style="flex: 1 1 250px; padding: 0 28px 14px 0;">'
-            f'<p style="margin: 0 0 2px; font-size: 13px; color: {OX};">{esc(label)}</p>'
-            f'<h2 style="margin: 0 0 8px; font-size: 24px; color: {INK};">'
-            f'<span style="color: {OX}; font-size: 34px;">{num}</span> {esc(title)}</h2>{lt}</div>'
-            f'<div style="flex: 2 1 340px;">{right}</div></div>')
+    lt = p(left_text, size=15, mb=0) if left_text else ""
+    return (f'<div style="display: flex; flex-wrap: wrap; border-top: 1px solid {LINE}; padding: 30px 0 26px; margin: 0;">'
+            f'<div style="flex: 1 1 280px; display: flex; padding: 0 32px 16px 0;">'
+            f'<span style="color: {OX}; font-size: 52px; font-weight: 300; line-height: 0.9; margin-right: 18px;">{num}</span>'
+            f'<div>{eyebrow(label)}<h2 style="margin: 0 0 10px; font-size: 24px; font-weight: 800; color: {INK};">{esc(title)}</h2>{lt}</div></div>'
+            f'<div style="flex: 2 1 360px;">{right}</div></div>')
+
+
+def stats(cells):
+    """Learning Guide strip: eyebrow, big value, small caption, thin rule above."""
+    out = ''.join(
+        f'<div style="flex: 1 1 180px; border-top: 1px solid {LINE}; padding: 14px 18px 0 0; margin: 0 18px 18px 0;">'
+        f'{eyebrow(e)}<p style="margin: 0; font-size: 28px; color: {INK};">{esc(big)}</p>'
+        f'<p style="margin: 4px 0 0; font-size: 14px; color: {GRAY};">{small}</p></div>' for e, big, small in cells)
+    return f'<div style="display: flex; flex-wrap: wrap; margin: 6px 0 24px;">{out}</div>'
 
 
 def comps(nums_names):
-    return ul(*[item(f'<strong>{n}.</strong> {esc(t)}') for n, t in nums_names])
+    return ul(*[f'<li style="{ROW}"><span style="color: {OX}; font-weight: bold; display: inline-block; min-width: 34px;">{n}</span>'
+                f'<span style="color: {INK}; font-size: 16px;">{esc(t)}</span></li>' for n, t in nums_names])
 
 
 def page(course, wk, step, heading, intro, rows):
-    """Wrap rows with the week header and the six-step strip."""
+    """Header in the Learning Guide style, the six-step strip, then the rows."""
+    bold, accent = heading.split("|")
     strip = []
     for i, s in enumerate(STEPS, 1):
         label = f"{i} {s}"
+        base = "display: inline-block; padding: 7px 12px; margin: 0 6px 8px 0; font-size: 14px; text-decoration: none;"
         if i == step:
-            strip.append(f'<strong style="color: {OX};" aria-current="page">{esc(label)}</strong>')
+            strip.append(f'<span aria-current="page" style="{base} background: {OX}; color: #FFFFFF; border: 1px solid {OX};">{esc(label)}</span>')
         else:
             slug = wk["slugs"][i - 1]
-            strip.append(f'<a style="color: {GRAY};" href="/courses/{course}/pages/{slug}" target="_top">{esc(label)}</a>')
-    nav = (f'<nav aria-label="This week\'s six steps"><p style="margin: 0 0 18px; font-size: 14px; color: {GRAY}; line-height: 1.9;">'
-           + ' <span aria-hidden="true">·</span> '.join(strip) + '</p></nav>')
-    body = (f'<div style="max-width: 980px;">'
-            f'<p style="margin: 0 0 6px; font-size: 14px; color: {OX};">{esc(wk["module"])}</p>'
-            + nav + p(intro, size=20, mb=22) + "".join(rows)
-            + p("Links to course pages open in a new tab.", size=13, color=GRAY, mb=0)
-            + '</div>')
-    return body
+            strip.append(f'<a href="/courses/{course}/pages/{slug}" target="_top" style="{base} color: {INK}; border: 1px solid {LINE};">{esc(label)}</a>')
+    nav = f'<nav aria-label="This week, six steps" style="margin: 0 0 22px;">{"".join(strip)}</nav>'
+    head = (eyebrow(wk["module"])
+            + f'<p style="margin: 0 0 8px; font-size: 44px; line-height: 1.1; font-weight: 800; color: {INK};">{esc(bold)} '
+              f'<span style="font-weight: 300; color: {OX};">{esc(accent)}</span></p>'
+            + p(intro, size=19, mb=18)
+            + f'<div style="width: 120px; border-top: 3px solid {INK}; margin: 0 0 26px;"></div>')
+    return (f'<div style="max-width: 1040px;">' + head + nav + "".join(rows)
+            + p("Links to course materials open in a new tab.", size=13, color=GRAY, mb=0) + '</div>')
 
 
 # ---------- shared pieces ----------
@@ -118,40 +172,44 @@ def week1(course, shell):
                     "week-1-4-before-wednesday", "week-1-5-wednesday", "week-1-6-more-practice"]}
     pages = []
     # 1 This week
-    pages.append(("Week 1 · 1. This week", page(course, wk, 1, "Week 1",
+    pages.append(("Week 1 · 1. This week", page(course, wk, 1, "This|week",
         "Jan 18 to 20. Here is everything for the week in one place.", [
-        row("A", "Topics", "Introduction to anatomy",
+        stats([("Class days", "Wed Jan 20", "Monday is a holiday"),
+               ("Due", "Nothing", "Wednesday is mandatory"),
+               ("Quizzes", "None", "TBL 1 is next Monday"),
+               ("Next exam", "Feb 8", "Practical Exam I")]),
+        row(1, "Topics", "Introduction to anatomy",
             "The language of anatomy: levels of organization, anatomical position, planes, directions, regions, body cavities and membranes.",
             ul(item("<strong>Monday, Jan 18:</strong> No class. Martin Luther King Jr. Day."),
                item("<strong>Wednesday, Jan 20:</strong> First day. Walkthrough: Introduction to anatomy. Lab: the microscope."))),
-        row("B", "Due", "Nothing is due", "",
+        row(2, "Due", "Nothing is due", "",
             ul(item("<strong>Wednesday is mandatory.</strong> I make the teams in class. If you miss it, you will be dropped to make room for students on the waitlist."),
                item("<strong>Due next Monday, Jan 25:</strong> the Intro to Anatomy packet, the Cell packet, and brain dump sheets 1 to 14. You can start them now."))),
-        row("C", "Exams", "No exams this week", "",
+        row(3, "Exams", "No exams this week", "",
             ul(item("Coming up: TBL 1 on Monday, Jan 25. Practical Exam I on Monday, Feb 8. Midterm Exam I on Wednesday, Feb 10."))),
-        row("D", "When and where", "Class times", "", times(shell)),
+        row(4, "When and where", "Class times", "", times(shell)),
     ])))
     # 2 Before Monday
-    pages.append(("Week 1 · 2. Before Monday", page(course, wk, 2, "",
+    pages.append(("Week 1 · 2. Before Monday", page(course, wk, 2, "Before|Monday",
         "No class this Monday.", [
         row(1, "Before Monday", "Nothing is due", "Monday, Jan 18 is a holiday, so there is nothing to prepare.",
             ul(item("Next step: Wednesday, Jan 20 is the first day of class."))),
     ])))
     # 3 Monday
-    pages.append(("Week 1 · 3. Monday, Jan 18: No class", page(course, wk, 3, "",
+    pages.append(("Week 1 · 3. Monday, Jan 18: No class", page(course, wk, 3, "Monday|Jan 18",
         "Monday, Jan 18", [
         row(1, "Monday", "No class", "Martin Luther King Jr. Day. No classes.",
             ul(item("There is no lecture and no lab today."))),
     ])))
     # 4 Before Wednesday
-    pages.append(("Week 1 · 4. Before Wednesday", page(course, wk, 4, "",
+    pages.append(("Week 1 · 4. Before Wednesday", page(course, wk, 4, "Before|Wednesday",
         "Before the first class on Wednesday, Jan 20.", [
         row(1, "Before Wednesday", "Nothing is due", "",
             ul(item("<strong>Come to class.</strong> The first day is mandatory. I make the teams in class. If you miss it, you will be dropped to make room for students on the waitlist."))),
     ])))
     # 5 Wednesday
-    pages.append(("Week 1 · 5. Wednesday, Jan 20: Walkthrough and lab", page(course, wk, 5, "",
-        "Wednesday, Jan 20. Start at <strong>1</strong>. Work your way down.", [
+    pages.append(("Week 1 · 5. Wednesday, Jan 20: Walkthrough and lab", page(course, wk, 5, "Wednesday|Jan 20",
+        "Start at <strong>1</strong>. Work your way down.", [
         row(1, "In class", "Walkthrough", "We work through it together. Draw on your note sheets as we go.",
             ul(link("Open the Introduction walkthrough", W + "walk-l01-introduction.html", "The slides we work through in class"),
                SHEETS_PDF, NOTES_PDF)),
@@ -165,7 +223,7 @@ def week1(course, shell):
                    (9, "Peritoneal relationships"), (10, "Abdominopelvic regions and quadrants (also in lab)")])),
     ])))
     # 6 More practice
-    pages.append(("Week 1 · 6. More practice (optional)", page(course, wk, 6, "",
+    pages.append(("Week 1 · 6. More practice (optional)", page(course, wk, 6, "More|practice",
         "Optional. Pick what helps you. Nothing here is graded.", [
         row(1, "Study", "Study guide", "Unit 1 study guide, Part 1: foundations and body cavities.",
             ul(link("Unit 1 study guide, Part 1", GUIDE + "#part1", "Read Chapter 1 first"))),
@@ -181,23 +239,27 @@ def week2(course, shell):
           "slugs": ["week-2-1-this-week", "week-2-2-before-monday", "week-2-3-monday",
                     "week-2-4-before-wednesday", "week-2-5-wednesday", "week-2-6-more-practice"]}
     pages = []
-    pages.append(("Week 2 · 1. This week", page(course, wk, 1, "Week 2",
+    pages.append(("Week 2 · 1. This week", page(course, wk, 1, "This|week",
         "Jan 25 to 27. Here is everything for the week in one place.", [
-        row("A", "Topics", "Cells and tissues", "The cell, then epithelial and connective tissue.",
+        stats([("Class days", "Jan 25 and 27", "Monday and Wednesday"),
+               ("Due", "3 packets", "Plus brain dump sheets"),
+               ("Quizzes", "TBL 1, Lab quiz 1", "Monday and Wednesday"),
+               ("Next exam", "Feb 8", "Practical Exam I")]),
+        row(1, "Topics", "Cells and tissues", "The cell, then epithelial and connective tissue.",
             ul(item("<strong>Monday, Jan 25:</strong> TBL 1: Cell structure. Lab: histology, epithelium and connective tissue."),
                item("<strong>Wednesday, Jan 27:</strong> Walkthrough: Epithelial and connective tissue. Lab: histology, connective tissue."))),
-        row("B", "Due", "What is due", "",
+        row(2, "Due", "What is due", "",
             ul(item("<strong>Before Monday:</strong> Intro to Anatomy packet, Cell packet, brain dump sheets 1 to 14."),
                item("<strong>Before Wednesday:</strong> Tissues packet, brain dump sheets 15 to 18 and 21."))),
-        row("C", "Exams", "Quizzes this week", "",
+        row(3, "Exams", "Quizzes this week", "",
             ul(item("<strong>Monday:</strong> TBL 1, individual quiz (iRAT) and team quiz (tRAT)."),
                item("<strong>Wednesday:</strong> Lab quiz 1."),
                item("Coming up: Practical Exam I on Monday, Feb 8. Midterm Exam I (Chapters 1, 2, 4, 5 and 6) on Wednesday, Feb 10."))),
-        row("D", "College date", "Refund deadline", "",
+        row(4, "College date", "Refund deadline", "",
             ul(item("Friday, Jan 29 is the last day to drop with a refund."))),
-        row("E", "When and where", "Class times", "", times(shell)),
+        row(5, "When and where", "Class times", "", times(shell)),
     ])))
-    pages.append(("Week 2 · 2. Before Monday", page(course, wk, 2, "",
+    pages.append(("Week 2 · 2. Before Monday", page(course, wk, 2, "Before|Monday",
         "Due before class on Monday, Jan 25. Start at <strong>1</strong>. Work your way down.", [
         row(1, "Watch and fill in", "Packets", "Fill in each packet while you watch its lecture video. Read Chapters 1 and 2 in your textbook.",
             ul(link("Introduction lecture video", SP + "week1-concept-videos.html", "Foundations: the language of anatomy"),
@@ -208,8 +270,8 @@ def week2(course, shell):
         row(2, "Draw it from memory", "Brain dump sheets 1 to 14", "Draw each one with your notes closed, then check it.",
             ul(link("Brain dump sheets 1 to 14", BRAIN, "Module 1 note sheets"))),
     ])))
-    pages.append(("Week 2 · 3. Monday, Jan 25: TBL 1 and lab", page(course, wk, 3, "",
-        "Monday, Jan 25. Start at <strong>1</strong>. Work your way down.", [
+    pages.append(("Week 2 · 3. Monday, Jan 25: TBL 1 and lab", page(course, wk, 3, "Monday|Jan 25",
+        "Start at <strong>1</strong>. Work your way down.", [
         row(1, "In class", "TBL 1: Cell structure", "Individual quiz (iRAT), then team quiz (tRAT), then the application activity.",
             ul(item("<strong>Be on time.</strong> If you arrive after the TBL starts, you get no credit for it, including the team score. You still work with your team."),
                item("<strong>Phones</strong> go on top of your backpack at the front of the room."),
@@ -221,7 +283,7 @@ def week2(course, shell):
                    (13, "Nucleus structure"), (14, "Organelle identification"),
                    (16, "Epithelial tissue identification (lab)"), (17, "Cell junctions (lab)")])),
     ])))
-    pages.append(("Week 2 · 4. Before Wednesday", page(course, wk, 4, "",
+    pages.append(("Week 2 · 4. Before Wednesday", page(course, wk, 4, "Before|Wednesday",
         "Due before class on Wednesday, Jan 27. Start at <strong>1</strong>. Work your way down.", [
         row(1, "Watch and fill in", "Tissues packet", "Fill in the packet while you watch the lecture video. Read Chapter 4 in your textbook.",
             ul(todo("Confirm the Tissues packet is due Wednesday, Jan 27."),
@@ -230,8 +292,8 @@ def week2(course, shell):
         row(2, "Draw it from memory", "Brain dump sheets 15 to 18 and 21", "Draw each one with your notes closed, then check it.",
             ul(link("Brain dump sheets 15 to 18 and 21", BRAIN, "Module 1 note sheets"))),
     ])))
-    pages.append(("Week 2 · 5. Wednesday, Jan 27: Walkthrough and lab", page(course, wk, 5, "",
-        "Wednesday, Jan 27. Start at <strong>1</strong>. Work your way down.", [
+    pages.append(("Week 2 · 5. Wednesday, Jan 27: Walkthrough and lab", page(course, wk, 5, "Wednesday|Jan 27",
+        "Start at <strong>1</strong>. Work your way down.", [
         row(1, "In class", "Walkthrough", "Epithelial tissues and connective tissue. We work through it together.",
             ul(link("Open the Tissues walkthrough", W + "walk-l03-tissues.html", "The slides we work through in class"),
                SHEETS_PDF, NOTES_PDF)),
@@ -242,7 +304,7 @@ def week2(course, shell):
                    (17, "Cell junctions"), (18, "Connective tissue identification"),
                    (21, "Body membranes"), (26, "Cartilage types and structure (lab)")])),
     ])))
-    pages.append(("Week 2 · 6. More practice (optional)", page(course, wk, 6, "",
+    pages.append(("Week 2 · 6. More practice (optional)", page(course, wk, 6, "More|practice",
         "Optional. Pick what helps you. Nothing here is graded.", [
         row(1, "Study", "Study guide", "Unit 1 study guide, Parts 2 and 3: the cell and tissues.",
             ul(link("Unit 1 study guide, Part 2: The cell", GUIDE + "#part2", "Read Chapter 2 first"),
