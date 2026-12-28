@@ -190,6 +190,10 @@ def rows_links(items):
 def load():
     g = json.load(open(os.path.join(OUT, "guide-days.json")))
     days = g["days"]
+    # her call Dec 28: Chapter 6 (bone) moves from Midterm I to Midterm II. Until PR 9's schedule data says so.
+    for d in days:
+        d["lec"] = (d.get("lec") or "").replace("(Chapters 1, 2, 4, 5 and 6)", "(Chapters 1, 2, 4 and 5)").replace(
+            "(Chapters 9, 10, 11, 18 and 19)", "(Chapters 6, 9, 10, 11, 18 and 19)")
     sched = {r["Date"]: r for r in csv.DictReader(open(os.path.join(ROOT, "bio004-solano-spring2027-schedule.csv")))}
     comps = list(csv.DictReader(open(os.path.join(OUT, "competencies.csv"))))
     for d in days:
@@ -206,6 +210,8 @@ def exam_names(d):
 
 
 def unit_of_day(d):
+    # her call Dec 28: bone tissue in detail is Module 2 and on Midterm II
+    if d.get("lesson") == "L06": return 2
     if d["block"] in UNIT_OF: return UNIT_OF[d["block"]]
     for t_ in exam_names(d):
         if t_ in UNIT_OF: return UNIT_OF[t_]
@@ -281,8 +287,7 @@ def class_day(d, n0, shell, first, carry, show_todo=True):
             name = "the Final Lecture Exam" if final_in_lab else [t for t in tests if t.startswith("Midterm")][0]
             pre.append((f"Study for {name}", "The competency list shows everything it covers", SP + "bio004-competency-packet.html"))
         pre_html = block(n0, "Pre-work", f"Do these at home, in order, before {mid(date)}.", todo_list(pre, "Nothing to turn in before this class."))
-    # her call Dec 28: bone tissue notes live in the Module 2 notes packet
-    pre_html += ref_line(2 if lesson == "L06" else unit, show_todo)
+    pre_html += ref_line(unit, show_todo)
 
     # ----- 2 in class -----
     cls = []
@@ -290,7 +295,7 @@ def class_day(d, n0, shell, first, carry, show_todo=True):
         cls.append(("Come to class. The first day is required.", "If you miss it, you will be dropped."))
     if lec_exam:
         name = [t for t in tests if t.startswith("Midterm")][0]
-        cls.append((name, esc(lec.title().replace("Ii", "II").replace("Iii", "III").replace("Iv", "IV")) if False else "Lecture exam. Phones go on top of your backpack at the front of the room."))
+        cls.append((name, esc(lec.title().replace("Ii", "II").replace("Iii", "III").replace("Iv", "IV")) if False else ("Lecture exam. " + (BONE_NOTE_M1 if name == "Midterm Exam I" else "") + "Phones go on top of your backpack at the front of the room.")))
     elif final_in_lab:
         cls.append((esc(lec or "Lecture review"), "Review before the final"))
     else:
@@ -328,10 +333,17 @@ def class_day(d, n0, shell, first, carry, show_todo=True):
 
     day_head = (f'<h2 style="margin: 34px 0 4px; font-size: 26px; font-weight: 800; color: {INK};">{esc(longd(date))}</h2>'
                 f'<p style="margin: 0 0 6px; color: {GRAY}; font-size: 15px;">{esc(fmt + ": " if fmt else "")}{esc(lec)}</p>')
+    if lesson == "L06":
+        day_head += (f'<p style="margin: 8px 0 6px; padding: 12px 14px; border: 1px solid {INK}; color: {INK}; font-size: 15px;">'
+                     f'<strong>Bone today is Module 2.</strong> {BONE_NOTE_L06}</p>')
     if shell["lab_first"]:
         return day_head + pre_html + lab_html.replace(f">{n0 + 2}</span>", f">{n0 + 1}</span>", 1) + cls_html.replace(f">{n0 + 1}</span>", f">{n0 + 2}</span>", 1)
     return day_head + pre_html + cls_html + lab_html
 
+
+BONE_NOTE_L06 = ("Bone in detail is on Midterm II, not Midterm I. "
+                 "Midterm I on Wednesday tests only the basics of bone and cartilage that you learned with tissues.")
+BONE_NOTE_M1 = "Covers Module 1. Bone and cartilage only at the basic level you learned with tissues. Bone in detail is on Midterm II. "
 
 CARRY_COMPS = {}
 
