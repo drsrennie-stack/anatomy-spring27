@@ -20,8 +20,8 @@ BYNAME = {(r["Fall 2026 module"], r["Competency"].strip().lower()): int(r["Numbe
 # Note sheets are now built by packets/build_note_sheets_spring.py (tagged PDFs plus web pages). Do not rebuild them here.
 UNITS = [
  (1, "Midterm Exam I", "Foundations · Cell · Tissues · Skin", ["m1-intro","m1-cavities","m1-cell","m1-tissues","m1-integumentary"]),
- (2, "Midterm Exam II", "Bone · Joints · Muscle · Blood · Heart", ["m2-bone","m2-joints","m3-fascicles","m3-muscle","m3-blood","m3-heart","m3-conduction"]),
- (3, "Midterm Exam III", "Vessels · Lymphatic · Respiratory · Digestive", ["m3-vessels","m3-vessel-disorders","m4-lymphatic","m4-respiratory","m4-alimentary","m4-accessory"]),
+ (2, "Midterm Exam II", "Bone · Joints · Blood · Heart", ["m2-bone","m2-joints","m3-blood","m3-heart","m3-conduction"]),
+ (3, "Midterm Exam III", "Muscle · Vessels · Lymphatic · Respiratory · Digestive", ["m3-muscle","m3-fascicles","m3-vessels","m3-vessel-disorders","m4-lymphatic","m4-respiratory","m4-alimentary","m4-accessory"]),
  (4, "Midterm Exam IV", "Endocrine · Urinary · Reproductive", ["m4-endocrine","m4-urinary","m4-male-repro","m4-female-repro","m4-pregnancy"]),
  (5, "Final Lecture Exam", "Nervous tissue · Brain · Spinal cord · Nerves · ANS", ["m5-nervous-tissue","m5-meninges","m5-brain","m5-brainstem","m5-cord","m5-plexus","m5-cranial","m5-pns","m5-ans","m5-integration"]),
 ]

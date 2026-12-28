@@ -25,8 +25,8 @@ DAYS, COMPS = read("bio004-solano-spring2027-schedule.csv"), read("bio004-solano
 NAME = {int(c["Number"]): c["Competency"] for c in COMPS}
 TOPICS = {
     "Midterm Exam I": "Foundations, cell, tissues (with the basics of bone and cartilage), skin",
-    "Midterm Exam II": "Bone in detail, joints, muscle, blood, heart",
-    "Midterm Exam III": "Vessels, lymphatic, respiratory, digestive",
+    "Midterm Exam II": "Bone in detail, joints, blood, heart",
+    "Midterm Exam III": "Muscle, vessels, lymphatic, respiratory, digestive",
     "Midterm Exam IV": "Endocrine, urinary, reproductive",
     "Final Lecture Exam": "Nervous system",
 }
@@ -115,6 +115,17 @@ def row(r, guide):
     return f'<tr class="{"ex" if is_exam else ""}">{wk}{day}' + "".join(f"<td>{c}</td>" for c in cells) + "</tr>"
 
 
+def runs(ds):
+    """Lessons as ranges, because an exam block can skip days: "L08 to L09, L13 to L18"."""
+    out = []
+    for n in (int(r["Lesson"][1:]) for r in ds):
+        if out and n == out[-1][1] + 1:
+            out[-1][1] = n
+        else:
+            out.append([n, n])
+    return ", ".join(f"L{a:02d}" + (f" to L{b:02d}" if b > a else "") for a, b in out)
+
+
 def page(guide):
     # Days run in date order. Each part ends on the day of its lecture exam.
     parts, now = [], []
@@ -139,7 +150,7 @@ def page(guide):
         when = next(r["Date"] for r in DAYS if x in r["Test"].split("; "))
         ch = sorted({int(r["Chapter"]) for r in ds})
         lec += (f'<tr><th scope="row">{x}</th><td class="nw">{nice(when)}</td><td>{", ".join(map(str, ch))}</td><td>{TOPICS[x]}</td>'
-                f'<td class="nw">{ds[0]["Lesson"]} to {ds[-1]["Lesson"]}</td></tr>')
+                f'<td class="nw">{runs(ds)}</td></tr>')
         # The chapter list printed on the exam day must agree with the lessons.
         shown = next((r["Lecture"] for r in DAYS if r["Lecture"] == r["Lecture"] and r["Lecture"].startswith("MIDTERM") and x in r["Test"].split("; ")), "")
         assert not shown or sorted(map(int, re.findall(r"\d+", shown))) == ch, (x, shown, ch)
@@ -164,7 +175,7 @@ def page(guide):
 <div class="key">{"".join(f"<div><h2>{a}</h2><p>{b}</p></div>" for a, b in key)}</div>
 <div class="two"><div><h2>Lecture exams</h2><table><thead><tr><th scope="col">Exam</th><th scope="col">Date</th><th scope="col">Chapters</th><th scope="col">Topics</th><th scope="col">Lessons</th></tr></thead><tbody>{lec}</tbody></table></div>
 <div><h2>Lab practicals</h2><table><thead><tr><th scope="col">Exam</th><th scope="col">Date</th></tr></thead><tbody>{prac}</tbody></table></div></div>
-<p class="foot">Bone (Chapter 6) is taught Mon Feb 8, before Midterm Exam I, and is tested in detail on Midterm Exam II. The numbers beside each topic are competency numbers.</p></section>
+<p class="foot">Bone (Chapter 6) is taught Mon Feb 8, before Midterm Exam I, and is tested in detail on Midterm Exam II. Muscle (Chapters 10 and 11) is taught Feb 22 and 24, before Midterm Exam II, and is tested on Midterm Exam III. The numbers beside each topic are competency numbers.</p></section>
 {body}</body></html>"""
 
 

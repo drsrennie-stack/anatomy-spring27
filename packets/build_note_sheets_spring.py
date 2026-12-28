@@ -27,8 +27,8 @@ import print_pdf  # noqa: E402
 
 MODULES = [
     (1, "Midterm Exam I", "Wed Feb 10", "Foundations · Cell · Tissues · Skin"),
-    (2, "Midterm Exam II", "Wed Mar 10", "Bone · Joints · Muscle · Blood · Heart"),
-    (3, "Midterm Exam III", "Mon Apr 12", "Vessels · Lymphatic · Respiratory · Digestive"),
+    (2, "Midterm Exam II", "Wed Mar 10", "Bone · Joints · Blood · Heart"),
+    (3, "Midterm Exam III", "Mon Apr 12", "Muscle · Vessels · Lymphatic · Respiratory · Digestive"),
     (4, "Midterm Exam IV", "Mon May 3", "Endocrine · Urinary · Reproductive"),
     (5, "Final Lecture Exam", "Wed May 26", "Nervous tissue · Brain · Spinal cord · Nerves · ANS"),
 ]

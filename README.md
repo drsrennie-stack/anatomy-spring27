@@ -18,8 +18,8 @@ Course setup for Spring 2027, built the same way as the BIO 005 Spring 2027 phys
 ## Exams (from the uploaded schedule)
 
 - Practical I Mon Feb 8, Midterm I Wed Feb 10 (Ch 1, 2, 4, 5)
-- Practical II Wed Mar 3, Midterm II Wed Mar 10 (Ch 6, 9, 10, 11, 18, 19)
-- Practical III Mon Mar 29, Midterm III Mon Apr 12 (Ch 20, 21, 22, 23)
+- Practical II Wed Mar 3, Midterm II Wed Mar 10 (Ch 6, 9, 18, 19)
+- Practical III Mon Mar 29, Midterm III Mon Apr 12 (Ch 10, 11, 20, 21, 22, 23)
 - Practical IV Wed Apr 28, Midterm IV Mon May 3 (Ch 17, 24, 25)
 - Practical V Mon May 24, Final lecture exam Wed May 26
 
