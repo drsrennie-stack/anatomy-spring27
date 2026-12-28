@@ -29,11 +29,12 @@ SPRING_URL = "drsrennie-stack.github.io/anatomy-spring27/"
 MODULES = {
  1: ("Foundations · Cell · Tissues · Skin", "Midterm Exam I, Wed Feb 10.",
      [("T", "m1-intro"), ("T", "m1-cavities"), ("C", "m1-cell-anatomy"), ("T", "m1-tissues"), ("T", "m1-integumentary")]),
- 2: ("Bone · Joints · Muscle · Blood · Heart", "Midterm Exam II, Wed Mar 10.",
-     [("T", "m2-bone"), ("T", "m2-joints"), ("T", "m3-fascicles"), ("T", "m3-muscle"), ("T", "m3-blood"),
+ 2: ("Bone · Joints · Blood · Heart", "Midterm Exam II, Wed Mar 10.",
+     [("T", "m2-bone"), ("T", "m2-joints"), ("T", "m3-blood"),
       ("T", "m3-heart"), ("T", "m3-conduction")]),
- 3: ("Vessels · Lymphatic · Respiratory · Digestive", "Midterm Exam III, Mon Apr 12.",
-     [("T", "m3-vessels"), ("T", "m3-vessel-disorders"), ("W", "bio004-m4-respiratory"), ("W", "bio004-m4-lymphatic"),
+ # Her call, Dec 28: fascicles and muscle microanatomy are tested on Midterm III (taught Feb 22 and 24)
+ 3: ("Muscle · Vessels · Lymphatic · Respiratory · Digestive", "Midterm Exam III, Mon Apr 12.",
+     [("T", "m3-fascicles"), ("T", "m3-muscle"), ("T", "m3-vessels"), ("T", "m3-vessel-disorders"), ("W", "bio004-m4-respiratory"), ("W", "bio004-m4-lymphatic"),
       ("W", "bio004-m4-gi-part-1"), ("W", "bio004-m4-gi-part-2"), ("W", "bio004-m4-gi-part-3"), ("W", "bio004-m4-blood-flow")]),
  4: ("Endocrine · Urinary · Reproductive", "Midterm Exam IV, Mon May 3.",
      [("W", "bio004-m4-endocrine"), ("W", "bio004-m5-urinary"), ("W", "bio004-m5-male-reproductive"),
