@@ -470,7 +470,7 @@ figure.big .m{width:21px;height:21px;font-size:10px;border-width:1.2px}
 .notes{border:1px solid #777;padding:6px 8px;min-height:58px;margin-top:8px;break-inside:avoid}
 .notes b{font-size:12.5px}
 .boxes.c3{grid-template-columns:1fr 1fr 1fr}.boxes+.keep,.boxes+figure{margin-top:14px}.box.wide{grid-column:1/-1}.box.wide .ls{display:grid;grid-template-columns:1fr 1fr;column-gap:22px}
-.keep{break-inside:avoid}
+.keep{break-inside:avoid}h2+.how{break-after:avoid}.unit{break-inside:avoid}.unit.long{break-inside:auto}.unit>.boxes+.boxes,.keep>.boxes+.boxes{margin-top:8px}.unit+.unit{margin-top:14px}
 h2{break-after:avoid}
 h2.part{font-size:21px;border-bottom:1.5px solid #111;margin:26px 0 6px;break-before:page}h2.part.first{break-before:auto;margin-top:0}
 .next{border-left:0;font-size:13px;margin:10px 0 0;break-inside:avoid;break-before:avoid}
@@ -586,11 +586,18 @@ def build_packet(sp):
         if stop.get("closeups"):
             figs = [f'<div class="shots">{"".join(figs)}</div>']
             boxes = {"all": [b for _, b in sorted((s["n"], b) for img in boxes for s, b in zip([s for s in steps if s["img"] == img], boxes[img]))]}
-        # each picture is followed by its own boxes
+        # each picture stays on the same page as its own boxes (her rule: no title or picture left behind)
         cls = "boxes c3" if stop.get("cols") == 3 else "boxes"
         h2 = f'<h2>Stop {sp.STOPS.index(stop)} · {html.escape(stop["name"])}</h2>'
-        body = "".join(f'<div class="keep">{h2 if k == 0 else ""}{figs[k]}</div><div class="{cls}">{"".join(b)}</div>'
-                       for k, b in enumerate(boxes.values()))
+        body, col = "", 3 if stop.get("cols") == 3 else 2
+        for k, b in enumerate(boxes.values()):
+            # a group taller than a page may break, but the picture always keeps its first row of boxes
+            tall = 330 + sum(58 + max(22 * x.count('class="line') + 15 * x.count('class="line tall') for x in b[i:i + col]) for i in range(0, len(b), col)) > 960
+            first = 1 if 'class="box wide' in b[0] else col
+            grid = lambda x: f'<div class="{cls}">{"".join(x)}</div>' if x else ""
+            pic = f'{h2 if k == 0 else ""}{figs[k]}'
+            body += (f'<div class="unit long"><div class="keep">{pic}{grid(b[:first])}</div>{grid(b[first:])}</div>' if tall
+                     else f'<div class="unit"><div class="keep">{pic}</div>{grid(b)}</div>')
         body += lecture_notes(sp, stop, set(boxes))
         nxt = f'<p class="next"><b>Draw it next:</b> {md(stop["dump"])}</p>' if stop.get("dump") else ""
         secs.append(f'<section>{body}'
