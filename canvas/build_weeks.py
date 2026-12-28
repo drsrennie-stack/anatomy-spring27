@@ -310,7 +310,7 @@ CARRY_COMPS = {}
 def ref_line(unit, show_todo=True):
     """Learning Guide wording: lecture notes are reference, not a step."""
     tc = (f' <span style="border: 1px dashed {GOLD}; padding: 2px 6px; font-size: 13px;"><strong>[TO CONFIRM]</strong> '
-          f'Unit 1 notes still include cell physiology that moved to BIO 005. Which file should this link to?</span>') if unit == 1 and show_todo else ""
+          f'Unit 1 notes still include cell physiology that moved to BIO 005. Which file should this link to?</span>') if False else ""
     return (f'<p style="margin: 0 0 4px; padding: 0 0 14px; color: {GRAY}; font-size: 14px;">Reference, if you need it: '
             f'<a href="{SP}packets/BIO004-Unit{unit}-Lecture-Notes-Packet.pdf" target="_blank" rel="noopener" style="color: {INK};">Unit {unit} lecture notes</a>. Not required.{tc}</p>')
 
