@@ -282,7 +282,7 @@ def practical(r, log):
     log["questions"] += len(d.select(".qlist > li"))
     labs = [(a, b) for a, b, *_ in days]
     return (f'<section class="prac" id="p{r}"><h2>Practical Exam {r}<span>{PDATE[r]}</span></h2>{body}'
-            f'<div class="qs"><h4>Questions you could be asked on Practical Exam {r}</h4><div class="qg">{qs}</div></div></section>'), labs
+            f'<div class="qs"><h4>Questions you could be asked on Practical Exam {r}</h4><p class="n">Bring a pen to the practical. No pencils.</p><div class="qg">{qs}</div></div></section>'), labs
 
 
 CSS = (HERE / "semester-packet.css").read_text()
@@ -300,6 +300,7 @@ def build():
 <div class="how"><p><b>In lab.</b> Check a box only when you can find the structure on the model, the cadaver, or the slide without looking at a label.</p>
 <p><b>Charts.</b> Cover one column and quiz yourself. A box beside a name in a chart is a structure you need to find.</p>
 <p><b>Questions.</b> Each practical ends with questions you could be asked at a station. Answer them out loud with a partner.</p></div>
+<p class="rule"><b>Bring a pen to every lab practical.</b> A pen is required. Pencils are not allowed.</p>
 <div class="toc">{toc}</div></section>
 {"".join(b for _, b, _ in parts)}</main></body></html>"""
     f = OUT / ("semester-packet-lists.html" if NOREF else "semester-packet.html")
