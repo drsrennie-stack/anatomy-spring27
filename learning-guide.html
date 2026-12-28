@@ -360,7 +360,7 @@ html.ls-calm .todo .hint{font-size:15px}
     if (!lecExam) {
       if ((nextC.pk||[]).length) cls.push({n:'Bring your finished packet'+((nextC.pk||[]).length>1?'s':''), hint:'Check them before you come', t:'cls', i:'clip'});
       if (isTBL) cls.push({n:nextC.fmt+' quiz at the start of class', hint:'Team-based learning: a short quiz alone (iRAT), then with your team (tRAT). Topic: '+nextC.lec, t:'rd', i:'people'});
-      else if (nextC.wp) cls.push({h:'SP:'+nextC.wp, n:'Walkthrough: '+nextC.lec, hint:'We work through it together in class', t:'rd', i:'screen'});
+      else if (nextC.wp) cls.push({h:'SP:'+nextC.wp, n:'Walkthrough or active learning activity: '+nextC.lec, hint:'We work through it together in class', t:'rd', i:'screen'});
       else if (nextC.lec) cls.push({n:nextC.lec, hint:'Lecture topic', t:'rd', i:'book'});
     }
     // 3 lab
@@ -389,7 +389,7 @@ html.ls-calm .todo .hint{font-size:15px}
       + (afterC ? '<p class="afterline">'+days.filter(function(d){ return d.date > nextC.date && d.date < afterC.date && d.kind !== 'class'; }).map(function(h){ return 'No class '+nice(h.date)+'. '; }).join('')+'Then: <b>'+nice(afterC.date)+'</b>. <a href="course-map.html" target="_top">See the whole week</a></p>' : '');
   }
   document.getElementById('steps').innerHTML = mainHtml
-    + BLOCK(4, 'Help with something?', '<b>Office hours</b> are in your syllabus.', ROWS(
+    + BLOCK(4, 'Help with something?', '<b>Office hours:</b> Tuesday 10:00 to 11:00 am, Wednesday 12:00 to 2:00 pm, Thursday 11:00 am to 12:00 pm, in the conference room across from Room 1127. Also by appointment. <a href="'+url('SP:syllabus.html')+'" target="_top">Syllabus</a>', ROWS(
       [ {h:'mailto:srennie@solano.edu', n:'Email Dr. Rennie', t:'hlp', i:'mail', hint:'srennie@solano.edu'},
         {h:'SP:study-session-signup.html', n:'Study With Me', t:'hlp', i:'people', hint:'Join or host a study session'},
         {h:'https://solano.edu/centers/astc/index.php', n:'Free tutoring', t:'hlp', i:'help', hint:'Free, in person or on Zoom', ext:true} ]), 'Need')

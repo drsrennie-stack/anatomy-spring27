@@ -470,7 +470,7 @@ figure.big .m{width:21px;height:21px;font-size:10px;border-width:1.2px}
 .notes{border:1px solid #777;padding:6px 8px;min-height:58px;margin-top:8px;break-inside:avoid}
 .notes b{font-size:12.5px}
 .boxes.c3{grid-template-columns:1fr 1fr 1fr}.boxes+.keep,.boxes+figure{margin-top:14px}.box.wide{grid-column:1/-1}.box.wide .ls{display:grid;grid-template-columns:1fr 1fr;column-gap:22px}
-.keep{break-inside:avoid}
+.keep{break-inside:avoid}h2+.how{break-after:avoid}.unit{break-inside:avoid}.unit.long{break-inside:auto}.unit>.boxes+.boxes,.keep>.boxes+.boxes{margin-top:8px}.unit+.unit{margin-top:14px}
 h2{break-after:avoid}
 h2.part{font-size:21px;border-bottom:1.5px solid #111;margin:26px 0 6px;break-before:page}h2.part.first{break-before:auto;margin-top:0}
 .next{border-left:0;font-size:13px;margin:10px 0 0;break-inside:avoid;break-before:avoid}
@@ -490,10 +490,10 @@ h3{font-size:14px;margin:14px 0 6px;break-after:avoid}
 SVG_R = 12.5
 
 
-def arrow_figure(src, w, h, alt, ps, big):
+def arrow_figure(src, w, h, alt, ps, big, fig_h=290):
     """A packet picture whose numbers sit off the tissue, with arrows. Sizes are printed pixels."""
     side = {d: 34 if any(p.get("side") == d for p in ps) else 0 for d in ("left", "right", "top", "bottom")}
-    k = min((560 if big else 290) / h, (760 - side["left"] - side["right"]) / w)
+    k = min((560 if big else fig_h) / h, (760 - side["left"] - side["right"]) / w)
     W, H = w * k, h * k
     TW, TH = W + side["left"] + side["right"], H + side["top"] + side["bottom"]
     X, Y = (lambda x: side["left"] + x / 100 * W), (lambda y: side["top"] + y / 100 * H)
@@ -548,8 +548,17 @@ def lecture_notes(sp, stop, used):
     return out
 
 
+def pdf_link(L):
+    """Link to the tagged PDF (made by tools/print_pdf.py) once it exists."""
+    name = L["file"] + "-packet.pdf"
+    there = os.path.exists(os.path.join(L.get("root", ROOT), "walkthroughs", name))
+    return f'<a href="{name}" target="_blank" rel="noopener">Packet as a PDF</a>' if there else ""
+
+
 def build_packet(sp):
     L = sp.LESSON
+    fig_h = L.get("fig_h", 290)  # printed height of a picture; smaller pictures save paper in a long packet
+    fig_css = f"figure img{{max-height:{fig_h}px}}" if fig_h != 290 else ""
     # which lines a box gets: the row labels of the step (answers are never printed)
     secs = []
     for stop in sp.STOPS:
@@ -569,7 +578,7 @@ def build_packet(sp):
             ps = [p for s in steps if s["img"] == img_key for p in pins(s)]
             big = sum(s["img"] == img_key for s in steps) > 10
             if any(p["tips"] for p in ps):
-                pic = arrow_figure(f'../{L["img_dir"]}/{fn}', w, h, alt, ps, big)
+                pic = arrow_figure(f'../{L["img_dir"]}/{fn}', w, h, alt, ps, big, fig_h)
             else:
                 marks = "".join(f'<span class="m" style="left:{min(97, max(3, p["x"]))}%;top:{min(96, max(4, p["y"]))}%">{p["n"]}</span>' for p in ps)
                 pic = f'<img src="../{L["img_dir"]}/{fn}" alt="{html.escape(alt)}">{marks}'
@@ -586,11 +595,18 @@ def build_packet(sp):
         if stop.get("closeups"):
             figs = [f'<div class="shots">{"".join(figs)}</div>']
             boxes = {"all": [b for _, b in sorted((s["n"], b) for img in boxes for s, b in zip([s for s in steps if s["img"] == img], boxes[img]))]}
-        # each picture is followed by its own boxes
+        # each picture stays on the same page as its own boxes (her rule: no title or picture left behind)
         cls = "boxes c3" if stop.get("cols") == 3 else "boxes"
         h2 = f'<h2>Stop {sp.STOPS.index(stop)} · {html.escape(stop["name"])}</h2>'
-        body = "".join(f'<div class="keep">{h2 if k == 0 else ""}{figs[k]}</div><div class="{cls}">{"".join(b)}</div>'
-                       for k, b in enumerate(boxes.values()))
+        body, col = "", 3 if stop.get("cols") == 3 else 2
+        for k, b in enumerate(boxes.values()):
+            # a group taller than a page may break, but the picture always keeps its first row of boxes
+            tall = 330 + sum(58 + max(22 * x.count('class="line') + 15 * x.count('class="line tall') for x in b[i:i + col]) for i in range(0, len(b), col)) > 960
+            first = 1 if 'class="box wide' in b[0] else col
+            grid = lambda x: f'<div class="{cls}">{"".join(x)}</div>' if x else ""
+            pic = f'{h2 if k == 0 else ""}{figs[k]}'
+            body += (f'<div class="unit long"><div class="keep">{pic}{grid(b[:first])}</div>{grid(b[first:])}</div>' if tall
+                     else f'<div class="unit"><div class="keep">{pic}</div>{grid(b)}</div>')
         body += lecture_notes(sp, stop, set(boxes))
         nxt = f'<p class="next"><b>Draw it next:</b> {md(stop["dump"])}</p>' if stop.get("dump") else ""
         secs.append(f'<section>{body}'
@@ -617,10 +633,10 @@ def build_packet(sp):
 <meta name="claude:search" content="A printable note packet for an image walkthrough. Grayscale model and slide images with numbered markers, and a box for each numbered structure with leading words to fill in while watching the lecture video. Ends with two draw-from-memory boxes.">
 {FONTS}
 {ZERO}
-<style>{PACKET_CSS}</style>
+<style>{PACKET_CSS}{fig_css}</style>
 </head>
 <body>
-<div class="toolbar"><button type="button" id="print">Print this packet</button><a href="{L["file"]}.html" target="_top">Open the walkthrough</a></div>
+<nav class="toolbar" aria-label="Packet tools"><button type="button" id="print">Print this packet</button>{pdf_link(L)}<a href="{L["file"]}.html" target="_top">Open the walkthrough</a></nav>
 <main class="page">
 <div class="top"><div><p class="eyebrow">{html.escape(L["eyebrow"].replace("Walkthrough", "Walkthrough note packet"))}</p><h1>{html.escape(title)}</h1></div><div class="name">Name ____________________</div></div>
 <div class="how"><b>How to use this packet.</b><ol><li>{f"This packet is due {L['due']}. Do it while you watch the lecture video." if L.get("due") else "Do this before class, while you watch the lecture video."}</li><li>When a number comes up on the screen, find the same number here.</li><li>Write the name, then fill each line in your own words.</li></ol></div>

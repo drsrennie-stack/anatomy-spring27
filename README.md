@@ -8,8 +8,8 @@ Course setup for Spring 2027, built the same way as the BIO 005 Spring 2027 phys
 |---|---|
 | `index.html` | Course home page (the main address). Cinematic landing page with a daily encouraging reminder students can turn off. Leads to the course map and the Learning Guide. |
 | `course-map.html` | Student course map web page. Week by week, exam filter, competency search, links to notes and drawing sheets, "mark this day done". Iframe ready for Canvas. |
-| `BIO004-Course-Map-Student.pdf` | Same map to hand out or post. |
-| `BIO004-Instructor-Guide.pdf` | Same schedule with materials already built, a Ready checklist, and the placement calls to check. |
+| `BIO004-Course-Map-Student.pdf` | Same map to hand out. Built from the CSVs by `tools/sequence/build_course_map_pdf.py`. |
+| `BIO004-Instructor-Guide.pdf` | Same schedule with a Ready checklist for each day. Built by the same script. |
 | `bio004-solano-competencies-master.csv` | All 193 competencies (Fall 2026 packet numbers and wording) with Spring lesson, lecture date, lecture exam, lab date, practical. |
 | `bio004-solano-lesson-map.csv` | 29 lessons, L01 to L29, with competencies, dates, exam and materials. |
 | `bio004-solano-spring2027-schedule.csv` | Day by day: lecture, chapter, lab, quiz, exam. |
@@ -17,9 +17,9 @@ Course setup for Spring 2027, built the same way as the BIO 005 Spring 2027 phys
 
 ## Exams (from the uploaded schedule)
 
-- Practical I Mon Feb 8, Midterm I Wed Feb 10 (Ch 1, 2, 4, 5, 6)
-- Practical II Wed Mar 3, Midterm II Wed Mar 10 (Ch 9, 10, 11, 18, 19)
-- Practical III Mon Mar 29, Midterm III Mon Apr 12 (Ch 20, 21, 22, 23)
+- Practical I Mon Feb 8, Midterm I Wed Feb 10 (Ch 1, 2, 4, 5)
+- Practical II Wed Mar 3, Midterm II Wed Mar 10 (Ch 6, 9, 18, 19)
+- Practical III Mon Mar 29, Midterm III Mon Apr 12 (Ch 10, 11, 20, 21, 22, 23)
 - Practical IV Wed Apr 28, Midterm IV Mon May 3 (Ch 17, 24, 25)
 - Practical V Mon May 24, Final lecture exam Wed May 26
 

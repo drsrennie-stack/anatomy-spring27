@@ -1,7 +1,7 @@
 {
  "bio004-m4-blood-flow": {
   "module": 3,
-  "page": 68,
+  "page": 75,
   "title": "Blood flow of the abdomen and lower limb"
  },
  "bio004-m4-endocrine": {
@@ -11,27 +11,27 @@
  },
  "bio004-m4-gi-part-1": {
   "module": 3,
-  "page": 37,
+  "page": 44,
   "title": "The digestive system, part I: through the esophagus"
  },
  "bio004-m4-gi-part-2": {
   "module": 3,
-  "page": 49,
+  "page": 56,
   "title": "The digestive system, part II: stomach, pancreas, liver, and gallbladder"
  },
  "bio004-m4-gi-part-3": {
   "module": 3,
-  "page": 59,
+  "page": 66,
   "title": "The digestive system, part III: small intestine, large intestine, and rectum"
  },
  "bio004-m4-lymphatic": {
   "module": 3,
-  "page": 25,
+  "page": 32,
   "title": "The lymphatic system"
  },
  "bio004-m4-respiratory": {
   "module": 3,
-  "page": 9,
+  "page": 16,
   "title": "The respiratory system"
  },
  "bio004-m5-brain": {
@@ -121,37 +121,37 @@
  },
  "m3-blood": {
   "module": 2,
-  "page": 24,
+  "page": 17,
   "title": "Blood"
  },
  "m3-conduction": {
   "module": 2,
-  "page": 33,
+  "page": 26,
   "title": "The Cardiac Conduction System"
  },
  "m3-fascicles": {
-  "module": 2,
-  "page": 17,
+  "module": 3,
+  "page": 2,
   "title": "Fascicle Arrangement & Lever Systems"
  },
  "m3-heart": {
   "module": 2,
-  "page": 28,
+  "page": 21,
   "title": "The Heart"
  },
  "m3-muscle": {
-  "module": 2,
-  "page": 20,
+  "module": 3,
+  "page": 5,
   "title": "Muscle Structure & Sarcomeres"
  },
  "m3-vessel-disorders": {
   "module": 3,
-  "page": 6,
+  "page": 13,
   "title": "Blood Vessel Disorders and Fetal Circulation"
  },
  "m3-vessels": {
   "module": 3,
-  "page": 2,
+  "page": 9,
   "title": "Blood Vessels, Structure and Types"
  },
  "m4-pregnancy": {
