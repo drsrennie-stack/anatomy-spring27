@@ -370,7 +370,7 @@ html.ls-calm .todo .hint{font-size:15px}
           var early = due.pk.map(function(p){ var nm=p[1].replace(/^The /,'').replace(/ packet$/,''); return {n:nm+': watch the video, start the packet', hint:'', links:[['bio004-videos.html', nm+' video'],['SP:'+p[0], nm+' packet']]}; });
           return '<p class="none"><b>Optional head start.</b> These are due '+nice(due.date)+', not before the first class. Start early if you want to.</p>'+DO(1, early, '');
         })() : DO(1, pre, preNote))
-      + '<p class="afterline">Reference, if you need it: <a href="'+url('SP:packets/BIO004-Unit'+UNIT+'-Lecture-Notes-Packet.pdf')+'" target="_top">Unit '+UNIT+' lecture notes</a>. Not required.</p>'
+      + '<p class="afterline">Reference, if you need it: <a href="'+url('SP:packets/BIO004-Unit'+UNIT+'-Lecture-Notes-Packet.pdf')+'" target="_top">Module '+UNIT+' lecture notes</a>. Not required.</p>'
       + BLOCK(2, 'In class', nice(nextC.date), DO(2, cls, 'Come to class.'))
       + BLOCK(3, 'In lab', nice(nextC.date), DO(3, lab, 'No lab this day.'))
       + (afterC ? '<p class="afterline">'+days.filter(function(d){ return d.date > nextC.date && d.date < afterC.date && d.kind !== 'class'; }).map(function(h){ return 'No class '+nice(h.date)+'. '; }).join('')+'Then: <b>'+nice(afterC.date)+'</b>. <a href="course-map.html" target="_top">See the whole week</a></p>' : '');
