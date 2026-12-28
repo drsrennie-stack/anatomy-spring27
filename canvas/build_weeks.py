@@ -338,7 +338,7 @@ def class_day(d, n0, shell, first, carry, show_todo=True):
     if final_in_lab:
         labs.append(("Final Lecture Exam", "Held in the lab period. Covers the whole course. Phones go on top of your backpack at the front of the room.", SP + "bio004-competency-packet.html"))
     elif prac:
-        labs.append((f"Practical Exam {ROM[pi]}", "Study from the structure list. Phones go on top of your backpack at the front of the room.",
+        labs.append((f"Practical Exam {ROM[pi]}", "Study from the structure list. Bring a pen: pencils are not allowed. Phones go on top of your backpack at the front of the room.",
                      SP + "BIO004-Structure-List.html"))
         for t in tests:
             if t.lower().startswith("lab quiz"): labs.append((t, "At the start of lab"))
