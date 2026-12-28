@@ -105,31 +105,63 @@ def todo_li(text):
             f'font-size: 15px; color: {INK};"><strong>[TO CONFIRM]</strong> {esc(text)}</li>')
 
 
-def step(i, title, hint="", href=None):
-    box = (f'<span aria-hidden="true" style="display: inline-block; flex: 0 0 auto; width: 24px; height: 24px; line-height: 24px; '
-           f'border: 1px solid {INK}; text-align: center; font-size: 13px; font-weight: bold; color: {INK}; margin: 1px 14px 0 0;">{i}</span>')
-    h = f'<br><span style="color: {GRAY}; font-size: 14px; font-weight: normal;">{hint}</span>' if hint else ""
+# Colored circle icons, same colors and icons as the Learning Guide (canvas/build_circle_icons.py).
+# src="ICON:<type>-<icon>.svg" is swapped for the Canvas file URL when the page is posted.
+def kind_for(title, href=None):
+    t = title.lower()
+    rules = [("watch", "vid-cam"), ("rewatch", "vid-cam"), ("brain dump", "rec-pen"),
+             ("study for practical", "exm-list"), ("study for", "exm-target"), ("practical exam", "exm-list"),
+             ("midterm", "exm-target"), ("final lecture exam", "exm-target"), ("come to class", "rd-cal"),
+             ("bring your finished packet", "cls-clip"), ("finish the", "cls-clip"), ("start the", "cls-clip"),
+             ("quiz at the start of class", "rd-people"), ("walkthrough:", "rd-screen"),
+             ("get your lab packet", "lab-clip"), ("bring your lab packet", "lab-clip"), ("microscopes", "lab-lens"),
+             ("intro concepts", "lab-task"), ("lab quiz", "lab-check"),
+             ("email", "hlp-mail"), ("study with me", "hlp-people"), ("tutoring", "hlp-help"),
+             ("recall cards", "rec-cards"), ("brain dumps", "rec-pen"), ("games", "rec-game"),
+             ("walkthrough, practice", "rd-screen"), ("study guide", "rd-book"),
+             ("structure list", "lab-list"), ("atlas", "lab-map"), ("loops", "lab-loop"), ("histology", "lab-lens"),
+             ("muscle charts", "lab-table"), ("competency", "exm-list"), ("mastery check", "exm-clip"),
+             ("how to study", "exm-steps")]
+    for k, v in rules:
+        if k in t: return v
+    return "rd-book"
+
+
+def circle(kind):
+    return (f'<img src="ICON:{kind}.svg" alt="" width="40" height="40" '
+            f'style="flex: 0 0 auto; width: 40px; height: 40px; margin: 0 14px 0 0;">')
+
+
+def step(title, hint="", href=None):
+    h = f'<span style="display: block; color: {GRAY}; font-size: 14px; font-weight: normal; margin-top: 2px;">{hint}</span>' if hint else ""
     body = f'<span style="flex: 1 1 auto;"><strong style="font-size: 16px; color: {INK};">{title}</strong>{h}</span>'
-    base = f"list-style: none; margin: 0; padding: 14px 0; border-bottom: 1px solid {LINE};"
+    base = f"list-style: none; margin: 0 28px 0 0; padding: 0; border-bottom: 1px solid {LINE}; flex: 1 1 280px;"
+    row = "display: flex; align-items: center; padding: 10px 0; min-height: 56px;"
+    ic = circle(kind_for(re_strip(title), href))
     if href:
-        ext = not href.startswith(SP)
-        return (f'<li style="{base}"><a href="{href}" target="_blank" rel="noopener" style="display: flex; color: {INK}; text-decoration: none;">'
-                f'{box}{body}<span aria-hidden="true" style="color: {OX}; font-size: 18px; padding-left: 12px;">{"&#8599;" if ext else "&#8594;"}</span></a></li>')
-    return f'<li style="{base}"><div style="display: flex;">{box}{body}</div></li>'
+        ext = not href.startswith(SP) and not href.startswith("mailto:")
+        tgt = "" if href.startswith("mailto:") else ' target="_blank" rel="noopener"'
+        return (f'<li style="{base}"><a href="{href}"{tgt} style="{row} color: {INK}; text-decoration: none;">'
+                f'{ic}{body}<span aria-hidden="true" style="color: {OX}; font-size: 18px; padding-left: 12px;">{"&#8599;" if ext else "&#8594;"}</span></a></li>')
+    return f'<li style="{base}"><div style="{row}">{ic}{body}</div></li>'
+
+
+def re_strip(t):
+    import re
+    return re.sub(r"<[^>]+>", "", t)
 
 
 def todo_list(items, empty):
-    """items: ("todo", text) or (title, hint, href)."""
+    """items: ("todo", text) or (title, hint, href). Rows sit two across, like the Learning Guide."""
     if not items:
         return f'<p style="margin: 14px 0; color: {INK}; font-size: 15px;">{empty}</p>'
-    out, n = [], 0
+    out = []
     for it in items:
         if it[0] == "todo":
-            out.append(todo_li(it[1]))
+            out.append(todo_li(it[1]).replace("list-style: none;", "list-style: none; flex: 1 1 100%; margin-right: 28px;", 1))
         else:
-            n += 1
-            out.append(step(n, *it))
-    return f'<ol style="margin: 0; padding: 0; list-style: none;">{"".join(out)}</ol>'
+            out.append(step(*it))
+    return f'<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap;">{"".join(out)}</ul>'
 
 
 def block(n, title, sub, inner, note=""):
@@ -151,11 +183,7 @@ def stats(cells):
 
 
 def rows_links(items):
-    out = "".join(
-        f'<li style="list-style: none; margin: 0; padding: 12px 0; border-bottom: 1px solid {LINE};">'
-        f'<a href="{h}" target="_blank" rel="noopener" style="color: {INK}; font-weight: bold;">{esc(n)}</a>'
-        f'<br><span style="color: {GRAY}; font-size: 14px;">{esc(hint)}</span></li>' for n, hint, h in items)
-    return f'<ul style="margin: 0; padding: 0; list-style: none;">{out}</ul>'
+    return todo_list([(esc(n), esc(hint), h) for n, hint, h in items], "")
 
 
 # ---------- data ----------
