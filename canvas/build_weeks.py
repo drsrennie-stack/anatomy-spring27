@@ -132,6 +132,17 @@ def circle(kind):
             f'style="flex: 0 0 auto; width: 40px; height: 40px; margin: 0 14px 0 0;">')
 
 
+def print_pdf(href):
+    """The accessible web page is the main link. Its tagged PDF is a separate Print (PDF) link."""
+    import re
+    if not href or not href.startswith(SP): return None
+    path = href[len(SP):].split("#")[0]
+    m = re.fullmatch(r"note-sheets-module-(\d)\.html", path)
+    if m: return SP + f"packets/BIO004-Unit{m.group(1)}-Note-Sheet-Packet.pdf"
+    if re.fullmatch(r"walkthroughs/walk-l0[1-5]-[a-z-]+-packet\.html", path): return SP + path[:-5] + ".pdf"
+    return None
+
+
 def step(title, hint="", href=None):
     h = f'<span style="display: block; color: {GRAY}; font-size: 14px; font-weight: normal; margin-top: 2px;">{hint}</span>' if hint else ""
     body = f'<span style="flex: 1 1 auto;"><strong style="font-size: 16px; color: {INK};">{title}</strong>{h}</span>'
@@ -142,7 +153,9 @@ def step(title, hint="", href=None):
         ext = not href.startswith(SP) and not href.startswith("mailto:")
         tgt = "" if href.startswith("mailto:") else ' target="_blank" rel="noopener"'
         return (f'<li style="{base}"><a href="{href}"{tgt} style="{row} color: {INK}; text-decoration: none;">'
-                f'{ic}{body}<span aria-hidden="true" style="color: {OX}; font-size: 18px; padding-left: 12px;">{"&#8599;" if ext else "&#8594;"}</span></a></li>')
+                f'{ic}{body}<span aria-hidden="true" style="color: {OX}; font-size: 18px; padding-left: 12px;">{"&#8599;" if ext else "&#8594;"}</span></a>'
+                + (f'<p style="margin: -6px 0 10px 54px; font-size: 14px;"><a href="{pdf}" target="_blank" rel="noopener" aria-label="Print (PDF): {esc(re_strip(title), quote=True)}, opens in a new tab" style="color: {OX};">Print (PDF)</a></p>' if (pdf := print_pdf(href)) else "")
+                + '</li>')
     return f'<li style="{base}"><div style="{row}">{ic}{body}</div></li>'
 
 
@@ -279,7 +292,7 @@ def class_day(d, n0, shell, first, carry, show_todo=True):
         bd = sorted({n for n, _ in d["lec_comps"]} | {n for L in carry for n in CARRY_COMPS.get(L, [])})
         if bd and not lec_exam:
             pre.append(("Draw your brain dump note sheets from memory", f"Sheets {rng(bd)}. Do these last, without looking.",
-                        SP + f"packets/BIO004-Unit{unit}-Note-Sheet-Packet.pdf"))
+                        SP + f"note-sheets-module-{unit}.html"))
         if prac:
             pi = practical_for(date)
             pre.append((f"Study for Practical Exam {ROM[pi]}", "Name every structure on the list", SP + "lab-packets/BIO004-Lab-Structure-List-All-Practicals.pdf"))
