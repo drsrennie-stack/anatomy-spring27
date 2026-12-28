@@ -312,7 +312,7 @@ def ref_line(unit, show_todo=True):
     tc = (f' <span style="border: 1px dashed {GOLD}; padding: 2px 6px; font-size: 13px;"><strong>[TO CONFIRM]</strong> '
           f'Unit 1 notes still include cell physiology that moved to BIO 005. Which file should this link to?</span>') if False else ""
     return (f'<p style="margin: 0 0 4px; padding: 0 0 14px; color: {GRAY}; font-size: 14px;">Reference, if you need it: '
-            f'<a href="{SP}packets/BIO004-Unit{unit}-Lecture-Notes-Packet.pdf" target="_blank" rel="noopener" style="color: {INK};">Unit {unit} lecture notes</a>. Not required.{tc}</p>')
+            f'<a href="{SP}packets/BIO004-Unit{unit}-Lecture-Notes-Packet.pdf" target="_blank" rel="noopener" style="color: {INK};">Module {unit} lecture notes</a>. Not required.{tc}</p>')
 
 
 def rng(nums):
@@ -342,21 +342,21 @@ HELP = [("Email Dr. Rennie", "srennie@solano.edu", "mailto:srennie@solano.edu"),
         ("Study With Me", "Join or host a study session", SP + "study-session-signup.html"),
         ("Free tutoring", "Free, in person or on Zoom", "https://solano.edu/centers/astc/index.php")]
 WALK_PRACTICE = {1: [("Introduction walkthrough, practice mode", "Turn on Practice to hide the names", SP + "walkthroughs/walk-l01-introduction.html"),
-                     ("Unit 1 study guide, Part 1", "Foundations and body cavities", SP + "study-guide-unit-1.html#part1")],
+                     ("Module 1 study guide, Part 1", "Foundations and body cavities", SP + "study-guide-unit-1.html#part1")],
                  2: [("Cell walkthrough, practice mode", "Turn on Practice to hide the names", SP + "walkthroughs/walk-l02-cell.html"),
                      ("Tissues walkthrough, practice mode", "Turn on Practice to hide the names", SP + "walkthroughs/walk-l03-tissues.html"),
-                     ("Unit 1 study guide, Parts 2 and 3", "The cell and tissues", SP + "study-guide-unit-1.html#part2")],
+                     ("Module 1 study guide, Parts 2 and 3", "The cell and tissues", SP + "study-guide-unit-1.html#part2")],
                  3: [("Muscle and nervous tissue walkthrough, practice mode", "Turn on Practice to hide the names", SP + "walkthroughs/walk-l04-muscle-nervous.html"),
                      ("Integumentary walkthrough, practice mode", "Turn on Practice to hide the names", SP + "walkthroughs/walk-l05-integumentary.html"),
-                     ("Unit 1 study guide, Parts 3 and 4", "Tissues and the skin", SP + "study-guide-unit-1.html#part3")],
-                 4: [("Unit 1 study guide, Parts 5 and 6", "Cartilage, bone and blood for Practical I", SP + "study-guide-unit-1.html#part5")]}
+                     ("Module 1 study guide, Parts 3 and 4", "Tissues and the skin", SP + "study-guide-unit-1.html#part3")],
+                 4: [("Module 1 study guide, Parts 5 and 6", "Cartilage, bone and blood for Practical I", SP + "study-guide-unit-1.html#part5")]}
 
 
 def week_page(wk, ds, all_days, shell):
     cls_days = [d for d in ds if d["kind"] == "class"]
     hol = [d for d in ds if d["kind"] != "class"]
     units = sorted({u for u in (unit_of_day(d) for d in cls_days) if u})
-    ulabel = "Unit " + " and ".join(str(u) for u in units) if units else ""
+    ulabel = "Module " + " and ".join(str(u) for u in units) if units else ""
     label = WEEK_LABEL[wk]
     tests = [t for d in cls_days for t in exam_names(d)]
     later = [d for d in all_days if d["date"] > ds[-1]["date"] and any(
