@@ -495,7 +495,29 @@ def cover(mod, sub, exam, rows):
          % (mod, FONTS, COVER_CSS, mod, mod, html.escape(sub), exam, "".join("<th>%s</th>" % x for x in hd), body, FOOT))
     return HTML(string=h).write_pdf(pdf_variant="pdf/ua-1")
 
+# Lab reference chapters: Fall notes pages copied to Spring as web pages plus a tagged PDF.
+# They are not part of the printed module packets. Spring module numbers.
+EXTRA = {2: ["m2-skull", "m2-spine", "m2-upper-limb", "m2-lower-limb", "m3-arm-muscles", "m3-back-thorax"],
+         3: ["m3-limb-vessels"]}
+
+def build_extra(pw):
+    b = pw.chromium.launch(executable_path="/opt/pw-browsers/chromium")
+    for mod, names in EXTRA.items():
+        for name in names:
+            title, doc = topic_chapter("T", name, mod)
+            tmp = OUT / "notes-src" / ("_build-%s.html" % name); tmp.write_text(doc)
+            p = b.new_page(); p.goto("file://" + str(tmp)); p.wait_for_timeout(1200); tmp.unlink()
+            h = p.content(); p.emulate_media(media="print")
+            pdf = p.pdf(prefer_css_page_size=True, print_background=False, tagged=True, outline=True); p.close()
+            save_chapter(mod, name, title, pdf)
+            web_page(mod, name, title, h, 1)
+            print("extra", name, len(pikepdf.open(io.BytesIO(pdf)).pages), "pages")
+    b.close()
+
 if __name__ == "__main__":
+    if sys.argv[1:] == ["extra"]:
+        with sync_playwright() as pw: build_extra(pw)
+        sys.exit()
     want = [int(a) for a in sys.argv[1:]] or sorted(MODULES)
     with sync_playwright() as pw:
         for m in want: build(m, pw)
