@@ -6,6 +6,7 @@ Date: December 28, 2026. Reviewer: Claude (build check), pending Dr. Rennie's re
 
 - note-sheets-module-1.html to note-sheets-module-5.html, and BIO004-Unit1..5-Note-Sheet-Packet.pdf (root and packets/)
 - walkthroughs/walk-l01 to walk-l05 packet pages, and the matching packet PDFs
+- BIO004-Course-Map-Student.pdf (web version course-map.html) and BIO004-Instructor-Guide.pdf (web version instructor-sequence.html)
 - syllabus.html and BIO004-Spring2027-Syllabus.pdf
 
 The web page is the main version for students. The PDF is the print version.
@@ -14,7 +15,7 @@ The web page is the main version for students. The PDF is the print version.
 
 | Check | Result |
 |---|---|
-| PDF/UA-1, checked with the veraPDF library 1.30.4 (tags, title, language, alt text present, list and table structure, bookmarks, fonts) | All 11 PDFs pass |
+| PDF/UA-1, checked with the veraPDF library 1.30.4 (tags, title, language, alt text present, list and table structure, bookmarks, fonts) | All 13 PDFs pass |
 | WCAG 2.0 to 2.2 A and AA rules, axe-core, at 1280 and 360 px wide | 0 violations on the note sheet, packet and syllabus pages |
 | Sideways scroll at 360 px | None on the note sheet and syllabus pages. The L05 packet page is 2 px wider than the screen |
 
