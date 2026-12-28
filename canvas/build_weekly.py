@@ -200,7 +200,8 @@ def week2(course, shell):
     pages.append(("Week 2 · 2. Before Monday", page(course, wk, 2, "",
         "Due before class on Monday, Jan 25. Start at <strong>1</strong>. Work your way down.", [
         row(1, "Watch and fill in", "Packets", "Fill in each packet while you watch its lecture video. Read Chapters 1 and 2 in your textbook.",
-            ul(todo("Lecture video links go here (Introduction and Cell)."),
+            ul(link("Introduction lecture video", SP + "week1-concept-videos.html", "Foundations: the language of anatomy"),
+               link("Cell lecture video", SP + "cell-concept-videos.html", "The Cell: full lecture"),
                link("Intro to Anatomy packet", W + "walk-l01-introduction-packet.html", "Goes with the Introduction lecture video"),
                link("Cell packet", W + "walk-l02-cell-packet.html", "Goes with the Cell lecture video"),
                link("Cell walkthrough", W + "walk-l02-cell.html", "The pictures the Cell packet uses"))),
@@ -223,7 +224,8 @@ def week2(course, shell):
     pages.append(("Week 2 · 4. Before Wednesday", page(course, wk, 4, "",
         "Due before class on Wednesday, Jan 27. Start at <strong>1</strong>. Work your way down.", [
         row(1, "Watch and fill in", "Tissues packet", "Fill in the packet while you watch the lecture video. Read Chapter 4 in your textbook.",
-            ul(todo("Tissues lecture video link goes here. Also confirm the Tissues packet is due Jan 27."),
+            ul(todo("Confirm the Tissues packet is due Wednesday, Jan 27."),
+               link("Tissues lecture video", SP + "tissues-concept-videos.html", "Tissues and histology: full lecture"),
                link("Tissues packet", W + "walk-l03-tissues-packet.html", "Goes with the Tissues lecture video"))),
         row(2, "Draw it from memory", "Brain dump sheets 15 to 18 and 21", "Draw each one with your notes closed, then check it.",
             ul(link("Brain dump sheets 15 to 18 and 21", BRAIN, "Module 1 note sheets"))),
