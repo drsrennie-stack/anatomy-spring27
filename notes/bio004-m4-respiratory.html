@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<title>The respiratory system · Module 3 notes · BIO 004 Human Anatomy</title>
+<meta content="The written notes for the respiratory lectures. Module 4 competencies 97 to 104, with eight worked questions at the end." name="description"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;700;800&amp;display=swap" rel="stylesheet"/>
+<style>
+:root{
+  --navy:#08101F; --navy-deep:#060A18; --navy-tint:#ECEFF4;
+  --gold:#DCB45C; --maroon:#7A2A22; --maroon-dark:#5E201A;
+  --offwhite:#FAFAF9; --bone:#F5F1E8; --ink-soft:#414B5C; --line:rgba(8,16,31,0.16);
+  --display:'Plus Jakarta Sans',system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;
+  --body:'Plus Jakarta Sans',system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html,body{margin:0}
+body{font-family:var(--body);background:#ECEFF4;color:var(--navy);font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:var(--display);font-weight:800;letter-spacing:-.022em;margin:0}
+em,i,cite,dfn{font-style:normal}
+p{margin:0 0 14px}
+a{color:var(--maroon);text-underline-offset:3px}
+a:hover{color:var(--maroon-dark)}
+:focus-visible{outline:3px solid var(--maroon);outline-offset:3px;border-radius:3px}
+.skip{position:absolute;left:-9999px;top:0;z-index:90;background:var(--navy);color:#fff;padding:12px 18px;font-weight:700;text-decoration:none}
+.skip:focus{left:0;top:0}
+header.top{margin:24px 0 0}
+header.top .wrap{max-width:8.5in;margin:0 auto;background:#fff;padding:34px 48px 4px;border-radius:6px 6px 0 0;box-shadow:0 1px 3px rgba(8,16,31,.08)}
+header.top .eyebrow{color:var(--maroon);font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;margin:0 0 6px}
+header.top .pkick{margin:0 0 4px;font-size:15px}
+header.top h1{color:#000;font-size:clamp(26px,3.6vw,32px);line-height:1.14;margin:2px 0 8px}
+header.top p{font-size:16px}
+main{padding:0}
+main .wrap.notes{max-width:8.5in;margin:0 auto 48px;background:#fff;padding:14px 48px 40px;border-radius:0 0 6px 6px;box-shadow:0 8px 16px rgba(8,16,31,.08)}
+.notes{color:#000;font-size:15px;line-height:1.5}
+.notes .use{box-shadow:0 1px 6px rgba(8,16,31,.14);border-radius:6px;padding:14px 18px;margin:0 0 20px;background:#fff}
+.notes .use p{margin:0}
+.notes section{columns:2 280px;column-gap:34px;margin:0 0 6px}
+.notes section>h2{column-span:all;color:var(--maroon);font-size:19px;margin:22px 0 6px}
+.notes section>.figref{margin:0 0 8px}
+.notes h3{font-size:15.5px;color:#000;margin:12px 0 4px;break-after:avoid}
+.notes h4{font-size:15px;margin:12px 0 4px;color:#000;break-after:avoid}
+.notes ul,.notes ol{margin:0 0 12px;padding-left:22px}
+.notes li{margin:0 0 6px;break-inside:avoid}
+.notes dl{margin:0 0 12px}
+.notes dt{font-weight:800;margin:10px 0 2px;break-after:avoid}
+.notes dd{margin:0 0 0 18px;break-inside:avoid}
+.notes .tbl{column-span:all;margin:4px 0 14px;break-inside:avoid}
+.notes table{border-collapse:collapse;width:100%;font-size:14px;background:#fff}
+.notes th,.notes td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+.notes th{background:var(--navy-tint);font-weight:800}
+.notes .q{break-inside:avoid;margin:0 0 14px;padding:12px 14px;border-radius:6px;box-shadow:0 1px 6px rgba(8,16,31,.12);background:#fff}
+.notes .q .stem{font-weight:800;margin:0 0 6px}
+.notes .q ol.opts{list-style:none;padding:0;margin:0 0 8px}
+.notes .q ol.opts li{margin:0 0 3px}
+.notes .q .ans{margin:0 0 4px}
+.notes .q .ans b{color:var(--maroon)}
+.notes .q ul.why{margin:0;padding-left:20px}
+.notes .q ul.why li{margin:0 0 4px}
+.notes .cnum{display:inline-block;font-size:10.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--maroon);margin:0 0 2px}
+.notes section.one{columns:2 280px}
+.notes .fl{column-span:all}
+@media (max-width:760px){header.top .wrap,main .wrap.notes{padding-left:20px;padding-right:20px;border-radius:0}.notes section{columns:1}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+@media print{
+  @page{size:letter;margin:0.55in 0.5in 0.6in 0.5in}
+  body{background:#fff;font-size:10pt;color:#000}
+  .skip{display:none}
+  header.top{margin:0}
+  header.top .wrap,main .wrap.notes{max-width:none;box-shadow:none;border-radius:0;padding:0;margin:0}
+  header.top h1{font-size:20pt;color:#000}
+  header.top .pkick,header.top p{color:#000;font-size:11pt}
+  .notes{font-size:9.6pt;line-height:1.38}
+  .notes section{columns:2;column-gap:24pt}
+  .notes section>h2{font-size:13pt;margin:14pt 0 4pt;break-after:avoid}
+  .notes h3{font-size:10.5pt}
+  .notes table{font-size:8.6pt}
+  .notes .use{border:1px solid #999;box-shadow:none;break-inside:avoid}
+  .notes .q{box-shadow:none;border:1px solid #999}
+  a{color:#000;text-decoration:none}
+}
+</style>
+<style>
+html,body{background:#fff!important}
+body,.notes,.notes *{font-family:'Plus Jakarta Sans',system-ui,sans-serif!important;color:#111!important}
+*{box-shadow:none!important;text-shadow:none!important}
+.notes *:not(table):not(thead):not(tbody):not(tr):not(th):not(td){background:transparent!important}
+th,td{background:#fff!important}
+header.top,header.top .wrap{background:#fff!important;border:0!important}
+header.top .eyebrow{font-size:7pt!important;font-weight:700!important;letter-spacing:.16em!important;text-transform:uppercase;color:#444!important}
+header.top h1{font-family:'Plus Jakarta Sans',sans-serif!important;font-weight:300!important;font-size:24pt!important;letter-spacing:-.02em!important;color:#111!important;margin:2pt 0 6pt!important;padding-bottom:6pt;border-bottom:2pt solid #111}
+header.top p{font-weight:300!important;font-size:9.5pt!important}
+.notes section{border:0!important}
+.notes section>h2,.notes .keep>h2:first-child{font-family:'Plus Jakarta Sans',sans-serif!important;font-weight:500!important;letter-spacing:-.005em!important;border:0!important;border-top:1pt solid #111!important;padding-top:4pt}
+.notes h3,.notes h4{font-family:'Plus Jakarta Sans',sans-serif!important;font-weight:500!important;border:0!important}
+.notes hr{display:none!important}
+.notes thead th{font-size:6.8pt!important;font-weight:700!important;letter-spacing:.1em;text-transform:uppercase;color:#444!important;border-bottom:.8pt solid #111!important}
+.notes th,.notes td{border:0!important;border-bottom:.5pt solid #BBB!important}
+.notes table{border:0!important}
+.notes .use,.notes .q{border:.6pt solid #555!important;border-radius:0!important}
+.notes .figref{color:#444!important}
+a{color:#111!important;text-decoration:none!important}
+
+h1,h2,h3,h4,h5,.cap,.bl,.ql,caption{break-after:avoid!important;page-break-after:avoid!important}
+.keep{break-inside:avoid!important;page-break-inside:avoid!important}
+table,figure,.box,.memory,.clin,.use,.q,dl>div{break-inside:avoid;page-break-inside:avoid}
+.tw.split,.tw.split table{break-inside:auto}
+.wide.clin,.wide.memory{column-span:all;break-inside:avoid}
+tr{break-inside:avoid}
+.term,dt{font-weight:700!important}
+tbody th[scope=row],.notes tbody td:first-child{font-weight:700!important}
+b,strong{font-weight:700!important}
+.emptycell{color:#4A4A4F}
+@page{size:Letter;margin:.55in .6in .6in;@bottom-left{content:"BIO 004 · Spring 2027 · Module 3 lecture notes · Dr. Sharilyn Rennie";font:300 7pt 'DM Sans',sans-serif;color:#555}@bottom-right{content:counter(page) " / " counter(pages);font:300 7pt 'DM Sans',sans-serif;color:#555}}</style><head><meta content="width=device-width, initial-scale=1" name="viewport"/><link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&amp;family=Outfit:wght@200&amp;family=Plus+Jakarta+Sans:wght@400;700;800&amp;display=swap" rel="stylesheet"/><style id="lsw">@font-face{font-family:"Plain Digits";font-weight:100 499;size-adjust:94%;unicode-range:U+30-39;src:url(../fonts/plain-digits-400.ttf) format("truetype")}@font-face{font-family:"Plain Digits";font-weight:500 599;size-adjust:94%;unicode-range:U+30-39;src:url(../fonts/plain-digits-700.ttf) format("truetype")}@font-face{font-family:"Plain Digits";font-weight:600 900;size-adjust:94%;unicode-range:U+30-39;src:url(../fonts/plain-digits-800.ttf) format("truetype")}
+@media screen{
+ html,body{background:#fff!important}
+ body{margin:0!important;padding:0!important;color:#1B1B1D!important}
+ #lsw-main{padding:0 20px 60px;max-width:46rem;margin:0 auto;font-size:17px;line-height:1.6}
+ #lsw-main *{columns:auto!important;column-count:auto!important;column-span:none!important;max-width:100%;text-shadow:none!important}
+ #lsw-main,#lsw-main *:not(h1,h2,h3,h4,h5,h1 *,h2 *,h3 *,h4 *,.ls-acc,svg,svg *){font-family:"Plain Digits","Atkinson Hyperlegible",Verdana,system-ui,sans-serif!important;color:#1B1B1D}
+ #lsw-main p,#lsw-main li,#lsw-main dd,#lsw-main dt,#lsw-main td,#lsw-main th,#lsw-main .sub,#lsw-main .bl,#lsw-main .ql,#lsw-main .u,#lsw-main caption,#lsw-main figcaption,#lsw-main label{font-size:1rem!important;line-height:1.6!important;font-weight:400}
+ #lsw-main b,#lsw-main strong,#lsw-main .term,#lsw-main th[scope=row],#lsw-main tbody td:first-child,#lsw-main caption,#lsw-main .bl{font-weight:700!important}
+ #lsw-main thead th{font-size:.82rem!important;letter-spacing:.05em!important;text-transform:uppercase;font-weight:700!important}
+ #lsw-main tbody th[scope=row]{text-transform:none!important;letter-spacing:0!important;font-size:.95rem!important}
+ #lsw-main h1,#lsw-main h2,#lsw-main h3,#lsw-main h4,#lsw-main h5,#lsw-main h1 *,#lsw-main h2 *,#lsw-main h3 *,#lsw-main h4 *{font-family:"Plain Digits","Plus Jakarta Sans",system-ui,sans-serif!important;color:#1B1B1D!important;line-height:1.25!important;letter-spacing:-.015em!important;text-transform:none!important}
+ #lsw-main h1{font-weight:800!important;font-size:2.1rem!important;letter-spacing:-.03em!important;border:0!important;margin:.3rem 0 .6rem!important}
+ #lsw-main h2{font-weight:700!important;font-size:1.45rem!important;margin:2.2rem 0 .6rem!important;padding-top:.9rem!important;border-top:1px solid #D9D9DC!important;border-bottom:0!important}
+ #lsw-main h3{font-weight:700!important;font-size:1.18rem!important;margin:1.6rem 0 .4rem!important}
+ #lsw-main h4{font-weight:700!important;font-size:1.02rem!important}
+ #lsw-main .eb,#lsw-main .eyebrow{font-size:.8rem!important;letter-spacing:.14em!important;text-transform:uppercase;color:#6F2D23!important;font-weight:700!important}
+ #lsw-main table{width:100%!important;border-collapse:collapse!important;margin:.4rem 0 1.2rem!important;display:table!important}
+ #lsw-main th,#lsw-main td{padding:.45rem .5rem!important;vertical-align:top!important;border:0!important;border-bottom:1px solid #D9D9DC!important;text-align:left!important;background:#fff!important}
+ #lsw-main thead th{border-bottom:2px solid #1B1B1D!important}
+ #lsw-main caption{text-align:left!important;caption-side:top!important;padding:.3rem 0!important}
+ #lsw-main .clin,#lsw-main .memory,#lsw-main .box,#lsw-main .use,#lsw-main .q{border:1px solid #1B1B1D!important;padding:.8rem 1rem!important;margin:1rem 0!important;background:#fff!important}
+ #lsw-main figure svg,#lsw-main figure img{max-width:100%!important;height:auto!important;max-height:none!important}
+ #lsw-main .qr{display:flex;gap:14px;align-items:center}
+ #lsw-main .qr img{width:110px!important;height:110px!important}
+ #lsw-main a{color:#8B3A2E!important;text-decoration:underline}
+ #lsw-main header,#lsw-main header *{background:#fff!important}
+}
+a:focus-visible,button:focus-visible{outline:3px solid #8B3A2E!important;outline-offset:3px!important}
+.lsw-skip{position:absolute;left:-9999px;top:0;background:#1B1B1D;color:#fff!important;padding:10px 14px;z-index:99}
+.lsw-skip:focus{left:10px}
+.lsw-bar{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;justify-content:space-between;max-width:46rem;margin:0 auto;padding:14px 20px;border-bottom:1px solid #D9D9DC}
+.lsw-bar a{font:700 15px/1.3 "Plain Digits","Atkinson Hyperlegible",Verdana,sans-serif;color:#1B1B1D!important;text-decoration:none}
+.lsw-bar a.pdf{border:1px solid #8B3A2E;color:#8B3A2E!important;padding:8px 12px}
+.lsw-bar a:hover{text-decoration:underline}
+#ls-calm-bar{display:flex;justify-content:flex-end;padding:6px 14px 0}
+#ls-calm{min-height:40px;padding:6px 12px;background:#fff;color:#1B1B1D;border:1px solid #1B1B1D;font:700 14px/1.2 "Plain Digits","Atkinson Hyperlegible",Verdana,sans-serif;cursor:pointer}
+#ls-calm[aria-pressed="true"]{background:#8B3A2E;border-color:#8B3A2E;color:#fff}
+html.ls-calm *{animation:none!important;transition:none!important}
+html.ls-calm body p,html.ls-calm body li,html.ls-calm body td{line-height:1.9!important;letter-spacing:.012em!important;word-spacing:.08em!important}
+@media print{.lsw-skip,.lsw-bar,#ls-calm-bar{display:none!important}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head></head>
+<body><a class="lsw-skip" href="#lsw-main">Skip to the notes</a><div id="ls-calm-bar"><button aria-pressed="false" id="ls-calm" type="button">Calm mode: Off</button></div><script>(function(){var b=document.getElementById("ls-calm"),h=document.documentElement;try{if(localStorage.getItem("ls-calm")==="1")h.classList.add("ls-calm")}catch(e){}function set(on){h.classList.toggle("ls-calm",on);b.setAttribute("aria-pressed",on?"true":"false");b.textContent="Calm mode: "+(on?"On":"Off");try{localStorage.setItem("ls-calm",on?"1":"0")}catch(e){}}set(h.classList.contains("ls-calm"));b.addEventListener("click",function(){set(!h.classList.contains("ls-calm"))});})();</script><nav aria-label="Course" class="lsw-bar"><a href="../learning-guide.html" target="_top">BIO 004 Human Anatomy · Learning Guide</a><a class="pdf" href="../packets/chapters/bio004-m4-respiratory.pdf" target="_top">Print (PDF)</a></nav><main id="lsw-main">
+<header class="top"><div class="wrap">
+<p class="eyebrow">BIO 004 · Spring 2027 · Module 3 · Written notes</p>
+<h1>The respiratory system</h1>
+<p>The written notes for the respiratory lectures. Competencies 97 to 104, with eight worked questions at the end.</p>
+</div></header>
+<div id="main"><div class="wrap notes">
+<div class="use"><p><b>How to use these notes.</b> Draw the note sheet for each competency first, from memory, before you read. Then read the matching section here to fill in anything you missed, and use it to review. Every section carries its competency number, so you can go from the competency packet to the page and back. The worked questions at the end show how a lecture exam asks about this material and why each wrong answer is wrong.</p></div>
+<section id="overview">
+<div class="keep" style="column-span: all;"><h2>Before the competencies: what the system does</h2><p class="figref"><b>Dr. Rennie's video for this part:</b> Respiratory system concept video, chapter Respiratory system overview, and Ventilation and gas exchange.</p></div>
+<p>Respiration is four linked jobs. Two of them belong to this system, one belongs to the cardiovascular system, and the last one happens out in the tissues. The respiratory system and the cardiovascular system are so tightly linked that if either fails, oxygen never reaches the cells.</p>
+<ol>
+<li><b>Pulmonary ventilation (breathing)</b>: air moves into the lungs (inspiration) and out of the lungs (expiration), like a bellows.</li>
+<li><b>External respiration</b>: oxygen crosses from the alveoli into the blood and carbon dioxide crosses from the blood into the alveoli, at the respiratory membrane.</li>
+<li><b>Transport of gases</b>: the cardiovascular system carries oxygen from the lungs to the tissues and carbon dioxide back. The heart and vessels are the delivery truck; the blood is the cargo.</li>
+<li><b>Internal respiration</b>: oxygen moves from the systemic capillaries into the tissue cells and carbon dioxide moves out of them.</li>
+</ol>
+<ul>
+<li>Cellular respiration is something else: the mitochondria using oxygen and making carbon dioxide to produce ATP. It is a job of every cell, not of the respiratory system.</li>
+<li>Moving air also gives you smell and speech.</li>
+<li>The structures in order, nose to alveolus: nose, nasal cavity, paranasal sinuses, pharynx, larynx, trachea, bronchi and their branches, lungs, alveoli. (Nice Nurses Practice Thorough Bronchial Lung Assessments.)</li>
+<li>The respiratory muscles, the diaphragm and its helpers, create the pressure changes that move the air. They are competency 103.</li>
+</ul>
+</section>
+<section id="c97">
+<div class="keep" style="column-span: all;"><h2>Competency 97. Upper and lower tracts, conducting and respiratory zones</h2><p class="figref"><b>Dr. Rennie's video for this part:</b> Respiratory system concept video, chapter Respiratory system overview.</p><p><b>You should be able to:</b> Distinguish the upper and lower respiratory tracts and the conducting and respiratory zones, and assign the major airway structures to each.</p></div>
+<p>The respiratory system moves air into and out of the body and brings that air close to the blood. Air follows one continuous path from the nose to the air sacs of the lungs. Anatomists group that path two ways, and the two groupings use different dividing lines, so you have to learn both.</p>
+<div class="keep"><h3>One breath, step by step</h3><ol>
+<li>Air enters at the nares (nostrils) and passes the nasal vestibule, where coarse hairs catch large particles.</li>
+<li>It moves through the nasal cavity, tumbling past the conchae, and is warmed and moistened.</li>
+<li>It leaves through the choanae into the nasopharynx (air only), then the oropharynx and laryngopharynx (shared with food).</li>
+<li>It turns forward into the larynx and passes the glottis, between the vocal folds.</li>
+<li>It runs down the trachea to the carina, where the trachea forks.</li>
+<li>It enters a main bronchus (one per lung), then a lobar bronchus (one per lobe), then a segmental bronchus (one per bronchopulmonary segment).</li>
+<li>It passes through bronchioles, which have no cartilage, to a terminal bronchiole, the last part of the conducting zone.</li>
+<li>It crosses into a respiratory bronchiole, the first airway of the respiratory zone, then an alveolar duct, an alveolar sac, and an alveolus, where gases cross into the blood.</li>
+</ol></div>
+<dl>
+<dt>Upper respiratory tract</dt><dd>The nose, nasal cavity, paranasal sinuses, and pharynx. These sit in the head and neck.</dd>
+<dt>Lower respiratory tract</dt><dd>The larynx, trachea, bronchi and all their branches, and the lungs. The larynx is the first structure of the lower tract, so the line between the tracts falls where the pharynx meets the larynx. Some clinical sources put the larynx in the upper tract; these notes follow the anatomy textbook split.</dd>
+<dt>Conducting zone</dt><dd>Every passage that only carries air, from the nose down to the terminal bronchioles. Its walls are too thick for gases to cross. It warms, moistens, and filters the air on the way through.</dd>
+<dt>Respiratory zone</dt><dd>Where gas exchange happens: the respiratory bronchioles, alveolar ducts, alveolar sacs, and alveoli. The line between the zones is deep inside the lung, where a terminal bronchiole gives way to a respiratory bronchiole.</dd>
+</dl>
+<div class="tbl"><table><thead><tr><th scope="col">Structure</th><th scope="col">Tract</th><th scope="col">Zone</th></tr></thead><tbody>
+<tr><th scope="row">Nose and nasal cavity</th><td>Upper</td><td>Conducting</td></tr>
+<tr><th scope="row">Paranasal sinuses</th><td>Upper</td><td>Air spaces off the nasal cavity, no gas exchange</td></tr>
+<tr><th scope="row">Pharynx</th><td>Upper</td><td>Conducting</td></tr>
+<tr><th scope="row">Larynx</th><td>Lower</td><td>Conducting</td></tr>
+<tr><th scope="row">Trachea</th><td>Lower</td><td>Conducting</td></tr>
+<tr><th scope="row">Main, lobar, and segmental bronchi</th><td>Lower</td><td>Conducting</td></tr>
+<tr><th scope="row">Bronchioles and terminal bronchioles</th><td>Lower</td><td>Conducting</td></tr>
+<tr><th scope="row">Respiratory bronchioles</th><td>Lower</td><td>Respiratory</td></tr>
+<tr><th scope="row">Alveolar ducts and sacs</th><td>Lower</td><td>Respiratory</td></tr>
+<tr><th scope="row">Alveoli</th><td>Lower</td><td>Respiratory</td></tr>
+</tbody></table></div>
+<ul>
+<li>Tract tells you where a structure is. Zone tells you what it does.</li>
+<li>Because the lines fall in different places, one structure can be lower tract and conducting zone at the same time. The trachea is the usual example.</li>
+<li>Every upper tract structure is conducting. The lower tract holds the rest of the conducting zone plus the whole respiratory zone.</li>
+<li>The conducting zone ends at the terminal bronchioles, not at the bronchi and not where the lung begins. Gas exchange itself is physiology; this course covers the structures.</li>
+</ul>
+</section>
+<section id="c98">
+<div class="keep" style="column-span: all;"><h2>Competency 98. Nose, nasal cavity, and pharynx</h2><p class="figref"><b>Dr. Rennie's video for this part:</b> Respiratory system concept video, chapter Respiratory system overview.</p><p><b>You should be able to:</b> Identify the parts of the nasal cavity, paranasal sinuses, and the three regions of the pharynx.</p></div>
+<p>The nose is the main entrance for air. It warms, moistens, and filters the air, it houses the receptors for smell, and it acts as a resonating chamber for the voice. Bone forms the upper part of the external nose (nasal bones, frontal bone, maxillae) and hyaline cartilage forms the lower part, which is why the tip bends.</p>
+<div class="keep" style="column-span: all;"><h3>The external nose</h3><div class="tbl"><table><thead><tr><th scope="col">Feature</th><th scope="col">What it is</th></tr></thead><tbody>
+<tr><th scope="row">Root</th><td>Where the nose meets the forehead, between the eyebrows (the glabella is the flat area between the brows)</td></tr>
+<tr><th scope="row">Bridge</th><td>The upper, bony part</td></tr>
+<tr><th scope="row">Dorsum nasi</th><td>The anterior margin, from the root to the apex</td></tr>
+<tr><th scope="row">Apex</th><td>The tip</td></tr>
+<tr><th scope="row">Alae</th><td>The flared sides of the nostrils</td></tr>
+<tr><th scope="row">Nares</th><td>The nostrils, the external openings</td></tr>
+</tbody></table></div></div>
+<ul>
+<li><b>Framework</b>: nasal bones and the frontal bone above, the maxillae at the sides, and plates of hyaline cartilage below (septal and alar cartilages and the lateral processes of the septal cartilage).</li>
+<li>The nose does five things: it is an airway, it warms and moistens the air, it filters and cleans it, it resonates for speech, and it houses the smell receptors.</li>
+</ul>
+<div class="keep"><h3>Parts of the nasal cavity</h3><dl>
+<dt>Nasal septum</dt><dd>The midline wall that splits the cavity into right and left halves. Septal cartilage in front; the perpendicular plate of the ethmoid above the vomer behind.</dd>
+<dt>Nasal vestibule</dt><dd>The area just inside each nostril, lined with skin, sebaceous glands, and coarse hairs that trap large particles.</dd>
+<dt>Nasal conchae</dt><dd>Three scroll-shaped shelves on each lateral wall: superior, middle, and inferior. The superior and middle conchae are parts of the ethmoid bone. The inferior concha is a separate bone. They make the air tumble so more of it touches the warm, moist lining.</dd>
+<dt>Nasal meatuses</dt><dd>The passages under each concha: superior, middle, and inferior meatus. A meatus is the space, not the shelf.</dd>
+<dt>Hard palate</dt><dd>The bony front part of the floor, separating the nasal cavity from the mouth.</dd>
+<dt>Soft palate</dt><dd>The muscular back part of the floor. It lifts to close off the nasopharynx during swallowing.</dd>
+<dt>Choanae</dt><dd>The two back openings where the nasal cavity becomes the nasopharynx.</dd>
+</dl></div>
+<div class="keep" style="column-span: all;"><h3>Two linings</h3><div class="tbl"><table><thead><tr><th scope="col">Mucosa</th><th scope="col">Epithelium</th><th scope="col">Job</th></tr></thead><tbody>
+<tr><th scope="row">Olfactory mucosa</th><td>Olfactory epithelium, a small patch in the roof</td><td>Houses the smell receptors</td></tr>
+<tr><th scope="row">Respiratory mucosa</th><td>Pseudostratified ciliated columnar with goblet cells</td><td>Secretes mucus that traps dust and microbes; the cilia sweep it back to the pharynx to be swallowed</td></tr>
+</tbody></table></div></div>
+<ul>
+<li>The vestibule is lined with stratified squamous epithelium, because it takes the mechanical wear at the entrance.</li>
+<li>The seromucous glands secrete lysozyme, an antibacterial enzyme, and the epithelial cells secrete defensins. The high water content of the mucus humidifies the air.</li>
+<li>A dense capillary bed close to the surface warms incoming air. It is also why nosebleeds (epistaxis) are common.</li>
+<li>Nerve endings in the lining trigger the sneeze reflex when dust or pollen irritates them.</li>
+<li>Cold air slows the cilia, so mucus stops moving back toward the throat and drips out the front. That is why your nose runs in cold weather. On the way out, water vapor condenses on the cooler lining, so the conchae reclaim heat and moisture during exhalation.</li>
+</ul>
+<div class="keep"><h3>The paranasal sinuses</h3><p>Air-filled spaces inside four skull bones around the nasal cavity, each named for its bone and lined with the same mucosa as the nasal cavity. Each drains through a small opening into the nasal cavity. They lighten the skull, help warm and moisten air, and add resonance to the voice.</p></div>
+<div class="tbl"><table><thead><tr><th scope="col">Sinus</th><th scope="col">Bone</th><th scope="col">Where it sits</th><th scope="col">Drains into</th></tr></thead><tbody>
+<tr><th scope="row">Frontal sinus</th><td>Frontal</td><td>In the forehead, above the orbits</td><td>Middle meatus</td></tr>
+<tr><th scope="row">Ethmoidal air cells</th><td>Ethmoid</td><td>Many small spaces between the nasal cavity and the orbits</td><td>Middle meatus (front and middle cells), superior meatus (back cells)</td></tr>
+<tr><th scope="row">Sphenoidal sinus</th><td>Sphenoid</td><td>Deep in the skull, behind the nasal cavity</td><td>The sphenoethmoidal recess, above the superior concha</td></tr>
+<tr><th scope="row">Maxillary sinus</th><td>Maxilla</td><td>In the cheek, below each orbit; the largest</td><td>Middle meatus</td></tr>
+</tbody></table></div>
+<div class="keep"><h3>The pharynx, top to bottom</h3><p>The pharynx (throat) is a funnel-shaped muscular tube from the base of the skull down to the level of the cricoid cartilage, where it continues as the esophagus. It connects the nasal cavity and mouth to the larynx and esophagus.</p></div>
+<div class="tbl"><table><thead><tr><th scope="col">Region</th><th scope="col">Location</th><th scope="col">Carries</th><th scope="col">Epithelium and structures</th></tr></thead><tbody>
+<tr><th scope="row">Nasopharynx</th><td>Behind the nasal cavity, above the soft palate</td><td>Air only</td><td>Pseudostratified ciliated columnar. Pharyngeal tonsil (adenoid) on the back wall, auditory tube openings on the side walls</td></tr>
+<tr><th scope="row">Oropharynx</th><td>Behind the oral cavity, soft palate to epiglottis</td><td>Air and food</td><td>Stratified squamous, which resists friction. Palatine tonsils in the side walls, lingual tonsil on the back of the tongue</td></tr>
+<tr><th scope="row">Laryngopharynx</th><td>Behind the larynx, epiglottis to esophagus</td><td>Air and food</td><td>Stratified squamous. Where air turns forward into the larynx and food goes back into the esophagus</td></tr>
+</tbody></table></div>
+<ul>
+<li>When you swallow, the soft palate and uvula lift and seal the nasopharynx, so food does not enter the nose.</li>
+<li>The epithelium changes with the job. Where only air passes, the lining is ciliated and moves mucus. Where food also passes, it is stratified squamous and stands up to rubbing.</li>
+</ul>
+</section>
+<section id="c99">
+<div class="keep" style="column-span: all;"><h2>Competency 99. Larynx</h2><p class="figref"><b>Dr. Rennie's video for this part:</b> Respiratory system concept video, chapter Larynx and voice passage.</p><p><b>You should be able to:</b> Identify the cartilages and folds of the larynx, including the thyroid and cricoid cartilages, epiglottis, arytenoids, vocal cords, and glottis.</p></div>
+<p>The larynx (voice box) connects the laryngopharynx to the trachea. It sits in the front of the neck at about C3 to C6 and hangs from the hyoid bone, which is above it and not part of it. It has three jobs: hold the airway open, keep food and drink out of the lower airway, and produce the voice.</p>
+<div class="keep" style="column-span: all;"><h3>The nine cartilages</h3><div class="tbl"><table><thead><tr><th scope="col">Cartilage</th><th scope="col">Number</th><th scope="col">Cartilage type</th><th scope="col">What it is</th></tr></thead><tbody>
+<tr><th scope="row">Thyroid cartilage</th><td>Single</td><td>Hyaline</td><td>The large shield. Its front ridge is the laryngeal prominence (Adam's apple). Open at the back</td></tr>
+<tr><th scope="row">Cricoid cartilage</th><td>Single</td><td>Hyaline</td><td>The signet ring just below the thyroid cartilage, narrow in front and wide behind. The only complete ring of cartilage in the airway. The trachea hangs from its lower edge</td></tr>
+<tr><th scope="row">Epiglottis</th><td>Single</td><td>Elastic</td><td>The spoon-shaped flap attached inside the thyroid cartilage. It tips down over the laryngeal inlet during a swallow</td></tr>
+<tr><th scope="row">Arytenoid cartilages</th><td>Paired</td><td>Mostly hyaline</td><td>Sit on top of the back of the cricoid. They anchor the vocal folds and pivot to move them, so they are the most important paired cartilages</td></tr>
+<tr><th scope="row">Corniculate cartilages</th><td>Paired</td><td>Elastic</td><td>Small cartilages on top of the arytenoids</td></tr>
+<tr><th scope="row">Cuneiform cartilages</th><td>Paired</td><td>Elastic</td><td>Small cartilages in the fold running from each arytenoid up to the epiglottis</td></tr>
+</tbody></table></div></div>
+<ul>
+<li>The cricothyroid ligament fills the gap between the thyroid and cricoid cartilages in front. It lies just under the skin, below the vocal folds, with no cartilage over it, which is why it is the landmark for an emergency airway when the larynx above is blocked.</li>
+<li>The epiglottis is elastic because it bends over the inlet with every swallow and springs back. The thyroid, cricoid, and arytenoid cartilages are hyaline (only the tips of the arytenoids are elastic).</li>
+</ul>
+<div class="keep"><h3>The folds and the glottis</h3><dl>
+<dt>Vocal folds</dt><dd>The true vocal cords, the lower pair. Each contains a vocal ligament, an elastic band running from an arytenoid cartilage behind to the thyroid cartilage in front. Very few blood vessels, so they look pearly white. They vibrate as air passes between them, and that vibration is sound.</dd>
+<dt>Vestibular folds</dt><dd>The false vocal cords, the upper pair. They help close the airway during swallowing and play no part in sound.</dd>
+<dt>Glottis</dt><dd>The vocal folds together with the opening between them (the rima glottidis), the narrowest point air passes in the larynx. Books draw the edges a little differently: some use the name for the opening alone, and OpenStax includes the vestibular folds.</dd>
+<dt>Laryngeal inlet</dt><dd>The opening into the larynx from the laryngopharynx, which the epiglottis covers during a swallow.</dd>
+</dl></div>
+<ul>
+<li>When the arytenoids pivot, the vocal folds swing apart to widen the glottis for breathing or come together to close it.</li>
+<li>The lining changes at the vocal folds. Above them, where food can rub, stratified squamous. Below them, pseudostratified ciliated columnar, with cilia sweeping mucus up toward the pharynx.</li>
+<li>The vocal folds make the sound, but the pharynx, oral cavity, and sinuses amplify it like the body of an instrument, and the lips, tongue, and soft palate shape it into words.</li>
+<li>The larynx also works as a sphincter. When you strain, lift something heavy, or empty your bowels, the vocal folds close and hold air in the chest (the Valsalva maneuver), which stiffens the trunk and raises abdominal pressure.</li>
+<li>The laryngeal prominence grows larger in males at puberty under testosterone, which is why the voice drops.</li>
+</ul>
+</section>
+<section id="c100">
+<div class="keep" style="column-span: all;"><h2>Competency 100. Trachea and bronchial tree</h2><p class="figref"><b>Dr. Rennie's video for this part:</b> Respiratory system concept video, chapter Trachea and breathing tubes.</p><p><b>You should be able to:</b> Trace air through the trachea and bronchial tree in order from the trachea and carina down to the terminal bronchioles.</p><p>Below the larynx the airway becomes a branching tree. The tubes get narrower and more numerous at every step, and every one of them down to the terminal bronchioles belongs to the conducting zone.</p></div>
+<div class="keep"><h3>From the trachea to a terminal bronchiole, in order</h3><ol>
+<li><b>Trachea</b>: the windpipe, from the lower edge of the cricoid cartilage into the mediastinum, about 10 to 12 cm long. Sixteen to twenty C-shaped rings of hyaline cartilage hold it open. The open side of each C faces back toward the esophagus, and the trachealis muscle bridges the gap, so the esophagus can bulge forward when you swallow.</li>
+<li><b>Carina</b>: the internal ridge formed by the lowest tracheal cartilage at the fork, about at the sternal angle (T4 to T5). Its lining is very sensitive; touching it sets off a strong cough.</li>
+<li>Main (primary) bronchi: one enters each lung at the hilum. The right main bronchus is wider, shorter, and more vertical than the left, so an inhaled object usually lands in the right lung.</li>
+<li>Lobar (secondary) bronchi: one to each lobe, three on the right and two on the left.</li>
+<li>Segmental (tertiary) bronchi: one to each bronchopulmonary segment.</li>
+<li><b>Bronchioles</b>: tubes less than 1 mm across, with smooth muscle and no cartilage.</li>
+<li><b>Terminal bronchioles</b>: the last and smallest conducting tubes. The next tubes, the respiratory bronchioles, begin the respiratory zone.</li>
+</ol></div>
+<div class="keep" style="column-span: all;"><h3>The four layers of the tracheal wall</h3><div class="tbl"><table><thead><tr><th scope="col">Layer</th><th scope="col">What is in it</th></tr></thead><tbody>
+<tr><th scope="row">Mucosa</th><td>Pseudostratified ciliated columnar epithelium with goblet cells on a lamina propria rich in elastic fibers. The cilia move mucus up toward the pharynx</td></tr>
+<tr><th scope="row">Submucosa</th><td>Connective tissue with seromucous glands that produce sheets of mucus</td></tr>
+<tr><th scope="row">Cartilaginous layer</th><td>The 16 to 20 C-shaped rings of hyaline cartilage, open at the back, bridged by the trachealis muscle. The last cartilage forms the carina</td></tr>
+<tr><th scope="row">Adventitia</th><td>The outer connective tissue that ties the trachea to its neighbors</td></tr>
+</tbody></table></div></div>
+<ul>
+<li>The elastic fibers let the trachea stretch and recoil with each breath.</li>
+<li>When the trachealis contracts it narrows the trachea, which speeds the air during a cough and helps blast secretions out.</li>
+</ul>
+<div class="keep" style="column-span: all;"><h3>How the wall changes down the tree</h3><div class="tbl"><table><thead><tr><th scope="col">Level</th><th scope="col">Cartilage</th><th scope="col">Epithelium</th><th scope="col">Smooth muscle</th></tr></thead><tbody>
+<tr><th scope="row">Trachea</th><td>C-shaped hyaline rings</td><td>Pseudostratified ciliated columnar with goblet cells</td><td>Trachealis across the back of each ring</td></tr>
+<tr><th scope="row">Main bronchi</th><td>C-shaped rings</td><td>Pseudostratified ciliated columnar with goblet cells</td><td>A thin layer</td></tr>
+<tr><th scope="row">Lobar and segmental bronchi</th><td>Irregular plates</td><td>Pseudostratified ciliated columnar, fewer goblet cells in smaller branches</td><td>A more complete layer</td></tr>
+<tr><th scope="row">Bronchioles</th><td>None</td><td>Simple columnar to simple cuboidal</td><td>A complete layer, much of the wall</td></tr>
+<tr><th scope="row">Terminal bronchioles</th><td>None</td><td>Simple cuboidal</td><td>A complete layer</td></tr>
+</tbody></table></div></div>
+<ul>
+<li>Going down the tree, cartilage shrinks and smooth muscle takes over. Rings, then plates, then none.</li>
+<li>Cartilage is already gone at the bronchioles, not just at the terminal bronchioles.</li>
+<li>Without cartilage to hold them open, bronchioles narrow a great deal when their smooth muscle contracts. That is the structural reason asthma is so dangerous.</li>
+</ul>
+</section>
+<section id="c101">
+<div class="keep" style="column-span: all;"><h2>Competency 101. Lungs and pleurae</h2><p class="figref"><b>Dr. Rennie's video for this part:</b> Respiratory system concept video, chapter Lungs position and diaphragm, and Lung sections and blood flow.</p><p><b>You should be able to:</b> Identify the lobes, fissures, and surfaces of each lung and the parietal and visceral pleurae with the pleural cavity.</p></div>
+<p>The two lungs fill most of the thoracic cavity, one on each side of the mediastinum (the central compartment holding the heart, great vessels, trachea, and esophagus), with the diaphragm beneath them. Each lung is cone-shaped, soft, and spongy. The two are not the same size: the heart tilts left and takes room, so the left lung is smaller; the liver pushes the right dome of the diaphragm up, so the right lung is shorter and wider.</p>
+<div class="keep"><h3>Surfaces and landmarks</h3><dl>
+<dt>Apex</dt><dd>The narrow top of the lung, rising just above the clavicle into the root of the neck.</dd>
+<dt>Base</dt><dd>The broad, curved bottom surface resting on the diaphragm.</dd>
+<dt>Costal surface</dt><dd>The large outer surface against the ribs.</dd>
+<dt>Mediastinal surface</dt><dd>The medial surface facing the mediastinum. The hilum is on it.</dd>
+<dt>Hilum</dt><dd>The indented area on the mediastinal surface where the bronchus, blood vessels, nerves, and lymphatic vessels enter and leave.</dd>
+<dt>Root of the lung</dt><dd>The bundle passing through the hilum: main bronchus, pulmonary artery, pulmonary veins, bronchial vessels, nerves, and lymphatics.</dd>
+<dt>Cardiac notch</dt><dd>The indentation in the front edge of the left lung that makes room for the heart.</dd>
+<dt>Lingula</dt><dd>The tongue-shaped part of the left superior lobe just below the cardiac notch. It sits where the middle lobe sits on the right.</dd>
+</dl></div>
+<ul>
+<li>In the root, the pulmonary artery carries oxygen-poor blood into the lung and the pulmonary veins carry oxygen-rich blood back to the heart.</li>
+<li>Telling right from left at the hilum on the cadaver: in the left hilum the pulmonary artery is the highest structure; in the right hilum a bronchus sits at or above the artery. In both, the pulmonary veins are lowest.</li>
+</ul>
+<div class="keep" style="column-span: all;"><h3>Lobes and fissures</h3><div class="tbl"><table><thead><tr><th scope="col">Lung</th><th scope="col">Lobes</th><th scope="col">Fissures</th><th scope="col">Notes</th></tr></thead><tbody>
+<tr><th scope="row">Right lung</th><td>Three: superior, middle, inferior</td><td>Oblique fissure (separates the inferior lobe) and horizontal fissure (separates superior from middle)</td><td>Larger; shorter and wider because the liver raises the right diaphragm. Ten bronchopulmonary segments</td></tr>
+<tr><th scope="row">Left lung</th><td>Two: superior, inferior</td><td>Oblique fissure only</td><td>Smaller, with the cardiac notch and the lingula. About 8 to 10 segments</td></tr>
+</tbody></table></div></div>
+<ul>
+<li>Each lobe is divided into bronchopulmonary segments, each served by its own segmental bronchus, artery, and vein. Because each segment is its own unit, a surgeon can remove a diseased segment without damaging the segments around it, like taking one section out of an orange.</li>
+<li>Right has three, left has two. The left gave up its middle lobe to make room for the heart, and the lingula is what is left in its place.</li>
+</ul>
+<div class="keep" style="column-span: all;"><h3>Two blood supplies to the lung</h3><div class="tbl"><table><thead><tr><th scope="col">Circulation</th><th scope="col">Pressure and volume</th><th scope="col">Job</th></tr></thead><tbody>
+<tr><th scope="row">Pulmonary circulation (pulmonary arteries and veins)</th><td>Low pressure, high volume</td><td>Gas exchange at the alveoli</td></tr>
+<tr><th scope="row">Bronchial circulation (bronchial arteries off the aorta)</th><td>High pressure, low volume</td><td>Oxygen-rich systemic blood to feed the lung tissue itself</td></tr>
+</tbody></table></div></div>
+<p>The lungs are supplied by parasympathetic and sympathetic motor fibers and by visceral sensory fibers. The sympathetic fibers widen the airways; the parasympathetic fibers narrow them.</p>
+<div class="keep"><h3>The pleurae</h3><dl>
+<dt>Parietal pleura</dt><dd>The serous membrane lining the inside of the thoracic wall, the top of the diaphragm, and the sides of the mediastinum.</dd>
+<dt>Visceral pleura</dt><dd>The serous membrane clinging to the lung surface and dipping into the fissures. The two layers are one continuous sheet that turns back on itself at the hilum.</dd>
+<dt>Pleural cavity</dt><dd>The very thin space between the two layers, holding only a film of pleural fluid. There is a right and a left pleural cavity, kept apart by the mediastinum.</dd>
+<dt>Costodiaphragmatic recess</dt><dd>The low pocket where the parietal pleura turns from the ribs onto the diaphragm. The lowest part of the pleural cavity, where extra fluid collects.</dd>
+</dl></div>
+<ul>
+<li>The fluid does two jobs: it lets the lung glide against the chest wall, and it holds the two layers together so the lung follows the chest wall as it expands.</li>
+<li>Because the two pleural cavities are separate, air or fluid in one does not collapse the other lung.</li>
+</ul>
+</section>
+<section id="c102">
+<div class="keep" style="column-span: all;"><h2>Competency 102. Respiratory zone and alveolar structure</h2><p class="figref"><b>Dr. Rennie's video for this part:</b> Respiratory system concept video, chapter Alveoli and gas exchange.</p><p><b>You should be able to:</b> Describe the structure of an alveolus and identify the type I and type II alveolar cells, alveolar macrophages, respiratory membrane, and pulmonary capillaries.</p></div>
+<p>Past the terminal bronchioles the airway walls thin into tiny air sacs. The respiratory zone is the bulk of the lung tissue, and at low power it looks lacy because it is mostly air spaces separated by thin walls.</p>
+<dl>
+<dt>Respiratory bronchioles</dt><dd>The first airways of the respiratory zone, with a few alveoli budding from their walls.</dd>
+<dt>Alveolar ducts</dt><dd>Passages whose walls are lined entirely with alveoli.</dd>
+<dt>Alveolar sacs</dt><dd>Clusters of alveoli opening into a shared space, like a bunch of grapes.</dd>
+<dt>Alveoli</dt><dd>The single tiny air sacs where gas exchange happens. The two lungs hold hundreds of millions of them.</dd>
+<dt>Alveolar pores</dt><dd>Small openings connecting neighboring alveoli.</dd>
+</dl>
+<div class="keep" style="column-span: all;"><h3>The alveolar wall and the respiratory membrane</h3><div class="tbl"><table><thead><tr><th scope="col">Structure</th><th scope="col">What it is</th><th scope="col">Job</th></tr></thead><tbody>
+<tr><th scope="row">Type I alveolar cells</th><td>Very thin, flat simple squamous cells covering nearly all of the alveolar surface</td><td>Gases cross the wall through them</td></tr>
+<tr><th scope="row">Type II alveolar cells</th><td>Rounder, cuboidal cells scattered among the type I cells</td><td>Secrete surfactant, which lowers surface tension and keeps the alveoli from collapsing; also secrete antimicrobial proteins</td></tr>
+<tr><th scope="row">Alveolar macrophages</th><td>The dust cells, moving freely over the inner surface of the alveoli</td><td>Engulf dust, microbes, and debris that got past the conducting zone</td></tr>
+<tr><th scope="row">Pulmonary capillaries</th><td>A dense net wrapping each alveolus, fed by branches of the pulmonary arteries and drained by the pulmonary veins</td><td>Bring blood within a membrane's thickness of the air</td></tr>
+<tr><th scope="row">Respiratory membrane</th><td>The barrier between alveolar air and blood where a capillary presses on an alveolus</td><td>Three layers, air to blood: the type I alveolar cell, the fused basement membranes of the alveolus and capillary, and the capillary endothelial cell</td></tr>
+</tbody></table></div></div>
+<ul>
+<li>Type I is thin, for exchange. Type II makes surfactant. Macrophages clean up.</li>
+<li>Elastic fibers surround each alveolus and let the lung stretch on the way in and recoil on the way out.</li>
+<li>The membrane is extremely thin and the alveoli are extremely many, so the lungs have a huge surface for gas exchange. That surface is fragile, which is the story of emphysema.</li>
+</ul>
+</section>
+<section id="c103">
+<div class="keep" style="column-span: all;"><h2>Competency 103. Thoracic wall and diaphragm</h2><p class="figref"><b>Dr. Rennie's video for this part:</b> Respiratory system concept video, chapter Breathing muscles and final tips.</p><p><b>You should be able to:</b> Identify the diaphragm, the intercostal muscles, and the three structures passing through the diaphragm at T8, T10, and T12.</p></div>
+<p>The lungs sit inside the thoracic wall: ribs and costal cartilages, the sternum in front, the thoracic vertebrae behind, muscle between the ribs, and the diaphragm closing the bottom. Breathing works by changing the size of this cage. The lungs follow the wall because the pleural fluid holds them to it.</p>
+<div class="keep"><h3>The diaphragm</h3><ul>
+<li>A dome-shaped sheet of skeletal muscle forming the floor of the thoracic cavity and separating it from the abdominal cavity. Its fibers attach around the lower rib cage, the sternum, and the lumbar vertebrae and pull toward the central tendon, a flat sheet at the top of the dome.</li>
+<li>The right dome sits higher because the liver is under it.</li>
+<li>When it contracts it flattens and moves down, making the thoracic cavity taller. It is the main muscle of breathing.</li>
+<li>Supplied by the right and left phrenic nerves, from spinal nerves C3, C4, and C5. On the cadaver each phrenic nerve runs down the side of the pericardium, in front of the root of the lung. C3, 4, and 5 keep the diaphragm alive.</li>
+</ul></div>
+<div class="keep" style="column-span: all;"><h3>The intercostal muscles and the accessory muscles</h3><div class="tbl"><table><thead><tr><th scope="col">Muscle</th><th scope="col">Fiber direction or shape</th><th scope="col">Role in breathing</th><th scope="col">Nerve</th></tr></thead><tbody>
+<tr><th scope="row">Diaphragm</th><td>Dome, fibers rising to the central tendon</td><td>Main muscle of inspiration; contracts, flattens, moves down</td><td>Phrenic nerves (C3 to C5)</td></tr>
+<tr><th scope="row">External intercostals</th><td>Downward and forward, like hands sliding into front pockets</td><td>Lift the ribs in inspiration, quiet and forced</td><td>Intercostal nerves</td></tr>
+<tr><th scope="row">Internal intercostals</th><td>At right angles to the externals, downward and backward</td><td>Pull the ribs down in forced expiration (a hard cough, blowing out candles)</td><td>Intercostal nerves</td></tr>
+</tbody></table></div></div>
+<ul>
+<li>Quiet expiration needs no muscle effort; the lungs and chest wall recoil on their own.</li>
+<li>Harder inspiration recruits the scalenes, sternocleidomastoid, and pectoralis minor. Forced expiration uses the internal intercostals and the abdominal muscles.</li>
+</ul>
+<div class="keep" style="column-span: all;"><h3>Three structures through the diaphragm</h3><div class="tbl"><table><thead><tr><th scope="col">Vertebral level</th><th scope="col">Opening</th><th scope="col">Main structure</th><th scope="col">Also passes through</th></tr></thead><tbody>
+<tr><th scope="row">T8</th><td>Caval opening, in the central tendon</td><td>Inferior vena cava</td><td></td></tr>
+<tr><th scope="row">T10</th><td>Esophageal hiatus, in the muscle</td><td>Esophagus</td><td>Vagus nerves</td></tr>
+<tr><th scope="row">T12</th><td>Aortic hiatus, behind the diaphragm between the crura</td><td>Aorta</td><td>Thoracic duct</td></tr>
+</tbody></table></div></div>
+<ul>
+<li>I-8, E-10, A-12. Inferior vena cava at T8, Esophagus at T10, Aorta at T12. These are vertebral levels, listed top to bottom. (I Eat At 8, 10, 12 o'clock.)</li>
+<li>Above the diaphragm the vessel is the thoracic aorta; below it, the abdominal aorta. The crura are the muscular legs that anchor the diaphragm to the lumbar vertebrae.</li>
+</ul>
+<div class="keep" style="column-span: all;"><h3>Vessels you will find in the upper thorax (lab)</h3><div class="tbl"><table><thead><tr><th scope="col">Structure</th><th scope="col">Artery or vein</th><th scope="col">Where it is</th></tr></thead><tbody>
+<tr><th scope="row">Brachiocephalic trunk</th><td>Artery</td><td>First branch of the aortic arch, right side only; splits into the right subclavian and right common carotid</td></tr>
+<tr><th scope="row">Common carotid arteries</th><td>Artery</td><td>Up the neck to the head; the right from the brachiocephalic trunk, the left straight off the arch</td></tr>
+<tr><th scope="row">Subclavian arteries</th><td>Artery</td><td>Out to the upper limbs; the right from the brachiocephalic trunk, the left straight off the arch</td></tr>
+<tr><th scope="row">Internal jugular veins</th><td>Vein</td><td>Drain the head, down the neck beside the common carotids</td></tr>
+<tr><th scope="row">Subclavian veins</th><td>Vein</td><td>Drain the upper limbs</td></tr>
+<tr><th scope="row">Brachiocephalic veins</th><td>Vein</td><td>Each forms where an internal jugular joins a subclavian vein; the two join to form the superior vena cava</td></tr>
+<tr><th scope="row">Pulmonary arteries</th><td>Artery</td><td>From the heart into each lung at the hilum</td></tr>
+<tr><th scope="row">Pulmonary veins</th><td>Vein</td><td>From each lung back to the heart</td></tr>
+</tbody></table></div></div>
+<p>For each one, say the side and whether it is an artery or a vein before you name it.</p>
+</section>
+<section id="c104">
+<div class="keep" style="column-span: all;"><h2>Competency 104. Respiratory disorders by structure affected</h2><p><b>You should be able to:</b> Name common respiratory disorders and state which airway, alveolar, or pleural structure each one affects.</p></div>
+<p>Most respiratory disorders do one of three things. Some narrow or block the airways. Some damage or fill the alveoli, so the exchange surface is lost. Some affect the pleurae and pleural cavity, so the lung cannot stay against the chest wall. Learn the structure first, then what happens to it.</p>
+<div class="tbl"><table><thead><tr><th scope="col">Disorder</th><th scope="col">Structure affected</th><th scope="col">What changes in that structure</th></tr></thead><tbody>
+<tr><th scope="row">Rhinitis</th><td>Nasal mucosa</td><td>The lining is inflamed, swollen, and makes extra mucus (allergies or infection)</td></tr>
+<tr><th scope="row">Sinusitis</th><td>Paranasal sinuses</td><td>The sinus lining is inflamed, often when the openings into the nasal cavity are blocked</td></tr>
+<tr><th scope="row">Laryngitis</th><td>Larynx, vocal folds</td><td>The vocal folds are inflamed and swollen, cannot vibrate normally, and the voice turns hoarse</td></tr>
+<tr><th scope="row">Asthma</th><td>Bronchi and bronchioles</td><td>The lining is inflamed, smooth muscle tightens, extra mucus collects, and the airways narrow. Bronchioles have no cartilage to hold them open</td></tr>
+<tr><th scope="row">Chronic bronchitis</th><td>Bronchi</td><td>The lining stays inflamed and makes too much mucus, which blocks the airways</td></tr>
+<tr><th scope="row">Cystic fibrosis</th><td>Bronchi and bronchioles</td><td>An inherited disorder; the mucus is thick and sticky, the cilia cannot clear it, and it clogs the airways</td></tr>
+<tr><th scope="row">Emphysema</th><td>Alveoli</td><td>Alveolar walls break down and many small alveoli merge into fewer, larger spaces. The exchange surface shrinks and the lung loses elastic recoil. The change is permanent</td></tr>
+<tr><th scope="row">COPD</th><td>Airways and alveoli</td><td>Chronic obstructive pulmonary disease, a long-term blockage of airflow; mainly emphysema and chronic bronchitis together</td></tr>
+<tr><th scope="row">Pneumonia</th><td>Alveoli</td><td>An infection inflames the alveoli and fills them with fluid. The walls are not destroyed</td></tr>
+<tr><th scope="row">Tuberculosis</th><td>Lung tissue</td><td>A bacterial infection that forms small nodules (tubercles) and scar tissue</td></tr>
+<tr><th scope="row">Infant respiratory distress syndrome</th><td>Alveoli (type II cells)</td><td>A premature newborn's type II cells do not yet make enough surfactant, so the alveoli collapse with each breath</td></tr>
+<tr><th scope="row">Lung cancer</th><td>Lung tissue</td><td>A malignant tumor, usually starting in the epithelium lining the airways or alveoli; strongly linked to smoking</td></tr>
+<tr><th scope="row">Pleurisy</th><td>Pleurae</td><td>The pleural layers are inflamed and rough, so they rub with each breath and cause sharp pain</td></tr>
+<tr><th scope="row">Pleural effusion</th><td>Pleural cavity</td><td>Extra fluid collects in the pleural cavity and presses on the lung; in an upright person it pools in the costodiaphragmatic recess</td></tr>
+<tr><th scope="row">Pneumothorax</th><td>Pleural cavity</td><td>Air enters the pleural cavity, the layers separate, and the lung on that side collapses</td></tr>
+</tbody></table></div>
+<div class="keep"><h3>What this means for patients</h3><ul>
+<li>Asthma narrows the bronchioles so much because they have no cartilage to hold them open.</li>
+<li>Emphysema and pneumonia both take away working alveoli, but only emphysema destroys the walls. Pneumonia fills the sacs; emphysema erases them.</li>
+<li>A pneumothorax collapses one lung, not both, because each lung has its own sealed pleural cavity. The same thin, sealed space that lets the lung glide is what makes it vulnerable.</li>
+<li>Because the right main bronchus is wider, shorter, and more vertical, an inhaled object usually ends up in the right lung.</li>
+<li>The cricothyroid ligament sits just under the skin below the vocal folds with no cartilage over it, so it is the landmark for an emergency airway when the larynx above is blocked.</li>
+</ul></div>
+</section>
+<section class="one" id="worked"><div class="keep"><h2 style="column-span: none;">Worked questions</h2><p class="figref">Eight questions in the style of the lecture exam, one for each competency. Read the answer and the reasons each wrong option is wrong. The wrong options are where the learning is.</p><div class="q">
+<span class="cnum">Question 1 · Competency 97</span>
+<p class="stem">Which structure is the last part of the conducting zone?</p>
+<ol class="opts">
+<li>A. Segmental bronchus</li>
+<li>B. Terminal bronchiole</li>
+<li>C. Respiratory bronchiole</li>
+<li>D. Alveolar duct</li>
+</ol>
+<p class="ans"><b>Answer: B.</b> The conducting zone runs from the nose down to the terminal bronchioles. They are the last tubes that only carry air.</p>
+<p class="ans"><b>Why the others are wrong</b></p>
+<ul class="why">
+<li><b>A</b> A segmental bronchus is in the conducting zone, but the tree keeps branching past it into bronchioles, so it is not the last part.</li>
+<li><b>C</b> The respiratory bronchiole is the first airway of the respiratory zone. It has alveoli in its wall, so gas exchange starts there.</li>
+<li><b>D</b> Alveolar ducts are lined entirely with alveoli and sit deep in the respiratory zone.</li>
+</ul>
+</div></div>
+<div class="q">
+<span class="cnum">Question 2 · Competency 98</span>
+<p class="stem">Which region of the pharynx is lined with pseudostratified ciliated columnar epithelium?</p>
+<ol class="opts">
+<li>A. Nasopharynx</li>
+<li>B. Oropharynx</li>
+<li>C. Laryngopharynx</li>
+<li>D. All three regions</li>
+</ol>
+<p class="ans"><b>Answer: A.</b> The nasopharynx carries only air, so it keeps the ciliated, mucus-moving lining of the nasal cavity.</p>
+<p class="ans"><b>Why the others are wrong</b></p>
+<ul class="why">
+<li><b>B</b> The oropharynx carries food as well as air, so it is lined with stratified squamous epithelium that resists rubbing.</li>
+<li><b>C</b> The laryngopharynx also carries food and is stratified squamous for the same reason.</li>
+<li><b>D</b> Only the nasopharynx is ciliated. The lining changes where food starts to pass.</li>
+</ul>
+</div>
+<div class="q">
+<span class="cnum">Question 3 · Competency 99</span>
+<p class="stem">Which laryngeal cartilage is the only complete ring of cartilage in the airway?</p>
+<ol class="opts">
+<li>A. Thyroid cartilage</li>
+<li>B. Epiglottis</li>
+<li>C. Cricoid cartilage</li>
+<li>D. Arytenoid cartilage</li>
+</ol>
+<p class="ans"><b>Answer: C.</b> The cricoid is shaped like a signet ring, narrow in front and wide behind, and it goes all the way around. The trachea hangs from its lower edge.</p>
+<p class="ans"><b>Why the others are wrong</b></p>
+<ul class="why">
+<li><b>A</b> The thyroid cartilage is the biggest, but it is a shield that is open at the back, not a ring.</li>
+<li><b>B</b> The epiglottis is a single elastic flap, not a ring.</li>
+<li><b>D</b> The arytenoids are small paired cartilages sitting on the back of the cricoid. They anchor the vocal folds.</li>
+</ul>
+</div>
+<div class="q">
+<span class="cnum">Question 4 · Competency 100</span>
+<p class="stem">An inhaled peanut is most likely to lodge in the right lung because the right main bronchus is</p>
+<ol class="opts">
+<li>A. narrower, longer, and more horizontal than the left</li>
+<li>B. wider, shorter, and more vertical than the left</li>
+<li>C. lined with more cilia than the left</li>
+<li>D. the only main bronchus with C-shaped cartilage</li>
+</ol>
+<p class="ans"><b>Answer: B.</b> The right main bronchus is wider, shorter, and more vertical, so an object falling down the trachea tends to drop straight into it.</p>
+<p class="ans"><b>Why the others are wrong</b></p>
+<ul class="why">
+<li><b>A</b> That describes the left main bronchus, which angles more sharply to get around the heart.</li>
+<li><b>C</b> Both main bronchi have the same ciliated lining. Cilia move mucus; they do not steer objects.</li>
+<li><b>D</b> Both main bronchi have C-shaped cartilage rings. The difference is the angle and width, not the cartilage.</li>
+</ul>
+</div>
+<div class="q">
+<span class="cnum">Question 5 · Competency 101</span>
+<p class="stem">A student labels a horizontal fissure on the left lung. What is wrong with the drawing?</p>
+<ol class="opts">
+<li>A. Nothing; both lungs have a horizontal fissure</li>
+<li>B. The left lung has only an oblique fissure</li>
+<li>C. The horizontal fissure belongs on the base, not the front</li>
+<li>D. Fissures are only visible on the right lung</li>
+</ol>
+<p class="ans"><b>Answer: B.</b> The left lung has two lobes separated by one oblique fissure. The horizontal fissure separates the superior and middle lobes of the right lung, and the left lung has no middle lobe.</p>
+<p class="ans"><b>Why the others are wrong</b></p>
+<ul class="why">
+<li><b>A</b> Only the right lung has three lobes and therefore two fissures.</li>
+<li><b>C</b> The horizontal fissure runs across the front and side of the right lung at about the level of the fourth rib; it is not on the base.</li>
+<li><b>D</b> The left lung has a clearly visible oblique fissure. It is the horizontal fissure it lacks.</li>
+</ul>
+</div>
+<div class="q">
+<span class="cnum">Question 6 · Competency 102</span>
+<p class="stem">Which cell secretes surfactant?</p>
+<ol class="opts">
+<li>A. Type I alveolar cell</li>
+<li>B. Type II alveolar cell</li>
+<li>C. Alveolar macrophage</li>
+<li>D. Capillary endothelial cell</li>
+</ol>
+<p class="ans"><b>Answer: B.</b> Type II alveolar cells are the cuboidal cells scattered in the alveolar wall. They make surfactant, which lowers surface tension so the alveoli do not collapse.</p>
+<p class="ans"><b>Why the others are wrong</b></p>
+<ul class="why">
+<li><b>A</b> Type I cells are the thin, flat cells that make up most of the wall. Gases cross through them, but they do not make surfactant.</li>
+<li><b>C</b> Alveolar macrophages are the dust cells. They engulf debris; they do not secrete surfactant.</li>
+<li><b>D</b> The capillary endothelium is the blood-side layer of the respiratory membrane. It belongs to the vessel, not the alveolus.</li>
+</ul>
+</div>
+<div class="q">
+<span class="cnum">Question 7 · Competency 103</span>
+<p class="stem">The esophagus passes through the diaphragm at the level of which vertebra?</p>
+<ol class="opts">
+<li>A. T8</li>
+<li>B. T10</li>
+<li>C. T12</li>
+<li>D. L1</li>
+</ol>
+<p class="ans"><b>Answer: B.</b> The esophageal hiatus is at T10. I-8, E-10, A-12: the inferior vena cava at T8, the esophagus at T10, the aorta at T12.</p>
+<p class="ans"><b>Why the others are wrong</b></p>
+<ul class="why">
+<li><b>A</b> T8 is the caval opening in the central tendon, for the inferior vena cava.</li>
+<li><b>C</b> T12 is the aortic hiatus, behind the diaphragm between the crura, for the aorta and thoracic duct.</li>
+<li><b>D</b> Nothing on this list passes the diaphragm at L1. The celiac trunk and superior mesenteric artery branch off the aorta near that level, below the diaphragm.</li>
+</ul>
+</div>
+<div class="q">
+<span class="cnum">Question 8 · Competency 104</span>
+<p class="stem">Which disorder is air in the pleural cavity with collapse of the lung on that side?</p>
+<ol class="opts">
+<li>A. Pleural effusion</li>
+<li>B. Pneumonia</li>
+<li>C. Pneumothorax</li>
+<li>D. Emphysema</li>
+</ol>
+<p class="ans"><b>Answer: C.</b> Pneumothorax is air between the parietal and visceral pleurae. The seal breaks, the lung pulls away from the chest wall, and that lung collapses. Only one side is affected because each lung has its own pleural cavity.</p>
+<p class="ans"><b>Why the others are wrong</b></p>
+<ul class="why">
+<li><b>A</b> Pleural effusion is fluid in the pleural cavity, not air. It pools in the costodiaphragmatic recess and presses on the lung.</li>
+<li><b>B</b> Pneumonia is an infection inside the alveoli, which fill with fluid. The pleural cavity is not involved.</li>
+<li><b>D</b> Emphysema destroys alveolar walls inside the lung. It is not air in the pleural space.</li>
+</ul>
+</div>
+</section>
+</div></div>
+</main><script>/* iframe height sender for Canvas and Kajabi embeds */(function(){var ID="bio004-notes-bio004-m4-respiratory";function send(){var h=Math.max(document.body.scrollHeight,document.documentElement.scrollHeight);try{window.parent.postMessage({id:ID,type:"resize",height:h},"*")}catch(e){}}window.addEventListener("load",send);window.addEventListener("resize",send);if("ResizeObserver" in window)new ResizeObserver(send).observe(document.body);send();})();</script></body></html>

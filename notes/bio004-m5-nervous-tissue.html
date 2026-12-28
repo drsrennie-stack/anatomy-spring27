@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<title>Functional organization and nervous tissue · Module 5 notes · BIO 004 Human Anatomy</title>
+<meta content="The written notes for the nervous tissue lecture: the divisions of the nervous system, the parts of a neuron, the chemical synapse, neuron classification, the six glial cells, and myelination and regeneration. Module 5 competencies 173 to 178, with eight worked questions." name="description"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;700;800&amp;display=swap" rel="stylesheet"/>
+<style>
+:root{
+  --navy:#08101F; --navy-deep:#060A18; --navy-tint:#ECEFF4;
+  --gold:#DCB45C; --maroon:#7A2A22; --maroon-dark:#5E201A;
+  --offwhite:#FAFAF9; --bone:#F5F1E8; --ink-soft:#414B5C; --line:rgba(8,16,31,0.16);
+  --display:'Plus Jakarta Sans',system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;
+  --body:'Plus Jakarta Sans',system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html,body{margin:0}
+body{font-family:var(--body);background:#ECEFF4;color:var(--navy);font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:var(--display);font-weight:800;letter-spacing:-.022em;margin:0}
+em,i,cite,dfn{font-style:normal}
+p{margin:0 0 14px}
+a{color:var(--maroon);text-underline-offset:3px}
+a:hover{color:var(--maroon-dark)}
+:focus-visible{outline:3px solid var(--maroon);outline-offset:3px;border-radius:3px}
+.skip{position:absolute;left:-9999px;top:0;z-index:90;background:var(--navy);color:#fff;padding:12px 18px;font-weight:700;text-decoration:none}
+.skip:focus{left:0;top:0}
+header.top{margin:24px 0 0}
+header.top .wrap{max-width:8.5in;margin:0 auto;background:#fff;padding:34px 48px 4px;border-radius:6px 6px 0 0;box-shadow:0 1px 3px rgba(8,16,31,.08)}
+header.top .eyebrow{color:var(--maroon);font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;margin:0 0 6px}
+header.top .pkick{margin:0 0 4px;font-size:15px}
+header.top h1{color:#000;font-size:clamp(26px,3.6vw,32px);line-height:1.14;margin:2px 0 8px}
+header.top p{font-size:16px}
+main{padding:0}
+main .wrap.notes{max-width:8.5in;margin:0 auto 48px;background:#fff;padding:14px 48px 40px;border-radius:0 0 6px 6px;box-shadow:0 8px 16px rgba(8,16,31,.08)}
+.notes{color:#000;font-size:15px;line-height:1.5}
+.notes .use{box-shadow:0 1px 6px rgba(8,16,31,.14);border-radius:6px;padding:14px 18px;margin:0 0 20px;background:#fff}
+.notes .use p{margin:0}
+.notes section{columns:2 280px;column-gap:34px;margin:0 0 6px}
+.notes section>h2{column-span:all;color:var(--maroon);font-size:19px;margin:22px 0 6px}
+.notes section>.figref{margin:0 0 8px}
+.notes h3{font-size:15.5px;color:#000;margin:12px 0 4px;break-after:avoid}
+.notes h4{font-size:15px;margin:12px 0 4px;color:#000;break-after:avoid}
+.notes ul,.notes ol{margin:0 0 12px;padding-left:22px}
+.notes li{margin:0 0 6px;break-inside:avoid}
+.notes dl{margin:0 0 12px}
+.notes dt{font-weight:800;margin:10px 0 2px;break-after:avoid}
+.notes dd{margin:0 0 0 18px;break-inside:avoid}
+.notes .tbl{column-span:all;margin:4px 0 14px;break-inside:avoid}
+.notes table{border-collapse:collapse;width:100%;font-size:14px;background:#fff}
+.notes th,.notes td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+.notes th{background:var(--navy-tint);font-weight:800}
+.notes .q{break-inside:avoid;margin:0 0 14px;padding:12px 14px;border-radius:6px;box-shadow:0 1px 6px rgba(8,16,31,.12);background:#fff}
+.notes .q .stem{font-weight:800;margin:0 0 6px}
+.notes .q ol.opts{list-style:none;padding:0;margin:0 0 8px}
+.notes .q ol.opts li{margin:0 0 3px}
+.notes .q .ans{margin:0 0 4px}
+.notes .q .ans b{color:var(--maroon)}
+.notes .q ul.why{margin:0;padding-left:20px}
+.notes .q ul.why li{margin:0 0 4px}
+.notes .cnum{display:inline-block;font-size:10.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--maroon);margin:0 0 2px}
+.notes section.one{columns:2 280px}
+.notes .fl{column-span:all}
+@media (max-width:760px){header.top .wrap,main .wrap.notes{padding-left:20px;padding-right:20px;border-radius:0}.notes section{columns:1}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+@media print{
+  @page{size:letter;margin:0.55in 0.5in 0.6in 0.5in}
+  body{background:#fff;font-size:10pt;color:#000}
+  .skip{display:none}
+  header.top{margin:0}
+  header.top .wrap,main .wrap.notes{max-width:none;box-shadow:none;border-radius:0;padding:0;margin:0}
+  header.top h1{font-size:20pt;color:#000}
+  header.top .pkick,header.top p{color:#000;font-size:11pt}
+  .notes{font-size:9.6pt;line-height:1.38}
+  .notes section{columns:2;column-gap:24pt}
+  .notes section>h2{font-size:13pt;margin:14pt 0 4pt;break-after:avoid}
+  .notes h3{font-size:10.5pt}
+  .notes table{font-size:8.6pt}
+  .notes .use{border:1px solid #999;box-shadow:none;break-inside:avoid}
+  .notes .q{box-shadow:none;border:1px solid #999}
+  a{color:#000;text-decoration:none}
+}
+</style>
+<style>
+html,body{background:#fff!important}
+body,.notes,.notes *{font-family:'Plus Jakarta Sans',system-ui,sans-serif!important;color:#111!important}
+*{box-shadow:none!important;text-shadow:none!important}
+.notes *:not(table):not(thead):not(tbody):not(tr):not(th):not(td){background:transparent!important}
+th,td{background:#fff!important}
+header.top,header.top .wrap{background:#fff!important;border:0!important}
+header.top .eyebrow{font-size:7pt!important;font-weight:700!important;letter-spacing:.16em!important;text-transform:uppercase;color:#444!important}
+header.top h1{font-family:'Plus Jakarta Sans',sans-serif!important;font-weight:300!important;font-size:24pt!important;letter-spacing:-.02em!important;color:#111!important;margin:2pt 0 6pt!important;padding-bottom:6pt;border-bottom:2pt solid #111}
+header.top p{font-weight:300!important;font-size:9.5pt!important}
+.notes section{border:0!important}
+.notes section>h2,.notes .keep>h2:first-child{font-family:'Plus Jakarta Sans',sans-serif!important;font-weight:500!important;letter-spacing:-.005em!important;border:0!important;border-top:1pt solid #111!important;padding-top:4pt}
+.notes h3,.notes h4{font-family:'Plus Jakarta Sans',sans-serif!important;font-weight:500!important;border:0!important}
+.notes hr{display:none!important}
+.notes thead th{font-size:6.8pt!important;font-weight:700!important;letter-spacing:.1em;text-transform:uppercase;color:#444!important;border-bottom:.8pt solid #111!important}
+.notes th,.notes td{border:0!important;border-bottom:.5pt solid #BBB!important}
+.notes table{border:0!important}
+.notes .use,.notes .q{border:.6pt solid #555!important;border-radius:0!important}
+.notes .figref{color:#444!important}
+a{color:#111!important;text-decoration:none!important}
+
+h1,h2,h3,h4,h5,.cap,.bl,.ql,caption{break-after:avoid!important;page-break-after:avoid!important}
+.keep{break-inside:avoid!important;page-break-inside:avoid!important}
+table,figure,.box,.memory,.clin,.use,.q,dl>div{break-inside:avoid;page-break-inside:avoid}
+.tw.split,.tw.split table{break-inside:auto}
+.wide.clin,.wide.memory{column-span:all;break-inside:avoid}
+tr{break-inside:avoid}
+.term,dt{font-weight:700!important}
+tbody th[scope=row],.notes tbody td:first-child{font-weight:700!important}
+b,strong{font-weight:700!important}
+@page{size:Letter;margin:.55in .6in .6in;@bottom-left{content:"BIO 004 · Spring 2027 · Module 5 lecture notes · Dr. Sharilyn Rennie";font:300 7pt 'DM Sans',sans-serif;color:#555}@bottom-right{content:counter(page) " / " counter(pages);font:300 7pt 'DM Sans',sans-serif;color:#555}}</style><head><meta content="width=device-width, initial-scale=1" name="viewport"/><link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&amp;family=Outfit:wght@200&amp;family=Plus+Jakarta+Sans:wght@400;700;800&amp;display=swap" rel="stylesheet"/><style id="lsw">@font-face{font-family:"Plain Digits";font-weight:100 499;size-adjust:94%;unicode-range:U+30-39;src:url(../fonts/plain-digits-400.ttf) format("truetype")}@font-face{font-family:"Plain Digits";font-weight:500 599;size-adjust:94%;unicode-range:U+30-39;src:url(../fonts/plain-digits-700.ttf) format("truetype")}@font-face{font-family:"Plain Digits";font-weight:600 900;size-adjust:94%;unicode-range:U+30-39;src:url(../fonts/plain-digits-800.ttf) format("truetype")}
+@media screen{
+ html,body{background:#fff!important}
+ body{margin:0!important;padding:0!important;color:#1B1B1D!important}
+ #lsw-main{padding:0 20px 60px;max-width:46rem;margin:0 auto;font-size:17px;line-height:1.6}
+ #lsw-main *{columns:auto!important;column-count:auto!important;column-span:none!important;max-width:100%;text-shadow:none!important}
+ #lsw-main,#lsw-main *:not(h1,h2,h3,h4,h5,h1 *,h2 *,h3 *,h4 *,.ls-acc,svg,svg *){font-family:"Plain Digits","Atkinson Hyperlegible",Verdana,system-ui,sans-serif!important;color:#1B1B1D}
+ #lsw-main p,#lsw-main li,#lsw-main dd,#lsw-main dt,#lsw-main td,#lsw-main th,#lsw-main .sub,#lsw-main .bl,#lsw-main .ql,#lsw-main .u,#lsw-main caption,#lsw-main figcaption,#lsw-main label{font-size:1rem!important;line-height:1.6!important;font-weight:400}
+ #lsw-main b,#lsw-main strong,#lsw-main .term,#lsw-main th[scope=row],#lsw-main tbody td:first-child,#lsw-main caption,#lsw-main .bl{font-weight:700!important}
+ #lsw-main thead th{font-size:.82rem!important;letter-spacing:.05em!important;text-transform:uppercase;font-weight:700!important}
+ #lsw-main tbody th[scope=row]{text-transform:none!important;letter-spacing:0!important;font-size:.95rem!important}
+ #lsw-main h1,#lsw-main h2,#lsw-main h3,#lsw-main h4,#lsw-main h5,#lsw-main h1 *,#lsw-main h2 *,#lsw-main h3 *,#lsw-main h4 *{font-family:"Plain Digits","Plus Jakarta Sans",system-ui,sans-serif!important;color:#1B1B1D!important;line-height:1.25!important;letter-spacing:-.015em!important;text-transform:none!important}
+ #lsw-main h1{font-weight:800!important;font-size:2.1rem!important;letter-spacing:-.03em!important;border:0!important;margin:.3rem 0 .6rem!important}
+ #lsw-main h2{font-weight:700!important;font-size:1.45rem!important;margin:2.2rem 0 .6rem!important;padding-top:.9rem!important;border-top:1px solid #D9D9DC!important;border-bottom:0!important}
+ #lsw-main h3{font-weight:700!important;font-size:1.18rem!important;margin:1.6rem 0 .4rem!important}
+ #lsw-main h4{font-weight:700!important;font-size:1.02rem!important}
+ #lsw-main .eb,#lsw-main .eyebrow{font-size:.8rem!important;letter-spacing:.14em!important;text-transform:uppercase;color:#6F2D23!important;font-weight:700!important}
+ #lsw-main table{width:100%!important;border-collapse:collapse!important;margin:.4rem 0 1.2rem!important;display:table!important}
+ #lsw-main th,#lsw-main td{padding:.45rem .5rem!important;vertical-align:top!important;border:0!important;border-bottom:1px solid #D9D9DC!important;text-align:left!important;background:#fff!important}
+ #lsw-main thead th{border-bottom:2px solid #1B1B1D!important}
+ #lsw-main caption{text-align:left!important;caption-side:top!important;padding:.3rem 0!important}
+ #lsw-main .clin,#lsw-main .memory,#lsw-main .box,#lsw-main .use,#lsw-main .q{border:1px solid #1B1B1D!important;padding:.8rem 1rem!important;margin:1rem 0!important;background:#fff!important}
+ #lsw-main figure svg,#lsw-main figure img{max-width:100%!important;height:auto!important;max-height:none!important}
+ #lsw-main .qr{display:flex;gap:14px;align-items:center}
+ #lsw-main .qr img{width:110px!important;height:110px!important}
+ #lsw-main a{color:#8B3A2E!important;text-decoration:underline}
+ #lsw-main header,#lsw-main header *{background:#fff!important}
+}
+a:focus-visible,button:focus-visible{outline:3px solid #8B3A2E!important;outline-offset:3px!important}
+.lsw-skip{position:absolute;left:-9999px;top:0;background:#1B1B1D;color:#fff!important;padding:10px 14px;z-index:99}
+.lsw-skip:focus{left:10px}
+.lsw-bar{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;justify-content:space-between;max-width:46rem;margin:0 auto;padding:14px 20px;border-bottom:1px solid #D9D9DC}
+.lsw-bar a{font:700 15px/1.3 "Plain Digits","Atkinson Hyperlegible",Verdana,sans-serif;color:#1B1B1D!important;text-decoration:none}
+.lsw-bar a.pdf{border:1px solid #8B3A2E;color:#8B3A2E!important;padding:8px 12px}
+.lsw-bar a:hover{text-decoration:underline}
+#ls-calm-bar{display:flex;justify-content:flex-end;padding:6px 14px 0}
+#ls-calm{min-height:40px;padding:6px 12px;background:#fff;color:#1B1B1D;border:1px solid #1B1B1D;font:700 14px/1.2 "Plain Digits","Atkinson Hyperlegible",Verdana,sans-serif;cursor:pointer}
+#ls-calm[aria-pressed="true"]{background:#8B3A2E;border-color:#8B3A2E;color:#fff}
+html.ls-calm *{animation:none!important;transition:none!important}
+html.ls-calm body p,html.ls-calm body li,html.ls-calm body td{line-height:1.9!important;letter-spacing:.012em!important;word-spacing:.08em!important}
+@media print{.lsw-skip,.lsw-bar,#ls-calm-bar{display:none!important}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head></head>
+<body><a class="lsw-skip" href="#lsw-main">Skip to the notes</a><div id="ls-calm-bar"><button aria-pressed="false" id="ls-calm" type="button">Calm mode: Off</button></div><script>(function(){var b=document.getElementById("ls-calm"),h=document.documentElement;try{if(localStorage.getItem("ls-calm")==="1")h.classList.add("ls-calm")}catch(e){}function set(on){h.classList.toggle("ls-calm",on);b.setAttribute("aria-pressed",on?"true":"false");b.textContent="Calm mode: "+(on?"On":"Off");try{localStorage.setItem("ls-calm",on?"1":"0")}catch(e){}}set(h.classList.contains("ls-calm"));b.addEventListener("click",function(){set(!h.classList.contains("ls-calm"))});})();</script><nav aria-label="Course" class="lsw-bar"><a href="../learning-guide.html" target="_top">BIO 004 Human Anatomy · Learning Guide</a><a class="pdf" href="../packets/chapters/bio004-m5-nervous-tissue.pdf" target="_top">Print (PDF)</a></nav><main id="lsw-main">
+<header class="top"><div class="wrap">
+<p class="eyebrow">BIO 004 · Spring 2027 · Module 5 · Written notes</p>
+<h1>Functional organization and nervous tissue</h1>
+<p>The written notes for the nervous tissue lecture: the divisions of the nervous system, the parts of a neuron, the chemical synapse, neuron classification, the six glial cells, and myelination and regeneration. Competencies 173 to 178, with eight worked questions.</p>
+</div></header>
+<div id="main"><div class="wrap notes">
+<div class="use"><p><b>How to use these notes.</b> Draw the note sheet for each competency first, from memory, before you read. Then read the matching section here to fill in anything you missed, and use it to review. Every section carries its competency number, so you can go from the competency packet to the page and back. The worked questions at the end show how a lecture exam asks about this material and why each wrong answer is wrong.</p></div>
+<section id="c173">
+<div class="keep" style="column-span: all;"><h2>Competency 173. Nervous system divisions</h2><p class="figref"><b>Dr. Rennie's video for this part:</b> Nervous tissue concept video, chapter Nervous system vs endocrine, Sensory and motor functions, Central nervous system roles, and Reflexes and the feedback loop.</p><p><b>You should be able to:</b> Outline the organization of the nervous system into CNS and PNS and its somatic, autonomic, and enteric motor divisions.</p></div>
+<p>The nervous system is the body's fast control system. It senses changes, decides what they mean, and sends out commands. Anatomists divide it in two ways: by where the structures sit (central or peripheral), and by what the motor neurons control (skeletal muscle, the organs, or the gut). You need both divisions, and you need to know which branch sits under which.</p>
+<div class="keep"><h3>By location: central and peripheral</h3><dl>
+<dt>Central nervous system (CNS)</dt><dd>The brain and the spinal cord. The brain sits in the cranial cavity. The spinal cord runs down the vertebral canal and links the brain to the body. The CNS is where information is processed and where commands are issued.</dd>
+<dt>Peripheral nervous system (PNS)</dt><dd>Every neural structure outside the brain and spinal cord: the nerves, the ganglia, and the sensory receptors. There are 12 pairs of cranial nerves, which attach to the brain, and 31 pairs of spinal nerves, which attach to the spinal cord. The PNS carries information between the CNS and every other part of the body.</dd>
+</dl></div>
+<div class="tbl"><table><thead><tr><th scope="col">Structure</th><th scope="col">What it is</th></tr></thead><tbody>
+<tr><th scope="row">Central nervous system (CNS)</th><td>The brain and the spinal cord; it processes information and issues commands</td></tr>
+<tr><th scope="row">Brain</th><td>The CNS organ in the cranial cavity</td></tr>
+<tr><th scope="row">Spinal cord</th><td>The CNS cord in the vertebral canal that links the brain to the body</td></tr>
+<tr><th scope="row">Peripheral nervous system (PNS)</th><td>Every neural structure outside the brain and spinal cord</td></tr>
+<tr><th scope="row">Nerves</th><td>Bundles of axons in the PNS; 12 pairs of cranial nerves and 31 pairs of spinal nerves</td></tr>
+<tr><th scope="row">Ganglia</th><td>Small clusters of neuron cell bodies outside the CNS</td></tr>
+<tr><th scope="row">Sensory receptors</th><td>Structures that detect changes inside and outside the body</td></tr>
+</tbody></table></div>
+<div class="keep"><h3>By direction: sensory and motor</h3><p>The PNS has a sensory side and a motor side. The sensory (afferent) division carries signals from receptors toward the CNS. The motor (efferent) division carries commands away from the CNS to the effectors, the muscles and glands that respond.</p></div>
+<div class="keep"><h3>The motor divisions, by the effector they control</h3><p>The motor side is split by what it runs. The somatic nervous system sends commands to skeletal muscle, and you control it voluntarily. The autonomic nervous system (ANS) sends commands to smooth muscle, cardiac muscle, and glands, and it works without conscious control. The ANS has two divisions: the sympathetic division for fight or flight (exercise and emergencies), and the parasympathetic division for rest and digest (routine activities). Many organs receive both. The enteric nervous system (ENS) is a network of roughly 100 million neurons in the wall of the digestive tract. It controls the smooth muscle and glands of the gut and can run on its own, though the ANS connects to it and adjusts it. Some textbooks count it as part of the ANS.</p></div>
+<div class="tbl"><table><thead><tr><th scope="col">Division</th><th scope="col">Effector it controls</th><th scope="col">Control</th></tr></thead><tbody>
+<tr><th scope="row">Somatic nervous system</th><td>Skeletal muscle</td><td>Voluntary</td></tr>
+<tr><th scope="row">Autonomic nervous system (ANS)</th><td>Smooth muscle, cardiac muscle, and glands</td><td>Involuntary</td></tr>
+<tr><th scope="row">Sympathetic division (ANS)</th><td>The same ANS effectors, for exercise and emergencies (fight or flight)</td><td>Involuntary</td></tr>
+<tr><th scope="row">Parasympathetic division (ANS)</th><td>The same ANS effectors, for routine activities (rest and digest)</td><td>Involuntary</td></tr>
+<tr><th scope="row">Enteric nervous system (ENS)</th><td>Smooth muscle and glands in the wall of the digestive tract</td><td>Involuntary; can work on its own</td></tr>
+</tbody></table></div>
+<div class="keep"><h3>The outline, top to bottom</h3><ol>
+<li>Nervous system.</li>
+<li><b>Central nervous system (CNS)</b>: brain and spinal cord.</li>
+<li><b>Peripheral nervous system (PNS)</b>: nerves, ganglia, sensory receptors.</li>
+<li>Sensory (afferent) division of the PNS: toward the CNS.</li>
+<li>Motor (efferent) division of the PNS: away from the CNS.</li>
+<li><b>Somatic nervous system</b>: skeletal muscle.</li>
+<li><b>Autonomic nervous system</b>: smooth muscle, cardiac muscle, glands, with sympathetic and parasympathetic divisions.</li>
+<li><b>Enteric nervous system</b>: the wall of the digestive tract.</li>
+</ol></div>
+<ul>
+<li>Sympathetic and parasympathetic belong under autonomic, not under somatic.</li>
+<li>The heart is muscle, but it is cardiac muscle, so it is autonomic, not somatic. Only skeletal muscle is somatic.</li>
+<li>A loop of gut wall has its own neurons, and those belong to the enteric division.</li>
+</ul>
+<div class="keep"><h3>The three functions</h3><p>Every task the nervous system performs runs through the same three steps.</p><ol>
+<li><b>Sensory function</b>: receptors detect a change and send the input toward the CNS.</li>
+<li><b>Integrative function</b>: the CNS analyzes the input, stores some of it, and decides on a response.</li>
+<li><b>Motor function</b>: the CNS sends commands out to the effectors, which carry out the response.</li>
+</ol></div>
+<ul>
+<li><b>Memory tip</b>: Afferent arrives at the CNS. Efferent exits the CNS.</li>
+<li>The motor divisions are named for what they run: somatic for skeletal muscle, autonomic for the organs, enteric for the gut.</li>
+</ul>
+</section>
+<section id="c174">
+<div class="keep" style="column-span: all;"><h2>Competency 174. Neuron structure</h2><p class="figref"><b>Dr. Rennie's video for this part:</b> Nervous tissue concept video, chapter Neuron parts and roles, and Neuron structure and signaling.</p><p><b>You should be able to:</b> Identify the cell body, dendrites, axon, axon hillock, Nissl bodies, and axon terminals of a neuron and state the direction a signal travels through them.</p></div>
+<p>A neuron is the nerve cell that carries signals. Mature neurons are excitable, they can live for a whole lifetime, and they generally do not divide. Every neuron has a cell body and two kinds of processes: dendrites and an axon. The multipolar neuron on the lab slide and the neuron model has many dendrites and one axon, so that is the shape to learn these parts on.</p>
+<div class="keep"><h3>The cell body</h3><p>The cell body (also called the soma or perikaryon) holds the nucleus, which has a large, dark nucleolus, and most of the cytoplasm and organelles. It is the metabolic center of the neuron and makes the proteins the whole cell needs. Scattered through its cytoplasm are Nissl bodies, clusters of rough endoplasmic reticulum and free ribosomes where those proteins are made. Nissl bodies stain dark on a slide and appear in the cell body and the dendrites, never in the axon hillock or the axon. Neurofibrils, bundles of cytoskeleton filaments, run through the cell and give it its shape. Because the axon depends on the cell body for its proteins, the part of an axon cut away from its cell body dies.</p></div>
+<div class="keep"><h3>Dendrites, hillock, axon, terminals</h3><dl>
+<dt>Dendrites</dt><dd>The short, heavily branched processes that receive incoming signals. They carry those signals toward the cell body.</dd>
+<dt>Axon hillock</dt><dd>The cone-shaped region where the cell body narrows into the axon. It has no Nissl bodies, so it stains paler than the rest of the cell body. That pale cone is how you find the axon on a slide and tell it apart from a dendrite. Nerve impulses begin at the trigger zone, where the axon hillock meets the first part of the axon.</dd>
+<dt>Axon</dt><dd>The single long process that carries the impulse away from the cell body. Its cytoplasm is the axoplasm and its plasma membrane is the axolemma. An axon can give off side branches called axon collaterals.</dd>
+<dt>Axon terminals</dt><dd>At its far end the axon divides into many fine branches, the axon terminals. The tip of each terminal swells into a synaptic end bulb that contacts the next cell.</dd>
+</dl></div>
+<div class="keep"><h3>The direction a signal travels</h3><ol>
+<li>Dendrites receive the incoming signal and carry it toward the cell body.</li>
+<li>The cell body collects the signals arriving from the dendrites.</li>
+<li>The axon hillock is where the impulse starts, at the trigger zone where the hillock joins the axon.</li>
+<li>The axon carries the impulse away from the cell body.</li>
+<li>The axon terminals branch at the end of the axon and end in synaptic end bulbs that pass the signal to the next cell.</li>
+</ol></div>
+<div class="tbl"><table><thead><tr><th scope="col">Structure</th><th scope="col">What it is</th></tr></thead><tbody>
+<tr><th scope="row">Cell body</th><td>The soma or perikaryon; it holds the nucleus and cytoplasm and is the metabolic center of the neuron</td></tr>
+<tr><th scope="row">Nucleus and nucleolus</th><td>The cell's nucleus, with a large, dark-staining nucleolus, inside the cell body</td></tr>
+<tr><th scope="row">Nissl bodies</th><td>Clusters of rough ER and ribosomes in the cell body and dendrites; the site of protein synthesis</td></tr>
+<tr><th scope="row">Neurofibrils</th><td>Bundles of cytoskeleton filaments that give the neuron its shape and support</td></tr>
+<tr><th scope="row">Microtubules</th><td>Cytoskeletal tubes that transport materials along the neuron</td></tr>
+<tr><th scope="row">Dendrites</th><td>The branched processes that receive incoming signals and carry them toward the cell body</td></tr>
+<tr><th scope="row">Axon hillock</th><td>The cone-shaped region where the cell body joins the axon; it has no Nissl bodies</td></tr>
+<tr><th scope="row">Axon</th><td>The single long process that carries the impulse away from the cell body</td></tr>
+<tr><th scope="row">Axoplasm and axolemma</th><td>The cytoplasm of the axon and the plasma membrane of the axon</td></tr>
+<tr><th scope="row">Axon terminals</th><td>The fine branches at the far end of the axon that end in synaptic end bulbs</td></tr>
+<tr><th scope="row">Lipofuscin</th><td>A yellow-brown pigment that builds up in neurons with age; it does not appear to harm the cell</td></tr>
+</tbody></table></div>
+<ul>
+<li><b>Memory tip</b>: Dendrites deliver to the cell body. The axon carries the signal away.</li>
+<li>On a slide, the pale cone with no Nissl bodies marks the start of the axon.</li>
+<li>The order is dendrites, cell body, axon hillock, axon, axon terminals. The hillock comes between the cell body and the axon, never after the axon.</li>
+</ul>
+</section>
+<section id="c175">
+<div class="keep" style="column-span: all;"><h2>Competency 175. Synapse structures</h2><p class="figref"><b>Dr. Rennie's video for this part:</b> Nervous tissue concept video, chapter Synapses and chemical messengers.</p><p><b>You should be able to:</b> Identify the components of a chemical synapse including synaptic end bulbs, synaptic vesicles, and synaptic cleft, and name the three synapse types by the site they contact.</p></div>
+<p>A synapse is the junction where a neuron passes its signal to another cell. The cell that sends the signal is the presynaptic neuron. The cell that receives it is the postsynaptic cell, which can be another neuron, a muscle fiber, or a gland cell. The synapse between a motor neuron and a skeletal muscle fiber is the neuromuscular junction.</p>
+<div class="keep"><h3>The parts of a chemical synapse</h3><p>At a chemical synapse the two cells do not touch. A narrow gap, the synaptic cleft, separates them. It is only about 20 to 50 nanometers wide. The signal crosses this gap as a chemical, a neurotransmitter. The other kind of synapse, an electrical synapse, joins two cells directly through gap junctions and is much less common.</p></div>
+<p>On the sending side, each axon terminal ends in a swelling called a synaptic end bulb. Your lab list calls it the synaptic bulb (terminal end). Inside the end bulb are many synaptic vesicles, tiny membrane sacs that store neurotransmitter. The membrane of the end bulb that faces the cleft is the presynaptic membrane. Across the cleft, the postsynaptic membrane holds the receptors that the neurotransmitter binds to. Only the presynaptic side has vesicles, so a chemical synapse passes its signal in one direction only.</p>
+<div class="keep"><h3>How the signal crosses, in order</h3><ol>
+<li><b>Synaptic end bulb</b>: the nerve impulse arrives at the end of the axon terminal.</li>
+<li>Synaptic vesicles fuse with the presynaptic membrane and release neurotransmitter.</li>
+<li><b>Synaptic cleft</b>: the neurotransmitter diffuses across the gap.</li>
+<li><b>Postsynaptic membrane</b>: the neurotransmitter binds receptors, and the signal passes to the next cell.</li>
+</ol></div>
+<div class="tbl"><table><thead><tr><th scope="col">Structure</th><th scope="col">What it is</th></tr></thead><tbody>
+<tr><th scope="row">Synapse</th><td>The site where a neuron communicates with another neuron, a muscle cell, or a gland</td></tr>
+<tr><th scope="row">Chemical synapse</th><td>A synapse with no direct contact; the signal crosses as neurotransmitter molecules</td></tr>
+<tr><th scope="row">Synaptic end bulbs</th><td>The swellings at the tips of the axon terminals that hold the synaptic vesicles</td></tr>
+<tr><th scope="row">Synaptic vesicles</th><td>The tiny sacs inside the end bulbs that store neurotransmitter</td></tr>
+<tr><th scope="row">Synaptic cleft</th><td>The narrow gap between the two cells that the neurotransmitter diffuses across</td></tr>
+<tr><th scope="row">Postsynaptic membrane</th><td>The membrane of the receiving cell, which holds the neurotransmitter receptors</td></tr>
+<tr><th scope="row">Neurotransmitters</th><td>The chemical messengers that carry the signal across the cleft to the next cell</td></tr>
+</tbody></table></div>
+<div class="keep"><h3>Three synapse types, named for the site the axon contacts</h3><p>Each name starts with "axo" for the presynaptic axon and ends with the part of the next neuron it touches.</p></div>
+<div class="tbl"><table><thead><tr><th scope="col">Synapse type</th><th scope="col">Where the axon lands</th><th scope="col">Notes</th></tr></thead><tbody>
+<tr><th scope="row">Axodendritic synapse</th><td>On a dendrite</td><td>The most common type</td></tr>
+<tr><th scope="row">Axosomatic synapse</th><td>On a cell body (soma)</td><td></td></tr>
+<tr><th scope="row">Axoaxonic synapse</th><td>On another axon</td><td></td></tr>
+</tbody></table></div>
+<ul>
+<li><b>Memory tip</b>: Read the synapse names left to right. The first half is always the axon, and the second half is where it lands: dendrite, soma, or axon.</li>
+<li>There is a gap between the two cells. If your end bulb touches the next cell in a drawing, open up the cleft.</li>
+<li>Vesicles belong in the sending end bulb, not in the receiving cell.</li>
+</ul>
+</section>
+<section id="c176">
+<div class="keep" style="column-span: all;"><h2>Competency 176. Neuron classification</h2><p class="figref"><b>Dr. Rennie's video for this part:</b> Nervous tissue concept video, chapter Neuron structure and signaling.</p><p><b>You should be able to:</b> Classify neurons structurally as multipolar, bipolar, or unipolar and functionally as sensory, motor, or interneuron with an example of each.</p></div>
+<p>Neurons are classified in two ways. The structural classification counts how many processes leave the cell body. The functional classification asks which direction the neuron carries its signal, toward the CNS or away from it. One neuron gets a name from each system, so a touch neuron is both unipolar and sensory.</p>
+<div class="keep"><h3>Structural classification, by number of processes</h3><dl>
+<dt>Multipolar neuron</dt><dd>Many dendrites and one axon. It is the most common type in the body. Motor neurons and interneurons are multipolar, and so is the neuron on your lab slide. Two multipolar neurons you will see on slides are the pyramidal cells of the cerebral cortex and the Purkinje cells of the cerebellum.</dd>
+<dt>Bipolar neuron</dt><dd>One dendrite and one axon, leaving from opposite ends of the cell body. Bipolar neurons are rare. They are found in special sense organs: the retina of the eye, the olfactory epithelium of the nose, and the inner ear.</dd>
+<dt>Unipolar neuron</dt><dd>One short process that leaves the cell body and then splits like the letter T into two branches. Some textbooks call it pseudounipolar. The peripheral branch starts at a receptor, and the central branch enters the CNS. Most sensory neurons are unipolar, and their cell bodies sit in the dorsal root ganglia and the cranial nerve ganglia.</dd>
+</dl></div>
+<div class="tbl"><table><thead><tr><th scope="col">Type</th><th scope="col">Processes</th><th scope="col">Example</th></tr></thead><tbody>
+<tr><th scope="row">Multipolar neuron</th><td>Many dendrites and one axon; the most common type</td><td>A motor neuron in the anterior horn of the spinal cord; pyramidal cells; Purkinje cells</td></tr>
+<tr><th scope="row">Bipolar neuron</th><td>One dendrite and one axon</td><td>Neurons in the retina, the olfactory epithelium, and the inner ear</td></tr>
+<tr><th scope="row">Unipolar neuron</th><td>One process that splits into a peripheral branch and a central branch</td><td>A touch or pain sensory neuron with its cell body in a dorsal root ganglion</td></tr>
+<tr><th scope="row">Pyramidal cells</th><td>A large multipolar neuron with a pyramid-shaped cell body</td><td>The cerebral cortex</td></tr>
+<tr><th scope="row">Purkinje cells</th><td>A large multipolar neuron with a fan of dendrites</td><td>The cerebellar cortex</td></tr>
+</tbody></table></div>
+<div class="keep"><h3>Functional classification, by direction</h3><dl>
+<dt>Sensory (afferent) neurons</dt><dd>Carry signals from receptors toward the CNS. A neuron that carries touch from the skin of a fingertip to the spinal cord is a sensory neuron. Most are unipolar.</dd>
+<dt>Motor (efferent) neurons</dt><dd>Carry commands away from the CNS to an effector. A motor neuron whose cell body sits in the anterior horn of the spinal cord and whose axon runs to the biceps brachii is an example. Motor neurons are multipolar.</dd>
+<dt>Interneurons</dt><dd>Also called association neurons. They lie entirely within the CNS and connect sensory neurons to motor neurons and to each other. The neurons in the spinal cord gray matter that link the sensory and motor neurons of a withdrawal reflex are interneurons. Most neurons in the body are interneurons, and they are multipolar.</dd>
+</dl></div>
+<div class="tbl"><table><thead><tr><th scope="col">Type</th><th scope="col">Direction</th><th scope="col">Example</th></tr></thead><tbody>
+<tr><th scope="row">Sensory (afferent) neurons</th><td>Toward the CNS; most are unipolar</td><td>A touch neuron from the fingertip to the spinal cord</td></tr>
+<tr><th scope="row">Motor (efferent) neurons</th><td>Away from the CNS; multipolar</td><td>An anterior horn motor neuron to the biceps brachii</td></tr>
+<tr><th scope="row">Interneurons</th><td>Within the CNS, between other neurons; multipolar</td><td>Spinal cord neurons linking the sensory and motor neurons of a withdrawal reflex</td></tr>
+</tbody></table></div>
+<ul>
+<li><b>Memory tip</b>: SAME. Sensory is Afferent, Motor is Efferent.</li>
+<li>For shape, count the processes leaving the cell body: many, two, or one. Bipolar has two and unipolar has one.</li>
+<li>In a skin-to-cord-to-muscle pathway, the sensory neuron is the unipolar one. The interneuron inside the cord and the motor neuron out to the muscle are both multipolar.</li>
+</ul>
+</section>
+<section id="c177">
+<div class="keep" style="column-span: all;"><h2>Competency 177. Neuroglia identification</h2><p class="figref"><b>Dr. Rennie's video for this part:</b> Nervous tissue concept video, chapter Neuroglia: supporting cells, and Glial types, myelin, and protection.</p><p><b>You should be able to:</b> Name the four CNS glia and two PNS glia and describe the support role each one performs.</p></div>
+<p>Neuroglia, or glial cells, are the support cells of nervous tissue. They are smaller than neurons and very numerous, though textbooks differ on how many glia there are for each neuron. Unlike mature neurons, they can still divide. In the CNS they make up about half the volume of the tissue. On a slide, the many small dark nuclei around the large neuron cell bodies belong to glia. There are six types. Four are in the CNS and two are in the PNS.</p>
+<div class="keep"><h3>The four glia of the CNS</h3><dl>
+<dt>Astrocytes</dt><dd>Star-shaped cells and the most numerous glia in the CNS. Their processes wrap around neurons and capillaries. They hold neurons in place, help form the blood-brain barrier, and keep the fluid around neurons at the right chemical balance. In the embryo they guide growing neurons, and after an injury they fill the damaged area with scar tissue.</dd>
+<dt>Oligodendrocytes</dt><dd>Cells with a few long processes. Each process wraps around a segment of an axon to form myelin, so one oligodendrocyte myelinates parts of several different axons. They are the myelin-forming cells of the CNS.</dd>
+<dt>Microglia</dt><dd>Small cells that act as phagocytes. They engulf microbes and clear away debris from dead and damaged cells. They are the CNS's own immune defense.</dd>
+<dt>Ependymal cells</dt><dd>Cuboidal to columnar cells, many with cilia, that line the ventricles of the brain and the central canal of the spinal cord. In the choroid plexuses they help produce cerebrospinal fluid, and their cilia help it circulate.</dd>
+</dl></div>
+<div class="tbl"><table><thead><tr><th scope="col">Glial cell</th><th scope="col">What it looks like</th><th scope="col">Support role</th></tr></thead><tbody>
+<tr><th scope="row">Astrocytes</th><td>Star-shaped; the most numerous CNS glia</td><td>Support neurons, help form the blood-brain barrier, keep the chemical environment around neurons stable, guide neuron growth, form scar tissue after injury</td></tr>
+<tr><th scope="row">Oligodendrocytes</th><td>A few long processes that wrap axons</td><td>Form the myelin sheaths of the CNS, each cell on several axons</td></tr>
+<tr><th scope="row">Microglia</th><td>Small cells</td><td>Phagocytes that remove microbes and debris</td></tr>
+<tr><th scope="row">Ependymal cells</th><td>Cuboidal to columnar, many with cilia</td><td>Line the ventricles and central canal; help produce and circulate cerebrospinal fluid</td></tr>
+</tbody></table></div>
+<div class="keep"><h3>The two glia of the PNS</h3><dl>
+<dt>Schwann cells</dt><dd>Wrap around PNS axons. Each Schwann cell forms the myelin around one segment of a single axon. Schwann cells also enclose unmyelinated PNS axons, and they guide a damaged axon as it regrows.</dd>
+<dt>Satellite cells</dt><dd>Flat cells that surround the cell bodies of neurons in ganglia. They support those cell bodies and regulate the exchange of materials between the cell bodies and the fluid around them.</dd>
+</dl></div>
+<div class="tbl"><table><thead><tr><th scope="col">Glial cell</th><th scope="col">What it looks like</th><th scope="col">Support role</th></tr></thead><tbody>
+<tr><th scope="row">Schwann cells</th><td>Wrapped around a segment of one axon</td><td>Form the myelin sheath around PNS axons; aid axon regeneration</td></tr>
+<tr><th scope="row">Satellite cells</th><td>Flat cells around neuron cell bodies</td><td>Support the cell bodies of PNS neurons in ganglia and regulate their surroundings</td></tr>
+</tbody></table></div>
+<ul>
+<li><b>Memory tip</b>: The two PNS glia both start with S, Schwann and Satellite. Every other glial cell is in the CNS.</li>
+<li><b>Two cells make myelin</b>: oligodendrocytes in the CNS and Schwann cells in the PNS. One cell helps form the blood-brain barrier: the astrocyte.</li>
+<li>If you sort the six cells into a CNS side and a PNS side, the CNS side should have four and the PNS side two.</li>
+</ul>
+</section>
+<section id="c178">
+<div class="keep" style="column-span: all;"><h2>Competency 178. Myelination and regeneration</h2><p class="figref"><b>Dr. Rennie's video for this part:</b> Nervous tissue concept video, chapter Glial types, myelin, and protection, and Nerves, tracts, white and gray matter.</p><p><b>You should be able to:</b> Describe the myelin sheath, nodes of Ranvier, and neurolemma and contrast PNS and CNS myelination by the glial cell involved and by regeneration potential.</p></div>
+<div class="keep"><h3>The myelin sheath and its parts</h3><p>The myelin sheath is a covering made of many layers of a glial cell's plasma membrane, wrapped tightly around an axon. Because it is mostly lipid with some protein, it looks white. It insulates the axon and makes the nerve impulse travel much faster. An axon with this covering is a myelinated axon.</p></div>
+<p>Myelin is laid down in segments along the axon. The short gaps between neighboring segments are the nodes of Ranvier, where the axolemma is left bare. The myelin-covered stretch between two nodes is an internode. In a myelinated axon the impulse jumps from node to node. This fast form of conduction is called saltatory conduction.</p>
+<p>The neurolemma is the outermost layer of a Schwann cell. It holds the Schwann cell's nucleus and most of its cytoplasm, and it sits outside the myelin layers. Only Schwann cells have one, so the neurolemma is found only around PNS axons.</p>
+<div class="tbl"><table><thead><tr><th scope="col">Structure</th><th scope="col">What it is</th></tr></thead><tbody>
+<tr><th scope="row">Myelin sheath</th><td>A multilayered covering of lipid and protein wrapped around an axon; it insulates the axon and speeds up the impulse</td></tr>
+<tr><th scope="row">Nodes of Ranvier</th><td>The gaps in the myelin sheath, spaced along the axon</td></tr>
+<tr><th scope="row">Internode</th><td>The myelin-covered segment between two nodes</td></tr>
+<tr><th scope="row">Saltatory conduction</th><td>The fast conduction in which the impulse jumps from node to node</td></tr>
+<tr><th scope="row">Neurolemma</th><td>The outer layer of a Schwann cell, holding its nucleus and cytoplasm; PNS only</td></tr>
+</tbody></table></div>
+<div class="keep"><h3>PNS and CNS myelination compared</h3><p>In the PNS, the myelin is made by Schwann cells. Each Schwann cell wraps one segment of one axon, so a long axon needs a row of Schwann cells along its length, with a node of Ranvier between neighboring cells. In the CNS, the myelin is made by oligodendrocytes. One oligodendrocyte sends processes to several axons and myelinates a segment of each. Oligodendrocytes have no neurolemma.</p></div>
+<p>That difference decides whether a cut axon can regrow. When a PNS axon is cut, the part beyond the cut breaks down. If the cell body is intact, the Schwann cells line up and their neurolemma forms a regeneration tube that guides the regrowing axon back toward its target. In the CNS there is no neurolemma to guide regrowth. Oligodendrocytes also release substances that block regrowth, and astrocytes fill the area with scar tissue. Regeneration in the CNS is very limited.</p>
+<div class="tbl"><table><thead><tr><th scope="col">Feature</th><th scope="col">PNS myelination</th><th scope="col">CNS myelination</th></tr></thead><tbody>
+<tr><th scope="row">Cell that makes the myelin</th><td>Schwann cell</td><td>Oligodendrocyte</td></tr>
+<tr><th scope="row">Axons per glial cell</th><td>One segment of one axon</td><td>Segments of several axons</td></tr>
+<tr><th scope="row">Neurolemma</th><td>Present; the outer layer of the Schwann cell</td><td>Absent</td></tr>
+<tr><th scope="row">Axon regeneration</th><td>Possible if the cell body survives; the neurolemma forms a regeneration tube that guides the axon</td><td>Very limited; no neurolemma, oligodendrocytes block regrowth, and astrocytes form scar tissue</td></tr>
+</tbody></table></div>
+<ul>
+<li><b>Memory tip</b>: Schwann cells serve one axon segment each and leave a neurolemma. Oligodendrocytes reach several axons and leave none. That is why a cut nerve in the arm can regrow and a cut tract in the spinal cord usually cannot.</li>
+<li>If your drawing shows one Schwann cell reaching several axons, you drew an oligodendrocyte.</li>
+<li>Myelination increases from birth to maturity, so an infant's nerve conduction is slower than an adult's.</li>
+</ul>
+<div class="keep"><h3>What this means for patients</h3><ul>
+<li>Mature neurons generally do not divide, so tumors of nervous tissue rarely come from neurons. Most come from the glia, which can still divide. A glioma is a tumor of glial cells, and it is the most common primary malignant brain tumor.</li>
+<li>Myelin matters as much as the axon it wraps. In multiple sclerosis, the immune system destroys myelin around CNS axons, and signals slow down or fail.</li>
+<li>The presence of the neurolemma on Schwann cells, and its absence on oligodendrocytes, is why a cut nerve in the arm can regrow while damage in the brain or spinal cord usually cannot be repaired.</li>
+<li>The cell body keeps the whole neuron alive. The axon depends on the cell body for its proteins, so the part of an axon cut off from its cell body dies. An injury close to the cell body is more likely to kill the whole neuron than an injury far out along the axon.</li>
+</ul></div>
+</section>
+<section class="one" id="worked"><div class="keep"><h2 style="column-span: none;">Worked questions</h2><p class="figref">Eight questions in the style of the lecture exam. Read the answer and the reasons each wrong option is wrong. The wrong options are where the learning is.</p><div class="q">
+<span class="cnum">Question 1 · Competency 173</span>
+<p class="stem">The motor neurons that make the heart beat faster during exercise belong to which division?</p>
+<ol class="opts">
+<li>A. Somatic nervous system</li>
+<li>B. Enteric nervous system</li>
+<li>C. Autonomic nervous system</li>
+<li>D. Sensory division of the PNS</li>
+</ol>
+<p class="ans"><b>Answer: C.</b> The heart is cardiac muscle, and cardiac muscle, smooth muscle, and glands are the effectors of the autonomic nervous system. Speeding the heart during exercise is the job of its sympathetic division.</p>
+<p class="ans"><b>Why the others are wrong</b></p>
+<ul class="why">
+<li><b>A</b> The somatic nervous system controls only skeletal muscle, and it is voluntary. The heart is muscle, but it is cardiac muscle, not skeletal.</li>
+<li><b>B</b> The enteric nervous system is the network of neurons in the wall of the digestive tract. It runs the gut, not the heart.</li>
+<li><b>D</b> The sensory division carries signals toward the CNS. Commands to an effector travel on the motor side.</li>
+</ul>
+</div></div>
+<div class="q">
+<span class="cnum">Question 2 · Competency 173</span>
+<p class="stem">How many pairs of spinal nerves attach to the spinal cord?</p>
+<ol class="opts">
+<li>A. 31</li>
+<li>B. 12</li>
+<li>C. 24</li>
+<li>D. 43</li>
+</ol>
+<p class="ans"><b>Answer: A.</b> There are 31 pairs of spinal nerves attached to the spinal cord and 12 pairs of cranial nerves attached to the brain. Both sets belong to the PNS.</p>
+<p class="ans"><b>Why the others are wrong</b></p>
+<ul class="why">
+<li><b>B</b> Twelve is the number of pairs of cranial nerves, which attach to the brain.</li>
+<li><b>C</b> Twenty-four pairs is not a count from this chapter. The spinal cord gives off 31 pairs.</li>
+<li><b>D</b> Forty-three is the total if you add the 12 cranial pairs and the 31 spinal pairs together. The question asks only about the spinal nerves.</li>
+</ul>
+</div>
+<div class="q">
+<span class="cnum">Question 3 · Competency 174</span>
+<p class="stem">On a slide, the pale cone-shaped region where the cell body narrows into the axon has no Nissl bodies. What is it?</p>
+<ol class="opts">
+<li>A. Dendrite</li>
+<li>B. Synaptic end bulb</li>
+<li>C. Nucleolus</li>
+<li>D. Axon hillock</li>
+</ol>
+<p class="ans"><b>Answer: D.</b> The axon hillock is the cone where the cell body joins the axon. It has no Nissl bodies, so it stains paler than the rest of the cell body, and the impulse begins at the trigger zone where the hillock meets the axon.</p>
+<p class="ans"><b>Why the others are wrong</b></p>
+<ul class="why">
+<li><b>A</b> Dendrites are the short branched processes that receive signals, and they do contain Nissl bodies, so they stain dark like the cell body.</li>
+<li><b>B</b> The synaptic end bulb is the swelling at the tip of an axon terminal, at the far end of the axon, not where the axon begins.</li>
+<li><b>C</b> The nucleolus is the large, dark-staining body inside the nucleus. It is dark, not pale, and it sits in the cell body.</li>
+</ul>
+</div>
+<div class="q">
+<span class="cnum">Question 4 · Competency 174</span>
+<p class="stem">Which list gives the order a signal travels through a neuron?</p>
+<ol class="opts">
+<li>A. Axon, axon hillock, cell body, dendrites, axon terminals</li>
+<li>B. Dendrites, cell body, axon hillock, axon, axon terminals</li>
+<li>C. Cell body, dendrites, axon, axon hillock, axon terminals</li>
+<li>D. Axon terminals, axon, axon hillock, cell body, dendrites</li>
+</ol>
+<p class="ans"><b>Answer: B.</b> Dendrites receive the signal and carry it to the cell body. The impulse starts at the axon hillock, travels down the axon, and reaches the axon terminals, where the synaptic end bulbs pass it to the next cell.</p>
+<p class="ans"><b>Why the others are wrong</b></p>
+<ul class="why">
+<li><b>A</b> This runs the first four parts backward. The axon carries the signal away from the cell body, not into it.</li>
+<li><b>C</b> Dendrites come before the cell body, and the axon hillock comes before the axon, not after it. The hillock is where the cell body narrows into the axon.</li>
+<li><b>D</b> This is the whole path in reverse. The axon terminals are the end of the line, where the signal leaves the neuron.</li>
+</ul>
+</div>
+<div class="q">
+<span class="cnum">Question 5 · Competency 175</span>
+<p class="stem">Where are the synaptic vesicles found at a chemical synapse?</p>
+<ol class="opts">
+<li>A. Inside the synaptic end bulb of the presynaptic neuron</li>
+<li>B. In the synaptic cleft</li>
+<li>C. In the postsynaptic membrane</li>
+<li>D. In the dendrites of the receiving cell</li>
+</ol>
+<p class="ans"><b>Answer: A.</b> Synaptic vesicles are tiny membrane sacs that store neurotransmitter inside the synaptic end bulb. Only the presynaptic side has vesicles, which is why a chemical synapse passes its signal in one direction only.</p>
+<p class="ans"><b>Why the others are wrong</b></p>
+<ul class="why">
+<li><b>B</b> The synaptic cleft is the 20 to 50 nanometer gap between the two cells. Neurotransmitter diffuses across it; the vesicles stay in the end bulb.</li>
+<li><b>C</b> The postsynaptic membrane holds the receptors that the neurotransmitter binds to. It has no vesicles.</li>
+<li><b>D</b> Dendrites are on the receiving side of the most common synapse, the axodendritic synapse. Vesicles belong to the sending axon, not the receiving dendrite.</li>
+</ul>
+</div>
+<div class="q">
+<span class="cnum">Question 6 · Competency 176</span>
+<p class="stem">A neuron with one short process that leaves the cell body and splits like a T, with its cell body in a dorsal root ganglion, is</p>
+<ol class="opts">
+<li>A. multipolar and a motor neuron</li>
+<li>B. bipolar and found in the retina</li>
+<li>C. multipolar and an interneuron</li>
+<li>D. unipolar and a sensory neuron</li>
+</ol>
+<p class="ans"><b>Answer: D.</b> One process that splits into a peripheral branch from a receptor and a central branch into the CNS is the unipolar shape. Most sensory neurons are unipolar, and their cell bodies sit in the dorsal root ganglia and cranial nerve ganglia.</p>
+<p class="ans"><b>Why the others are wrong</b></p>
+<ul class="why">
+<li><b>A</b> Motor neurons are multipolar, with many dendrites and one axon, and their cell bodies sit inside the CNS, for example in the anterior horn of the spinal cord.</li>
+<li><b>B</b> A bipolar neuron has one dendrite and one axon leaving opposite ends of the cell body, two processes, not one. Bipolar neurons are found in the retina, the olfactory epithelium, and the inner ear.</li>
+<li><b>C</b> Interneurons are multipolar and lie entirely within the CNS. A cell body in a ganglion is outside the CNS.</li>
+</ul>
+</div>
+<div class="q">
+<span class="cnum">Question 7 · Competency 177</span>
+<p class="stem">Which glial cell lines the ventricles of the brain and the central canal of the spinal cord and helps produce cerebrospinal fluid?</p>
+<ol class="opts">
+<li>A. Astrocyte</li>
+<li>B. Microglial cell</li>
+<li>C. Ependymal cell</li>
+<li>D. Satellite cell</li>
+</ol>
+<p class="ans"><b>Answer: C.</b> Ependymal cells are cuboidal to columnar cells, many with cilia, that line the ventricles and the central canal. In the choroid plexuses they help produce cerebrospinal fluid, and their cilia help it circulate.</p>
+<p class="ans"><b>Why the others are wrong</b></p>
+<ul class="why">
+<li><b>A</b> Astrocytes are the star-shaped cells that support neurons, help form the blood-brain barrier, and keep the chemical environment stable. They do not line the ventricles.</li>
+<li><b>B</b> Microglia are the small phagocytes of the CNS. They remove microbes and debris.</li>
+<li><b>D</b> Satellite cells are PNS glia. They surround and support the cell bodies of neurons in ganglia.</li>
+</ul>
+</div>
+<div class="q">
+<span class="cnum">Question 8 · Competency 178</span>
+<p class="stem">A nerve in the forearm is cut, but the cell bodies of its neurons survive. Why can these axons regrow when a cut tract in the spinal cord usually cannot?</p>
+<ol class="opts">
+<li>A. PNS axons have no myelin, so nothing blocks their regrowth</li>
+<li>B. The neurolemma of the Schwann cells forms a regeneration tube that guides the axon</li>
+<li>C. Oligodendrocytes in the PNS release substances that promote regrowth</li>
+<li>D. Astrocytes in the PNS clear the path of scar tissue</li>
+</ol>
+<p class="ans"><b>Answer: B.</b> When a PNS axon is cut, the Schwann cells line up and their neurolemma, the outer layer holding the Schwann cell's nucleus and cytoplasm, forms a regeneration tube that guides the regrowing axon back toward its target. Oligodendrocytes have no neurolemma, so the CNS has no such tube.</p>
+<p class="ans"><b>Why the others are wrong</b></p>
+<ul class="why">
+<li><b>A</b> Many PNS axons are myelinated, by Schwann cells. Myelin itself is not what blocks regrowth; the missing guide is the problem in the CNS.</li>
+<li><b>C</b> Oligodendrocytes are CNS glia, not PNS glia, and they release substances that block regrowth rather than promote it.</li>
+<li><b>D</b> Astrocytes are CNS glia, and they work against regrowth by filling the damaged area with scar tissue. They are not in the PNS.</li>
+</ul>
+</div>
+</section>
+</div></div>
+</main><script>/* iframe height sender for Canvas and Kajabi embeds */(function(){var ID="bio004-notes-bio004-m5-nervous-tissue";function send(){var h=Math.max(document.body.scrollHeight,document.documentElement.scrollHeight);try{window.parent.postMessage({id:ID,type:"resize",height:h},"*")}catch(e){}}window.addEventListener("load",send);window.addEventListener("resize",send);if("ResizeObserver" in window)new ResizeObserver(send).observe(document.body);send();})();</script></body></html>

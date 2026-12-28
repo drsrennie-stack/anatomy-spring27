@@ -202,7 +202,7 @@ footer{margin-top:56px;border-top:1px solid var(--rule);padding-top:16px;font-si
       + M('Note sheets', function(n){ return 'SP:packets/BIO004-Unit'+n+'-Note-Sheet-Packet.pdf'; }, 1, UNIT, 'U', 'unit')
       + M('Lab packets', function(n){ return 'SP:lab-packets/BIO004-Practical-'+ROM[n-1]+'-Lab-Packet.pdf'; }, 1, PRAC, 'P', 'practical')
       + M('Lecture sheets', function(n){ return 'lecture-sheets.html?m='+n; }))
-  + Q(6,'t', 'Need', 'Help with something?', 'Office hours are listed in your syllabus. Open lab and tutoring are below.',
+  + Q(6,'t', 'Need', 'Help with something?', 'Office hours: Tuesday 10:00 to 11:00 am, Wednesday 12:00 to 2:00 pm, Thursday 11:00 am to 12:00 pm, in the conference room across from Room 1127. Also by appointment. Open lab and tutoring are below.',
       A('mailto:srennie@solano.edu','Email Dr. Rennie') + A('study-session-signup.html','Study With Me')
       + A('virtual-office.html','Virtual Office') + A('https://solano.edu/centers/astc/index.php','Free tutoring',false,true));
 

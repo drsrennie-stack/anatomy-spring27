@@ -55,7 +55,7 @@
 
 window.BIO004_DRAW = [
   { id:"m1-intro-d1", code:"M1-1", week:1, module:"m1", packet:"intro",
-    worksheet:"m1-intro-worksheet.html", firstTaught:"2026-08-17",
+    worksheet:"m1-intro-worksheet.html", firstTaught:"2027-01-20",
     name:"Anatomical position, with the planes on it",
     brainDump:"Two minutes. Anatomical position and every plane you can name, with what each one separates.",
     standard:"Draw a full figure in anatomical position. Mark the five features that define it: feet flat, arms at the sides, palms forward, head and eyes forward, body erect. Then cut the same figure with the sagittal, frontal, and transverse planes. Label each, and write the two portions each one creates.",
@@ -81,7 +81,7 @@ window.BIO004_DRAW = [
       "Annotated: right and left are always the patient's right and left"
     ]},
   { id:"m1-intro-d2", code:"M1-2", week:1, module:"m1", packet:"intro",
-    worksheet:"m1-intro-worksheet.html", firstTaught:"2026-08-17",
+    worksheet:"m1-intro-worksheet.html", firstTaught:"2027-01-20",
     name:"The cavities, lateral view",
     brainDump:"Two minutes. Every cavity, what is in it, and what separates it from the one next door.",
     standard:"Draw the body in profile. Outline the dorsal cavity and the ventral cavity, then subdivide each. Shade the thoracic and abdominopelvic cavities differently and draw the diaphragm between them. Put the mediastinum in, and shade the retroperitoneal space behind the peritoneum.",
@@ -106,7 +106,7 @@ window.BIO004_DRAW = [
       "Annotated: retroperitoneal structures listed with SAD PUCKER"
     ]},
   { id:"m1-intro-d3", code:"M1-3", week:1, module:"m1", packet:"intro",
-    worksheet:"m1-intro-worksheet.html", firstTaught:"2026-08-17",
+    worksheet:"m1-intro-worksheet.html", firstTaught:"2027-01-20",
     name:"Serous membrane, the fist and the balloon",
     brainDump:"One minute. Parietal, visceral, cavity, fluid. What each one touches.",
     standard:"Push a fist into a partly inflated balloon and draw that. The layer against your fist is visceral, the outer layer is parietal, the space between holds the fluid. Label all four. Then draw what happens to the space when it fills with air, and when it fills with fluid.",
@@ -131,7 +131,7 @@ window.BIO004_DRAW = [
       "Annotated: the same two layer plan builds the pericardium, the pleura, and the peritoneum"
     ]},
   { id:"m1-cell-d1", code:"M1-4", week:1, module:"m1", packet:"cell",
-    worksheet:"m1-cell-worksheet.html", firstTaught:"2026-08-19",
+    worksheet:"m1-cell-worksheet.html", firstTaught:"2027-01-25",
     name:"The generalized cell, labelled",
     brainDump:"Two minutes. Every organelle you can name and one job for each.",
     standard:"Draw one cell large enough to label. Include the plasma membrane, nucleus with nucleolus, rough and smooth ER, Golgi, mitochondria, lysosomes, peroxisomes, ribosomes, cytoskeleton, centrioles. Label every one. Do not draw a diagram you have seen, draw the one you remember.",
@@ -157,7 +157,7 @@ window.BIO004_DRAW = [
       "Every organelle labelled by name"
     ]},
   { id:"m1-cell-d2", code:"M1-5", week:1, module:"m1", packet:"cell",
-    worksheet:"m1-cell-worksheet.html", firstTaught:"2026-08-19",
+    worksheet:"m1-cell-worksheet.html", firstTaught:"2027-01-25",
     name:"The plasma membrane, close up",
     brainDump:"One minute. Every component of the membrane and where it sits.",
     standard:"Draw a section of bilayer wide enough to show detail. Mark the hydrophilic heads and hydrophobic tails and which way each faces. Add an integral protein spanning the layer, a peripheral protein on the surface, cholesterol between the tails, and a glycoprotein with its sugar chain facing out. Label which side is extracellular.",
@@ -180,7 +180,7 @@ window.BIO004_DRAW = [
       "Annotated: lipid soluble molecules cross the hydrophobic core, charged ions need a transport protein"
     ]},
   { id:"m1-cell-d3", code:"M1-6", week:1, module:"m1", packet:"cell",
-    worksheet:"m1-cell-worksheet.html", firstTaught:"2026-08-19",
+    worksheet:"m1-cell-worksheet.html", firstTaught:"2027-01-25",
     name:"Trace the pathway on your cell",
     brainDump:"One minute. The route a secreted protein takes, in order.",
     standard:"Go back to your first drawing. In a second color, draw the route a secreted protein takes from the gene to the outside of the cell. Number each step. Mark where the protein is made, where it is modified, and how it moves between stations.",
@@ -203,7 +203,7 @@ window.BIO004_DRAW = [
       "Annotated: bound ribosomes make proteins for secretion, free ribosomes make proteins for use inside the cell"
     ]},
   { id:"m1-tissues-d1", code:"M1-7", week:2, module:"m1", packet:"tissues",
-    worksheet:"m1-tissues-worksheet.html", firstTaught:"2026-08-26",
+    worksheet:"m1-tissues-worksheet.html", firstTaught:"2027-01-27",
     name:"The eight epithelia, thumbnails",
     brainDump:"Two minutes. Every epithelium you can name, with its shape.",
     standard:"Divide the box into eight small frames. Sketch each epithelium as it looks on a slide: the basement membrane as a line, the cells above it in the right shape and number of layers. Add cilia, microvilli, goblet cells, and keratin where they belong. Label each and write one location under it. Small and fast, not beautiful.",
@@ -227,7 +227,7 @@ window.BIO004_DRAW = [
       "Annotated: each name written layers first, then the shape of the cells at the free surface"
     ]},
   { id:"m1-tissues-d2", code:"M1-8", week:2, module:"m1", packet:"tissues",
-    worksheet:"m1-tissues-worksheet.html", firstTaught:"2026-08-26",
+    worksheet:"m1-tissues-worksheet.html", firstTaught:"2027-01-27",
     name:"The five junctions on two cells",
     brainDump:"One minute. The five junctions and what each one attaches to.",
     standard:"Draw two adjacent cells sitting on a basement membrane. Put all five junctions on them in the right places: tight junction near the apex, adherens belt below it, desmosomes between the cells, hemidesmosomes at the basement membrane, gap junctions as channels. Label the protein at each.",
@@ -251,7 +251,7 @@ window.BIO004_DRAW = [
       "Annotated: desmosomes connect cell to cell, hemidesmosomes connect cell to basement membrane"
     ]},
   { id:"m1-tissues-d3", code:"M1-9", week:2, module:"m1", packet:"tissues",
-    worksheet:"m1-tissues-worksheet.html", firstTaught:"2026-08-26",
+    worksheet:"m1-tissues-worksheet.html", firstTaught:"2027-01-27",
     name:"A connective tissue field",
     brainDump:"One minute. Every fiber and every cell type you can name.",
     standard:"Draw a field of loose areolar tissue. Show collagen fibers as thick wavy bundles, elastic fibers as thin branching threads, and ground substance as the space between. Add a fibroblast, a macrophage, a mast cell, an adipocyte, and a plasma cell, and label each. Then in a second color, redraw the same field as dense regular tissue and say what changed.",
@@ -276,7 +276,7 @@ window.BIO004_DRAW = [
       "Annotated: areolar tissue is highly vascular, dense regular tissue such as tendon is nearly avascular"
     ]},
   { id:"m1-integumentary-d1", code:"M1-10", week:3, module:"m1", packet:"integumentary",
-    worksheet:"m1-integumentary-worksheet.html", firstTaught:"2026-09-02",
+    worksheet:"m1-integumentary-worksheet.html", firstTaught:"2027-02-03",
     name:"The skin in cross section",
     brainDump:"Two minutes. Every layer and every structure in the skin.",
     standard:"Draw the full thickness: epidermis, dermis with papillary and reticular regions, and hypodermis. Add a hair follicle running down, a sebaceous gland on it, an arrector pili muscle, an eccrine gland with its duct reaching the surface, dermal papillae with capillary loops and Meissner corpuscles, and a lamellated corpuscle in the hypodermis. Label everything.",
@@ -302,7 +302,7 @@ window.BIO004_DRAW = [
       "Annotated: the epidermis is avascular and is supplied by diffusion from the dermis"
     ]},
   { id:"m1-integumentary-d2", code:"M1-11", week:3, module:"m1", packet:"integumentary",
-    worksheet:"m1-integumentary-worksheet.html", firstTaught:"2026-09-02",
+    worksheet:"m1-integumentary-worksheet.html", firstTaught:"2027-02-03",
     name:"The five strata, cell by cell",
     brainDump:"One minute. The strata in order and what changes between them.",
     standard:"Zoom in on the epidermis alone. Draw the five strata stacked, with the cells changing shape as they rise: cuboidal and dividing at the base, spiny in the middle, granular above, clear, then flat dead squames at the top. Mark where the nucleus disappears and where lamellar granules release their sealant. Mark which layer is missing in thin skin.",
@@ -329,7 +329,7 @@ window.BIO004_DRAW = [
       "Annotated: the order deep to superficial, Baby Screams Grandpa Loves Coffee"
     ]},
   { id:"m1-integumentary-d3", code:"M1-12", week:3, module:"m1", packet:"integumentary",
-    worksheet:"m1-integumentary-worksheet.html", firstTaught:"2026-09-02",
+    worksheet:"m1-integumentary-worksheet.html", firstTaught:"2027-02-03",
     name:"Hair follicle and bulb",
     brainDump:"One minute. The parts of a hair and everything attached to the follicle.",
     standard:"Draw one follicle from the surface down to the bulb. Show the shaft above the skin and the root below, the three concentric layers, the external and internal root sheaths, the dermal root sheath, and at the base the bulb with the papilla and the matrix. Attach the sebaceous gland, the arrector pili, and the hair root plexus.",
@@ -355,7 +355,7 @@ window.BIO004_DRAW = [
       "Annotated: everything above the matrix is dead keratinized cells, which is why cutting the shaft does not change growth"
     ]},
   { id:"m2-bone-d1", code:"M2-1", week:4, module:"m2", packet:"bone",
-    worksheet:"m2-bone-worksheet.html", firstTaught:"2026-09-10",
+    worksheet:"m2-bone-worksheet.html", firstTaught:"2027-02-08",
     name:"A long bone, sectioned",
     brainDump:"Two minutes. Every part of a long bone, and which kind of bone tissue is where.",
     standard:"Draw a long bone cut down its length so the inside shows. Mark diaphysis, both epiphyses, metaphysis, medullary cavity, and where compact and spongy bone each sit. Add periosteum, endosteum, articular cartilage, the epiphyseal line, and label red and yellow marrow where each belongs.",
@@ -380,7 +380,7 @@ window.BIO004_DRAW = [
       "Annotated: red marrow is the site of blood cell formation and yellow marrow is stored fat"
     ]},
   { id:"m2-bone-d2", code:"M2-2", week:4, module:"m2", packet:"bone",
-    worksheet:"m2-bone-worksheet.html", firstTaught:"2026-09-10",
+    worksheet:"m2-bone-worksheet.html", firstTaught:"2027-02-08",
     name:"The osteon, in cross section",
     brainDump:"One minute. Every structure in compact bone and how a deep osteocyte gets fed.",
     standard:"Draw one osteon large. Central canal in the middle, concentric lamellae as rings, lacunae between the rings with an osteocyte in each, and canaliculi as fine lines linking them. Add a perforating canal crossing to a neighbouring osteon, and squeeze interstitial lamellae into the gaps between osteons.",
@@ -404,7 +404,7 @@ window.BIO004_DRAW = [
       "Annotated: the osteon is the Haversian system, the structural unit of compact bone"
     ]},
   { id:"m2-bone-d3", code:"M2-3", week:4, module:"m2", packet:"bone",
-    worksheet:"m2-bone-worksheet.html", firstTaught:"2026-09-10",
+    worksheet:"m2-bone-worksheet.html", firstTaught:"2027-02-08",
     name:"The growth plate, zone by zone",
     brainDump:"One minute. The five zones in order and what happens in each.",
     standard:"Draw a strip of growth plate with the epiphysis at the top and the diaphysis at the bottom. Divide it into five bands. Draw the chondrocytes changing as they descend: resting, then stacked in columns, then swollen, then a calcifying matrix, then bone. Label each zone.",
@@ -429,7 +429,7 @@ window.BIO004_DRAW = [
       "Annotated: the plate is cartilage, so it shows as a gap on a child's X-ray"
     ]},
   { id:"m2-axial-d1", code:"M2-4", week:5, module:"m2", packet:"axial",
-    worksheet:"m2-axial-worksheet.html", firstTaught:"2026-09-15",
+    worksheet:"m2-axial-worksheet.html", firstTaught:"2027-02-24",
     name:"The skull, lateral view",
     brainDump:"Two minutes. Every bone you can name on the side of the skull, and the sutures between them.",
     standard:"Draw the skull in profile large enough to label. Outline each bone visible from the side and shade them differently: frontal, parietal, temporal, occipital, sphenoid, zygomatic, maxilla, nasal, lacrimal, mandible. Draw the four major sutures. Mark the pterion where four bones meet, the mastoid and styloid processes, the external acoustic meatus, and the zygomatic arch.",
@@ -456,7 +456,7 @@ window.BIO004_DRAW = [
       "Styloid process, the slender spike below the ear"
     ]},
   { id:"m2-axial-d2", code:"M2-5", week:5, module:"m2", packet:"axial",
-    worksheet:"m2-axial-worksheet.html", firstTaught:"2026-09-15",
+    worksheet:"m2-axial-worksheet.html", firstTaught:"2027-02-22",
     name:"A typical vertebra, from above",
     brainDump:"One minute. Every part of a vertebra, and which region it belongs to.",
     standard:"Draw one vertebra looking down on it. Body at the front, then the pedicles, laminae, and the arch closing behind, with the vertebral foramen in the middle. Add the spinous process pointing back and the transverse processes to the sides, then the superior articular processes. Now redraw it twice more in a second color, once as cervical with transverse foramina and once as thoracic with costal facets.",
@@ -482,7 +482,7 @@ window.BIO004_DRAW = [
       "Annotated: the costal facets are where the ribs articulate"
     ]},
   { id:"m2-axial-d3", code:"M2-6", week:5, module:"m2", packet:"axial",
-    worksheet:"m2-axial-worksheet.html", firstTaught:"2026-09-15",
+    worksheet:"m2-axial-worksheet.html", firstTaught:"2027-02-22",
     name:"The thoracic cage",
     brainDump:"One minute. The ribs, how they attach, and the parts of the sternum.",
     standard:"Draw the cage from the front. Sternum in three parts with the jugular notch, sternal angle, and xiphoid process labelled. Draw the twelve rib pairs and their costal cartilages, then bracket them: true, false, and floating. Mark the sternal angle at the level of the second rib.",
@@ -509,7 +509,7 @@ window.BIO004_DRAW = [
       "Annotated: rib counting starts from the sternal angle at the second rib"
     ]},
   { id:"m2-appendicular-d1", code:"M2-7", week:6, module:"m2", packet:"appendicular",
-    worksheet:"m2-appendicular-worksheet.html", firstTaught:"2026-09-22",
+    worksheet:"m2-appendicular-worksheet.html", firstTaught:"2027-02-10",
     name:"The humerus, both views",
     brainDump:"Two minutes. Every marking on the humerus, proximal and distal.",
     standard:"Draw the humerus twice, anterior and posterior. On the anterior view mark head, anatomical and surgical necks, greater and lesser tubercles, intertubercular sulcus, deltoid tuberosity, capitulum, trochlea, and both epicondyles. On the posterior view add the olecranon fossa and the radial groove, and mark where the radial nerve runs.",
@@ -534,7 +534,7 @@ window.BIO004_DRAW = [
       "Annotated: the capitulum meets the radius and the trochlea meets the ulna"
     ]},
   { id:"m2-appendicular-d2", code:"M2-8", week:6, module:"m2", packet:"appendicular",
-    worksheet:"m2-appendicular-worksheet.html", firstTaught:"2026-09-22",
+    worksheet:"m2-appendicular-worksheet.html", firstTaught:"2027-02-10",
     name:"The forearm in supination and pronation",
     brainDump:"One minute. Radius and ulna, which is which, and what moves.",
     standard:"Draw the two bones side by side in supination, palm forward, and label radius lateral and ulna medial. Then draw them again in pronation with the radius crossed over the ulna. Mark the proximal and distal radioulnar joints and the interosseous membrane in both.",
@@ -557,7 +557,7 @@ window.BIO004_DRAW = [
       "Annotated: the radioulnar joints are pivot joints, uniaxial for rotation"
     ]},
   { id:"m2-appendicular-d3", code:"M2-9", week:6, module:"m2", packet:"appendicular",
-    worksheet:"m2-appendicular-worksheet.html", firstTaught:"2026-09-22",
+    worksheet:"m2-appendicular-worksheet.html", firstTaught:"2027-02-17",
     name:"The coxal bone and the knee",
     brainDump:"One minute. The three fused bones, then the ligaments of the knee.",
     standard:"Draw the coxal bone from the side, shading ilium, ischium, and pubis differently, and mark the acetabulum where all three meet plus the obturator foramen. Then draw the knee from the front with the patella removed: femoral condyles, tibial plateau, both menisci, both cruciate ligaments crossing, and both collateral ligaments.",
@@ -584,7 +584,7 @@ window.BIO004_DRAW = [
       "Annotated: the unhappy triad is the tibial collateral ligament, the medial meniscus, and the anterior cruciate ligament, torn by a lateral blow to a planted knee"
     ]},
   { id:"m2-joints-d1", code:"M2-10", week:6, module:"m2", packet:"joints",
-    worksheet:"m2-joints-worksheet.html", firstTaught:"2026-09-24",
+    worksheet:"m2-joints-worksheet.html", firstTaught:"2027-02-17",
     name:"A synovial joint, sectioned",
     brainDump:"Two minutes. Every structure inside a synovial joint and what each one does.",
     standard:"Draw two bone ends meeting, with a gap between them. Cap each with articular cartilage. Draw the capsule wrapping the joint, with the fibrous membrane outside and the synovial membrane inside, and fill the cavity with synovial fluid. Add a meniscus between the surfaces, a fat pad, and a bursa outside the capsule. Label all of it.",
@@ -609,7 +609,7 @@ window.BIO004_DRAW = [
       "Annotated: the four jobs of synovial fluid, lubrication, nourishment of the articular cartilage, defense, and the warm-up effect"
     ]},
   { id:"m2-joints-d2", code:"M2-11", week:6, module:"m2", packet:"joints",
-    worksheet:"m2-joints-worksheet.html", firstTaught:"2026-09-24",
+    worksheet:"m2-joints-worksheet.html", firstTaught:"2027-02-17",
     name:"The knee, anterior and from above",
     brainDump:"Two minutes. Every ligament and both menisci.",
     standard:"Draw the knee from the front with the patella lifted away: femoral condyles, tibial plateau, both collateral ligaments outside, both cruciates crossing inside. Then draw the tibial plateau from above and put the C-shaped medial meniscus and the O-shaped lateral meniscus in place. Mark the three structures of the unhappy triad.",
@@ -636,7 +636,7 @@ window.BIO004_DRAW = [
       "Annotated: the posterior cruciate ligament stops the tibia sliding backward"
     ]},
   { id:"m2-joints-d3", code:"M2-12", week:6, module:"m2", packet:"joints",
-    worksheet:"m2-joints-worksheet.html", firstTaught:"2026-09-24",
+    worksheet:"m2-joints-worksheet.html", firstTaught:"2027-02-17",
     name:"The shoulder, and why it dislocates",
     brainDump:"One minute. The glenohumeral joint and what actually holds it together.",
     standard:"Draw the humeral head against the glenoid cavity and mark how much larger the head is than the socket. Add the glenoid labrum deepening the rim, the loose capsule, and the coracohumeral and glenohumeral ligaments. Then draw the four rotator cuff muscles gripping the head, and label them.",
@@ -660,7 +660,7 @@ window.BIO004_DRAW = [
       "Annotated: the glenohumeral joint is a ball-and-socket joint, the most freely movable joint in the body"
     ]},
   { id:"m3-heart-d1", code:"M3-1", week:7, module:"m3", packet:"heart",
-    worksheet:"m3-heart-worksheet.html", firstTaught:"2026-10-01",
+    worksheet:"m3-heart-worksheet.html", firstTaught:"2027-03-03",
     name:"The heart, frontal section, with flow arrows",
     brainDump:"Two minutes. Every chamber, valve, and great vessel, and the direction blood moves.",
     standard:"Draw the heart cut front to back so all four chambers show. Add the interatrial and interventricular septa, all four valves in position, chordae tendineae and papillary muscles in both ventricles, and the five great vessels attached where they belong. Now draw arrows through the whole path and shade oxygen-poor and oxygen-rich blood differently.",
@@ -687,7 +687,7 @@ window.BIO004_DRAW = [
       "Arrows showing the order: pulmonary veins to left atrium to mitral valve to left ventricle to aortic valve to aorta, shaded as oxygen-rich blood"
     ]},
   { id:"m3-heart-d2", code:"M3-2", week:7, module:"m3", packet:"heart",
-    worksheet:"m3-heart-worksheet.html", firstTaught:"2026-10-01",
+    worksheet:"m3-heart-worksheet.html", firstTaught:"2027-03-03",
     name:"The conduction system on a heart outline",
     brainDump:"One minute. Every component in order, and where each one sits.",
     standard:"Draw a plain heart outline. Mark the SA node in the right atrial wall near the superior vena cava, the AV node in the atrial floor, the AV bundle in the interventricular septum, both bundle branches, and the Purkinje fibers spreading through the ventricle walls. Draw the fibrous skeleton as a band between atria and ventricles and mark the one place the signal can cross.",
@@ -711,7 +711,7 @@ window.BIO004_DRAW = [
       "Arrows showing the order: AV bundle to bundle branches to Purkinje fibers"
     ]},
   { id:"m3-heart-d3", code:"M3-3", week:7, module:"m3", packet:"heart",
-    worksheet:"m3-heart-worksheet.html", firstTaught:"2026-10-01",
+    worksheet:"m3-heart-worksheet.html", firstTaught:"2027-03-03",
     name:"An ECG tracing lined up with the pathway",
     brainDump:"One minute. The three deflections and the conduction event behind each.",
     standard:"Draw one heartbeat of an ECG: P wave, QRS complex, T wave. Under each deflection write the conduction event that produces it and the chamber action that follows. Then draw a second tracing in a different color with the P waves marching independently of the QRS complexes, and label what that is.",
@@ -734,7 +734,7 @@ window.BIO004_DRAW = [
       "Second tracing labelled as heart block, the atria and ventricles beating out of step"
     ]},
   { id:"m3-muscle-d1", code:"M3-4", week:8, module:"m3", packet:"muscle",
-    worksheet:"m3-muscle-worksheet.html", firstTaught:"2026-10-06",
+    worksheet:"m3-muscle-worksheet.html", firstTaught:"2027-02-22",
     name:"A sarcomere, fully labelled",
     brainDump:"Two minutes. Every band, line, and zone, and which filament sits where.",
     standard:"Draw one sarcomere large, Z disc to Z disc. Lay in the thick filaments anchored at the M line and the thin filaments anchored at both Z discs. Now shade and label the A band, both I bands, the H zone, the M line, and the zone of overlap. Add titin running Z disc to M line.",
@@ -754,7 +754,7 @@ window.BIO004_DRAW = [
       "Annotated: titin anchors the thick filament and keeps the sarcomere from overstretching"
     ]},
   { id:"m3-muscle-d2", code:"M3-5", week:8, module:"m3", packet:"muscle",
-    worksheet:"m3-muscle-worksheet.html", firstTaught:"2026-10-06",
+    worksheet:"m3-muscle-worksheet.html", firstTaught:"2027-02-22",
     name:"A muscle in cross section, from sheath to fiber",
     brainDump:"One minute. The three sheaths, what each wraps, and how they reach the tendon.",
     standard:"Draw a muscle cut across. Outline the whole muscle with the epimysium, divide the inside into fascicles each ringed by perimysium, and draw a handful of fibers inside one fascicle each ringed by endomysium. Then draw the muscle from the side and show all three sheaths merging into the tendon at the end.",
@@ -776,7 +776,7 @@ window.BIO004_DRAW = [
       "Annotated: the pull of every fiber is carried through the sheaths and the tendon to the bone"
     ]},
   { id:"m3-muscle-d3", code:"M3-6", week:8, module:"m3", packet:"muscle",
-    worksheet:"m3-muscle-worksheet.html", firstTaught:"2026-10-06",
+    worksheet:"m3-muscle-worksheet.html", firstTaught:"2027-03-15",
     name:"The posterior shoulder and back, in layers, lab prep",
     brainDump:"Two minutes. Every superficial back muscle and the rotator cuff underneath.",
     standard:"Draw the back of the trunk and scapula. Lay in trapezius and latissimus dorsi as the superficial layer on the left half. On the right half draw them peeled away to show levator scapulae, both rhomboids, and the rotator cuff on the scapula. Mark the origin and insertion of each with a dot and a line.",
@@ -801,7 +801,7 @@ window.BIO004_DRAW = [
       "Supraspinatus, infraspinatus, and teres minor inserting on the greater tubercle, subscapularis on the lesser tubercle"
     ]},
   { id:"m3-vessels-blood-d1", code:"M3-7", week:9, module:"m3", packet:"vessels-blood",
-    worksheet:"m3-vessels-blood-worksheet.html", firstTaught:"2026-10-14",
+    worksheet:"m3-vessels-blood-worksheet.html", firstTaught:"2027-03-15",
     name:"An artery and a vein, side by side in cross section",
     brainDump:"One minute. All three tunics in each, and every difference between them.",
     standard:"Draw the two vessels beside each other, cut across. Label all three tunics in each, and draw the internal and external elastic laminae where they belong. Make the artery wall thick with a round lumen and the vein wall thin with a wide, collapsed lumen. Add a valve to the vein and vasa vasorum to the externa of both.",
@@ -827,7 +827,7 @@ window.BIO004_DRAW = [
       "Annotated: tunica externa is mostly collagen fibers, with nerves and small vessels"
     ]},
   { id:"m3-vessels-blood-d2", code:"M3-8", week:9, module:"m3", packet:"vessels-blood",
-    worksheet:"m3-vessels-blood-worksheet.html", firstTaught:"2026-10-14",
+    worksheet:"m3-vessels-blood-worksheet.html", firstTaught:"2027-03-08",
     name:"The fetal circulation, with the three shunts",
     brainDump:"Two minutes. Every fetal vessel and where each detour goes.",
     standard:"Draw a simple fetus with the heart, liver, and lungs marked, and the placenta beside it. Draw the umbilical vein in, the ductus venosus past the liver, the foramen ovale between the atria, the ductus arteriosus between the pulmonary trunk and the aorta, and the two umbilical arteries out. Arrow the whole route. Then in a second color write the adult remnant beside each shunt.",
@@ -854,7 +854,7 @@ window.BIO004_DRAW = [
       "Annotated in a second color: umbilical arteries become the medial umbilical ligaments"
     ]},
   { id:"m3-vessels-blood-d3", code:"M3-9", week:9, module:"m3", packet:"vessels-blood",
-    worksheet:"m3-vessels-blood-worksheet.html", firstTaught:"2026-10-14",
+    worksheet:"m3-vessels-blood-worksheet.html", firstTaught:"2027-03-01",
     name:"A blood smear",
     brainDump:"One minute. Every formed element, drawn as it looks under the microscope.",
     standard:"Draw a field of a blood smear. Fill most of it with biconcave erythrocytes, showing the pale center. Add one of each leukocyte, drawn by its nucleus: multi-lobed neutrophil, bilobed eosinophil, granule-obscured basophil, round-nucleus lymphocyte, kidney-shaped monocyte. Scatter platelets between them. Label each and note its relative number.",
@@ -879,7 +879,7 @@ window.BIO004_DRAW = [
       "Annotated: leukocytes from most to least numerous, neutrophils, lymphocytes, monocytes, eosinophils, basophils"
     ]},
   { id:"m3-limb-vessels-d1", code:"M3-10", week:10, module:"m3", packet:"limb-vessels",
-    worksheet:"m3-limb-vessels-worksheet.html", firstTaught:"2026-10-19",
+    worksheet:"m3-limb-vessels-worksheet.html", firstTaught:"2027-03-08",
     name:"The arterial tree of the upper limb",
     brainDump:"Two minutes. Every named artery from the arch to the hand, in order.",
     standard:"Draw the trunk outline and one arm. Start at the aortic arch and draw all three branches, correctly asymmetrical. Follow the right side out: subclavian, axillary, brachial, then radial and ulnar, then both palmar arches. Mark the first rib, the lower border of teres major, and the cubital fossa as the three landmarks where names change. Add the deep brachial artery in the radial groove.",
@@ -906,7 +906,7 @@ window.BIO004_DRAW = [
       "Deep brachial artery branching from the brachial artery and running in the radial groove"
     ]},
   { id:"m3-limb-vessels-d2", code:"M3-11", week:10, module:"m3", packet:"limb-vessels",
-    worksheet:"m3-limb-vessels-worksheet.html", firstTaught:"2026-10-19",
+    worksheet:"m3-limb-vessels-worksheet.html", firstTaught:"2027-03-22",
     name:"The brachial plexus, roots to branches",
     brainDump:"Two minutes. All five levels and the five terminal nerves.",
     standard:"Draw C5 through T1 as five lines on the left. Merge them into three trunks, split each trunk into two divisions, gather the divisions into three cords, and bring the cords to the five terminal nerves. Label every level. Then draw the axillary artery through the middle and show why the cords are named lateral, posterior, and medial.",
@@ -931,7 +931,7 @@ window.BIO004_DRAW = [
       "Cords drawn in the positions they are named for, lateral, posterior, and medial to the axillary artery"
     ]},
   { id:"m3-limb-vessels-d3", code:"M3-12", week:10, module:"m3", packet:"limb-vessels",
-    worksheet:"m3-limb-vessels-worksheet.html", firstTaught:"2026-10-19",
+    worksheet:"m3-limb-vessels-worksheet.html", firstTaught:"2027-03-08",
     name:"A cross section of the arm",
     brainDump:"One minute. Both compartments, with their vessels and nerves in place.",
     standard:"Draw the arm cut across at mid-shaft. Put the humerus in the middle and divide the surrounding tissue into anterior and posterior compartments with the intermuscular septa. Fill in the muscles of each. Then place the brachial artery and median nerve in the anterior compartment and the radial nerve with the deep brachial artery in the radial groove against the bone.",
@@ -955,7 +955,7 @@ window.BIO004_DRAW = [
       "Annotated: the anterior compartment flexes the elbow and the posterior compartment extends it"
     ]},
   { id:"m4-resp-d1", code:"M4-1", week:11, module:"m4", packet:"resp",
-    worksheet:"m4-resp-worksheet.html", firstTaught:"2026-10-26",
+    worksheet:"m4-resp-worksheet.html", firstTaught:"2027-03-24",
     name:"The lungs, the pleurae, and the bronchial tree",
     brainDump:"Two minutes. Both lungs with every lobe and fissure, the tree inside them, and the membranes around them.",
     standard:"Draw the trachea with its C-shaped cartilage rings and the carina below. Branch into both main bronchi and make the right one visibly wider and more vertical, then continue into lobar and segmental bronchi. Outline both lungs around the tree: three lobes and two fissures on the right, two lobes, one fissure, a cardiac notch, and the lingula on the left. Mark the apex, base, and hilum on each, then draw the parietal pleura against the chest wall, the visceral pleura on the lung surface, and the pleural cavity between them.",
@@ -982,7 +982,7 @@ window.BIO004_DRAW = [
       "Pleural cavity labelled as the space between the two pleurae"
     ]},
   { id:"m4-resp-d2", code:"M4-2", week:11, module:"m4", packet:"resp",
-    worksheet:"m4-resp-worksheet.html", firstTaught:"2026-10-26",
+    worksheet:"m4-resp-worksheet.html", firstTaught:"2027-03-24",
     name:"An alveolus and the respiratory membrane",
     brainDump:"One minute. Every cell of the alveolar wall and the three layers a gas crosses.",
     standard:"Draw one alveolar sac with several alveoli opening into it, at large scale. Line the wall with flat type I cells, add a few cuboidal type II cells, and put an alveolar macrophage on the surface. Wrap a pulmonary capillary against the outside, then enlarge the point where the two touch and label the alveolar epithelium, the fused basement membranes, and the capillary endothelium.",
@@ -1006,7 +1006,7 @@ window.BIO004_DRAW = [
       "Respiratory membrane labelled as the whole three-layer barrier between alveolar air and blood"
     ]},
   { id:"m4-resp-d3", code:"M4-3", week:11, module:"m4", packet:"resp",
-    worksheet:"m4-resp-worksheet.html", firstTaught:"2026-10-26",
+    worksheet:"m4-resp-worksheet.html", firstTaught:"2027-03-17",
     name:"The lymphatic system, and a node in section",
     brainDump:"Two minutes. Where the lymph goes, which duct drains what, and what happens inside a node.",
     standard:"Draw a body outline. Shade the upper right quadrant one way and the rest of the body another, then draw the right lymphatic duct draining the shaded quadrant and the thoracic duct draining everything else, both emptying where the subclavian and internal jugular veins meet. Add the cisterna chyli at the start of the thoracic duct and mark the cervical, axillary, and inguinal clusters. Beside the outline draw one node cut open, with its capsule, cortex, medulla, several afferent vessels, and one efferent vessel at the hilum.",
@@ -1033,7 +1033,7 @@ window.BIO004_DRAW = [
       "Arrows showing the order: afferent vessels to node to efferent vessel to duct to subclavian vein"
     ]},
   { id:"m4-resp-d4", code:"M4-16", week:11, module:"m4", packet:"resp",
-    worksheet:"m4-resp-worksheet.html", firstTaught:"2026-10-26",
+    worksheet:"m4-resp-worksheet.html", firstTaught:"2027-03-22",
     name:"The upper respiratory tract, in sagittal section",
     brainDump:"Two minutes. Everything air passes through before the larynx.",
     standard:"Draw a head cut down the midline. Draw the nasal cavity with all three conchae and the meatus under each, the septum, the vestibule, the hard and soft palate, and the choanae. Mark the frontal and sphenoid sinuses. Then divide the pharynx into its three regions with lines, label each, and mark the epiglottis at the bottom.",
@@ -1059,7 +1059,7 @@ window.BIO004_DRAW = [
       "Epiglottis marked at the bottom"
     ]},
   { id:"m4-urinary-d1", code:"M4-4", week:11, module:"m4", packet:"urinary",
-    worksheet:"m4-urinary-worksheet.html", firstTaught:"2026-10-28",
+    worksheet:"m4-urinary-worksheet.html", firstTaught:"2027-04-21",
     name:"The kidney in frontal section, with its vessels",
     brainDump:"Two minutes. Every region, every collecting space, and the arterial chain running through them.",
     standard:"Draw a kidney cut front to back, hilum on the medial side. Lay in the cortex, the medulla with several pyramids, the renal columns between them, and the papilla at the tip of each pyramid. Draw the minor calyces cupping the papillae, the major calyces, the renal pelvis, and the ureter leaving at the hilum. Then draw the arterial chain over the top of it: renal artery at the hilum, segmental and interlobar arteries running in the columns, arcuate arteries arching along the bases of the pyramids, and interlobular arteries branching up into the cortex.",
@@ -1086,7 +1086,7 @@ window.BIO004_DRAW = [
       "Arrows showing the collecting order: papilla to minor calyx to major calyx to renal pelvis to ureter"
     ]},
   { id:"m4-urinary-d2", code:"M4-5", week:11, module:"m4", packet:"urinary",
-    worksheet:"m4-urinary-worksheet.html", firstTaught:"2026-10-28",
+    worksheet:"m4-urinary-worksheet.html", firstTaught:"2027-04-21",
     name:"One nephron, drawn in place",
     brainDump:"Two minutes. Every segment in order, and which region of the kidney each one sits in.",
     standard:"Draw a wedge of kidney with the cortex above and the medulla below, and the line between them marked. Put a renal corpuscle in the cortex and run the tubule out of it: proximal convoluted tubule coiled in the cortex, nephron loop diving into the medulla and turning back, distal convoluted tubule coiled in the cortex again, then a collecting duct running down the pyramid to the papilla. Wrap peritubular capillaries around the cortical tubules and the vasa recta around the loop. Then draw a second nephron beside the first with a long loop reaching deep, and label which type each one is.",
@@ -1111,7 +1111,7 @@ window.BIO004_DRAW = [
       "Arrows showing the order: renal corpuscle to proximal convoluted tubule to nephron loop to distal convoluted tubule to collecting duct"
     ]},
   { id:"m4-urinary-d3", code:"M4-6", week:11, module:"m4", packet:"urinary",
-    worksheet:"m4-urinary-worksheet.html", firstTaught:"2026-10-28",
+    worksheet:"m4-urinary-worksheet.html", firstTaught:"2027-04-14",
     name:"The endocrine glands on a body outline",
     brainDump:"Two minutes. Every gland, where it sits, and what the two-part glands are built from.",
     standard:"Draw a body outline from head to pelvis. Mark the hypothalamus and the pituitary hanging beneath it in the sella turcica, the pineal gland at the back of the third ventricle, the thyroid across the trachea with its isthmus and the four parathyroids behind it, the thymus behind the sternum, an adrenal gland capping each kidney, the pancreas behind the stomach, and the ovaries or the testes. Then enlarge two glands in the margin: the pituitary with its anterior and posterior lobes and the infundibulum joining it to the hypothalamus, and the adrenal with its three cortical zones in order and the medulla inside them.",
@@ -1138,7 +1138,7 @@ window.BIO004_DRAW = [
       "Adrenal medulla drawn inside the three zones and labelled as modified nervous tissue"
     ]},
   { id:"m4-digest-d1", code:"M4-7", week:12, module:"m4", packet:"digest",
-    worksheet:"m4-digest-worksheet.html", firstTaught:"2026-11-04",
+    worksheet:"m4-digest-worksheet.html", firstTaught:"2027-03-29",
     name:"The abdominal organs and the folds of peritoneum",
     brainDump:"Two minutes. The tube in place, the membranes that hold it, and which organs sit behind them.",
     standard:"Draw the abdomen in sagittal section with the diaphragm across the top. Lay in the stomach, the small intestine, and the colon, then draw the parietal peritoneum along the wall and the visceral peritoneum over the organs, with the peritoneal cavity between them. Add the greater omentum hanging as an apron from the greater curvature, the lesser omentum between the stomach and the liver, the falciform ligament running to the anterior wall, the mesentery holding the jejunum and ileum, and the mesocolon. Then shade the retroperitoneal organs behind the parietal layer and label each one.",
@@ -1165,7 +1165,7 @@ window.BIO004_DRAW = [
       "Parts of the colon labelled as retroperitoneal"
     ]},
   { id:"m4-digest-d2", code:"M4-8", week:12, module:"m4", packet:"digest",
-    worksheet:"m4-digest-worksheet.html", firstTaught:"2026-11-04",
+    worksheet:"m4-digest-worksheet.html", firstTaught:"2027-03-29",
     name:"The stomach, cut open",
     brainDump:"One minute. Every named region and border, and the wall in cross section.",
     standard:"Draw the stomach J-shaped with the anterior wall cut away. Mark the cardia at the esophagus, the fundus bulging above and to the left, the body, and the pyloric part with its antrum, canal, and pylorus. Label the lesser curvature along the concave border and the greater curvature along the convex one, and put the lower esophageal sphincter and the pyloric sphincter at the two ends. Draw the rugae running through the empty stomach, then take a small square of the wall and enlarge it to show the four layers with three muscle layers instead of two, and a gastric pit leading down into a gastric gland.",
@@ -1192,7 +1192,7 @@ window.BIO004_DRAW = [
       "Gastric gland drawn at the bottom of the pit"
     ]},
   { id:"m4-digest-d3", code:"M4-9", week:12, module:"m4", packet:"digest",
-    worksheet:"m4-digest-worksheet.html", firstTaught:"2026-11-04",
+    worksheet:"m4-digest-worksheet.html", firstTaught:"2027-03-31",
     name:"The liver, gallbladder, pancreas, and the duct tree",
     brainDump:"Two minutes. Three organs and every duct that joins them to the duodenum.",
     standard:"Draw the liver with its right and left lobes and the falciform ligament between them, the gallbladder tucked under the right lobe, the duodenum curving below, and the pancreas behind, with its head in that curve and then its body and tail. Now draw the ducts: the right and left hepatic ducts joining as the common hepatic duct, the cystic duct running out to the gallbladder, those two forming the common bile duct, the pancreatic duct joining it at the hepatopancreatic ampulla, and the accessory duct entering the duodenum on its own. Mark the major duodenal papilla and the sphincter of Oddi.",
@@ -1218,7 +1218,7 @@ window.BIO004_DRAW = [
       "Arrows showing bile detouring along the cystic duct into the gallbladder for storage"
     ]},
   { id:"m4-repro-d1", code:"M4-10", week:15, module:"m4", packet:"repro",
-    worksheet:"m4-repro-worksheet.html", firstTaught:"2026-11-23",
+    worksheet:"m4-repro-worksheet.html", firstTaught:"2027-04-26",
     name:"The male tract in sagittal section",
     brainDump:"Two minutes. Every duct and every gland in order, from the testis to the outside.",
     standard:"Draw the male pelvis cut down the midline, with the bladder, the pubic symphysis, and the rectum in place. Add the testis in the scrotum, the epididymis on its posterior surface, and the ductus deferens running up in the spermatic cord and down behind the bladder. Draw the seminal vesicle joining it to form the ejaculatory duct, the prostate wrapped around the urethra below the bladder, and the bulbourethral glands beneath that. Follow the urethra through its prostatic, membranous, and spongy parts, then draw the penis in cross section with the two corpora cavernosa and the single corpus spongiosum around the urethra.",
@@ -1245,7 +1245,7 @@ window.BIO004_DRAW = [
       "Annotated: what each gland adds, seminal vesicle fluid, prostatic fluid, and bulbourethral mucus"
     ]},
   { id:"m4-repro-d2", code:"M4-11", week:15, module:"m4", packet:"repro",
-    worksheet:"m4-repro-worksheet.html", firstTaught:"2026-11-23",
+    worksheet:"m4-repro-worksheet.html", firstTaught:"2027-04-28",
     name:"The uterus, tubes, and ovaries, in frontal view",
     brainDump:"Two minutes. Both tubes with every region, the uterus with every region, and the wall in layers.",
     standard:"Draw the uterus pear-shaped and cut open on one side. Mark the fundus, body, cervix, uterine cavity, and cervical canal with its internal and external os, and label the three wall layers along the cut edge. Draw both uterine tubes running out from the top and mark the isthmus, ampulla, infundibulum, and fimbriae on each, with the fimbriae reaching over the ovary rather than sealing onto it. Add an ovary at each end and draw the ovarian, suspensory, broad, round, cardinal, and uterosacral ligaments where each one attaches.",
@@ -1272,7 +1272,7 @@ window.BIO004_DRAW = [
       "Arrows showing the order: ovary to fimbriae to infundibulum to ampulla to isthmus to uterine cavity"
     ]},
   { id:"m4-repro-d3", code:"M4-12", week:15, module:"m4", packet:"repro",
-    worksheet:"m4-repro-worksheet.html", firstTaught:"2026-11-23",
+    worksheet:"m4-repro-worksheet.html", firstTaught:"2027-04-28",
     name:"The uterus at full term, and the three stages of labor",
     brainDump:"Two minutes. The fetus in position, every temporary structure, and the order of birth.",
     standard:"Draw the gravid uterus in sagittal section, reaching up toward the rib cage, with the fetus in the vertex position, head down at the cervix. Draw the placenta on the uterine wall, the umbilical cord with its two arteries and one vein, the amnion holding the amniotic fluid around the fetus, and the chorion outside that. Then draw three small panels beside it, one for each stage of labor: the cervix thinning and dilating, the fetus being pushed through the cervix and vagina, and the placenta delivered as the afterbirth.",
@@ -1297,7 +1297,7 @@ window.BIO004_DRAW = [
       "Annotated: the placenta and fetal membranes are built for this pregnancy alone and leave the body at birth"
     ]},
   { id:"m4-review-d1", code:"M4-13", week:15, module:"m4", packet:"review",
-    worksheet:"m4-review-worksheet.html", firstTaught:"2026-11-23",
+    worksheet:"m4-review-worksheet.html", firstTaught:"2027-04-28",
     name:"The trunk in one sagittal section, four systems at once",
     brainDump:"Three minutes. Every tube of Module 4 in one body, in the right order front to back.",
     standard:"Draw the trunk cut down the midline, from the nasal cavity to the pelvic floor, with the diaphragm across the middle. Lay in the airway in front and the alimentary canal behind it, and mark the one region where the two share a passage. Carry the canal on through the stomach, the intestines, and the rectum. Behind all of that draw one kidney, its ureter, the bladder, and the urethra. Then add the pelvic reproductive organs for one sex and mark the point where their duct joins or crosses the urinary tract.",
@@ -1324,7 +1324,7 @@ window.BIO004_DRAW = [
       "Front to back order labelled at one level, airway in front, canal behind it, urinary and reproductive organs behind that"
     ]},
   { id:"m4-review-d2", code:"M4-14", week:15, module:"m4", packet:"review",
-    worksheet:"m4-review-worksheet.html", firstTaught:"2026-11-23",
+    worksheet:"m4-review-worksheet.html", firstTaught:"2027-04-28",
     name:"Four organs with a cortex and a medulla",
     brainDump:"Two minutes. Four sections side by side, and what fills each region of each one.",
     standard:"Draw four small sections in a row: a kidney, an adrenal gland, an ovary, and a lymph node. Label the capsule, the cortex, and the medulla on each. Then fill each region with what belongs in it: renal corpuscles and convoluted tubules in the renal cortex and pyramids in the renal medulla, three zones in the adrenal cortex and modified nervous tissue in its medulla, follicles in the ovarian cortex and vessels in its medulla, and clustered lymphocytes in the cortex of the node with its hilum on the medullary side.",
@@ -1349,7 +1349,7 @@ window.BIO004_DRAW = [
       "Annotated: the contents of the cortex name the organ"
     ]},
   { id:"m4-review-d3", code:"M4-15", week:15, module:"m4", packet:"review",
-    worksheet:"m4-review-worksheet.html", firstTaught:"2026-11-23",
+    worksheet:"m4-review-worksheet.html", firstTaught:"2027-04-28",
     name:"Three exchange surfaces, side by side",
     brainDump:"Two minutes. Three barriers drawn at the same scale, with every layer named.",
     standard:"Draw three enlarged details in a row. First an alveolus against a pulmonary capillary, with the alveolar epithelium, the fused basement membranes, and the capillary endothelium of the respiratory membrane. Second one intestinal villus, with its absorptive cells and their microvilli, the capillary bed inside it, and the lacteal down the middle. Third a renal corpuscle, with the fenestrated endothelium, the basement membrane, and the filtration slits between the podocyte processes. Under each one write what crosses and what is held back.",
@@ -1375,7 +1375,7 @@ window.BIO004_DRAW = [
       "Annotated: at the renal corpuscle plasma crosses and blood cells and large proteins are held back"
     ]},
   { id:"m5-cord-d1", code:"M5-1", week:16, module:"m5", packet:"cord",
-    worksheet:"m5-cord-worksheet.html", firstTaught:"2026-11-30",
+    worksheet:"m5-cord-worksheet.html", firstTaught:"2027-05-10",
     name:"The meninges over the top of the brain, in coronal section",
     brainDump:"Two minutes. Every layer from bone to brain, and every space between them.",
     standard:"Draw a wedge of skull with the brain beneath it, cut across the midline. Lay in the periosteal dura against the bone and the meningeal dura beneath it, and show the two layers parting at the midline to enclose the superior sagittal sinus. Draw the falx cerebri dipping down into the longitudinal fissure between the hemispheres. Add the arachnoid mater with arachnoid granulations poking up into the sinus, the subarachnoid space filled with CSF, and the pia mater following every gyrus and sulcus.",
@@ -1401,7 +1401,7 @@ window.BIO004_DRAW = [
       "Annotated: a cranial epidural bleed sits outside the dura, between the dura and the skull"
     ]},
   { id:"m5-cord-d2", code:"M5-2", week:16, module:"m5", packet:"cord",
-    worksheet:"m5-cord-worksheet.html", firstTaught:"2026-11-30",
+    worksheet:"m5-cord-worksheet.html", firstTaught:"2027-05-10",
     name:"The ventricles and the whole path of the CSF",
     brainDump:"Two minutes. Four spaces, three narrow points, and where the fluid leaves the system.",
     standard:"Draw the brain in outline from the side and put the ventricles inside it: a lateral ventricle curving through the hemisphere, the third ventricle in the diencephalon, the cerebral aqueduct through the midbrain, and the fourth ventricle between the brainstem and the cerebellum, continuing into the central canal. Mark the choroid plexus in each ventricle that has it. Then arrow the fluid out through the apertures into the subarachnoid space, over the surface, and into the superior sagittal sinus at the arachnoid granulations.",
@@ -1427,7 +1427,7 @@ window.BIO004_DRAW = [
       "Annotated: the three narrow points are the interventricular foramina, the cerebral aqueduct, and the apertures"
     ]},
   { id:"m5-cord-d3", code:"M5-3", week:16, module:"m5", packet:"cord",
-    worksheet:"m5-cord-worksheet.html", firstTaught:"2026-11-30",
+    worksheet:"m5-cord-worksheet.html", firstTaught:"2027-05-12",
     name:"The spinal cord, whole and in cross section",
     brainDump:"Two minutes. The outside of the cord, where it ends, and what a slice through it shows.",
     standard:"Draw the whole cord from the medulla down, inside the vertebral canal. Mark the cervical enlargement and the lumbar enlargement, taper the cord into the conus medullaris at the L1 to L2 disc, run the filum terminale down to the coccyx, and hang the cauda equina around it. Then draw one cross-section beside it: anterior median fissure, posterior median sulcus, gray horns, white columns, central canal, both roots, and the posterior root ganglion.",
@@ -1453,7 +1453,7 @@ window.BIO004_DRAW = [
       "Annotated: below the conus medullaris only the cauda equina floats in the CSF, so an L4 to L5 needle draws fluid without touching the cord"
     ]},
   { id:"m5-tissue-d1", code:"M5-4", week:16, module:"m5", packet:"tissue",
-    worksheet:"m5-tissue-worksheet.html", firstTaught:"2026-11-30",
+    worksheet:"m5-tissue-worksheet.html", firstTaught:"2027-05-05",
     name:"A multipolar neuron, fully labelled",
     brainDump:"Two minutes. Every part of the cell, and the direction a signal moves through it.",
     standard:"Draw one large multipolar neuron. Give it many branched dendrites, one cell body with the nucleus and Nissl bodies inside, a clear axon hillock, and one long axon ending in branched terminals with synaptic end bulbs. Wrap the axon in a myelin sheath with nodes of Ranvier between the segments. Now enlarge one end bulb in a bubble and draw the synaptic vesicles, the cleft, and the next cell's membrane.",
@@ -1479,7 +1479,7 @@ window.BIO004_DRAW = [
       "Annotated: multipolar means many dendrites and one axon"
     ]},
   { id:"m5-tissue-d2", code:"M5-5", week:16, module:"m5", packet:"tissue",
-    worksheet:"m5-tissue-worksheet.html", firstTaught:"2026-11-30",
+    worksheet:"m5-tissue-worksheet.html", firstTaught:"2027-05-05",
     name:"A myelinated axon in the PNS and in the CNS, side by side",
     brainDump:"One minute. Which cell wraps each one, and what is left behind on the outside.",
     standard:"Draw two axons beside each other. On the left, wrap the PNS axon with Schwann cells, one per segment, and draw the neurolemma as the outer layer of each Schwann cell. On the right, draw one oligodendrocyte with several arms, each arm wrapping a segment of a different CNS axon, and leave the outer surface bare. Mark the nodes of Ranvier on both and draw the impulse jumping node to node.",
@@ -1503,7 +1503,7 @@ window.BIO004_DRAW = [
       "Annotated: a cut tract in the cord usually cannot regrow because there is no neurolemma"
     ]},
   { id:"m5-tissue-d3", code:"M5-6", week:16, module:"m5", packet:"tissue",
-    worksheet:"m5-tissue-worksheet.html", firstTaught:"2026-11-30",
+    worksheet:"m5-tissue-worksheet.html", firstTaught:"2027-05-05",
     name:"Two reflexes drawn as arcs",
     brainDump:"Two minutes. All five components in each, and the difference in the middle.",
     standard:"Draw a spinal cord cross-section twice. On the first, draw the patellar reflex: the muscle spindle receptor, the sensory neuron entering the posterior root, one synapse in the cord, the motor neuron leaving the anterior root, and the quadriceps as the effector. On the second, draw the withdrawal reflex with an interneuron added between the sensory and motor neurons. Label all five components on both and mark the posterior root ganglion.",
@@ -1527,7 +1527,7 @@ window.BIO004_DRAW = [
       "Annotated: both are somatic reflexes, the effector is skeletal muscle"
     ]},
   { id:"m5-brain-d1", code:"M5-7", week:16, module:"m5", packet:"brain",
-    worksheet:"m5-brain-worksheet.html", firstTaught:"2026-12-02",
+    worksheet:"m5-brain-worksheet.html", firstTaught:"2027-05-12",
     name:"The lateral surface of the cerebrum, with the functional map on it",
     brainDump:"Two minutes. Five lobes, the sulci that bound them, and the named areas in position.",
     standard:"Draw one hemisphere from the side, gyri and sulci included. Draw the central sulcus, the lateral sulcus, and the parieto-occipital sulcus, then outline and label all five lobes, showing the insula peeled open inside the lateral sulcus. Now mark the primary motor cortex on the precentral gyrus, the primary somatosensory cortex on the postcentral gyrus, the primary visual, auditory, and gustatory areas, Broca's area, Wernicke's area, and the prefrontal cortex.",
@@ -1554,7 +1554,7 @@ window.BIO004_DRAW = [
       "Prefrontal cortex marked in the anterior frontal lobe"
     ]},
   { id:"m5-brain-d2", code:"M5-8", week:16, module:"m5", packet:"brain",
-    worksheet:"m5-brain-worksheet.html", firstTaught:"2026-12-02",
+    worksheet:"m5-brain-worksheet.html", firstTaught:"2027-05-12",
     name:"The brainstem, front and back",
     brainDump:"Two minutes. All three regions and every surface feature on each.",
     standard:"Draw the brainstem twice, once from the front and once from behind with the cerebellum removed. On the front view show the cerebral peduncles of the midbrain, the bulge of the pons, and the pyramids of the medulla with the decussation at the bottom. On the back view show the four colliculi of the tectum, the fourth ventricle, and the three pairs of cerebellar peduncles. Then write the cranial nerve nuclei held by each region beside it.",
@@ -1580,7 +1580,7 @@ window.BIO004_DRAW = [
       "Annotated: the decussation of the pyramids is where most corticospinal fibers cross to the opposite side"
     ]},
   { id:"m5-brain-d3", code:"M5-9", week:16, module:"m5", packet:"brain",
-    worksheet:"m5-brain-worksheet.html", firstTaught:"2026-12-02",
+    worksheet:"m5-brain-worksheet.html", firstTaught:"2027-05-12",
     name:"The brain in midsagittal section",
     brainDump:"Two minutes. Every region on the cut midline, cerebrum down to medulla.",
     standard:"Draw the brain sliced down the midline. Lay in the corpus callosum as the arch across the middle and the cingulate gyrus curving above it. Below the corpus callosum draw the thalamus, the hypothalamus, and the pineal gland of the epithalamus around the third ventricle. Continue down through the midbrain, pons, and medulla, and add the cerebellum behind them with the arbor vitae drawn inside it.",
@@ -1604,7 +1604,7 @@ window.BIO004_DRAW = [
       "Annotated: the medulla is continuous with the spinal cord below"
     ]},
   { id:"m5-pns-d1", code:"M5-10", week:17, module:"m5", packet:"pns",
-    worksheet:"m5-pns-worksheet.html", firstTaught:"2026-12-07",
+    worksheet:"m5-pns-worksheet.html", firstTaught:"2027-05-19",
     name:"A spinal nerve, from the cord to its rami",
     brainDump:"Two minutes. Both roots, the ganglion, the mixed nerve, and every branch off it.",
     standard:"Draw a cord cross-section inside a vertebra. Bring rootlets off the posterior and anterior surfaces, gather them into the two roots, put the posterior root ganglion on the sensory root, and join the roots into the mixed spinal nerve at the intervertebral foramen. Then split the nerve into the posterior ramus going to the back, the anterior ramus going around the trunk, the meningeal branch turning back into the canal, and the rami communicantes running to a sympathetic trunk ganglion. Color sensory and motor axons differently the whole way.",
@@ -1630,7 +1630,7 @@ window.BIO004_DRAW = [
       "Annotated: posterior is sensory in, anterior is motor out"
     ]},
   { id:"m5-pns-d2", code:"M5-11", week:17, module:"m5", packet:"pns",
-    worksheet:"m5-pns-worksheet.html", firstTaught:"2026-12-07",
+    worksheet:"m5-pns-worksheet.html", firstTaught:"2027-05-19",
     name:"The twelve cranial nerves on the base of the brain, and your own mnemonic",
     brainDump:"Two minutes. All twelve, in order, attached where they belong.",
     standard:"Draw the inferior surface of the brain: frontal lobes at the front, temporal lobes to the sides, the three brainstem regions down the middle, and the cerebellum behind. Attach all twelve nerves in order and number them, with I and II reaching the cerebrum and diencephalon and III through XII on the brainstem. Then write out the two memory sentences from Part A, one for the names and one for the sensory, motor, or mixed pattern. Now build your own for each, using words that mean something to you, and write both under your drawing.",
@@ -1655,7 +1655,7 @@ window.BIO004_DRAW = [
       "Annotated: the mnemonic wording is your own, what is scored is that every word expands to the correct nerve name and class"
     ]},
   { id:"m5-pns-d3", code:"M5-12", week:17, module:"m5", packet:"pns",
-    worksheet:"m5-pns-worksheet.html", firstTaught:"2026-12-07",
+    worksheet:"m5-pns-worksheet.html", firstTaught:"2027-05-24",
     name:"The two autonomic divisions, side by side",
     brainDump:"Two minutes. Where each one leaves the CNS, where its ganglia sit, and how far each neuron runs.",
     standard:"Draw the brain and spinal cord twice, side by side. On the sympathetic side mark the T1 to L2 lateral horns as the origin, draw the sympathetic trunk as a chain of ganglia beside the vertebral column, add the prevertebral ganglia near the abdominal arteries, and run a short preganglionic and a long postganglionic axon out to an organ. On the parasympathetic side mark the nuclei of CN III, VII, IX, and X and the S2 to S4 segments, and run a long preganglionic axon to a terminal ganglion at the organ with a short postganglionic axon beyond it.",
@@ -1680,7 +1680,7 @@ window.BIO004_DRAW = [
       "Annotated: sympathetic is fight or flight, parasympathetic is rest and digest"
     ]},
   { id:"m5-review-d1", code:"M5-13", week:17, module:"m5", packet:"review",
-    worksheet:"m5-review-worksheet.html", firstTaught:"2026-12-07",
+    worksheet:"m5-review-worksheet.html", firstTaught:"2027-05-24",
     name:"The brain, from memory, nothing open",
     brainDump:"Three minutes. Every region of the brain and brainstem, and the fluid spaces inside them.",
     standard:"Draw the brain in midsagittal section from memory alone. Put in the cerebrum with the corpus callosum and the cingulate gyrus, the thalamus, hypothalamus, and pineal gland around the third ventricle, the midbrain with its colliculi and aqueduct, the pons, the medulla, and the cerebellum with the arbor vitae and the fourth ventricle in front of it. Then add the falx cerebri and the tentorium cerebelli in position and mark the superior sagittal sinus.",
@@ -1707,7 +1707,7 @@ window.BIO004_DRAW = [
       "Superior sagittal sinus marked along the top edge of the falx cerebri"
     ]},
   { id:"m5-review-d2", code:"M5-14", week:17, module:"m5", packet:"review",
-    worksheet:"m5-review-worksheet.html", firstTaught:"2026-12-07",
+    worksheet:"m5-review-worksheet.html", firstTaught:"2027-05-24",
     name:"A spinal cord segment with everything attached to it",
     brainDump:"Two minutes. Cord, coverings, roots, nerve, and the autonomic chain beside it.",
     standard:"Draw one cord segment in cross-section inside a vertebra. Add the gray horns and white columns, then wrap it in pia, arachnoid with the subarachnoid space, and dura, with the epidural space outside that. Bring out the rootlets, both roots, the posterior root ganglion, and the mixed spinal nerve, then split it into all four branches. Finally put a sympathetic trunk ganglion beside the vertebral body and connect it with the rami communicantes.",
@@ -1734,7 +1734,7 @@ window.BIO004_DRAW = [
       "Rami communicantes connecting the spinal nerve to the sympathetic trunk ganglion"
     ]},
   { id:"m5-review-d3", code:"M5-15", week:17, module:"m5", packet:"review",
-    worksheet:"m5-review-worksheet.html", firstTaught:"2026-12-07",
+    worksheet:"m5-review-worksheet.html", firstTaught:"2027-05-24",
     name:"The somatic and autonomic motor pathways, side by side",
     brainDump:"Two minutes. Both routes drawn from the CNS to the effector, with every difference visible.",
     standard:"Draw the cord twice. On the left run the somatic pathway: one motor neuron from the anterior horn, out the anterior root, along the spinal nerve, to a skeletal muscle. On the right run the autonomic pathway: a preganglionic neuron from the lateral horn out to a ganglion, a synapse, then a postganglionic neuron to smooth muscle, cardiac muscle, or a gland. Mark which axons are myelinated, and label the effect each pathway can have on its effector.",
