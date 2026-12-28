@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mastery Check &middot; BIO 004 Human Anatomy</title>
-<meta name="description" content="Check, find the gap, fix it, prove it. A walk-through mastery check for every BIO 004 module, built on the course competencies, notes and question bank.">
+<meta name="description" content="A short practice quiz for each module that shows what you missed. A mastery check for every BIO 004 module, built on the course competencies, notes and question bank.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Outfit:wght@200;300&family=Plus+Jakarta+Sans:wght@200;300;400;500;600;700;800&display=swap" rel="stylesheet">
@@ -211,6 +211,22 @@ td.n,th.n{text-align:right;white-space:nowrap}
 </style>
 
 <style id="ls-brand">@font-face{font-family:"Plain Digits";font-weight:100 599;size-adjust:94%;unicode-range:U+30-39;src:url(fonts/plain-digits-400.ttf) format("truetype")}@font-face{font-family:"Plain Digits";font-weight:600 900;size-adjust:94%;unicode-range:U+30-39;src:url(fonts/plain-digits-700.ttf) format("truetype")}/* Launch Studio brand, Dec 21 picks: Outfit thin accent, Atkinson Hyperlegible body, white pages, Calm mode. No italics anywhere. */html,body{background:#FFFFFF!important}em,cite,dfn,address,var{font-style:normal}em{font-weight:700}h1{font-weight:800!important;letter-spacing:-.03em!important}h2{font-weight:700!important;letter-spacing:-.02em}body,body *:not(h1,h2,h3,h4,h5,h6,:is(h1,h2,h3,h4,h5,h6) *,code,pre,kbd,.ls-acc){font-family:"Plain Digits","Atkinson Hyperlegible",Verdana,system-ui,sans-serif!important}.ls-acc{font-family:"Outfit",system-ui,sans-serif!important;font-weight:200!important;letter-spacing:-.01em!important;color:#8B3A2E}#ls-calm-bar{display:flex;justify-content:flex-end;padding:6px 14px 0;background:#FFFFFF}#ls-calm{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:6px 12px;background:#FFFFFF;color:#1B1B1D;border:1px solid #1B1B1D;border-radius:0;font:700 14px/1.2 "Atkinson Hyperlegible",Verdana,sans-serif;cursor:pointer}#ls-calm:hover{background:#1B1B1D;color:#FFFFFF}#ls-calm:focus-visible{outline:3px solid #8B3A2E;outline-offset:3px}#ls-calm[aria-pressed="true"]{background:#8B3A2E;border-color:#8B3A2E;color:#FFFFFF}html.ls-calm *,html.ls-calm *::before,html.ls-calm *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}html.ls-calm body p,html.ls-calm body li,html.ls-calm body td,html.ls-calm body dd,html.ls-calm body label,html.ls-calm body blockquote{line-height:1.9!important;letter-spacing:.012em!important;word-spacing:.08em!important}html.ls-calm .ls-optional{display:none!important}@media print{#ls-calm-bar{display:none!important}}</style><script id="ls-calm-init">try{if(localStorage.getItem("ls-calm")==="1")document.documentElement.classList.add("ls-calm")}catch(e){}</script>
+<style id="ls-flat">
+/* ls-flat: match the home page (white, hairlines, no cards or shadows) */
+body{background:#fff!important}
+:is(.card,.mod,.stepbtn){border-radius:0!important;box-shadow:none!important;background:#fff!important;border:0!important;border-bottom:1px solid #E5E5E7!important}
+:is(.card,.mod,.stepbtn):hover{transform:none!important;box-shadow:none!important}
+:is(.panel){background:#fff!important;background-image:none!important;color:#1B1B1D!important;border-radius:0!important;box-shadow:none!important;border:0!important;border-top:1px solid #1B1B1D!important;border-bottom:1px solid #E5E5E7!important}
+:is(.panel) :is(h1,h2,h3,h4,b,strong,p,span,div,li,small,td,th,label,dd,dt){color:#1B1B1D!important}
+:is(.panel) :is(.eyebrow,[class*=eyebrow],[class*=mins],[class*=kick]){color:#8B3A2E!important}
+:is(.panel) :is(p,small,span)[class]{color:#4A4A4F}
+header,.site-header,.topbar,.masthead{box-shadow:none!important}
+.btn{border-radius:4px!important;box-shadow:none!important}
+.btn.gold{background:#8B3A2E!important;color:#fff!important;border-color:#8B3A2E!important}
+.btn-navy,.btn-ghost,.btn-gold{background:#fff!important;color:#1B1B1D!important;border:1px solid #1B1B1D!important}
+.btn-navy:hover,.btn-ghost:hover{background:#F4F4F5!important}
+:is(.panel) a:not([class]){color:#8B3A2E!important}
+.redflag{background:#fff!important;border:1px solid #8B3A2E!important;border-radius:0!important;box-shadow:none!important}</style>
 </head>
 <body data-no-reading-mode>
 <a class="skip" href="#main">Skip to the mastery check</a>
@@ -599,11 +615,11 @@ function tfTerm(st){ var m=/\[\[(.*?)\]\]/.exec(st); return m?m[1]:''; }
 
 /* ================= steps ================= */
 var STEPS = [
-  {k:'check', n:'Step 1', t:'Check', s:'30 to 60 min, alone, closed notes'},
-  {k:'gap',   n:'Step 2', t:'Find the gap', s:'5 min, name three'},
-  {k:'fix',   n:'Step 3', t:'Fix it', s:'25 to 30 min, group or on your own'},
-  {k:'prove', n:'Step 4', t:'Prove it', s:'20 to 25 min, you first'},
-  {k:'finish',n:'Step 5', t:'Retrieval finish', s:'10 to 15 min, no notes'}
+  {k:'check', n:'Step 1', t:'Take the quiz', s:'30 to 60 min, alone, closed notes'},
+  {k:'gap',   n:'Step 2', t:'See what you missed', s:'5 min, name three'},
+  {k:'fix',   n:'Step 3', t:'Study your gaps', s:'25 to 30 min, group or on your own'},
+  {k:'prove', n:'Step 4', t:'Retest your gaps', s:'20 to 25 min, you first'},
+  {k:'finish',n:'Step 5', t:'Brain dump', s:'10 to 15 min, no notes'}
 ];
 var cur = 'check';
 var live = null; /* the exam currently on screen */
@@ -847,7 +863,7 @@ function showResults(host, a){
       '<p class="msg" id="bdcount" aria-live="polite"></p></div>';
   }
   h+='<p class="small" style="margin-top:14px">This check now counts on your weak spot board in Mastery OS, next to your recall cards and Loops.</p>'+
-    '<div class="actions"><button type="button" class="btn gold" id="togap">Go to Step 2: Find the gap</button><button type="button" class="btn ghost" id="again">Build another check</button><a class="btn ghost" href="mastery-os.html#s-weak" target="_top">Open my weak spot board</a></div>';
+    '<div class="actions"><button type="button" class="btn gold" id="togap">Go to Step 2: See what you missed</button><button type="button" class="btn ghost" id="again">Build another check</button><a class="btn ghost" href="mastery-os.html#s-weak" target="_top">Open my weak spot board</a></div>';
   var tfs=a.answers.filter(function(r){ return r.kind==='tf'; }), mcs=mcAnswers(a.answers);
   if(tfs.length) h+='<h3>True or false, with the reasoning</h3>'+tfs.map(function(r,i){ return reviewItem(r,i); }).join('');
   if(mcs.length) h+='<h3>Multiple choice, with the reasoning</h3>'+mcs.map(function(r,i){ return reviewItem(r,i); }).join('');
@@ -873,7 +889,7 @@ VIEWS.gap = function(v){
   var all=(MODCOMPS[S.module]||[]).map(function(id){ var s=st[id]; return {id:id, s:s, status:s?s.status:'untested', pr:s?s.priority:-1}; });
   var ranked=all.filter(function(x){ return x.s; }).sort(function(a,b){ return b.pr-a.pr || (a.s.right/a.s.n)-(b.s.right/b.s.n); });
   var chosen = d.gaps.length ? d.gaps.slice() : ranked.filter(function(x){ return x.pr>0; }).slice(0,3).map(function(x){ return x.id; });
-  var h='<div class="card"><p class="eyebrow">Step 2 &middot; Find the gap</p><h2>Name your three weakest competencies.</h2>'+
+  var h='<div class="card"><p class="eyebrow">Step 2 &middot; See what you missed</p><h2>Name your three weakest competencies.</h2>'+
     '<p>A gap is a competency, not a question number. "I missed number 7" does not tell you what to study. "I cannot tell intramembranous from endochondral ossification" does.</p>'+
     '<p class="small muted">This table combines every check you took today on this module ('+d.checks.length+'). Red flags are listed first, then gaps, then fragile answers.</p>'+
     '<div class="tablewrap" tabindex="0" role="region" aria-label="Table, scrolls sideways on small screens"><table><thead><tr><th>Competency</th><th class="n">Right</th><th>What it means</th></tr></thead><tbody>'+
@@ -944,7 +960,7 @@ function showFeedback(host, quiet){
     if(rel.length){ h+='<p><strong>Also check these. They usually break together.</strong></p><ul>'+rel.map(function(p){ var o=COMP[p[0]]; if(!o) return ''; var os=st[p[0]]; var note = !os ? 'Not tested yet, so treat it as a likely gap too.' : os.status==='solid' ? 'You got this one today, so your gap is narrower.' : 'You missed this one too today ('+STATUS[os.status].tag.toLowerCase()+'), which confirms it.'; return '<li><strong>'+esc(o.name)+'.</strong> '+esc(p[1])+' <span class="muted">'+note+'</span></li>'; }).join('')+'</ul>'; }
     h+='<p><strong>How to fix it.</strong></p><ol>'+fixSteps(status, r).map(function(x){ return '<li>'+x+'</li>'; }).join('')+'</ol></div>';
   });
-  h+='<div class="actions"><button type="button" class="btn gold" id="tofix">Go to Step 3: Fix it with your group</button></div>';
+  h+='<div class="actions"><button type="button" class="btn gold" id="tofix">Go to Step 3: Study your gaps with your group</button></div>';
   host.innerHTML=h;
   $('#tofix',host).addEventListener('click', function(){ go('fix'); });
   if(!quiet){ var hh=$('h2',host); hh.setAttribute('tabindex','-1'); hh.focus(); }
@@ -961,11 +977,11 @@ VIEWS.fix = function(v){
     '<div class="chk"><label><input type="radio" name="how" value="group"'+(solo?'':' checked')+'><span><strong>With a group, in class.</strong></span></label>'+
     '<label><input type="radio" name="how" value="solo"'+(solo?' checked':'')+'><span><strong>On my own,</strong> at home or anywhere outside class.</span></label></div></fieldset></div>';
   if(!solo){
-    h+='<div class="panel"><p class="eyebrow">Step 3 &middot; Fix it</p><h2>Get in your groups now.</h2><p>Bring this page and a whiteboard. Tell your group your three gaps. Pick the repair problem that covers the most of your group\u2019s gaps and start there.</p>'+
+    h+='<div class="panel"><p class="eyebrow">Step 3 &middot; Study your gaps</p><h2>Get in your groups now.</h2><p>Bring this page and a whiteboard. Tell your group your three gaps. Pick the repair problem that covers the most of your group\u2019s gaps and start there.</p>'+
     '<p class="small">Build it, draw it, explain it, point to it. Do not answer more multiple choice here. Your instructor is circulating and listening for the ideas that are still wrong.</p></div>'+
     '<div class="card"><h3 style="margin-top:0">How to run it</h3><ol><li><strong>One person draws, everyone else checks.</strong> Rotate the marker every task.</li><li><strong>Say why, not just what.</strong> "It is the radius because it is on the thumb side in anatomical position" beats "it is the radius."</li><li><strong>When the group disagrees, stop and open the notes.</strong> That disagreement is the gap showing itself.</li></ol></div>';
   } else {
-    h+='<div class="panel"><p class="eyebrow">Step 3 &middot; Fix it</p><h2>Working on your own? Fix it with your notes and videos.</h2><p>You will do the same repair problems a group would do, on paper instead of a whiteboard. Instead of a group checking your work, you check it against the notes, the drawing sheets and the concept videos.</p>'+
+    h+='<div class="panel"><p class="eyebrow">Step 3 &middot; Study your gaps</p><h2>Working on your own? Study your gaps with your notes and videos.</h2><p>You will do the same repair problems a group would do, on paper instead of a whiteboard. Instead of a group checking your work, you check it against the notes, the drawing sheets and the concept videos.</p>'+
     '<p class="small">Build it, draw it, explain it out loud. Do not answer more multiple choice here. The goal is to rebuild the idea yourself, not to recognize it on a list.</p></div>'+
     '<div class="card"><h3 style="margin-top:0">How to run it on your own</h3><ol>'+
     '<li><strong>Start with your red flags.</strong> Those are the ideas you were sure about and had wrong, so fix them first.</li>'+
@@ -985,7 +1001,7 @@ VIEWS.fix = function(v){
     if(rest.length) h+='<details class="card"><summary>Other repair problems, if your group finishes or has different gaps</summary>'+rest.map(function(k){ var stn=md.stations[k]; return '<h4>'+esc(stn.title)+'</h4><ol>'+stn.tasks.map(function(t){ return '<li>'+esc(t)+'</li>'; }).join('')+'</ol><p class="done">You are done when: '+esc(stn.done)+'</p>'; }).join('')+'</details>'; }
   h+='<div class="card"><h3 style="margin-top:0">What did you fix?</h3><p class="small">For each gap, write the corrected idea in your own words, the way you would explain it to a classmate. This goes on your repair plan.</p>'+
     d.gaps.map(function(id,i){ return '<div class="field"><label for="fx'+i+'">'+esc(COMP[id].name)+'</label><textarea id="fx'+i+'" data-id="'+id+'" rows="3">'+esc(d.fixes[id]||'')+'</textarea></div>'; }).join('')+
-    '<div class="actions"><button type="button" class="btn" id="fxsave">Save, then go to Step 4: Prove it</button><span class="small" id="fxmsg" aria-live="polite"></span></div></div>';
+    '<div class="actions"><button type="button" class="btn" id="fxsave">Save, then go to Step 4: Retest your gaps</button><span class="small" id="fxmsg" aria-live="polite"></span></div></div>';
   v.innerHTML=h;
   $$('textarea',v).forEach(function(t){ t.addEventListener('input', function(){ d.fixes[t.getAttribute('data-id')]=t.value; save(); }); });
   $$('input[name="how"]',v).forEach(function(r){ r.addEventListener('change', function(){ S.solo = r.value==='solo'; save(); VIEWS.fix(v); var f=$('input[name="how"]:checked',v); if(f) f.focus(); sendHeight(); }); });
@@ -995,12 +1011,12 @@ VIEWS.fix = function(v){
 /* ================= step 4: prove it ================= */
 VIEWS.prove = function(v){
   var d=day();
-  var h='<div class="card"><p class="eyebrow">Step 4 &middot; Prove it</p><h2>New questions, same competencies.</h2>'+
+  var h='<div class="card"><p class="eyebrow">Step 4 &middot; Retest your gaps</p><h2>New questions, same competencies.</h2>'+
     '<ol><li><strong>Alone first.</strong> Spread 4 confidence points on every question, the same way as the exam. Then lock your answers.</li>'+
     '<li><strong>Then talk it through with your team.</strong> Agree on a team answer for each question. You cannot change your own answer, only the team one. <span class="muted">On your own? Skip the team answers. Instead, go back through each question and say why each wrong option is wrong, then reveal.</span></li>'+
     '<li><strong>Then reveal.</strong> See how you did alone, how the team did, and whether each gap closed.</li></ol>'+
     '<p class="small muted">The questions target your three gaps ('+d.gaps.map(function(id){ return esc(COMP[id].name); }).join(', ')+') and the competencies next to them, and they skip questions you have already seen when there are new ones left.</p>'+
-    '<div class="actions"><button type="button" class="btn" id="pgen">Build my Prove It set</button>'+(d.prove?'<button type="button" class="btn ghost" id="plast">Back to my last set</button>':'')+'</div></div><div id="pexam"></div>';
+    '<div class="actions"><button type="button" class="btn" id="pgen">Build my retest</button>'+(d.prove?'<button type="button" class="btn ghost" id="plast">Back to my last set</button>':'')+'</div></div><div id="pexam"></div>';
   v.innerHTML=h;
   $('#pgen',v).addEventListener('click', function(){
     var comps=d.gaps.slice(); d.gaps.forEach(function(id){ relatedOf(id).forEach(function(p){ if(comps.indexOf(p[0])===-1 && COMP[p[0]]) comps.push(p[0]); }); });
@@ -1013,7 +1029,7 @@ VIEWS.prove = function(v){
   if($('#plast',v)) $('#plast',v).addEventListener('click', function(){ var a=d.prove; if(a.revealed) showProve($('#pexam',v), a); else rebuildLocked($('#pexam',v), a); });
 };
 function rebuildLocked(host, a){
-  host.innerHTML='<div class="card"><h3 style="margin-top:0">Your answers are locked.</h3><p>Your last Prove It set is waiting for the team step.</p></div><div id="lk"></div>';
+  host.innerHTML='<div class="card"><h3 style="margin-top:0">Your answers are locked.</h3><p>Your last retest is waiting for the team step.</p></div><div id="lk"></div>';
   lockForTeam($('#lk',host), a);
 }
 function lockForTeam(host, a){
@@ -1030,14 +1046,14 @@ function lockForTeam(host, a){
 }
 function showProve(host, a){
   var d=day(); var before=compStats(d.checks), after=compStats([a]);
-  var h='<div class="card"><p class="eyebrow">Prove it &middot; results</p><h2>Did the fix hold?</h2>'+
+  var h='<div class="card"><p class="eyebrow">Retest &middot; results</p><h2>Did the studying hold?</h2>'+
     '<div class="stats"><div class="stat"><b>'+pct(a.score)+'%</b><small>You, alone</small></div>'+(a.solo?'':'<div class="stat"><b>'+pct(a.teamScore||0)+'%</b><small>Your team</small></div>')+'<div class="stat"><b>'+a.answers.filter(function(r){ return !r.right && r.conf==='sure'; }).length+'</b><small>Red flags this time</small></div></div>'+
-    '<div class="tablewrap" tabindex="0" role="region" aria-label="Table, scrolls sideways on small screens"><table class="compare"><thead><tr><th>Your gap</th><th>In the check</th><th>In Prove It</th><th>Verdict</th></tr></thead><tbody>';
+    '<div class="tablewrap" tabindex="0" role="region" aria-label="Table, scrolls sideways on small screens"><table class="compare"><thead><tr><th>Your gap</th><th>In the check</th><th>In the retest</th><th>Verdict</th></tr></thead><tbody>';
   (a.gapComps||[]).forEach(function(id){ var b=before[id], f=after[id]; var v;
     if(!f) v='Not retested. Build another set.'; else if(f.right===f.n && !f.fragile) v='Closed. Right and sure.'; else if(f.right===f.n) v='Improving. Right, but still not sure.'; else if(f.flag) v='Still a red flag. Go back to Step 3.'; else v='Still open. Go back to Step 3.';
     h+='<tr><td><strong>'+esc(COMP[id].name)+'</strong></td><td>'+(b?b.right+' of '+b.n:'not tested')+'</td><td>'+(f?f.right+' of '+f.n:'not tested')+'</td><td class="v">'+v+'</td></tr>'; });
   h+='</tbody></table></div><p class="small" style="margin-top:10px">A gap that stays open is not a failure. It tells you exactly what to study tonight. Take another check tomorrow and see if it moves.</p>'+
-    '<div class="actions"><button type="button" class="btn gold" id="tofin">Go to Step 5: Retrieval finish</button><button type="button" class="btn ghost" id="pagain">Build another Prove It set</button></div></div>'+
+    '<div class="actions"><button type="button" class="btn gold" id="tofin">Go to Step 5: Brain dump</button><button type="button" class="btn ghost" id="pagain">Build another retest</button></div></div>'+
     a.answers.map(function(r,i){ return reviewItem(r,i,r.team); }).join('');
   host.innerHTML=h; var hh=$('h2',host); hh.setAttribute('tabindex','-1'); hh.focus(); sendHeight();
   $('#tofin',host).addEventListener('click', function(){ go('finish'); });
@@ -1050,7 +1066,7 @@ function prompts(){ var md=modData(); if(md && md.dump) return md.dump;
   return sys.map(function(s){ return s+': everything you can reconstruct.'; }); }
 VIEWS.finish = function(v){
   var d=day(); var P=prompts();
-  var h='<div class="card"><p class="eyebrow">Step 5 &middot; Retrieval finish</p><h2>Brain dump. No notes.</h2>'+
+  var h='<div class="card"><p class="eyebrow">Step 5 &middot; Brain dump</p><h2>Brain dump. No notes.</h2>'+
     '<p>Put everything away. For each area, write or sketch the big things you need for the exam, from memory. Paper is fine too. Then open the checklist and tick what you actually got.</p>'+
     P.map(function(p,i){ return '<div class="field"><label for="bd'+i+'">'+esc(p)+'</label><textarea id="bd'+i+'" rows="4">'+esc(d.dump.text[i]||'')+'</textarea></div>'; }).join('')+
     '<div class="actions"><button type="button" class="btn" id="bdrev">I am done. Show me the checklist.</button></div></div><div id="chk"></div>';
@@ -1102,7 +1118,7 @@ function renderProgress(){
   var ks=moduleDays(); var body=$('#progbody');
   if(!ks.length){ body.innerHTML='<p class="muted">Take your first check and your progress shows here: one row per day, then every check you have taken with your best score marked, so you always know the score to beat.</p>'; return; }
   var total=(MODCOMPS[S.module]||[]).length;
-  body.innerHTML='<div class="tablewrap" tabindex="0" role="region" aria-label="Table, scrolls sideways on small screens"><table><thead><tr><th>Day</th><th class="n">Checks</th><th class="n">Latest check</th><th class="n">Red flags</th><th>Gaps named</th><th class="n">Prove It</th><th class="n">Checklist</th></tr></thead><tbody>'+
+  body.innerHTML='<div class="tablewrap" tabindex="0" role="region" aria-label="Table, scrolls sideways on small screens"><table><thead><tr><th>Day</th><th class="n">Checks</th><th class="n">Latest check</th><th class="n">Red flags</th><th>Gaps picked</th><th class="n">Retest</th><th class="n">Checklist</th></tr></thead><tbody>'+
     ks.map(function(k){ var d=S.days[k]; var last=d.checks[d.checks.length-1]; var flags=d.checks.reduce(function(s,a){ return s+a.answers.filter(function(r){ return !r.right&&r.conf==='sure'; }).length; },0);
       var ck=Object.keys(d.dump.checked||{}).filter(function(x){ return d.dump.checked[x]; }).length;
       return '<tr><td>'+esc(fmtDay(k.split('|')[0]))+'</td><td class="n">'+d.checks.length+'</td><td class="n">'+(last?pct(last.score)+'%':'')+'</td><td class="n">'+flags+'</td><td>'+d.gaps.map(function(id){ return esc(COMP[id]?COMP[id].name:id); }).join('; ')+'</td><td class="n">'+(d.prove&&d.prove.revealed?pct(d.prove.score)+'%':'')+'</td><td class="n">'+(d.dump.revealed?ck+' of '+total:'')+'</td></tr>'; }).join('')+
@@ -1137,7 +1153,7 @@ function planHtml(name){
   h+='<h2>Red flags: most of my points went to a wrong answer</h2>';
   if(!flags.length) h+='<p>None today. When I committed my points, they held up.</p>';
   flags.forEach(function(r){ var it=findItem(r.id); if(!it) return; var rr=resOf(r.comp);
-    h+='<div class="flag"><p><strong>'+esc(COMP[r.comp].name)+'</strong></p><p>'+esc(it.stem)+'</p><p>Most of my points went to: '+esc(it.options[r.picked])+'</p><p><strong>The answer:</strong> '+esc(it.options[it.correct])+'</p><p><strong>Why:</strong> '+esc(it.why)+'</p>'+(it.whyNot?'<p><strong>Why my answer was wrong:</strong> '+esc(it.whyNot[r.picked])+'</p>':'')+(rr?'<p>Fix it in '+lnk(rr.notes,'the notes, '+rr.section)+'.</p>':'')+'</div>'; });
+    h+='<div class="flag"><p><strong>'+esc(COMP[r.comp].name)+'</strong></p><p>'+esc(it.stem)+'</p><p>Most of my points went to: '+esc(it.options[r.picked])+'</p><p><strong>The answer:</strong> '+esc(it.options[it.correct])+'</p><p><strong>Why:</strong> '+esc(it.why)+'</p>'+(it.whyNot?'<p><strong>Why my answer was wrong:</strong> '+esc(it.whyNot[r.picked])+'</p>':'')+(rr?'<p>Review it in '+lnk(rr.notes,'the notes, '+rr.section)+'.</p>':'')+'</div>'; });
   h+='<h2>My three gaps and how I will fix them</h2>';
   if(!d.gaps.length) h+='<p>Gaps not named yet. Finish Step 2.</p>';
   d.gaps.forEach(function(id){ var c=COMP[id], s=st[id], status=s?s.status:'untested', r=resOf(id);
@@ -1148,7 +1164,7 @@ function planHtml(name){
       '<p><strong>Steps:</strong></p><ol>'+fixSteps(status, r).map(function(x){ return '<li>'+x.replace(/href="(?!https?:)/g,'href="'+base).replace(/ target="_blank" rel="noopener"/g,'').replace(/<span class="vh">[^<]*<\/span>/g,'')+'</li>'; }).join('')+'</ol>';
     var rel=relatedOf(id); if(rel.length) h+='<p><strong>Also check:</strong> '+rel.map(function(p){ return COMP[p[0]]?esc(COMP[p[0]].name):''; }).filter(Boolean).join('; ')+'.</p>'; });
   if(d.prove && d.prove.revealed){ var after=compStats([d.prove]);
-    h+='<h2>Prove It</h2><p>Alone: '+pct(d.prove.score)+'%.'+(d.prove.solo?' Worked on my own.':' Team: '+pct(d.prove.teamScore||0)+'%.')+'</p><table><thead><tr><th>Gap</th><th>Check</th><th>Prove It</th></tr></thead><tbody>'+(d.prove.gapComps||[]).map(function(id){ var b=st[id], f=after[id]; return '<tr><td>'+esc(COMP[id].name)+'</td><td>'+(b?b.right+' of '+b.n:'not tested')+'</td><td>'+(f?f.right+' of '+f.n:'not tested')+'</td></tr>'; }).join('')+'</tbody></table>'; }
+    h+='<h2>Retest</h2><p>Alone: '+pct(d.prove.score)+'%.'+(d.prove.solo?' Worked on my own.':' Team: '+pct(d.prove.teamScore||0)+'%.')+'</p><table><thead><tr><th>Gap</th><th>Check</th><th>Retest</th></tr></thead><tbody>'+(d.prove.gapComps||[]).map(function(id){ var b=st[id], f=after[id]; return '<tr><td>'+esc(COMP[id].name)+'</td><td>'+(b?b.right+' of '+b.n:'not tested')+'</td><td>'+(f?f.right+' of '+f.n:'not tested')+'</td></tr>'; }).join('')+'</tbody></table>'; }
   var ids=MODCOMPS[S.module]||[];
   if(d.dump.revealed){ var left=ids.filter(function(id){ return !d.dump.checked[id]; });
     h+='<h2>Still to rebuild from memory ('+left.length+' of '+ids.length+')</h2>'+(left.length?'<ul>'+left.map(function(id){ var r=resOf(id); return '<li><strong>'+esc(COMP[id].name)+'.</strong> '+esc(COMP[id].can)+(r?' '+lnk(r.notes,'Notes')+'.':'')+'</li>'; }).join('')+'</ul>':'<p>Everything on the checklist came out of memory today.</p>'); }

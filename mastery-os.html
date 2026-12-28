@@ -795,6 +795,49 @@ body[data-view="progress"] #s-dumps,body[data-view="progress"] #s-loops{display:
 </style>
 
 <style id="ls-brand">@font-face{font-family:"Plain Digits";font-weight:100 599;size-adjust:94%;unicode-range:U+30-39;src:url(fonts/plain-digits-400.ttf) format("truetype")}@font-face{font-family:"Plain Digits";font-weight:600 900;size-adjust:94%;unicode-range:U+30-39;src:url(fonts/plain-digits-700.ttf) format("truetype")}/* Launch Studio brand, Dec 21 picks: Outfit thin accent, Atkinson Hyperlegible body, white pages, Calm mode. No italics anywhere. */html,body{background:#FFFFFF!important}em,cite,dfn,address,var{font-style:normal}em{font-weight:700}h1{font-weight:800!important;letter-spacing:-.03em!important}h2{font-weight:700!important;letter-spacing:-.02em}body,body *:not(h1,h2,h3,h4,h5,h6,:is(h1,h2,h3,h4,h5,h6) *,code,pre,kbd,.ls-acc){font-family:"Plain Digits","Atkinson Hyperlegible",Verdana,system-ui,sans-serif!important}.ls-acc{font-family:"Outfit",system-ui,sans-serif!important;font-weight:200!important;letter-spacing:-.01em!important;color:#8B3A2E}#ls-calm-bar{display:flex;justify-content:flex-end;padding:6px 14px 0;background:#FFFFFF}#ls-calm{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:6px 12px;background:#FFFFFF;color:#1B1B1D;border:1px solid #1B1B1D;border-radius:0;font:700 14px/1.2 "Atkinson Hyperlegible",Verdana,sans-serif;cursor:pointer}#ls-calm:hover{background:#1B1B1D;color:#FFFFFF}#ls-calm:focus-visible{outline:3px solid #8B3A2E;outline-offset:3px}#ls-calm[aria-pressed="true"]{background:#8B3A2E;border-color:#8B3A2E;color:#FFFFFF}html.ls-calm *,html.ls-calm *::before,html.ls-calm *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}html.ls-calm body p,html.ls-calm body li,html.ls-calm body td,html.ls-calm body dd,html.ls-calm body label,html.ls-calm body blockquote{line-height:1.9!important;letter-spacing:.012em!important;word-spacing:.08em!important}html.ls-calm .ls-optional{display:none!important}@media print{#ls-calm-bar{display:none!important}}</style><script id="ls-calm-init">try{if(localStorage.getItem("ls-calm")==="1")document.documentElement.classList.add("ls-calm")}catch(e){}</script>
+<style id="ls-flat">
+/* ls-flat: match the home page (white, hairlines, no cards or shadows) */
+body{background:#fff!important}
+:is(.card,.sheet,.rv-picker,.loopsframe,.note){border-radius:0!important;box-shadow:none!important;background:#fff!important;border:0!important;border-bottom:1px solid #E5E5E7!important}
+:is(.card,.sheet,.rv-picker,.loopsframe,.note):hover{transform:none!important;box-shadow:none!important}
+:is(.dr-head,.dr-tile:not(.none),.fs-banner,.rv-odo){background:#fff!important;background-image:none!important;color:#1B1B1D!important;border-radius:0!important;box-shadow:none!important;border:0!important;border-top:1px solid #1B1B1D!important;border-bottom:1px solid #E5E5E7!important}
+:is(.dr-head,.dr-tile:not(.none),.fs-banner,.rv-odo) :is(h1,h2,h3,h4,b,strong,p,span,div,li,small,td,th,label,dd,dt){color:#1B1B1D!important}
+:is(.dr-head,.dr-tile:not(.none),.fs-banner,.rv-odo) :is(.eyebrow,[class*=eyebrow],[class*=mins],[class*=kick]){color:#8B3A2E!important}
+:is(.dr-head,.dr-tile:not(.none),.fs-banner,.rv-odo) :is(p,small,span)[class]{color:#4A4A4F}
+header,.site-header,.topbar,.masthead{box-shadow:none!important}
+.btn{border-radius:4px!important;box-shadow:none!important}
+.btn.gold{background:#8B3A2E!important;color:#fff!important;border-color:#8B3A2E!important}
+.btn-navy,.btn-ghost,.btn-gold{background:#fff!important;color:#1B1B1D!important;border:1px solid #1B1B1D!important}
+.btn-navy:hover,.btn-ghost:hover{background:#F4F4F5!important}
+:is(.dr-head,.dr-tile:not(.none),.fs-banner,.rv-odo) a:not([class]){color:#8B3A2E!important}
+
+.dr-tile{border:1px solid #E5E5E7!important;border-top:1px solid #1B1B1D!important}
+.dr-head .dr-headside :is(b,strong,div,span){color:#1B1B1D!important}
+.dr-head [class*=bar] i,.dr-head [class*=seg]{background:#E5E5E7}
+.dr-head .tk-row{background:#fff!important;border:0!important;border-bottom:1px solid #E5E5E7!important;border-radius:0!important;color:#1B1B1D!important}
+.dr-head .tk-row:hover{background:#F4F4F5!important}
+.dr-head .tk-seg{background:#E5E5E7!important;border-radius:0!important}
+.dr-head .tk-seg.on{background:#8B3A2E!important}
+.dr-head .tk-seg.part{background:linear-gradient(90deg,#8B3A2E 50%,#E5E5E7 50%)!important}
+.dr-head .tk-count{color:#8B3A2E!important}
+.dr-head .tk-row:focus-visible{outline:3px solid #8B3A2E!important}
+.dr-head .eyebrow{border:0!important;background:none!important}
+.dr-head button:not(#ls-calm):not(.tk-row){background:#8B3A2E!important;color:#fff!important;border-radius:0!important;box-shadow:none!important}
+.dr-head a[class]:not(.tk-row){background:#fff!important;border:1px solid #E5E5E7!important;border-radius:0!important;color:#1B1B1D!important}
+#onboard{background:#fff!important;color:#1B1B1D!important}
+#onboard h2,#onboard p.sub,.ob-choice .ttl,.ob-choice,.ob-chip{color:#1B1B1D!important;opacity:1!important}
+.ob-choice .dsc{color:#4A4A4F!important;opacity:1!important}
+.ob-choice,.ob-chip,.ob-txt{background:#fff!important;border:1px solid #6E6E73!important;border-radius:0!important}
+.ob-txt{color:#1B1B1D!important}
+.ob-choice[aria-pressed="true"],.ob-chip[aria-pressed="true"]{border:2px solid #8B3A2E!important;background:#fff!important;color:#1B1B1D!important}
+.ob-choice .ck{border-color:#6E6E73!important}
+.ob-choice[aria-pressed="true"] .ck{background:#8B3A2E!important;border-color:#8B3A2E!important}
+.ob-dots span{background:#E5E5E7!important}.ob-dots span.on{background:#8B3A2E!important}
+.ob-foot button{border-radius:0!important;box-shadow:none!important}
+.ob-foot button:not([class*=ghost]):not([class*=back]){background:#8B3A2E!important;color:#fff!important}
+.dr-tile .dr-ic svg{stroke:#F5F1E8!important}
+.dr-tile [class*=badge],.dr-tile [class*=now]{background:#8B3A2E!important;color:#fff!important}
+</style>
 </head>
 <body data-no-back>
 <a class="skip" href="#s-plan">Skip to today's plan</a>
