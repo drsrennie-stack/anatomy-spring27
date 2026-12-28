@@ -172,12 +172,14 @@ def week1(shell):
         section(2, "Monday, Jan 18", "No class", "Martin Luther King Jr. Day.",
                 [block("No class", INK, "a", "Holiday", "", rows(
                     note("There is no lecture and no lab today.")))]),
-        section(3, "Before Wednesday", "Come to the first class", "Nothing is due before the first class.",
+        section(3, "Before Wednesday", "Come to the first class", "Nothing is due before the first class. No lecture video is required yet.",
                 [block("Required", OX, "a", "The first day is mandatory", "", rows(
                     note("<strong>Come to class on Wednesday.</strong> I make the teams in class. If you miss it, you will be dropped to make room for students on the waitlist."))),
-                 block("Optional", GOLD, "b", "Get ahead", "Due next Monday, Jan 25.", rows(
+                 block("Optional", GOLD, "b", "Get ahead if you want", "You do not need to watch any lecture before Wednesday. You do need the Intro and Cell lectures and packets done before class on Monday, Jan 25. You can start them now.", rows(
                     link("Introduction lecture video", SP + "week1-concept-videos.html", "Foundations: the language of anatomy"),
-                    link("Intro to Anatomy packet", W + "walk-l01-introduction-packet.html", "Fill in while you watch")))]),
+                    link("Intro to Anatomy packet", W + "walk-l01-introduction-packet.html", "Fill in while you watch"),
+                    link("Cell lecture video", SP + "cell-concept-videos.html", "The Cell: full lecture"),
+                    link("Cell packet", W + "walk-l02-cell-packet.html", "Fill in while you watch")))]),
         section(4, "Wednesday, Jan 20", "Walkthrough and lab", "<strong>First day of class.</strong>",
                 [block("In class", OX, "a", "Walkthrough", "Introduction to anatomy. We work through it together. Draw on your note sheets as we go.", rows(
                     link("Introduction walkthrough", W + "walk-l01-introduction.html", "The slides we work through in class"), SHEETS, NOTES)),
@@ -215,7 +217,7 @@ def week2(shell):
              ("Next exam", "Feb 8", "Practical Exam I")]
     secs = [
         section(1, "Before Monday", "Prepare for TBL 1",
-                "Watch each lecture video and fill in its packet as you watch. Then do the brain dump sheets with your notes closed.",
+                "Required before class on Monday. Watch the Intro and Cell lecture videos and fill in each packet as you watch. Then do the brain dump sheets with your notes closed. If you started in Week 1, finish what is left.",
                 [block("Watch and fill in", GOLD, "a", "Intro and Cell", "Read Chapters 1 and 2.", rows(
                     link("Introduction lecture video", SP + "week1-concept-videos.html", "Foundations: the language of anatomy"),
                     link("Intro to Anatomy packet", W + "walk-l01-introduction-packet.html", "Fill in while you watch"),
