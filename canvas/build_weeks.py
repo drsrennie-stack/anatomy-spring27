@@ -26,6 +26,12 @@ esc = html.escape
 SHELLS = {"1398057": {"crn": "10378", "lab": "2:00 to 4:50 pm", "lab_start": "2:00 pm", "lab_first": True},
           "1398060": {"crn": "10379", "lab": "7:00 to 9:50 pm", "lab_start": "7:00 pm", "lab_first": False}}
 LEC_TIME = "5:30 pm"
+# One printed lab packet for all five practicals (PR 11). Flip to True once PR 11 is merged.
+SEMESTER_PACKET = True
+SEM = "lab-packets/semester-lab-packet.html"
+def lab_page(roman=None):
+    if SEMESTER_PACKET: return SP + SEM + (f"#p{roman}" if roman else "")
+    return SP + (f"lab-packets/practical-{roman.lower()}.html" if roman else "BIO004-Structure-List.html")
 
 WEEK_LABEL = {1: "Introduction to anatomy", 2: "Cells and tissues", 3: "Tissues and skin",
     4: "Bone · Practical I · Midterm I", 5: "Joints", 6: "Muscles", 7: "Blood and heart · Practical II",
@@ -140,6 +146,7 @@ def print_pdf(href):
     m = re.fullmatch(r"note-sheets-module-(\d)\.html", path)
     if m: return SP + f"packets/BIO004-Unit{m.group(1)}-Note-Sheet-Packet.pdf"
     if re.fullmatch(r"walkthroughs/walk-l0[1-5]-[a-z-]+-packet\.html", path): return SP + path[:-5] + ".pdf"
+    if path == SEM: return SP + "lab-packets/BIO004-Lab-Packet-All-Semester.pdf"
     if path == "BIO004-Structure-List.html": return SP + "lab-packets/BIO004-Lab-Structure-List-All-Practicals.pdf"
     m = re.fullmatch(r"lab-packets/practical-([iv]+)\.html", path)
     if m: return SP + f"lab-packets/BIO004-Practical-{m.group(1).upper()}-Lab-Packet.pdf"
@@ -303,7 +310,7 @@ def class_day(d, n0, shell, first, carry, show_todo=True):
                         SP + f"note-sheets-module-{unit}.html"))
         if prac:
             pi = practical_for(date)
-            pre.append((f"Study for Practical Exam {ROM[pi]}", "Name every structure on the list", SP + "BIO004-Structure-List.html"))
+            pre.append((f"Study for Practical Exam {ROM[pi]}", "Name every structure on the list for this practical", lab_page(ROM[pi])))
         if lec_exam or final_in_lab:
             name = "the Final Lecture Exam" if final_in_lab else [t for t in tests if t.startswith("Midterm")][0]
             pre.append((f"Study for {name}", "The competency list shows everything it covers", SP + "bio004-competency-packet.html"))
@@ -334,12 +341,12 @@ def class_day(d, n0, shell, first, carry, show_todo=True):
     # ----- 3 in lab -----
     labs = []
     pi = practical_for(date)
-    lp = SP + f"lab-packets/practical-{ROM[pi].lower()}.html"
+    lp = lab_page(ROM[pi])
     if final_in_lab:
         labs.append(("Final Lecture Exam", "Held in the lab period. Covers the whole course. Phones go on top of your backpack at the front of the room.", SP + "bio004-competency-packet.html"))
     elif prac:
         labs.append((f"Practical Exam {ROM[pi]}", "Study from the structure list. Bring a pen: pencils are not allowed. Phones go on top of your backpack at the front of the room.",
-                     SP + "BIO004-Structure-List.html"))
+                     lab_page(ROM[pi])))
         for t in tests:
             if t.lower().startswith("lab quiz"): labs.append((t, "At the start of lab"))
     elif first:
@@ -431,7 +438,7 @@ MORE = [
     ("Recall cards", "Answer first, then flip to check", SP + "mastery-os.html#s-recall"),
     ("Brain dumps", "Write all you remember, then check", SP + "mastery-os.html#s-dumps"),
     ("Anatomy games", "Recall practice you can play", SP + "games.html"),
-    ("Structure list", "Every structure you need to name", SP + "BIO004-Structure-List.html"),
+    ("Structure list", "Every structure you need to name, sorted by practical", lab_page()),
     ("Digital Atlas", "Labeled images to study from", "https://drsrennie-stack.github.io/new-digital-atlas/"),
     ("Loops", "Repeat ID practice until it sticks", SP + "mastery-os.html#s-loops"),
     ("Histology help", "Tissues under the microscope, with chart practice", SP + "histology-help.html"),
