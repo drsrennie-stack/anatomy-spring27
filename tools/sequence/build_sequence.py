@@ -16,9 +16,9 @@ CSV = os.path.join(ROOT, "bio004-solano-spring2027-schedule.csv")
 LOOPS = "Loops"
 # Image sources for each walkthrough (her Loops image sets and slide images), and gaps.
 WALK = {
-    "L01": ("Built, for review", "Slide images m1-foundations-bodyplan (8), pins and facts from her Foundations deck", "No pinned images for comps 1, 2, 6, 8 (hierarchy, anatomical position, cavities, mediastinum)"),
-    "L03": ("Built, for review", "Slide images m1-tissues (4), pins and facts from her Tissues deck", "No dense CT, adipose or blood images in the deck"),
-    "L05": ("Sample built", "Slide images m1-integumentary (7); Loops: Skin (12 stations)", "No nail image yet"),
+    "L01": ("Built", "Slide images m1-foundations-bodyplan (8), pins and facts from her Foundations deck", "No pinned images for comps 1, 2, 6, 8 (hierarchy, anatomical position, cavities, mediastinum)"),
+    "L03": ("Built", "Slide images m1-tissues (4), pins and facts from her Tissues deck", "No dense CT, adipose or blood images in the deck"),
+    "L05": ("Built", "Slide images m1-integumentary (7); Loops: Skin (12 stations)", "No nail image yet"),
     "L07": ("Planned", "Loops: Appendicular, Bone and Axial II (partial)", "Need joint model or cadaver images (synovial joint, ligaments, menisci)"),
     "L09": ("Planned", "Loops: Muscles upper, lower, head; cadaver UE, forearm, upper leg, lower leg; abdominal muscles", ""),
     "L11": ("Planned", "Loops: Heart (78 stations)", ""),
@@ -32,7 +32,7 @@ WALK = {
     "L26": ("Planned", "Loops: Brain lateral, midsagittal, inferior, Circle of Willis; CNS atlas slides", ""),
     "L28": ("Planned", "Loops: Cranial nerves (12) and Spinal cord and nerves (47)", ""),
 }
-BUILT = {"L01": "walkthroughs/walk-l01-introduction.html", "L03": "walkthroughs/walk-l03-tissues.html", "L05": "walkthroughs/walk-l05-integumentary.html"}
+BUILT = {"L01": "walkthroughs/walk-l01-introduction.html", "L02": "walkthroughs/walk-l02-cell.html", "L03": "walkthroughs/walk-l03-tissues.html", "L04": "walkthroughs/walk-l04-muscle-nervous.html", "L05": "walkthroughs/walk-l05-integumentary.html"}
 
 CSS = """
 :root{color-scheme:light;--ink:#1B1B1D;--ox:#8B3A2E;--oxd:#6F2D23;--gold:#C9A14A;--gray:#4A4A4F;--line:#E5E5E7;--tint:#F4F4F5}
@@ -144,6 +144,9 @@ LS_HEAD = open(os.path.join(HERE, "ls_brand_head.html")).read()  # same brand bl
 LS_BAR = open(os.path.join(HERE, "ls_brand_bar.html")).read()  # Calm mode button, key ls-calm
 
 FIRST_DAY = "2027-01-20"  # first class meeting: no entry ticket, no warm-up
+FIRST_LAB_NOTE = "You get your lab packet in class today. Bring it to every class after this. Do the intro concepts in it at home, as part of your studying."
+FIRST_PREP = ["Nothing due. This is the first class.",
+              "Optional: start the Intro and Cell lecture videos early. You need to watch both before Monday, January 25."]
 
 
 def in_class(k, r):
@@ -161,8 +164,8 @@ def run_note(k, r):
 
 IN_CLASS = {
     "TBL": ["Quiz on the prep (iRAT), on your own", "Same quiz with your team (tRAT)", "Appeals", "Team application problems"],
-    "Walkthrough": ["Entry ticket: finished worksheet and drawing packet on your desk", "Warm-up: a short drawing from memory",
-                    "Pick up your note packet (handed out in class)", "Image walkthrough: fill your note packet as each number lights up", "Close: draw it from memory, then check it"],
+    "Walkthrough": ["Entry ticket: your finished pre-work on your desk", "Warm-up: a short drawing from memory",
+                    "Image walkthrough: check your pre-work against each structure and fix what you missed", "Close: draw it from memory, then check it"],
 }
 BEFORE_STUDENT = {
     "TBL": "Come ready for the quiz. Your prep is the whole quiz.",
@@ -170,7 +173,7 @@ BEFORE_STUDENT = {
 }
 INST_RUN = {
     "TBL": "Phones on backpacks at the front. Late = no TBL credit. iRAT (70% needed for the team boost), tRAT, appeals, 4S application.",
-    "Walkthrough": "Hand out the printed note packets. Check entry tickets for completion points. 3-minute draw-from-memory warm-up. Run the walkthrough page in teaching-notes mode. End with the two draw-from-memory prompts.",
+    "Walkthrough": "Check entry tickets (the finished pre-work) for completion points. Hand out the packet for the next class if there is one. 3-minute draw-from-memory warm-up. Run the walkthrough page in teaching-notes mode. End with the two draw-from-memory prompts.",
 }
 
 
@@ -201,6 +204,16 @@ def esc(s):
     return html.escape(s or "", quote=False)
 
 
+def files(r):
+    """Links to the packet and the walkthrough students use at home. The first class has nothing due."""
+    if r["Lesson"] not in BUILT or r["Date"] == FIRST_DAY:
+        return ""
+    lessons = ["L01", "L02"] if r["Lesson"] == "L02" else [r["Lesson"]]  # the Intro packet is due with the Cell packet
+    names = {"L01": "Intro", "L02": "Cell", "L03": "Tissues", "L04": "Muscle and nervous tissue", "L05": "Integumentary"}
+    return "<br>".join(f'<a href="{BUILT[x].replace(".html", "-packet.html")}" target="_top">{names[x]} packet</a> · '
+                       f'<a href="{BUILT[x]}" target="_top">{names[x]} walkthrough</a>' for x in lessons)
+
+
 def day_html(r, instructor):
     d = dt.date.fromisoformat(r["Date"])
     k = kind(r)
@@ -212,14 +225,14 @@ def day_html(r, instructor):
     title = esc(topic)
     if instructor and k == "Walkthrough":
         st, src, gap = WALK.get(r["Lesson"], ("Planned", "", ""))
-        cls = "built" if st == "Sample built" else ""
+        cls = "built" if st == "Built" else ""
         title += f' <span class="tag {cls}">{esc(st)}</span>'
         if gap:
             title += ' <span class="tag gap">Images needed</span>'
     h.append(f"<h3>{title}</h3>")
     dl = []
     if k in ("TBL", "Walkthrough"):
-        prep = [p.strip() for p in r["Before class"].split(";") if p.strip()] or ["Nothing due. This is the first class."]
+        prep = [p.strip() for p in r["Before class"].split(";") if p.strip()] or list(FIRST_PREP)
         if BEFORE_STUDENT[k]: prep.append(BEFORE_STUDENT[k])
         dl.append(("Before class", "<ol>" + "".join(f"<li>{esc(p)}</li>" for p in prep) + "</ol>"))
         dl.append(("In class", "<ol>" + "".join(f"<li>{esc(p)}</li>" for p in in_class(k, r)) + "</ol>"))
@@ -283,9 +296,12 @@ def nodes_for_day(r, instructor, uid):
     if k == "Off":
         return [("off", f"{day} {d.strftime('%b')} {d.day}", "No class", "")]
     if k in ("TBL", "Walkthrough"):
-        prep = [p.strip() for p in r["Before class"].split(";") if p.strip()] or ["Nothing due. This is the first class."]
+        prep = [p.strip() for p in r["Before class"].split(";") if p.strip()] or list(FIRST_PREP)
         if BEFORE_STUDENT[k]: prep.append(BEFORE_STUDENT[k])
-        panel = "<dl><dt>Do before " + fmt(d) + "</dt><dd><ol>" + "".join(f"<li>{esc(p)}</li>" for p in prep) + "</ol></dd></dl>"
+        panel = "<dl><dt>Do before " + fmt(d) + "</dt><dd><ol>" + "".join(f"<li>{esc(p)}</li>" for p in prep) + "</ol></dd>"
+        if files(r):
+            panel += "<dt>Open</dt><dd>" + files(r) + "</dd>"
+        panel += "</dl>"
         out.append(("prep", "Pre-work", short(prep[0], 40) + (f" + {len(prep) - 2} more" if len(prep) > 2 else ""), panel))
         dl = [("In class", "<ol>" + "".join(f"<li>{esc(p)}</li>" for p in in_class(k, r)) + "</ol>")]
         if k == "Walkthrough" and r["Lesson"] in BUILT and not instructor:
@@ -313,6 +329,8 @@ def nodes_for_day(r, instructor, uid):
     if r["Lab"]:
         lab_is_exam = "EXAM" in r["Lab"].upper()
         dl = [("Lab", esc(r["Lab"]))]
+        if r["Date"] == FIRST_DAY:
+            dl.append(("Lab packet", esc(FIRST_LAB_NOTE)))
         if r["Test"]:
             dl.append(("Due or tested", esc(r["Test"])))
         if instructor and r["Lab competencies"]:
@@ -370,7 +388,7 @@ def build(instructor):
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{title} · BIO 004 Spring 2027</title>
-<meta name="claude:search" content="A week-by-week course sequence for a human anatomy class. Each week opens to show the Monday team-based learning day, the Wednesday image walkthrough day and the lab, with what to do before class and what happens in class. White page with dark red accents.">
+<meta name="claude:search" content="A week-by-week course sequence for a human anatomy class. Each week opens to show the Monday team-based learning day, the Wednesday walkthrough or active learning activity day and the lab, with what to do before class and what happens in class. White page with dark red accents.">
 {FONTS}
 {LS_HEAD}
 <style>{CSS}</style>
@@ -388,9 +406,9 @@ def build(instructor):
 </header>
 <p class="intro">{intro}</p>
 <div class="rhythm optional">
-<div><b>Monday</b><h3>TBL day</h3><p>Prep first: worksheet, slides and lecture videos. In class: quiz alone, quiz with your team, then team problems.</p></div>
-<div><b>Wednesday</b><h3>Walkthrough day</h3><p>Model, cadaver and slide images, one structure at a time. You fill your note packet as each number lights up.</p></div>
-<div><b>Lab</b><h3>Work time</h3><p>Hands on the models and specimens. Lab is for practice, so come having watched the videos.</p></div>
+<div><b>Monday</b><h3>TBL day</h3><p>Prep first: packet or worksheet, slides and lecture videos. In class: quiz alone, quiz with your team, then team problems.</p></div>
+<div><b>Wednesday</b><h3>Walkthrough or active learning activity</h3><p>Model, cadaver and slide images, one structure at a time. Finish your pre-work first, then check it as we go.</p></div>
+<div><b>Lab</b><h3>Work time</h3><p>Hands on the models and specimens. Bring your lab packet to every class, and watch the videos first.</p></div>
 </div>
 <h2 id="weeks">Week by week</h2>
 <div class="legend2" aria-label="Color key"><span><i style="background:#C9A14A"></i>Pre-work</span><span><i style="background:#8B3A2E"></i>Lecture (TBL or walkthrough)</span><span><i style="background:#1B1B1D"></i>Lab</span><span><i style="background:#8B3A2E;width:14px;height:14px;border-radius:2px"></i>Midterm or final</span><span><i style="background:#C9A14A;width:14px;height:14px;border-radius:2px"></i>Lab practical</span></div>
