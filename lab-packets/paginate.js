@@ -14,8 +14,8 @@ const { chromium } = require('playwright'), fs = require('fs'), path = require('
       const top = i => kids[i].getBoundingClientRect().top + scrollY, bot = i => kids[i].getBoundingClientRect().bottom + scrollY;
       let base = top(0);
       for (const [i, j] of units) {
-        const last = kids[j], split = last.matches('.qs') || (last.matches('.reference') && bot(j) - top(j) > 230), room = H - (top(i) - base);
-        const need = split ? top(j) - top(i) + 170 : bot(j) - top(i);
+        const last = kids[j], split = last.matches('.qs') || (last.matches('.c') && last.querySelector('table, .dl') && bot(j) - top(j) > (last.matches('.reference') ? 230 : 330)), room = H - (top(i) - base);
+        const need = split ? top(j) - top(i) + (last.matches('.muscle') ? 250 : 170) : bot(j) - top(i);
         if (need > room) { kids[i].classList.add('pb'); base = top(i); page++; log.push([page, Math.round(room / 9.6)]); }
         if (split && bot(j) - base > H) {
           // cut a long reference chart or the question list between rows
@@ -23,7 +23,7 @@ const { chromium } = require('playwright'), fs = require('fs'), path = require('
           if (rows && rows.length) {
             for (const r of rows) if (r.getBoundingClientRect().bottom + scrollY - base > H) {
               const t = r.closest('table'), n = t.cloneNode(false); n.classList.add('pb');
-              n.append(t.tHead.cloneNode(true)); const tb = document.createElement('tbody'); n.append(tb);
+              const cap = document.createElement('caption'); cap.textContent = t.getAttribute('aria-label') + ', continued'; n.append(cap); n.append(t.tHead.cloneNode(true)); const tb = document.createElement('tbody'); n.append(tb);
               let x = r; while (x) { const y = x.nextElementSibling; tb.append(x); x = y; }
               t.after(n); base = n.getBoundingClientRect().top + scrollY; page++; log.push([page, 'cut']); break;
             }

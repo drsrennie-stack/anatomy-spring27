@@ -47,3 +47,5 @@ ol.fl{columns:2;column-gap:16pt;font-size:8pt;line-height:1.24;padding-left:13pt
 .x b,.x strong{font-weight:400}.x ol,.x ul{margin:0;padding-left:12pt;font-size:8.4pt}.x p{font-size:8.4pt}
 .gl{flex:0 0 1.62in}.gr{flex:1;min-width:0}.c{margin-bottom:4pt}.c.reference h5+*,.c.reference .ch>:first-child{break-before:avoid}
 .prac>*{break-after:auto!important}.prac>.pb{margin-top:0}
+.new{font-size:6.2pt;font-weight:700;border:.6pt solid #111;padding:0 2pt;white-space:nowrap}
+caption{text-align:left;font-weight:700;font-size:8.4pt;padding-bottom:2pt}

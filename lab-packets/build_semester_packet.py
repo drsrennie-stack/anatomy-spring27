@@ -11,14 +11,19 @@ and the checklist line is not repeated. The build stops if any structure from th
 import collections, copy, html, pathlib, re, sys
 from bs4 import BeautifulSoup
 
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import semester_additions as ADD
+
 HERE = pathlib.Path(__file__).resolve().parent
 ROOT = HERE.parent
 ROMAN = ["I", "II", "III", "IV", "V"]
 PDATE = dict(zip(ROMAN, ["Monday, February 8", "Wednesday, March 3", "Monday, March 29", "Wednesday, April 28", "Monday, May 24"]))
+FINAL = "--final" in sys.argv  # leaves off the NEW marks
+NEW = "" if FINAL else ' <span class="new">NEW</span>'
 NOREF = "--no-reference" in sys.argv
 OUT = pathlib.Path(sys.argv[sys.argv.index("--out") + 1]) if "--out" in sys.argv else HERE
 
-txt = lambda e: re.sub(r"\s+", " ", e.get_text(" ", strip=True)).strip()
+txt = lambda e: re.sub(r"\s+", " ", re.sub(r"\s*\bNEW\b", "", e.get_text(" ", strip=True))).strip()
 esc = html.escape
 norm = lambda s: re.sub(r"[^a-z0-9]+", " ", re.sub(r"\(.*?\)", "", s.lower())).strip()
 
@@ -49,7 +54,29 @@ def load(r):
     s = re.sub(r"Basic ID in Module 1\s*(</[^>]+>)?\s*(<[^>]+>)?\s*Structures in Module 2", "", s)
     for a, b in FIX:
         s = s.replace(a, b)
-    return BeautifulSoup(s, "lxml")
+    s = s.replace("The master list", "This list").replace("the master list", "the list")
+    return add(r, BeautifulSoup(s, "lxml"))
+
+
+def add(r, d):
+    """Put the additions into the practical, marked NEW in the draft."""
+    frag = lambda h: BeautifulSoup(h, "html.parser")
+    group = lambda n: next(t for t in d.select(".day .tblock") if t.select_one(".tname") and txt(t.select_one(".tname")) == n)
+    chart = lambda n: next(c for c in d.select(".chartcard") if txt(c.h3) == n)
+    li = lambda x: f"<li>{x}{NEW}</li>"
+    for name, xs in ADD.ITEMS.get(r, {}).items():
+        group(name).select_one(".idlist").append(frag("".join(map(li, xs))))
+    for after, name, note, xs in reversed(ADD.GROUPS.get(r, [])):
+        n = f'<p class="bnote">{note}</p>' if note else ""
+        group(after).insert_after(frag(f'<div class="tblock"><p class="tname">{name}</p>{n}<ul class="idlist">{"".join(map(li, xs))}</ul></div>'))
+    row = lambda c, mark: f'<tr><th scope="row">{c[0]}{mark}</th>' + "".join(f"<td>{x}</td>" for x in c[1:]) + "</tr>"
+    for title, after, cells in ADD.ROWS.get(r, []):
+        next(t for t in chart(title).select("tbody th") if txt(t) == after).parent.insert_after(frag(row(cells, NEW)))
+    if ADD.CHART[0] == r:
+        _, title, note, rows = ADD.CHART
+        head = "".join(f'<th scope="col">{h}</th>' for h in ("Muscle", "Origin", "Insertion", "Action", "Nerve"))
+        d.select_one(".chartcard").insert_before(frag(f'<div class="chartcard"><h3>{title}{NEW}</h3><p class="bnote">{note}</p><table><thead><tr>{head}</tr></thead><tbody>{"".join(row(x, "") for x in rows)}</tbody></table></div>'))
+    return d
 
 
 # charts that go with a different group than the one they share the most names with
@@ -93,7 +120,7 @@ class Block:
         fills += "".join(f'<div class="x">{x}</div>' for x in s.extra if not s.charts)
         left = [i for i, _ in s.left]
         if not s.charts and not left and not fills:
-            return f'<div class="g"><div class="gl"><h5>{esc(s.name)}</h5></div><div class="gr">{notes}</div></div>'
+            return f'<div class="g"><div class="gl"><h5>{"" if notes else BOX}{esc(s.name)}</h5></div><div class="gr">{notes}</div></div>'
         if not s.charts:
             return f'<div class="g"><div class="gl"><h5>{esc(s.name)}</h5>{notes}</div><div class="gr">{items_html(left)}{fills}</div></div>' if 'class="wl' in fills else f'<div class="g"><div class="gl"><h5>{esc(s.name)}</h5>{notes}</div><div class="gr">{fills}{items_html(left)}</div></div>'
         also = f'<div class="also">{items_html(left)}</div>' if left else ""
@@ -105,12 +132,13 @@ class Block:
         head = "" if len(charts) == 1 and same(charts[0]) else f"<h5>{esc(s.name)}</h5>"
         if head: return f'<div class="c {kind}">{head}{notes}{fills}{also}' + "".join(c.html() for c in charts) + "</div>"
         c = charts[0]
-        return f'<div class="c {kind}"><h5>{esc(c.title)}</h5>{notes}{fills}{also}{c.html(False)}</div>'
+        return f'<div class="c {kind}"><h5>{esc(c.title)}{c.new}</h5>{notes}{fills}{also}{c.html(False)}</div>'
 
 
 class Chart:
     def __init__(s, c):
         s.title = txt(c.h3)
+        s.new = NEW if c.h3.select_one(".new") else ""
         s.note = [inner(p) for p in c.select(".bnote, .hint-line, .note-inline")]
         s.table, s.dl, s.ol = c.find("table"), c.find("dl"), c.find("ol")
         s.rows = [norm(txt(x)) for x in c.select("tbody th, dt, ol.flow b")]
@@ -127,7 +155,7 @@ class Chart:
         s.ticks = set()
 
     def html(s, title=True):
-        h = f'<div class="ch {s.kind}">' + (f"<h5>{esc(s.title)}</h5>" if title else "") + "".join(f'<p class="n">{n}</p>' for n in s.note)
+        h = f'<div class="ch {s.kind}">' + (f"<h5>{esc(s.title)}{s.new}</h5>" if title else "") + "".join(f'<p class="n">{n}</p>' for n in s.note)
         if s.table:
             t = copy.copy(s.table)
             t.attrs = {"aria-label": s.title}
@@ -229,7 +257,7 @@ def practical(r, log):
                 a, p = regions()
                 out.append(f'<h4>{name}</h4><div class="g"><div class="gl"><h5>Anterior regions</h5><p class="n">Know the term, and point to it on a model and on yourself.</p></div><div class="gr">{items_html(a)}</div></div>'
                            f'<div class="g"><div class="gl"><h5>Posterior regions</h5></div><div class="gr">{items_html(p)}</div></div>'
-                           f'<div class="g"><div class="gl"><h5>The microscope</h5></div><div class="gr"><p class="n">Name the parts of the microscope, and be able to calculate total magnification.</p><p class="wl"></p></div></div>')
+                           f'<div class="g"><div class="gl"><h5>The microscope</h5></div><div class="gr">{items_html([m + NEW for m in ADD.MICROSCOPE])}<p class="n">Name each part, and be able to calculate total magnification.</p><p class="wl"></p></div></div>')
                 log["intro"] += 1
                 continue
             h = [f"<h4>{esc(name)}</h4>"] if name else []
