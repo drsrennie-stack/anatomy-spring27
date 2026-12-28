@@ -388,7 +388,7 @@ def build(instructor):
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{title} · BIO 004 Spring 2027</title>
-<meta name="claude:search" content="A week-by-week course sequence for a human anatomy class. Each week opens to show the Monday team-based learning day, the Wednesday image walkthrough day and the lab, with what to do before class and what happens in class. White page with dark red accents.">
+<meta name="claude:search" content="A week-by-week course sequence for a human anatomy class. Each week opens to show the Monday team-based learning day, the Wednesday walkthrough or active learning activity day and the lab, with what to do before class and what happens in class. White page with dark red accents.">
 {FONTS}
 {LS_HEAD}
 <style>{CSS}</style>
@@ -407,7 +407,7 @@ def build(instructor):
 <p class="intro">{intro}</p>
 <div class="rhythm optional">
 <div><b>Monday</b><h3>TBL day</h3><p>Prep first: packet or worksheet, slides and lecture videos. In class: quiz alone, quiz with your team, then team problems.</p></div>
-<div><b>Wednesday</b><h3>Walkthrough day</h3><p>Model, cadaver and slide images, one structure at a time. Finish your pre-work first, then check it as we go.</p></div>
+<div><b>Wednesday</b><h3>Walkthrough or active learning activity</h3><p>Model, cadaver and slide images, one structure at a time. Finish your pre-work first, then check it as we go.</p></div>
 <div><b>Lab</b><h3>Work time</h3><p>Hands on the models and specimens. Bring your lab packet to every class, and watch the videos first.</p></div>
 </div>
 <h2 id="weeks">Week by week</h2>

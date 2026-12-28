@@ -160,12 +160,12 @@ def page(guide):
     n_wt = sum(r["Lecture format"] == "Walkthrough" for r in DAYS)
     if guide:
         key = [("Monday: TBL", f"{n_tbl} sessions: iRAT, tRAT, appeals, application. Lab ends with a lab brain dump."),
-               ("Wednesday: Walkthrough", f"{n_wt} walkthroughs, one part of the picture at a time. Class ends with a lecture brain dump."),
+               ("Wednesday: Walkthrough or active learning", f"{n_wt} walkthroughs, one part of the picture at a time, or an active learning activity. Class ends with a lecture brain dump."),
                ("Lab: hands on", "Models first, tagged structures second. No TBL in lab."),
                ("Tests", "The Ready column lists what to have printed, posted or set out for each day.")]
     else:
         key = [("Monday: TBL", "Finish the pre-work first. In class: iRAT alone, tRAT with your team, then the application activity."),
-               ("Wednesday: Walkthrough", "We go through the topic together, one part at a time. Class ends with a brain dump from memory."),
+               ("Wednesday: Walkthrough or active learning", "We go through the topic together, one part at a time, or do an active learning activity. Class ends with a brain dump from memory."),
                ("Lab: hands on", "Models first, many structures tagged. Then you tag them yourself. No TBL in lab."),
                ("Tests", "TBL tests every TBL Monday, lab quizzes, four midterms, five lab practicals and a Final Lecture Exam.")]
     title = "Instructor Guide" if guide else "Course Map"
