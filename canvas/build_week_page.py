@@ -154,6 +154,54 @@ def shell_page(week, unit, accent, intro, strip, secs, comps, shell):
             f'<p style="margin: 22px 0 0; font-size: 13px; color: {GRAY};">Links open in a new tab.</p></div>')
 
 
+# ---------- Week 1 ----------
+def week1(shell):
+    LAB = link("Lab packet, Practical I", SP + "lab-packets/practical-i.html", "Bring it to lab")
+    STRUCT = link("Structure list (PDF)", SP + "lab-packets/BIO004-Lab-Structure-List-All-Practicals.pdf", "Every structure on all five practicals")
+    SHEETS = link("Note sheets, Unit 1 (PDF)", SP + "packets/BIO004-Unit1-Note-Sheet-Packet.pdf", "Draw on these in class")
+    NOTES = link("Lecture notes, Unit 1 (PDF)", SP + "packets/BIO004-Unit1-Lecture-Notes-Packet.pdf", "Go with the lecture videos")
+    GUIDE = SP + "study-guide-unit-1.html"
+    strip = [("Class day", "Wed Jan 20", "Monday is a holiday"),
+             ("Due", "Nothing", "Wednesday is mandatory"),
+             ("Quizzes", "None", "TBL 1 is next Monday"),
+             ("Next exam", "Feb 8", "Practical Exam I")]
+    secs = [
+        section(1, "Before Monday", "Nothing to prepare", "Monday is a holiday.",
+                [block("This week", INK, "a", "Nothing is due", "", rows(
+                    note("Monday, Jan 18 is Martin Luther King Jr. Day. There is nothing to prepare.")))]),
+        section(2, "Monday, Jan 18", "No class", "Martin Luther King Jr. Day.",
+                [block("No class", INK, "a", "Holiday", "", rows(
+                    note("There is no lecture and no lab today.")))]),
+        section(3, "Before Wednesday", "Come to the first class", "Nothing is due before the first class.",
+                [block("Required", OX, "a", "The first day is mandatory", "", rows(
+                    note("<strong>Come to class on Wednesday.</strong> I make the teams in class. If you miss it, you will be dropped to make room for students on the waitlist."))),
+                 block("Optional", GOLD, "b", "Get ahead", "Due next Monday, Jan 25.", rows(
+                    link("Introduction lecture video", SP + "week1-concept-videos.html", "Foundations: the language of anatomy"),
+                    link("Intro to Anatomy packet", W + "walk-l01-introduction-packet.html", "Fill in while you watch")))]),
+        section(4, "Wednesday, Jan 20", "Walkthrough and lab", "<strong>First day of class.</strong>",
+                [block("In class", OX, "a", "Walkthrough", "Introduction to anatomy. We work through it together. Draw on your note sheets as we go.", rows(
+                    link("Introduction walkthrough", W + "walk-l01-introduction.html", "The slides we work through in class"), SHEETS, NOTES)),
+                 block("In lab", INK, "b", "The microscope", "Introduction to the course, the language of anatomy and the microscope.", rows(LAB, STRUCT))]),
+        section("+", "Optional", "More practice", "Nothing here is graded. Pick what helps you.",
+                [block("Study", INK, "a", "Study guide and walkthrough", "Turn on Practice to hide the names.", rows(
+                    link("Unit 1 study guide, Part 1: Foundations", GUIDE + "#part1", "Read Chapter 1 first"),
+                    link("Introduction walkthrough, practice mode", W + "walk-l01-introduction.html"))),
+                 block("Quiz yourself", INK, "b", "Tools and games", "", rows(
+                    link("Anatomy Loops", SP + "loops.html", "Name the structure before the timer runs out"),
+                    link("Mastery OS and Mastery Check", SP + "mastery-os.html", "Tells you what to study next, then checks what you know"),
+                    link("Word DX", "https://drsrennie-stack.github.io/wordDX/", "Anatomy word game")))]),
+    ]
+    comps = comps_list([
+        ("Wednesday lecture", [(1, "Levels of structural organization"), (2, "Anatomical position"), (3, "Anatomical planes and sections"),
+                               (4, "Directional terms"), (5, "Regional terms"), (6, "Body cavities"), (7, "Serous membranes"),
+                               (8, "Mediastinum"), (9, "Peritoneal relationships"), (10, "Abdominopelvic regions and quadrants")]),
+        ("Wednesday lab", [(3, "Anatomical planes and sections"), (5, "Regional terms"), (6, "Body cavities"),
+                           (7, "Serous membranes"), (8, "Mediastinum"), (10, "Abdominopelvic regions and quadrants")]),
+    ])
+    intro = "Jan 18 to 20 · Introduction to anatomy"
+    return shell_page(1, 1, "Introduction to anatomy", intro, strip, secs, comps, shell)
+
+
 # ---------- Week 2 ----------
 def week2(shell):
     LAB = link("Lab packet, Practical I", SP + "lab-packets/practical-i.html", "Bring it to lab")
@@ -219,18 +267,21 @@ def week2(shell):
 def main():
     global ICON_BASE
     commit = sys.argv[1] if len(sys.argv) > 1 else "main"
-    ICON_BASE = f"https://cdn.jsdelivr.net/gh/drsrennie-stack/anatomy-spring27@{commit}/canvas/icons/"
+    ICON_BASE = f"https://cdn.jsdelivr.net/gh/drsrennie-stack/anatomy-spring27@{commit}/canvas/icons/" if commit != "canvas" else "ICON:"
     write_icons()
     os.makedirs(os.path.join(OUT, "preview"), exist_ok=True)
     data = {}
     for course, shell in SHELLS.items():
-        body = week2(shell)
-        assert "\u2014" not in body and "KEY" not in body and "answers" not in body
-        data[course] = [{"week": 2, "title": "Week 2 · Cells and tissues (one-page version)", "body": body}]
-        if course == "1398060":
-            open(os.path.join(OUT, "preview", "week-2-page.html"), "w").write(
-                "<!doctype html><html lang=en><meta charset=utf-8><title>Week 2</title>"
-                "<body style='font-family: Lato, Arial, sans-serif; margin: 32px;'>" + body + "</body></html>")
+        data[course] = []
+        for n, fn, title, module in [(1, week1, "Week 1 · Introduction to anatomy", "Week 1 · Unit 1 · Introduction to anatomy"),
+                                     (2, week2, "Week 2 · Cells and tissues", "Week 2 · Unit 1 · Cells and tissues")]:
+            body = fn(shell)
+            assert "\u2014" not in body and "KEY" not in body and "answers" not in body
+            data[course].append({"week": n, "title": title, "module": module, "body": body})
+            if course == "1398060":
+                open(os.path.join(OUT, "preview", f"week-{n}-page.html"), "w").write(
+                    "<!doctype html><html lang=en><meta charset=utf-8><title>Week</title>"
+                    "<body style='font-family: Lato, Arial, sans-serif; margin: 32px;'>" + body + "</body></html>")
     json.dump(data, open(os.path.join(OUT, "week-pages.json"), "w"))
     print("ok")
 
