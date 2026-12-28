@@ -253,7 +253,8 @@ def class_day(d, n0, shell, first, carry, show_todo=True):
             name = "the Final Lecture Exam" if final_in_lab else [t for t in tests if t.startswith("Midterm")][0]
             pre.append((f"Study for {name}", "The competency list shows everything it covers", SP + "bio004-competency-packet.html"))
         pre_html = block(n0, "Pre-work", f"Do these at home, in order, before {mid(date)}.", todo_list(pre, "Nothing to turn in before this class."))
-    pre_html += ref_line(unit, show_todo)
+    # her call Dec 28: bone tissue notes live in the Module 2 notes packet
+    pre_html += ref_line(2 if lesson == "L06" else unit, show_todo)
 
     # ----- 2 in class -----
     cls = []

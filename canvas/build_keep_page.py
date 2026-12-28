@@ -41,7 +41,7 @@ body = (
         todo("Study guides for Modules 2 to 5 are not built yet. Add them here when they are.")])
     + sec("Lecture notes packets", "One notes packet for each module. Use them as reference while you study.", [
         row(f"Module {m} lecture notes packet (PDF)", f"{pp} pages. {t}", SP + f"packets/BIO004-Unit{m}-Lecture-Notes-Packet.pdf")
-        for m, pp, t in [(1, 24, "Foundations, cell, tissues, skin, bone."), (2, 23, "Joints, muscle, blood, heart."),
+        for m, pp, t in [(1, 20, "Foundations, cell, tissues, skin."), (2, 26, "Bone, joints, muscle, blood, heart."),
                          (3, 70, "Vessels, lymphatic, respiratory, digestive."), (4, 51, "Endocrine, urinary, reproductive."),
                          (5, 92, "Nervous tissue, brain, spinal cord, nerves, autonomic nervous system.")]])
     + f'<p style="margin: 22px 0 0; font-size: 13px; color: {GRAY};">Links open in a new tab.</p></div>')
