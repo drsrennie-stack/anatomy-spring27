@@ -20,6 +20,9 @@ ITEMS = {
 GROUPS = {
     "I": [("Stratum basale", "Cells of the epidermis", "", ["Keratinocytes", "Melanocytes"])],
     "II": [
+        # Dec 28: her ask, "the layers of the facial plate", read as the physeal (epiphyseal) plate. Zone names match notes/m2-bone.html.
+        ("Gross anatomy of a long bone", "Epiphyseal (physeal, growth) plate, layers", "Numbered in order, from the epiphysis to the diaphysis.", [
+            "1. Zone of resting cartilage", "2. Zone of proliferation", "3. Zone of hypertrophy", "4. Zone of calcification", "5. Zone of ossification"]),
         ("Rib", "Types of ribs", "", ["True (vertebrosternal) ribs, 1 to 7", "False (vertebrochondral) ribs, 8 to 10", "Floating (vertebral) ribs, 11 and 12"]),
         ("Lateral skull", "Temporal bone, regions", "", ["Squamous region", "Tympanic region", "Mastoid region", "Petrous region"]),
         ("Hyoid bone", "Ear ossicles", "", ["Malleus (hammer)", "Incus (anvil)", "Stapes (stirrup)"]),
