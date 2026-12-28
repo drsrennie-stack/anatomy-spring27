@@ -39,10 +39,10 @@ li b{font-weight:500}li span{color:#4A4A4F}
 def cover(kind, u, label, items, how):
     n, exam, topics, _ = u
     lis = "".join(f"<li><b>{a}</b><span>{b}</span></li>" for a, b in items)
-    h = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Unit {n} {kind} · BIO 004 Spring 2027</title><style>{CSS}</style>
+    h = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Module {n} {kind} · BIO 004 Spring 2027</title><style>{CSS}</style>
 
 </head><body>
-<div class="mark"></div><p class="k">BIO 004 · Human Anatomy · Spring 2027 · Unit {n}</p><h1>Unit {n}<br>{kind}</h1>
+<div class="mark"></div><p class="k">BIO 004 · Human Anatomy · Spring 2027 · Module {n}</p><h1>Module {n}<br>{kind}</h1>
 <p class="tag">{topics}</p><p class="sub">{label}. {exam}, {EX[exam]['nice']}.</p><hr>
 <ol>{lis}</ol><div class="how">{how}</div>
 <div class="foot"><span>Solano Community College · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div></body></html>"""
@@ -78,9 +78,9 @@ def main():
             b = f[:-0] if False else f
             pdf = NB / ("BIO004-M%s-%s-Notes.pdf" % (f[1], "-".join(w.capitalize() for w in f[3:].split("-"))))
             pdfs.append(str(pdf))
-        cv = cover("Lecture Notes", u, "Every notes page for this unit, in the order we teach it", items,
+        cv = cover("Lecture Notes", u, "Every notes page for this module, in the order we teach it", items,
                    "<p>Read the notes before class, then work the worksheet. The competency numbers in the notes match your competency packet and the note sheets.</p>")
-        merge([cv] + pdfs, OUT / f"BIO004-Unit{n}-Lecture-Notes-Packet.pdf", f"BIO 004 Unit {n} Lecture Notes · Spring 2027", f"Notes for Unit {n}: {topics}")
+        merge([cv] + pdfs, OUT / f"BIO004-Unit{n}-Lecture-Notes-Packet.pdf", f"BIO 004 Module {n} Lecture Notes · Spring 2027", f"Notes for Module {n}: {topics}")
         # note sheet packet
         mods = sorted(set(int(MODOF[c]) for c in nums))
         got = {}
@@ -105,13 +105,13 @@ def main():
         frag = "".join(got[c][1] for c in order)
         for i, c in enumerate(order, 1):
             frag = frag.replace(re.search(r"BIO 004 · Module \d+ · Note sheet \d+ of \d+", got[c][1]).group(0) if re.search(r"BIO 004 · Module \d+ · Note sheet \d+ of \d+", got[c][1]) else "@@none@@",
-                                f"BIO 004 · Spring 2027 · Unit {n} · Note sheet {i} of {len(order)}", 1)
+                                f"BIO 004 · Spring 2027 · Module {n} · Note sheet {i} of {len(order)}", 1)
         holder.append(BeautifulSoup(frag, "lxml").body)
-        bs = re.sub(r"Module \d+ Note Sheets", f"Unit {n} Note Sheets", str(base))
+        bs = re.sub(r"Module \d+ Note Sheets", f"Module {n} Note Sheets", str(base))
         sh = HTML(string=bs, base_url=str(NB) + "/").write_pdf(pdf_variant='pdf/ua-1')
         cv2 = cover("Note Sheets", u, f"One drawing sheet per competency, {len(order)} sheets", [(f"#{c}", names[c]) for c in order][:12] + ([("and more", f"{len(order)-12} more sheets, in competency order")] if len(order) > 12 else []),
                     "<p>1. Pick one of the two prompts and draw it in the box from your notes, in one color.</p><p>2. After the concept video, add and fix things in a second color, in the same box.</p><p>3. Check your drawing with the QR code on each sheet.</p>")
-        merge([cv2, sh], OUT / f"BIO004-Unit{n}-Note-Sheet-Packet.pdf", f"BIO 004 Unit {n} Note Sheets · Spring 2027", f"One drawing sheet per Unit {n} competency")
-        print(f"Unit {n}: notes {len(notes)} pages-files, sheets {len(order)}, missing sheets {missing}", flush=True)
+        merge([cv2, sh], OUT / f"BIO004-Unit{n}-Note-Sheet-Packet.pdf", f"BIO 004 Module {n} Note Sheets · Spring 2027", f"One drawing sheet per Module {n} competency")
+        print(f"Module {n}: notes {len(notes)} pages-files, sheets {len(order)}, missing sheets {missing}", flush=True)
 
 main()
