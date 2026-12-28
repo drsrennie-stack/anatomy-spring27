@@ -6,6 +6,8 @@
 Source: lab-packets/practical-i.html to practical-v.html, plus the body region tables in module-1-structure-list.html.
 Each topic is printed once. Where a chart already lists the structures in a checklist, the checkbox goes on the chart row
 and the checklist line is not repeated. The build stops if any structure from the five packets is missing.
+--final leaves off the NEW marks. --web also writes the web page students open (semester_web.py).
+Then print: node lab-packets/paginate.js PAGE, and python3 tools/print_pdf.py PAGE BIO004-Lab-Packet-All-Semester.pdf
 --no-reference leaves out the definition charts (muscle charts and paths stay) so the lengths can be compared.
 """
 import collections, copy, html, pathlib, re, sys
@@ -21,6 +23,7 @@ PDATE = dict(zip(ROMAN, ["Monday, February 8", "Wednesday, March 3", "Monday, Ma
 FINAL = "--final" in sys.argv  # leaves off the NEW marks
 NEW = "" if FINAL else ' <span class="new">NEW</span>'
 NOREF = "--no-reference" in sys.argv
+WEB = "--web" in sys.argv  # also writes the student web page, semester-lab-packet.html
 OUT = pathlib.Path(sys.argv[sys.argv.index("--out") + 1]) if "--out" in sys.argv else HERE
 
 txt = lambda e: re.sub(r"\s+", " ", re.sub(r"\s*\bNEW\b", "", e.get_text(" ", strip=True))).strip()
@@ -160,6 +163,8 @@ class Chart:
             t = copy.copy(s.table)
             t.attrs = {"aria-label": s.title}
             cols = len(t.thead.find_all("th"))
+            for td in t.select("tbody td"):  # an empty cell loses its tag in the PDF, so the row no longer matches its headings
+                if not txt(td): td.string = "The layer itself" if "alimentary canal" in s.title else "None"
             t["class"] = ["mus" if s.muscle else f"k{cols}"]
             for th in t.select("tbody th"):
                 if norm(txt(th)) in s.ticks:
@@ -278,11 +283,11 @@ def practical(r, log):
         if e.find(["p", "li", "ol", "ul"]) or e.select(".blank") or {"dmeta", "comps", "idl"} & set(e.get("class") or []): continue
         if norm(txt(e)) and norm(txt(e)) not in have: log["text not carried over"].append(f"{r}: {txt(e)[:150]}")
     log["structures"] += len(set(want))
-    qs = "".join(f'<div class="qc"><h5>{esc(txt(q.h3))}</h5><ol>{"".join(f"<li>{inner(li)}</li>" for li in q.select(".qlist > li"))}</ol></div>' for q in d.select(".qcard"))
+    qs = "".join(f'<div class="qc"><h4>{esc(txt(q.h3))}</h4><ol>{"".join(f"<li>{inner(li)}</li>" for li in q.select(".qlist > li"))}</ol></div>' for q in d.select(".qcard"))
     log["questions"] += len(d.select(".qlist > li"))
     labs = [(a, b) for a, b, *_ in days]
     return (f'<section class="prac" id="p{r}"><h2>Practical Exam {r}<span>{PDATE[r]}</span></h2>{body}'
-            f'<div class="qs"><h4>Questions you could be asked on Practical Exam {r}</h4><p class="n">Bring a pen to the practical. No pencils.</p><div class="qg">{qs}</div></div></section>'), labs
+            f'<div class="qs"><h3>Questions you could be asked on Practical Exam {r}</h3><p class="n">Bring a pen to the practical. No pencils.</p><div class="qg">{qs}</div></div></section>'), labs
 
 
 CSS = (HERE / "semester-packet.css").read_text()
@@ -291,9 +296,9 @@ CSS = (HERE / "semester-packet.css").read_text()
 def build():
     log = collections.defaultdict(int); log["same"] = []; log["left out"] = []; log["text not carried over"] = []
     parts = [(r, *practical(r, log)) for r in ROMAN]
-    toc = "".join(f'<div class="tr"><h3>Practical Exam {r}<span>{PDATE[r]}</span><span data-p="p{r}"></span></h3><ul>{"".join(f"<li><b>{a}</b> {esc(b)}</li>" for a, b in labs)}</ul></div>' for r, _, labs in parts)
+    toc = "".join(f'<div class="tr"><h2>Practical Exam {r}<span>{PDATE[r]}</span><span data-p="p{r}"></span></h2><ul>{"".join(f"<li><b>{a}</b> {esc(b)}</li>" for a, b in labs)}</ul></div>' for r, _, labs in parts)
     page = f"""<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Lab Packet, All Semester · BIO 004 Human Anatomy · Spring 2027</title><style>{CSS}</style></head><body><main>
+<title>Lab Packet, All Semester · BIO 004 Human Anatomy · Spring 2027</title><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&amp;family=Plus+Jakarta+Sans:wght@300..800&amp;display=swap"><style>{CSS}</style></head><body><main>
 <section class="cover"><p class="k">BIO 004 Human Anatomy · Spring 2027 · Dr. Sharilyn Rennie</p><h1>Lab packet</h1>
 <p class="lead">Every structure for all five lab practicals. Bring it to every class.</p>
 <p class="who"><span>Name</span><span class="ln"></span><span>Lab section</span><span class="ln s"></span></p>
@@ -305,6 +310,9 @@ def build():
 {"".join(b for _, b, _ in parts)}</main></body></html>"""
     f = OUT / ("semester-packet-lists.html" if NOREF else "semester-packet.html")
     f.write_text(page)
+    if WEB:
+        import semester_web
+        (HERE / "semester-lab-packet.html").write_text(semester_web.build(page))
     print(f, dict(log))
 
 

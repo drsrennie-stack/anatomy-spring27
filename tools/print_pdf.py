@@ -5,7 +5,7 @@
 
 Chromium writes the tags (headings, lists, tables, alt text, reading order, bookmarks).
 finish() then adds what Chromium leaves out:
-  - decoration (rules, box outlines, fills) is marked as decoration so it is not read aloud
+  - decoration (rules, box outlines, fills) and the page footer are marked as decoration so they are not read aloud
   - a figure box around a picture is a plain group, so only the described picture counts as a figure
   - list items get the label and body tags the standard asks for
   - the title, language and PDF/UA label
@@ -33,7 +33,8 @@ SHOW = {"Tj", "TJ", "'", '"'}
 
 def mark_decoration(pdf, page):
     """Wrap every drawing that carries no tag in /Artifact. Returns the number of untagged text runs (should be 0)."""
-    out, depth, path_at, loose = [], 0, None, 0
+    out, depth, path_at, loose, y = [], 0, None, 0, 0
+    foot = float(page.mediabox[3]) / .75 - 40  # Chromium positions text in CSS pixels from the top of the page
     art = pikepdf.ContentStreamInstruction([Name.Artifact], Operator("BMC"))
     end = pikepdf.ContentStreamInstruction([], Operator("EMC"))
     for ins in pikepdf.parse_content_stream(page):
@@ -48,7 +49,12 @@ def mark_decoration(pdf, page):
             if op in ("Do", "sh"):
                 out += [art, ins, end]
                 continue
+            if op == "Tm":
+                y = float(ins.operands[5])
             if op in SHOW:
+                if y > foot:  # the footer from the @page margin boxes
+                    out += [art, ins, end]
+                    continue
                 loose += 1
             if op in ENDPATH:
                 if op in PAINT and path_at is not None:

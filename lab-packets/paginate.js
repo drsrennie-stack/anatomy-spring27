@@ -21,7 +21,9 @@ const { chromium } = require('playwright'), fs = require('fs'), path = require('
           // cut a long reference chart or the question list between rows
           const rows = last.matches('.qs') ? null : [...last.querySelectorAll('tbody tr')];
           if (rows && rows.length) {
-            for (const r of rows) if (r.getBoundingClientRect().bottom + scrollY - base > H) {
+            for (let r of rows) if (r.getBoundingClientRect().bottom + scrollY - base > H) {
+              const own = [...r.parentNode.children], at = own.indexOf(r); // at least 3 rows go to the next page
+              if (own.length - at < 3 && own.length - 3 >= 3) r = own[own.length - 3];
               const t = r.closest('table'), n = t.cloneNode(false); n.classList.add('pb');
               const cap = document.createElement('caption'); cap.textContent = t.getAttribute('aria-label') + ', continued'; n.append(cap); n.append(t.tHead.cloneNode(true)); const tb = document.createElement('tbody'); n.append(tb);
               let x = r; while (x) { const y = x.nextElementSibling; tb.append(x); x = y; }
