@@ -35,10 +35,9 @@ body = (
     f'<strong>If you lose it, or you miss the class when it is handed out, print it yourself</strong> from the links on this page.</div>'
     + sec("Lab structure list", "Every structure on all five lab practicals, in one list.", [
         row("Lab structure list, all five practicals", "16 pages to print", SP + "BIO004-Structure-List.html", SP + "lab-packets/BIO004-Lab-Structure-List-All-Practicals.pdf")])
-    + sec("Lab packets", "One packet for each practical. You get Practical I on the first day, Wed Jan 20. Bring the current one to every class.", [
-        row(f"Lab packet, Practical {r}", f"{p} pages to print", SP + f"lab-packets/practical-{r.lower()}.html", SP + f"lab-packets/BIO004-Practical-{r}-Lab-Packet.pdf")
-        for r, p in [("I", 16), ("II", 11), ("III", 18), ("IV", 22), ("V", 40)]] +
-        [todo("Do students get a printed copy of each later lab packet (II to V), or only Practical I?")])
+    + sec("Lab packets", "You get one printed lab packet on the first day, Wed Jan 20. It covers all five practicals, so it is the only lab packet you get. Bring it to every class. If you lose it, print the part you need below.", [
+        row(f"Lab packet part for Practical {r}", f"{p} pages to print", SP + f"lab-packets/practical-{r.lower()}.html", SP + f"lab-packets/BIO004-Practical-{r}-Lab-Packet.pdf")
+        for r, p in [("I", 16), ("II", 11), ("III", 18), ("IV", 22), ("V", 40)]])
     + sec("Study guides", "One study guide for each module.", [
         row("Module 1 study guide", "41 pages to print", SP + "study-guide-unit-1.html", SP + "study-guide-unit-1.pdf"),
         todo("Study guides for Modules 2 to 5 are not built yet. Add them here when they are.")])

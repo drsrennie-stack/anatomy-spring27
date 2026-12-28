@@ -339,7 +339,7 @@ def class_day(d, n0, shell, first, carry, show_todo=True):
         for t in tests:
             if t.lower().startswith("lab quiz"): labs.append((t, "At the start of lab"))
     elif first:
-        labs.append(("Get your lab packet", "You get a printed copy today. Bring it to every class after this."))
+        labs.append(("Get your lab packet", "You get a printed copy today. It covers all five practicals. Bring it to every class after this."))
         labs.append(("Introduction to the course and microscopes", "Then we start on tissues"))
         labs.append(("Do the intro concepts in your lab packet at home", "Part of your study time this week, not done in lab", lp))
     elif lab:
