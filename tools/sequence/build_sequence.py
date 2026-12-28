@@ -144,6 +144,8 @@ LS_HEAD = open(os.path.join(HERE, "ls_brand_head.html")).read()  # same brand bl
 LS_BAR = open(os.path.join(HERE, "ls_brand_bar.html")).read()  # Calm mode button, key ls-calm
 
 FIRST_DAY = "2027-01-20"  # first class meeting: no entry ticket, no warm-up
+FIRST_PREP = ["Nothing due. This is the first class.",
+              "Optional: start the Intro and Cell lecture videos early. You need to watch both before Monday, January 25."]
 
 
 def in_class(k, r):
@@ -229,7 +231,7 @@ def day_html(r, instructor):
     h.append(f"<h3>{title}</h3>")
     dl = []
     if k in ("TBL", "Walkthrough"):
-        prep = [p.strip() for p in r["Before class"].split(";") if p.strip()] or ["Nothing due. This is the first class."]
+        prep = [p.strip() for p in r["Before class"].split(";") if p.strip()] or list(FIRST_PREP)
         if BEFORE_STUDENT[k]: prep.append(BEFORE_STUDENT[k])
         dl.append(("Before class", "<ol>" + "".join(f"<li>{esc(p)}</li>" for p in prep) + "</ol>"))
         dl.append(("In class", "<ol>" + "".join(f"<li>{esc(p)}</li>" for p in in_class(k, r)) + "</ol>"))
@@ -293,7 +295,7 @@ def nodes_for_day(r, instructor, uid):
     if k == "Off":
         return [("off", f"{day} {d.strftime('%b')} {d.day}", "No class", "")]
     if k in ("TBL", "Walkthrough"):
-        prep = [p.strip() for p in r["Before class"].split(";") if p.strip()] or ["Nothing due. This is the first class."]
+        prep = [p.strip() for p in r["Before class"].split(";") if p.strip()] or list(FIRST_PREP)
         if BEFORE_STUDENT[k]: prep.append(BEFORE_STUDENT[k])
         panel = "<dl><dt>Do before " + fmt(d) + "</dt><dd><ol>" + "".join(f"<li>{esc(p)}</li>" for p in prep) + "</ol></dd>"
         if files(r):
