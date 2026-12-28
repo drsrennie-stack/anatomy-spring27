@@ -100,8 +100,8 @@ SHEETS_PDF = link("Unit 1 note sheets (PDF)", SP + "packets/BIO004-Unit1-Note-Sh
 BRAIN = SP + "BIO004-M1-Note-Sheet-Packet.html"
 GUIDE = SP + "study-guide-unit-1.html"
 WORDDX = link("Word DX", "https://drsrennie-stack.github.io/wordDX/", "Anatomy word game")
-LOOPS_TODO = todo("Loops link goes here once the new study tools are posted (they are still waiting to go live).")
-MASTERY_TODO = todo("Mastery Check link goes here once the new study tools are posted.")
+LOOPS = link("Anatomy Loops", SP + "loops.html", "Name the structure before the timer runs out")
+MASTERY = link("Mastery OS and Mastery Check", SP + "mastery-os.html", "Tells you what to study next, then checks what you know")
 
 
 def times(shell):
@@ -171,7 +171,7 @@ def week1(course, shell):
             ul(link("Unit 1 study guide, Part 1", GUIDE + "#part1", "Read Chapter 1 first"))),
         row(2, "Review", "Walkthrough on your own", "Open the walkthrough again and turn on Practice to hide the names.",
             ul(link("Introduction walkthrough", W + "walk-l01-introduction.html", "Practice: hide the names"))),
-        row(3, "Play", "Games and quizzing", "", ul(WORDDX, LOOPS_TODO, MASTERY_TODO)),
+        row(3, "Play", "Games and quizzing", "", ul(WORDDX, LOOPS, MASTERY)),
     ])))
     return wk, pages
 
@@ -248,7 +248,7 @@ def week2(course, shell):
         row(2, "Review", "Walkthroughs on your own", "Turn on Practice to hide the names and test yourself.",
             ul(link("Cell walkthrough", W + "walk-l02-cell.html", "Practice: hide the names"),
                link("Tissues walkthrough", W + "walk-l03-tissues.html", "Practice: hide the names"))),
-        row(3, "Play", "Games and quizzing", "", ul(WORDDX, LOOPS_TODO, MASTERY_TODO)),
+        row(3, "Play", "Games and quizzing", "", ul(WORDDX, LOOPS, MASTERY)),
     ])))
     return wk, pages
 
