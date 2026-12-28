@@ -42,3 +42,13 @@ The note sheet pages use plain links only: skip link, print link, contents list,
 ## How to keep them accessible
 
 Change the HTML and print again with tools/print_pdf.py. Editing or merging a finished PDF drops the tags.
+
+## Addendum, December 28, 2026: Bone walkthrough (L06)
+
+- Files: walkthroughs/walk-l06-bone.html, walk-l06-bone-packet.html and walk-l06-bone-packet.pdf (20 pages). Target: WCAG 2.2 AA.
+- axe-core (WCAG 2.0 to 2.2 A and AA rules): 0 violations on both pages at 1280 and 360 px, no sideways scroll.
+- Packet PDF: tagged, passes veraPDF PDF/UA-1.
+- Every photo and drawing (26) has alt text that describes what is shown without giving the answer to a numbered box.
+- Number circles: white on oxblood #8B3A2E, 7.6:1. Drawings use color plus line and shape, so they still read in grayscale print.
+- Keyboard and reader behavior come from the same builder as L01 to L05 and were not changed. Not tested: a live screen reader.
+- Reviewer: Claude, for Dr. Sharilyn Rennie.

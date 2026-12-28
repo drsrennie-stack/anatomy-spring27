@@ -490,10 +490,10 @@ h3{font-size:14px;margin:14px 0 6px;break-after:avoid}
 SVG_R = 12.5
 
 
-def arrow_figure(src, w, h, alt, ps, big):
+def arrow_figure(src, w, h, alt, ps, big, fig_h=290):
     """A packet picture whose numbers sit off the tissue, with arrows. Sizes are printed pixels."""
     side = {d: 34 if any(p.get("side") == d for p in ps) else 0 for d in ("left", "right", "top", "bottom")}
-    k = min((560 if big else 290) / h, (760 - side["left"] - side["right"]) / w)
+    k = min((560 if big else fig_h) / h, (760 - side["left"] - side["right"]) / w)
     W, H = w * k, h * k
     TW, TH = W + side["left"] + side["right"], H + side["top"] + side["bottom"]
     X, Y = (lambda x: side["left"] + x / 100 * W), (lambda y: side["top"] + y / 100 * H)
@@ -557,6 +557,8 @@ def pdf_link(L):
 
 def build_packet(sp):
     L = sp.LESSON
+    fig_h = L.get("fig_h", 290)  # printed height of a picture; smaller pictures save paper in a long packet
+    fig_css = f"figure img{{max-height:{fig_h}px}}" if fig_h != 290 else ""
     # which lines a box gets: the row labels of the step (answers are never printed)
     secs = []
     for stop in sp.STOPS:
@@ -576,7 +578,7 @@ def build_packet(sp):
             ps = [p for s in steps if s["img"] == img_key for p in pins(s)]
             big = sum(s["img"] == img_key for s in steps) > 10
             if any(p["tips"] for p in ps):
-                pic = arrow_figure(f'../{L["img_dir"]}/{fn}', w, h, alt, ps, big)
+                pic = arrow_figure(f'../{L["img_dir"]}/{fn}', w, h, alt, ps, big, fig_h)
             else:
                 marks = "".join(f'<span class="m" style="left:{min(97, max(3, p["x"]))}%;top:{min(96, max(4, p["y"]))}%">{p["n"]}</span>' for p in ps)
                 pic = f'<img src="../{L["img_dir"]}/{fn}" alt="{html.escape(alt)}">{marks}'
@@ -631,7 +633,7 @@ def build_packet(sp):
 <meta name="claude:search" content="A printable note packet for an image walkthrough. Grayscale model and slide images with numbered markers, and a box for each numbered structure with leading words to fill in while watching the lecture video. Ends with two draw-from-memory boxes.">
 {FONTS}
 {ZERO}
-<style>{PACKET_CSS}</style>
+<style>{PACKET_CSS}{fig_css}</style>
 </head>
 <body>
 <nav class="toolbar" aria-label="Packet tools"><button type="button" id="print">Print this packet</button>{pdf_link(L)}<a href="{L["file"]}.html" target="_top">Open the walkthrough</a></nav>
