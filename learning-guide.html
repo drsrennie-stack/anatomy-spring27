@@ -313,15 +313,22 @@ html.ls-calm .todo .hint{font-size:15px}
   function nice(x){ return wd(x)+' '+md(x); }
   function low(t){ return t ? t.charAt(0)+t.slice(1).toLowerCase() : t; }
   // Each to-do is a row with a colored circle icon, like the How to Study Science guide.
-  // A packet gives its video or videos first, then the packet. Each video link opens that video's own page.
-  function VP(p, d, nm){ var v = (d.pk||[]).length > 1 && VOF[p[0]] ? VOF[p[0]] : (d.v||[]); return v.map(function(x){ return ['SP:'+x[0], x[1]+' video']; }).concat([['SP:'+p[0], nm+' packet']]); }
+  // A packet follows the walkthrough, number by number: walkthrough first, then the packet, then the full lecture as an extra.
+  // When a walkthrough recording is posted, add its page here and that row turns into the video: {'walkthroughs/walk-l02-cell-packet.html':'page.html'}
+  var WVID = {};
+  function VP(p, d, nm){
+    var v = (d.pk||[]).length > 1 && VOF[p[0]] ? VOF[p[0]] : (d.v||[]), w = WVID[p[0]];
+    return [{h:'SP:'+(w || p[0].replace('-packet.html','.html')), n:nm+(w?' walkthrough video':' walkthrough'), hint:'Fill in your printed packet as you go. The numbers match.', t:'cls', i:w?'cam':'screen'},
+            {h:'SP:'+p[0], n:nm+' packet', hint:'Lost yours? Open it here', t:'cls', i:'clip'}]
+      .concat(v.map(function(x){ return {h:'SP:'+x[0], n:x[1]+' lecture video', hint:'Optional: the full lecture. It does not follow the packet numbers.', t:'vid', i:'cam'}; }));
+  }
   var VOF = {'walkthroughs/walk-l01-introduction-packet.html':[['week1-concept-videos.html','Introduction to anatomy']], 'walkthroughs/walk-l02-cell-packet.html':[['cell-concept-videos.html','The cell']]};
   function DO(n, list, emptyMsg){
     if (!list.length) return '<p class="none">'+emptyMsg+'</p>';
     var rows = [];
     list.forEach(function(o){
       if (o.links){
-        o.links.forEach(function(l, k){ rows.push(k < o.links.length-1 ? {h:l[0], n:l[1], hint:'Watch first', t:'vid', i:'cam'} : {h:l[0], n:l[1], hint:'Fill it in as you watch', t:'cls', i:'clip'}); });
+        o.links.forEach(function(l){ rows.push(l); });
       } else rows.push(o);
     });
     return '<ul class="rows">'+rows.map(function(o){
@@ -345,7 +352,7 @@ html.ls-calm .todo .hint{font-size:15px}
     var examName = finalInLab ? 'the Final Lecture Exam' : (((nextC.test||'').match(/(Midterm Exam [IV]+|Final Lecture Exam)/)||[])[1] || 'the exam');
     // 1 pre-work
     var pre = [];
-    (nextC.pk||[]).forEach(function(p){ var nm=p[1].replace(/^The /,'').replace(/ packet$/,''); pre.push({n:nm+': watch the video, fill in the packet', hint:'Write in your printed packet as you watch. Open the packet page for the pictures.', links:VP(p, nextC, nm)}); });
+    (nextC.pk||[]).forEach(function(p){ var nm=p[1].replace(/^The /,'').replace(/ packet$/,''); pre.push({links:VP(p, nextC, nm)}); });
     var MODN = nextC.mod || UNIT;
     if ((nextC.pk||[]).length) pre.push({h:'SP:note-sheets-module-'+MODN+'.html', n:'Draw your brain dump note sheets from memory', hint:'Do these last, without looking', t:'rec', i:'pen'});
     if (!(nextC.pk||[]).length) (nextC.v||[]).forEach(function(x){ pre.push({h:'SP:'+x[0], t:'vid', i:'cam', n:x[1]+' video', hint:'Watch before class'+(isTBL?'. The TBL quiz is on this topic.':'')}); });
@@ -360,7 +367,7 @@ html.ls-calm .todo .hint{font-size:15px}
     if (!lecExam) {
       if ((nextC.pk||[]).length) cls.push({n:'Bring your finished packet'+((nextC.pk||[]).length>1?'s':''), hint:'Check them before you come', t:'cls', i:'clip'});
       if (isTBL) cls.push({n:nextC.fmt+' quiz at the start of class', hint:'Team-based learning: a short quiz alone (iRAT), then with your team (tRAT). Topic: '+nextC.lec, t:'rd', i:'people'});
-      else if (nextC.wp) cls.push({h:'SP:'+nextC.wp, n:'Walkthrough or active learning activity: '+nextC.lec, hint:'We work through it together in class', t:'rd', i:'screen'});
+      else if (nextC.wp) cls.push({h:'SP:'+nextC.wp, n:'Short lecture and active learning: '+nextC.lec, hint:'You practice it with your team in class', t:'rd', i:'screen'});
       else if (nextC.lec) cls.push({n:nextC.lec, hint:'Lecture topic', t:'rd', i:'book'});
     }
     // 3 lab
