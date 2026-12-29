@@ -35,7 +35,7 @@ body = (
     f'<strong>If you lose it, or you miss the class when it is handed out, print it yourself</strong> from the links on this page. '
     f'Everything else is here if you want a paper copy.</div>'
     + sec("Lab packet", "You get one printed lab packet on the first day, Wed Jan 20. It covers all five practicals and lists every structure you need to name, sorted by practical. Bring it to every class. If you lose it, print it again here.", [
-        row("Lab packet, all five practicals", "Printed for you on the first day, Wed Jan 20. 54 pages.", SP + "lab-packets/semester-lab-packet.html", SP + "lab-packets/BIO004-Lab-Packet-All-Semester.pdf")] +
+        row("Lab packet, all five practicals", "Printed for you on the first day, Wed Jan 20. 61 pages.", SP + "lab-packets/semester-lab-packet.html", SP + "lab-packets/BIO004-Lab-Packet-All-Semester.pdf")] +
         [row(f"Jump to Practical {r}", "The part of the lab packet for this practical", SP + f"lab-packets/semester-lab-packet.html#p{r}") for r in ["I", "II", "III", "IV", "V"]])
     + sec("Module 1 packets", "Fill these in as you watch each lecture video. Open the web page for the pictures and write in your printed copy.", [
         row("Intro to Anatomy packet", "Printed for you. 20 pages. Due Mon Jan 25.", SP + "walkthroughs/walk-l01-introduction-packet.html", SP + "walkthroughs/walk-l01-introduction-packet.pdf"),
