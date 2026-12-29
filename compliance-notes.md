@@ -17,6 +17,23 @@
 6. Known limits: the gold class-page circle is 2.8:1 against the page; it is decorative because the link is identified by its text and the navy icon (6.2:1). Eyebrow labels are AA, not AAA. Fonts load from Google Fonts; system fonts are the fallback.
 7. Reviewer: Claude (automated checks), for review by Dr. Sharilyn Rennie.
 
+## Print set: competency list, brain dump sheets, study questions (Dec 28, 2026)
+
+- Files: competency-list.html, note-sheets-module-1 to 5.html, note-sheets-lab.html, study-questions.html, and the PDF that goes with each
+- Web pages: axe-core, 0 violations at 1280 and 360 pixels wide (competency list, Module 3 and lab sheets, study questions; the other modules share the same template). Every checkbox has a label. Text is #1B1B1D or #4A4A4F on white. Circles have a 3px focus ring, and a filled circle shows its state by shape as well as color.
+- PDFs: veraPDF PDF/UA-1, pass on all eight. Every page checked by eye for layout.
+- Not yet done: a check with a screen reader.
+- Reviewer: Dr. Sharilyn Rennie (pending)
+
+## Tissues walkthrough and packet, L03 (Dec 28, 2026)
+
+- Files: walkthroughs/walk-l03-tissues.html, walk-l03-tissues-packet.html, walk-l03-tissues-packet.pdf
+- Web pages: axe-core, 0 violations at 1280 and 360 pixels wide. Every picture has alt text. No sideways scrolling on any step at 390 or 1280.
+- PDF: veraPDF PDF/UA-1, pass. All 24 pages and all walkthrough steps checked by eye for layout and arrow placement.
+- Same builder change on L01, L02, L04 and L06: on phones the stop list is one scrolling row, and the keyboard hint now sits in a footer landmark.
+- Not yet done: a check with a screen reader.
+- Reviewer: Dr. Sharilyn Rennie (pending)
+
 ## Module 1 topic pages (December 29, 2026)
 
 - Files: week1-, cell-, tissues-, muscle-tissue-, nervous-tissue-, integumentary-concept-videos.html, built by tools/build_topic_videos.py.

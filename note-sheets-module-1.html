@@ -1,14 +1,14 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>BIO 004 Module 1 Note Sheets · Spring 2027</title>
+<title>BIO 004 Module 1 Note Sheets: Normal and Problem Prompts</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Plus+Jakarta+Sans:wght@300;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <style>@font-face{font-family:'Plain Digits';src:url(fonts/plain-digits-400.ttf) format('truetype');font-weight:100 599;unicode-range:U+30-39;size-adjust:94%;font-display:block}
 @font-face{font-family:'Plain Digits';src:url(fonts/plain-digits-700.ttf) format('truetype');font-weight:600 900;unicode-range:U+30-39;size-adjust:94%;font-display:block}</style>
 <style>
 *{box-sizing:border-box}
 body{margin:0;background:#fff;color:#1B1B1D;font:17px/1.55 'Plain Digits','Atkinson Hyperlegible',sans-serif}
-h1,h2,h3{font-family:'Plain Digits','Plus Jakarta Sans',sans-serif;margin:0;text-wrap:balance}
+h1,h2,h3{font-family:'Plain Digits','Plus Jakarta Sans',sans-serif;margin:0;text-wrap:balance;word-spacing:.08em}
 a{color:#6F2D23}a:focus-visible,button:focus-visible,.pdf:focus-visible{outline:3px solid #1B1B1D;outline-offset:3px}
 .skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;background:#fff;padding:10px 14px;z-index:9}
 main{max-width:1040px;margin:0 auto;padding:40px 22px 60px}
@@ -24,306 +24,363 @@ h1{font-family:'Plus Jakarta Sans',sans-serif;font-weight:300;font-size:clamp(34
 .toc a{display:flex;gap:12px;padding:7px 0;min-height:24px;color:#1B1B1D;text-decoration:none}.toc a:hover{text-decoration:underline}
 .toc b{min-width:34px}
 .sheet{border-top:1px solid #8E8E93;margin-top:44px;padding-top:26px}
-.run{display:flex;justify-content:space-between;gap:20px;font-size:14px;color:#4A4A4F;margin:0 0 14px}
-.nd{display:none}
-.cols{display:grid;grid-template-columns:300px 1fr;gap:22px}
-.topic{font-size:14px;color:#6F2D23;font-weight:700;margin:0 0 4px}
-h2.t{font-size:23px;line-height:1.2;font-weight:600}
-.num{display:inline-block;border:1.5px solid #1B1B1D;border-radius:7px;padding:3px 10px;font-size:17px;font-weight:700;margin:0 0 10px}
-.can{margin:8px 0 14px}
-.pick{font-weight:700;margin:0 0 8px}
-.pr{border:1px solid #55555A;border-radius:8px;padding:12px 14px;margin:0 0 10px}
-.pr h3{font-size:16px;font-weight:700}.pr p{margin:6px 0 0}
-.box{border:1.5px solid #1B1B1D;border-radius:8px;min-height:380px;padding:10px 14px;display:flex;flex-direction:column;justify-content:space-between}
-.box p{margin:0;font-size:14px;color:#4A4A4F}.box p:first-child{font-weight:700;color:#1B1B1D}.box p+p{text-align:right}
-.passes{margin:12px 0 0;font-size:15px}.passes span{display:inline-block;margin-right:16px}.passes i{display:inline-block;width:52px;border-bottom:1.2px solid #1B1B1D}
-.key{margin:12px 0 0}.key svg{display:none}
-.ft{display:none}
+.up{font-weight:700;text-transform:uppercase;letter-spacing:.14em;font-size:13px;margin:0}
+.run{display:flex;justify-content:space-between;gap:20px;border-top:1px solid #1B1B1D;border-bottom:1px solid #1B1B1D;padding:5px 0 12px}
+.nd,.ft,.prt{display:none}
+.rule{border-left:1px solid #1B1B1D;padding:2px 0 2px 12px;margin:10px 0 16px;font-size:15px}
+.cols{display:grid;grid-template-columns:320px 1fr;gap:20px}
+.head{display:grid;grid-template-columns:52px 1fr;gap:16px}
+.num{border:1.5px solid #1B1B1D;border-radius:4px;height:50px;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:22px}
+.num+.up{font-size:11px;text-align:center;margin-top:5px}.topic{font-size:12px}
+h2.t{font-family:'Plain Digits','Plus Jakarta Sans',sans-serif;font-size:23px;line-height:1.25;font-weight:500;margin:4px 0 6px}
+.can{margin:0;font-size:16px}
+.pick{margin:18px 0 10px}
+.pr{border:1.5px solid #1B1B1D;border-radius:4px;padding:10px 14px 12px 50px;margin:0 0 10px;position:relative}
+.ck{width:15px;height:15px;border:1.5px solid #1B1B1D;border-radius:3px;position:absolute;left:12px;top:14px}
+.ab{position:absolute;left:33px;top:9px;font-size:16px;letter-spacing:0}
+.pr h3{font-family:'Plain Digits','Atkinson Hyperlegible',sans-serif;font-size:12.5px;line-height:1.5;letter-spacing:.11em;font-weight:700;text-transform:uppercase;padding-top:2px}
+.pr p{margin:4px 0 0;font-size:15px}.pr div p+p{margin-top:8px}
+.box{border:1.5px solid #1B1B1D;border-radius:4px;min-height:420px;display:flex;flex-direction:column;justify-content:space-between;align-items:flex-start}
+.box .up{background:#1B1B1D;color:#fff;padding:3px 14px;font-size:12px}.box .sp{margin:0;padding:0 12px 8px;font-size:14px;align-self:flex-end}
+.passes{border-top:1px dotted #1B1B1D;padding-top:10px;margin-top:14px}.passes .up{margin:0 0 10px;font-size:12.5px}.passes i{display:inline-block;width:70px;border-bottom:1px solid #1B1B1D;margin-left:10px}
+.chk{border-top:1px solid #1B1B1D;margin:12px 0 0;padding-top:8px;font-size:14px}
 @media(max-width:760px){.cols{grid-template-columns:1fr}.toc{columns:1}.box{min-height:300px}}
-@page{size:letter;margin:.5in .55in .45in}
+@page{size:letter;margin:.49in .5in .35in}
 @media print{
  body{font-size:9.6pt;line-height:1.38}main{max-width:none;padding:0}
  .skip,.pdf{display:none}
  .cover{height:9.9in;padding-top:.35in}h1{font-size:40pt}.topics{font-size:13pt}
  .eb,.topic{color:#1B1B1D}.toc{column-gap:.35in}.toc a{padding:3.1pt 0;gap:8pt;min-height:0}.toc.long a{padding:1.6pt 0}.cover h2{margin:18pt 0 5pt;font-size:12.5pt}
- .sheet{border:0;margin:0;padding:0;break-before:page;height:9.95in;display:flex;flex-direction:column}
- .run{font-size:8pt;border-bottom:1px solid #1B1B1D;padding-bottom:7pt;margin:0 0 9pt;color:#1B1B1D}
- .nd{display:block}.nd i{display:inline-block;width:1.25in;border-bottom:1px solid #1B1B1D;margin:0 10pt 0 5pt}
- .cols{flex:1;grid-template-columns:2.35in 1fr;gap:.17in;min-height:0}
- .topic{font-size:8pt}.num{font-size:12pt;margin:0 0 6pt}h2.t{font-size:14pt}
- .can{margin:5pt 0 9pt}.pick{margin:0 0 5pt}
- .pr{padding:6pt 8pt;margin:0 0 6pt}.pr h3{font-size:9.6pt}.pr p{margin:3pt 0 0}
- .box{min-height:0;padding:7pt 9pt}.box p{font-size:8pt}
- .passes{font-size:9pt;margin:8pt 0 0}
- .key{display:flex;gap:8pt;align-items:center;font-size:8.5pt;margin:9pt 0 0}.key svg{display:block;width:.62in;height:.62in;flex:none}.key a{color:#1B1B1D;text-decoration:none}
- .long .cols{grid-template-columns:2.6in 1fr}.long .cols>div:first-child{font-size:8.9pt;line-height:1.33}.long .pr h3{font-size:9pt}.long h2.t{font-size:13pt}
- .longer .cols{grid-template-columns:2.85in 1fr}.longer .cols>div:first-child{font-size:8.6pt;line-height:1.3}
- .ft{display:flex;justify-content:space-between;font-size:8pt;margin:7pt 0 0;color:#1B1B1D}
+ .cover{display:none}
+ .sheet{border:0;margin:0;padding:0;break-before:page;height:10.15in;display:flex;flex-direction:column}.cover+.sheet{break-before:auto}
+ .up{font-size:7.3pt;letter-spacing:.13em}.run .prt{display:block;font:inherit;letter-spacing:inherit}.run .prt+span{display:none}.nd{display:flex;gap:10pt}.nd i{display:inline-block;width:1.4in;border-bottom:1px solid #1B1B1D;margin-left:4pt}.nd span+span i{width:.92in}
+ .run{padding:.5pt 0 7.5pt}.rule{font-size:7.8pt;line-height:1.35;margin:4.5pt 0 7pt;padding:1.5pt 0 1.5pt 7pt}
+ .cols{flex:1;grid-template-columns:2.3in 1fr;gap:.14in;min-height:0}.side{display:flex;flex-direction:column}
+ .head{grid-template-columns:.37in 1fr;gap:.12in}.num{height:.36in;font-size:14pt;border-width:1.1px;border-radius:3px}.num+.up{font-size:6pt;margin-top:3pt}
+ .topic{font-size:6.3pt}h2.t{font-size:12.6pt;line-height:1.12;margin:3pt 0 4pt;text-wrap:wrap}.can{font-size:7.9pt;line-height:1.3}
+ .pick{font-size:6.8pt;margin:10pt 0 6pt}
+ .pr{border-width:1.1px;border-radius:3px;padding:4pt 6pt 5pt 22pt;margin:0 0 5pt}.ck{width:7.5pt;height:7.5pt;border-width:1px;border-radius:2px;left:5pt;top:6pt}.ab{left:14pt;top:4pt;font-size:8.4pt;line-height:1.35}
+ .pr h3{font-size:6.3pt;line-height:1.4;padding-top:1.4pt}.pr p{font-size:7.4pt;line-height:1.28;margin:2pt 0 0}.pr div p+p{margin-top:4pt}
+ .box{min-height:0;border-width:1.1px;border-radius:3px}.box .up{font-size:6.6pt;padding:2pt 7pt}.box .sp{font-size:6.9pt;padding:0 6pt 3pt}
+ .passes{margin-top:auto;padding-top:6pt}.passes .up{font-size:7pt;margin:0 0 7pt}.passes .up:last-child{margin-bottom:0}.passes i{width:.45in;margin-left:6pt}
+ .chk{font-size:7.4pt;margin:6pt 0 0;padding-top:4pt}
+ .ft{display:flex;justify-content:space-between;font:8pt 'Plain Digits','Plus Jakarta Sans',sans-serif;margin:15pt 0 0}
 }
 </style></head><body>
-<a class="skip" href="#c1">Skip to the first note sheet</a>
+<a class="skip" href="#c1">Skip to the first sheet</a>
 <main>
 <section class="cover" aria-labelledby="top">
 <p class="eb">BIO 004 · Human Anatomy · Spring 2027</p>
 <h1 id="top">Module 1 Note Sheets</h1>
 <p class="topics">Foundations · Cell · Tissues · Skin</p>
-<p class="sub">One drawing sheet per competency, 25 sheets. Midterm Exam I, Wed Feb 10. Dr. Sharilyn Rennie</p>
+<p class="sub">Midterm Exam I, Wed Feb 10. One sheet per competency, 25 sheets. Dr. Sharilyn Rennie</p>
 <a class="pdf" href="BIO004-Unit1-Note-Sheet-Packet.pdf" target="_blank" rel="noopener">Print these sheets (PDF)</a>
 <h2>How to use them</h2>
-<ol class="how"><li>Pick one of the two prompts and draw it in the box from your notes, in one color.</li>
-<li>After the concept video, add and fix things in a second color, in the same box.</li><li>Check your drawing against your notes.</li></ol>
+<ol class="how"><li>Before the video, draw A, the normal anatomy, from your notes. Use one color.</li>
+<li>Draw B, the problem. Show what changed and what function is lost.</li>
+<li>After the video, add and fix things in a second color, in the same box.</li><li>Check your drawings on the Module 1 answers page.</li></ol>
 <p class="sub">Draw, do not write sentences. Words go inside the drawing as labels, or in little boxes joined by arrows. Your own paper or a tablet works too.</p>
 <h2>What is inside</h2><ul class="toc"><li><a href="#c1"><b>1</b> Levels of structural organization</a></li><li><a href="#c2"><b>2</b> Anatomical position</a></li><li><a href="#c3"><b>3</b> Anatomical planes and sections</a></li><li><a href="#c4"><b>4</b> Directional terms</a></li><li><a href="#c5"><b>5</b> Regional terms</a></li><li><a href="#c6"><b>6</b> Body cavities</a></li><li><a href="#c7"><b>7</b> Serous membranes</a></li><li><a href="#c8"><b>8</b> Mediastinum</a></li><li><a href="#c9"><b>9</b> Peritoneal relationships</a></li><li><a href="#c10"><b>10</b> Abdominopelvic regions and quadrants</a></li><li><a href="#c11"><b>11</b> Generalized cell regions</a></li><li><a href="#c12"><b>12</b> Plasma membrane structure</a></li><li><a href="#c13"><b>13</b> Nucleus structure</a></li><li><a href="#c14"><b>14</b> Organelle identification</a></li><li><a href="#c15"><b>15</b> Embryonic germ layers</a></li><li><a href="#c16"><b>16</b> Epithelial tissue identification</a></li><li><a href="#c17"><b>17</b> Cell junctions</a></li><li><a href="#c18"><b>18</b> Connective tissue identification</a></li><li><a href="#c19"><b>19</b> Muscle tissue identification</a></li><li><a href="#c20"><b>20</b> Nervous tissue identification</a></li><li><a href="#c21"><b>21</b> Body membranes</a></li><li><a href="#c22"><b>22</b> Skin layers and hypodermis</a></li><li><a href="#c23"><b>23</b> Epidermal strata and cells</a></li><li><a href="#c24"><b>24</b> Dermis layers</a></li><li><a href="#c25"><b>25</b> Accessory structures of the skin</a></li></ul>
 </section>
 <section class="sheet" id="c1" aria-labelledby="h1">
-<div class="run"><span>Module 1 · Note sheet 1 of 25</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Foundations</p><h2 class="t" id="h1">Competency 1: Levels of structural organization</h2>
-<p class="can"><b>You should be able to:</b> List the six levels of structural organization in order from chemical to organismal and state what each level contains.</p>
-<p class="pick">Pick one and draw that one</p><div class="pr"><h3>A. Ladder</h3><p>Draw a ladder with six rungs, chemical at the bottom and organismal at the top. On each rung, draw one small picture of something that lives at that level and label it.</p><p>Then: Pick one organ and trace it down the ladder: what tissue is it made of, what cell, what molecule.</p></div><div class="pr"><h3>B. Nested boxes</h3><p>Draw the six levels as boxes inside boxes, the smallest in the middle. Label each box and write inside it one example from the body.</p><p>Then: Mark the level where you first see something under a microscope, and the level where you first see it with your eyes.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompt needs.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><h1 class="prt">BIO 004 · Module 1 note sheet 1 of 25</h1><span>BIO 004 · Module 1 note sheet 1 of 25</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">1</div><p class="up">Comp</p></div><div><p class="topic up">Foundations</p><h2 class="t" id="h1">Levels of structural organization</h2>
+<p class="can"><b>You should be able to:</b> List the six levels of structural organization in order from chemical to organismal and state what each level contains.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw the six levels of organization in order, smallest to largest. Label each one. Draw one body example at each level. Now use the stomach: draw one molecule, one cell and one tissue that belong to it.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Sickle cell disease</h3><p>In sickle cell disease, one molecule is built wrong. Name the molecule. Draw what changes at each of the six levels, starting at the chemical level. List the loss of function.</p><p>Now do the same for these: Tay-Sachs disease, torn meniscus, heart attack, kidney failure.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 1 answers page.</p>
+<div class="ft"><span>BIO 004 Module 1 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 1 of 25</span></div>
 </section>
 <section class="sheet" id="c2" aria-labelledby="h2">
-<div class="run"><span>Module 1 · Note sheet 2 of 25</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Foundations</p><h2 class="t" id="h2">Competency 2: Anatomical position</h2>
-<p class="can"><b>You should be able to:</b> Place the body in anatomical position, define supine and prone, and explain why anatomical position is the fixed reference for every directional term.</p>
-<p class="pick">Pick one and draw that one</p><div class="pr"><h3>A. Three stick figures</h3><p>Draw a figure in anatomical position and label every detail that makes it anatomical: feet flat, face and eyes forward, arms at the sides, palms forward, thumbs out. Beside it, draw a figure lying supine and one lying prone, and label which side faces up.</p><p>Then: Under the first figure, write one directional term that would change meaning if the palms turned around.</p></div><div class="pr"><h3>B. Right or wrong panels</h3><p>Draw four small figures. Make three of them wrong in one way each, palms back, feet crossed, head turned, and one right. Circle the right one and write beside each wrong one what is wrong.</p><p>Then: Draw one small figure lying supine and one lying prone, and label which side faces up.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompt needs.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 1 note sheet 2 of 25</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">2</div><p class="up">Comp</p></div><div><p class="topic up">Foundations</p><h2 class="t" id="h2">Anatomical position</h2>
+<p class="can"><b>You should be able to:</b> Place the body in anatomical position, define supine and prone, and explain why anatomical position is the fixed reference for every directional term.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw a body in anatomical position. Label the feet, eyes, arms, palms and thumbs with how each one is placed. Draw a second body supine and a third body prone. Name why we need one fixed position.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Palms turned back</h3><p>The patient turns both palms to face back. Draw the right forearm before and after. Label the radius, the ulna and the thumb. Mark what crossed. There is a cut on the thumb side of the wrist. Name its directional term before and after.</p><p>Now do the same for these: Patient supine, patient prone, patient facing you, arm raised overhead, patient upside down.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 1 answers page.</p>
+<div class="ft"><span>BIO 004 Module 1 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 2 of 25</span></div>
 </section>
 <section class="sheet" id="c3" aria-labelledby="h3">
-<div class="run"><span>Module 1 · Note sheet 3 of 25</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Foundations</p><h2 class="t" id="h3">Competency 3: Anatomical planes and sections</h2>
-<p class="can"><b>You should be able to:</b> Name the sagittal, midsagittal, parasagittal, frontal, transverse, and oblique planes and state the two parts each divides the body into.</p>
-<p class="pick">Pick one and draw that one</p><div class="pr"><h3>A. Body with planes drawn through it</h3><p>Draw a body and draw each plane through it as a sheet: midsagittal, parasagittal, frontal, transverse, oblique. Label each and write the two parts it makes.</p><p>Then: Draw a small brain or kidney cut in each of the three main planes and label the cut.</p></div><div class="pr"><h3>B. Sorting table with sketches</h3><p>Draw a table with the planes down the side. Across the top: what it divides the body into, the other name for it, and a tiny sketch of the cut. Fill the sketch column with drawings.</p><p>Then: Mark which two planes are both sagittal and write the one thing that separates them.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompt needs.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 1 note sheet 3 of 25</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">3</div><p class="up">Comp</p></div><div><p class="topic up">Foundations</p><h2 class="t" id="h3">Anatomical planes and sections</h2>
+<p class="can"><b>You should be able to:</b> Name the sagittal, midsagittal, parasagittal, frontal, transverse, and oblique planes and state the two parts each divides the body into.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw a body. Draw each plane through it: midsagittal, parasagittal, frontal, transverse and oblique. Label each one. Name the two parts it makes. Then draw a kidney cut in the frontal plane and one cut in the transverse plane.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: A scan with no label</h3><p>A scan slice shows the front wall of the abdomen at the top, a vertebra near the bottom, and one kidney on each side. Nobody wrote the plane on it. Draw the slice. Draw the plane that made it on a whole body. Name what this slice cannot show you.</p><p>Now name the plane for each of these slices: Both lungs top to bottom with the heart between them. Nose, spinal cord and navel in one slice. One lung only, ribs in front and behind. One kidney cut near its top and the other near its bottom. Heart in the middle, a lung on each side, sternum in front and vertebra behind.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p><p class="up">Also a lab skill</p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 1 answers page.</p>
+<div class="ft"><span>BIO 004 Module 1 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 3 of 25</span></div>
 </section>
 <section class="sheet" id="c4" aria-labelledby="h4">
-<div class="run"><span>Module 1 · Note sheet 4 of 25</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Foundations</p><h2 class="t" id="h4">Competency 4: Directional terms</h2>
-<p class="can"><b>You should be able to:</b> Use the paired directional terms precisely, including superior and inferior, anterior and posterior, medial and lateral, proximal and distal, superficial and deep, cranial and caudal, and ipsilateral and contralateral.</p>
-<p class="pick">Pick one and draw that one</p><div class="pr"><h3>A. Labeled figure with arrows</h3><p>Draw a figure in anatomical position. Draw the midline first, as a dashed line. Then draw one double-headed arrow for each pair of terms across the body, and label both ends. Put proximal and distal on a limb and superficial and deep on a cross section of the arm.</p><p>Then: Write three true sentences about your own body using three different pairs.</p></div><div class="pr"><h3>B. Pairs table</h3><p>Draw a small figure with its midline at the top. Under it, draw a table with the pairs down the side. Across the top: what each word means, one body example, and a tiny sketch. Add a row for ipsilateral and contralateral with two structures drawn on the same side and on opposite sides.</p><p>Then: Circle the pair that only makes sense on a limb and write why.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompt needs.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 1 note sheet 4 of 25</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">4</div><p class="up">Comp</p></div><div><p class="topic up">Foundations</p><h2 class="t" id="h4">Directional terms</h2>
+<p class="can"><b>You should be able to:</b> Use the paired directional terms precisely, including superior and inferior, anterior and posterior, medial and lateral, proximal and distal, superficial and deep, cranial and caudal, and ipsilateral and contralateral.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw a body in anatomical position. Draw one double-headed arrow for each pair of directional terms and label both ends. Put proximal and distal on a limb. Put superficial and deep on a cross section of the arm.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Nail in the thigh</h3><p>A nail goes into the front of the right thigh, halfway down, and stops at the femur. There is a bruise at the same spot on the left thigh. Draw both. Describe the nail with three pairs of terms. Name how the bruise relates to the nail. List the layers the nail went through and the loss of function.</p><p>Now do the same for these: Cut on the front of the wrist, bruise beside the sternum, broken hip and sprained ankle on the same leg, stroke on the left side of the brain, pressure sore over the sacrum.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 1 answers page.</p>
+<div class="ft"><span>BIO 004 Module 1 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 4 of 25</span></div>
 </section>
 <section class="sheet" id="c5" aria-labelledby="h5">
-<div class="run"><span>Module 1 · Note sheet 5 of 25</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Foundations</p><h2 class="t" id="h5">Competency 5: Regional terms</h2>
-<p class="can"><b>You should be able to:</b> Identify the major anterior and posterior regional terms and sort each as axial or appendicular.</p>
-<p class="pick">Pick one and draw that one</p><div class="pr"><h3>A. Front and back figure, labeled</h3><p>Draw a figure from the front and one from the back. Label every regional term you can on each. Use one color for axial regions and another for appendicular.</p><p>Then: Draw a line around the axial part of the body on each figure.</p></div><div class="pr"><h3>B. Two-column sort</h3><p>Draw two columns headed axial and appendicular. List every regional term in the right column, and beside each one draw a tiny mark showing where on the body it sits.</p><p>Then: Put a star beside the terms that are on the back only.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompt needs.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 1 note sheet 5 of 25</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">5</div><p class="up">Comp</p></div><div><p class="topic up">Foundations</p><h2 class="t" id="h5">Regional terms</h2>
+<p class="can"><b>You should be able to:</b> Identify the major anterior and posterior regional terms and sort each as axial or appendicular.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw one body from the front and one from the back. Label every regional term from your notes. Use one color for axial and a second color for appendicular. Draw a line around the axial part.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Swelling in the popliteal region</h3><p>A patient has a swelling in the popliteal region. Mark it. Name the view you need to see it. Name axial or appendicular. Name the joint. List the loss of function.</p><p>Now do the same for these: An injury in each of these: orbital, buccal, cervical, axillary, antecubital, carpal, pollex, lumbar, inguinal, patellar, sural, calcaneal, hallux.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p><p class="up">Also a lab skill</p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 1 answers page.</p>
+<div class="ft"><span>BIO 004 Module 1 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 5 of 25</span></div>
 </section>
 <section class="sheet" id="c6" aria-labelledby="h6">
-<div class="run"><span>Module 1 · Note sheet 6 of 25</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Body Cavities and Regions</p><h2 class="t" id="h6">Competency 6: Body cavities</h2>
-<p class="can"><b>You should be able to:</b> Distinguish the dorsal and ventral body cavities and name every subdivision of each, including the cranial, vertebral, thoracic, pleural, pericardial, abdominal, and pelvic cavities.</p>
-<p class="pick">Pick one and draw that one</p><div class="pr"><h3>A. Body in section with cavities shaded</h3><p>Draw a body from the side, cut down the middle. Shade the dorsal cavity one way and the ventral cavity another. Label every subdivision inside each, and draw the diaphragm as the wall between thoracic and abdominopelvic.</p><p>Then: Draw one organ inside each cavity and label it.</p></div><div class="pr"><h3>B. Branching tree</h3><p>Draw a tree that starts with body cavities and splits into dorsal and ventral, then splits again for every subdivision. At the end of each branch, draw one organ that lives there.</p><p>Then: Mark the one structure on the tree that separates two cavities and name it.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompt needs.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 1 note sheet 6 of 25</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">6</div><p class="up">Comp</p></div><div><p class="topic up">Body cavities and regions</p><h2 class="t" id="h6">Body cavities</h2>
+<p class="can"><b>You should be able to:</b> Distinguish the dorsal and ventral body cavities and name every subdivision of each, including the cranial, vertebral, thoracic, pleural, pericardial, abdominal, and pelvic cavities.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw a body from the side, cut down the middle. Shade the dorsal cavity one color and the ventral cavity another. Label every subdivision. Draw the diaphragm. Draw one organ in each cavity.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Stab wound through the diaphragm</h3><p>A knife enters low on the right side of the chest and angles down through the diaphragm. Draw the path. Shade every cavity it enters. Mark the wall it crosses. Name the organs in its way. List the loss of function.</p><p>Now do the same for these: Bleeding inside each cavity: cranial, vertebral, pericardial, pleural, abdominal, pelvic.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p><p class="up">Also a lab skill</p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 1 answers page.</p>
+<div class="ft"><span>BIO 004 Module 1 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 6 of 25</span></div>
 </section>
 <section class="sheet" id="c7" aria-labelledby="h7">
-<div class="run"><span>Module 1 · Note sheet 7 of 25</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Body Cavities and Regions</p><h2 class="t" id="h7">Competency 7: Serous membranes</h2>
-<p class="can"><b>You should be able to:</b> Define a serous membrane and differentiate its parietal and visceral layers across the pleura, pericardium, and peritoneum.</p>
-<p class="pick">Pick one and draw that one</p><div class="pr"><h3>A. Fist in a balloon, three times</h3><p>Draw a fist pushed into a balloon and label the layer touching the fist visceral, the outer layer parietal, and the space between them. Then draw it three more times, small, as the pleura around a lung, the pericardium around the heart, and the peritoneum around the gut.</p><p>Then: Label what fills the space between the two layers and what it lets the organ do.</p></div><div class="pr"><h3>B. Three-row table</h3><p>Draw a table with pleura, pericardium, peritoneum down the side. Across the top: the organ it wraps, the name of its visceral layer, the name of its parietal layer, the name of its cavity, and a tiny sketch.</p><p>Then: Add a row that says what all three have in common, in a drawing not a sentence.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompt needs.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 1 note sheet 7 of 25</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">7</div><p class="up">Comp</p></div><div><p class="topic up">Body cavities and regions</p><h2 class="t" id="h7">Serous membranes</h2>
+<p class="can"><b>You should be able to:</b> Define a serous membrane and differentiate its parietal and visceral layers across the pleura, pericardium, and peritoneum.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw the pleura around a lung. Label both layers, the space between them and the fluid in it. Name the purpose of the fluid. Now do the same for the heart and for the abdominal organs.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Air in the pleural cavity</h3><p>A knife goes between the ribs and lets air into the left pleural cavity. It does not touch the lung. Mark the layer it cut. Shade where the air is. Draw what happens to the lung. List the loss of function.</p><p>Now do the same for these: Pleurisy, blood around the heart, pericarditis, ruptured appendix, fluid in the peritoneal cavity.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p><p class="up">Also a lab skill</p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 1 answers page.</p>
+<div class="ft"><span>BIO 004 Module 1 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 7 of 25</span></div>
 </section>
 <section class="sheet" id="c8" aria-labelledby="h8">
-<div class="run"><span>Module 1 · Note sheet 8 of 25</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Body Cavities and Regions</p><h2 class="t" id="h8">Competency 8: Mediastinum</h2>
-<p class="can"><b>You should be able to:</b> Map the boundaries and the four compartments of the mediastinum and identify a major structure contained in each.</p>
-<p class="pick">Pick one and draw that one</p><div class="pr"><h3>A. Boxed map from the side</h3><p>Draw the chest from the side. Draw the mediastinum as a box between the two lungs and label its five borders: sternum in front, vertebral column behind, thoracic inlet above, diaphragm below, and the lungs on each side. Divide it into superior, anterior, middle, and posterior and draw one structure in each.</p><p>Then: Draw the heart in its compartment and the esophagus in its compartment, and label both.</p></div><div class="pr"><h3>B. Border and contents table</h3><p>Draw a table with the four compartments down the side. Across the top: where it sits, its borders, and what is inside it. Draw the contents instead of listing them.</p><p>Then: Beside the table, draw a tiny chest, shade the mediastinum, and label its five borders: thoracic inlet, diaphragm, sternum, vertebral column, and the lungs on each side.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompt needs.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 1 note sheet 8 of 25</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">8</div><p class="up">Comp</p></div><div><p class="topic up">Body cavities and regions</p><h2 class="t" id="h8">Mediastinum</h2>
+<p class="can"><b>You should be able to:</b> Map the boundaries and the four compartments of the mediastinum and identify a major structure contained in each.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw the chest from the side. Draw the mediastinum as a box. Label its borders. Divide it into superior, anterior, middle and posterior. Draw the main structures in each one.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Tumor of the thymus</h3><p>A tumor of the thymus grows in the anterior mediastinum and up into the superior mediastinum. Shade it. Mark the vein and the airway it presses on. Name what is behind it in the middle mediastinum. List the loss of function.</p><p>Now do the same for these: Enlarged thyroid growing down, enlarged left atrium, swollen lymph nodes at the bronchi, aneurysm of the descending aorta, tumor of the esophagus.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p><p class="up">Also a lab skill</p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 1 answers page.</p>
+<div class="ft"><span>BIO 004 Module 1 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 8 of 25</span></div>
 </section>
 <section class="sheet" id="c9" aria-labelledby="h9">
-<div class="run"><span>Module 1 · Note sheet 9 of 25</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Body Cavities and Regions</p><h2 class="t" id="h9">Competency 9: Peritoneal relationships</h2>
-<p class="can"><b>You should be able to:</b> Describe how the peritoneum is made, and define parietal peritoneum, visceral peritoneum, peritoneal cavity, intraperitoneal, and retroperitoneal.</p>
-<p class="pick">Pick one and draw that one</p><div class="pr"><h3>A. Cross section of the abdomen</h3><p>Draw the abdomen in cross section. Draw the peritoneum as one continuous line that lines the wall, then turns and wraps one organ. Draw one more organ behind it, against the back wall. Label the parietal layer, the visceral layer, the peritoneal cavity, intraperitoneal, and retroperitoneal.</p><p>Then: Zoom in on the membrane and draw what it is made of: one layer of flat cells on a thin layer of connective tissue. Label the fluid it makes.</p></div><div class="pr"><h3>B. Three steps</h3><p>Draw three boxes. Box 1: a closed sac inside the body wall. Box 2: an organ starting to push into the sac from the back wall. Box 3: the organ wrapped by the sac. In each box, label the parietal layer, the visceral layer and the peritoneal cavity as they appear.</p><p>Then: In box 3, draw one organ that stayed behind the sac. Label one organ intraperitoneal and the other retroperitoneal, and label the fluid in the cavity.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompt needs.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 1 note sheet 9 of 25</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">9</div><p class="up">Comp</p></div><div><p class="topic up">Body cavities and regions</p><h2 class="t" id="h9">Peritoneal relationships</h2>
+<p class="can"><b>You should be able to:</b> Classify abdominopelvic organs as intraperitoneal or retroperitoneal using SADPUCKER and define the mesentery, omenta, and mesocolon.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw the abdomen in cross section. Draw the peritoneum as one line. Draw one intraperitoneal organ and one retroperitoneal organ. Label the mesentery and the peritoneal cavity. Beside it, draw the stomach with the greater omentum, the lesser omentum and the transverse mesocolon. Write out SADPUCKER.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Hole in the stomach</h3><p>An ulcer makes a hole in the front wall of the stomach. Mark the hole. Shade where the contents go. Name intraperitoneal or retroperitoneal. List the loss of function. Then put a second hole in the back wall of the ascending colon and shade where that leak starts.</p><p>Now do the same for these: The same injury in each organ: spleen, liver, small intestine, transverse colon, suprarenal glands, aorta, duodenum, pancreas, ureter, kidney, esophagus, rectum. Also a twisted mesentery.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 1 answers page.</p>
+<div class="ft"><span>BIO 004 Module 1 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 9 of 25</span></div>
 </section>
 <section class="sheet" id="c10" aria-labelledby="h10">
-<div class="run"><span>Module 1 · Note sheet 10 of 25</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Body Cavities and Regions</p><h2 class="t" id="h10">Competency 10: Abdominopelvic regions and quadrants</h2>
-<p class="can"><b>You should be able to:</b> Locate organs on the nine-region and four-quadrant grids and name the planes that draw each grid.</p>
-<p class="pick">Pick one and draw that one</p><div class="pr"><h3>A. Two grids on one torso</h3><p>Draw a torso twice. On the first, draw the two lines that make four quadrants and label each quadrant and the planes that made them. On the second, draw the four lines that make nine regions and label each region and its planes. Draw one organ in every space, using the patient&#x27;s right and left.</p><p>Then: Mark the quadrant and the region where the appendix sits, and where the stomach sits.</p></div><div class="pr"><h3>B. Organ-to-grid table</h3><p>Draw a table with organs down the side: liver, stomach, appendix, spleen, urinary bladder, gallbladder, small intestine, kidneys. Across the top: quadrant and region. Fill it in, then draw two small torsos, one with the quadrant lines and one with the region lines, and put a dot for each organ, using the patient&#x27;s right and left.</p><p>Then: Write the names of the planes that draw each grid under the table.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompt needs.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 1 note sheet 10 of 25</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">10</div><p class="up">Comp</p></div><div><p class="topic up">Body cavities and regions</p><h2 class="t" id="h10">Abdominopelvic regions and quadrants</h2>
+<p class="can"><b>You should be able to:</b> Locate organs on the nine-region and four-quadrant grids and name the planes that draw each grid.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw two torsos. On the first, draw the four quadrants. On the second, draw the nine regions. Label every space. Name the planes that make each grid. Draw one organ in each space.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Appendicitis</h3><p>The appendix is inflamed. Mark it on both grids. Pain often starts around the umbilicus and then moves. Draw an arrow from where it starts to where it ends. The appendix ruptures. Name the cavity it spills into and what you would see.</p><p>Now do the same for these organs: Gallbladder, liver, stomach, spleen, kidney, small intestine, sigmoid colon, urinary bladder.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p><p class="up">Also a lab skill</p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 1 answers page.</p>
+<div class="ft"><span>BIO 004 Module 1 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 10 of 25</span></div>
 </section>
 <section class="sheet" id="c11" aria-labelledby="h11">
-<div class="run"><span>Module 1 · Note sheet 11 of 25</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Cell Anatomy</p><h2 class="t" id="h11">Competency 11: Generalized cell regions</h2>
-<p class="can"><b>You should be able to:</b> Name the three basic regions of a generalized cell, the plasma membrane, cytoplasm, and nucleus, and state what each contains.</p>
-<p class="pick">Pick one and draw that one</p><div class="pr"><h3>A. Labeled cell</h3><p>Draw a generalized cell large. Label the plasma membrane, the cytoplasm, and the nucleus, then draw and label what each region contains: the membrane&#x27;s layers, the cytosol and organelles, the nucleoplasm and chromatin.</p><p>Then: Shade the three regions three different ways so the borders are obvious.</p></div><div class="pr"><h3>B. Three-box hub</h3><p>Draw three boxes, plasma membrane, cytoplasm, nucleus. Inside each, draw the things that belong to it. Draw arrows between the boxes for anything that crosses from one region into another.</p><p>Then: Write beside each box what it does for the cell, in a few words.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompt needs.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 1 note sheet 11 of 25</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">11</div><p class="up">Comp</p></div><div><p class="topic up">Cell anatomy</p><h2 class="t" id="h11">Generalized cell regions</h2>
+<p class="can"><b>You should be able to:</b> Name the three basic regions of a generalized cell, the plasma membrane, cytoplasm, and nucleus, and state what each contains.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw one large cell. Label the plasma membrane, cytoplasm and nucleus. Draw what each one contains. Shade the three regions three ways. Name the job of each one.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Torn plasma membrane</h3><p>The plasma membrane tears open and does not reseal. The nucleus is not damaged. Mark the tear. Draw what leaks out and what rushes in. Name what stays enclosed. List the loss of function.</p><p>Now do the same for these: Nucleus lost, nuclear envelope torn, mitochondria in the cytoplasm fail, water floods in.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 1 answers page.</p>
+<div class="ft"><span>BIO 004 Module 1 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 11 of 25</span></div>
 </section>
 <section class="sheet" id="c12" aria-labelledby="h12">
-<div class="run"><span>Module 1 · Note sheet 12 of 25</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Cell Anatomy</p><h2 class="t" id="h12">Competency 12: Plasma membrane structure</h2>
-<p class="can"><b>You should be able to:</b> Describe the plasma membrane components, distinguish integral from peripheral proteins, and identify the surface specializations microvilli, cilia, and flagellum.</p>
-<p class="pick">Pick one and draw that one</p><div class="pr"><h3>A. Membrane in cross section</h3><p>Draw a slice of plasma membrane large: the phospholipid bilayer with heads and tails, cholesterol, an integral protein crossing it, a peripheral protein sitting on it, and a carbohydrate on the outer face. Label every part.</p><p>Then: Above the membrane, draw microvilli, a cilium, and a flagellum side by side at the right relative sizes and label them.</p></div><div class="pr"><h3>B. Sorting table</h3><p>Draw a table with every membrane component down the side. Across the top: where in the bilayer it sits, what it looks like, and what it is for. Draw the component in the second column.</p><p>Then: Add three rows for microvilli, cilia, and flagellum, with the cell type you would find each on.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompt needs.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 1 note sheet 12 of 25</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">12</div><p class="up">Comp</p></div><div><p class="topic up">Cell anatomy</p><h2 class="t" id="h12">Plasma membrane structure</h2>
+<p class="can"><b>You should be able to:</b> Describe the plasma membrane components, distinguish integral from peripheral proteins, and identify the surface specializations microvilli, cilia, and flagellum.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw the plasma membrane in section. Label the phospholipid heads and tails, cholesterol, an integral protein, a peripheral protein and a glycoprotein. Name the job of each. Above it, draw microvilli, a cilium and a flagellum. Name one place you find each.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Missing chloride channel</h3><p>In cystic fibrosis, the chloride channel is missing from cells that line the airway. Mark it. Name the type of membrane protein. Draw what can no longer cross. Draw what happens to the mucus and the cilia. List the loss of function.</p><p>Now do the same for these: Phospholipid bilayer torn, cholesterol lost, receptor missing, peripheral protein missing, glycoprotein changed, microvilli flattened, cilia stop moving, flagellum does not move.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 1 answers page.</p>
+<div class="ft"><span>BIO 004 Module 1 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 12 of 25</span></div>
 </section>
 <section class="sheet" id="c13" aria-labelledby="h13">
-<div class="run"><span>Module 1 · Note sheet 13 of 25</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Cell Anatomy</p><h2 class="t" id="h13">Competency 13: Nucleus structure</h2>
-<p class="can"><b>You should be able to:</b> Identify the nuclear envelope, nuclear pores, nucleolus, nucleoplasm, chromatin, and chromosomes and state the role of each.</p>
-<p class="pick">Pick one and draw that one</p><div class="pr"><h3>A. Labeled nucleus</h3><p>Draw a nucleus large. Draw the envelope as two membranes with pores through both, the nucleolus, the nucleoplasm, chromatin as loose threads, and one chromosome as the same thread coiled tight. Label all six.</p><p>Then: Draw an arrow through a pore and label what travels through it in each direction.</p></div><div class="pr"><h3>B. Inside-out list with sketches</h3><p>Draw the nucleus as six layers from outside in, each as its own small drawing: envelope, pores, nucleoplasm, chromatin, chromosome, nucleolus. Beside each, one phrase for what it is.</p><p>Then: Circle the two drawings that are the same material in two states.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompt needs.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 1 note sheet 13 of 25</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">13</div><p class="up">Comp</p></div><div><p class="topic up">Cell anatomy</p><h2 class="t" id="h13">Nucleus structure</h2>
+<p class="can"><b>You should be able to:</b> Identify the nuclear envelope, nuclear pores, nucleolus, nucleoplasm, chromatin, and chromosomes and state the role of each.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw a large nucleus. Label the nuclear envelope, nuclear pores, nucleolus, nucleoplasm, chromatin and one chromosome. Name the job of each. Draw an arrow in and an arrow out through a pore and label what moves.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Nuclear pores blocked</h3><p>Every nuclear pore is blocked. Mark them. Draw what is trapped inside. Draw what is stuck outside. List the loss of function.</p><p>Now do the same for these: Nuclear envelope breaks, nucleolus fails, nucleoplasm lost, chromatin damaged, chromosomes separate unevenly.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 1 answers page.</p>
+<div class="ft"><span>BIO 004 Module 1 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 13 of 25</span></div>
 </section>
 <section class="sheet" id="c14" aria-labelledby="h14">
-<div class="run"><span>Module 1 · Note sheet 14 of 25</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Cell Anatomy</p><h2 class="t" id="h14">Competency 14: Organelle identification</h2>
-<p class="can"><b>You should be able to:</b> Identify the membranous and non-membranous organelles and state the structural job of each, including the endomembrane system path from rough ER to exocytosis.</p>
-<p class="pick">Pick one and draw that one</p><div class="pr"><h3>A. Labeled cell, every organelle</h3><p>Draw a cell and draw every organelle in it: rough and smooth ER, Golgi, lysosome, peroxisome, mitochondrion, ribosomes, centrioles, cytoskeleton. Label each and mark whether it has a membrane.</p><p>Then: Draw the path of a protein from rough ER to Golgi to vesicle to the membrane and out, as numbered arrows.</p></div><div class="pr"><h3>B. Two-column sort</h3><p>Draw two columns headed membranous and non-membranous. Draw each organelle in the right column with its name and a few words for its job.</p><p>Then: Under the table, draw the endomembrane path as a chain of boxes with arrows, rough ER first.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompt needs.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 1 note sheet 14 of 25</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">14</div><p class="up">Comp</p></div><div><p class="topic up">Cell anatomy</p><h2 class="t" id="h14">Organelle identification</h2>
+<p class="can"><b>You should be able to:</b> Identify the membranous and non-membranous organelles and state the structural job of each, including the endomembrane system path from rough ER to exocytosis.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw one large cell with every organelle. Label each one and name its job. Mark which ones have a membrane. Number the path of a secreted protein from rough ER to outside the cell.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Lysosome enzyme missing</h3><p>In Tay-Sachs disease, one lysosomal enzyme is missing. Mark the organelle. Draw what builds up in it. Name the cell type that fails. List the loss of function.</p><p>Now do the same for the others: Failure of each one: ribosomes, rough ER, smooth ER, Golgi, vesicles, mitochondria, peroxisomes, centrosome, microfilaments, intermediate filaments, microtubules.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 1 answers page.</p>
+<div class="ft"><span>BIO 004 Module 1 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 14 of 25</span></div>
 </section>
 <section class="sheet" id="c15" aria-labelledby="h15">
-<div class="run"><span>Module 1 · Note sheet 15 of 25</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Tissues and Histology</p><h2 class="t" id="h15">Competency 15: Embryonic germ layers</h2>
-<p class="can"><b>You should be able to:</b> Name the three primary germ layers, ectoderm, mesoderm, and endoderm, and the tissues each one gives rise to.</p>
-<p class="pick">Pick one and draw that one</p><div class="pr"><h3>A. Three-layer embryo</h3><p>Draw an embryo as three stacked layers, ectoderm on top, mesoderm in the middle, endoderm below. From each layer, draw arrows out to small drawings of the tissues it becomes, and label them.</p><p>Then: Mark which layer gives all four tissue types something, and which layer gives only one.</p></div><div class="pr"><h3>B. Three-column table</h3><p>Draw three columns headed ectoderm, mesoderm, endoderm. Under each, draw the tissues and organs it gives rise to, and label them.</p><p>Then: Circle the tissue type that comes from all three layers.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompt needs.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 1 note sheet 15 of 25</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">15</div><p class="up">Comp</p></div><div><p class="topic up">Tissues and histology</p><h2 class="t" id="h15">Embryonic germ layers</h2>
+<p class="can"><b>You should be able to:</b> Name the three primary germ layers, ectoderm, mesoderm, and endoderm, and the tissues each one gives rise to.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw an embryo as three stacked layers. Label ectoderm, mesoderm and endoderm. Draw arrows from each one to the tissues it becomes.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Neural tube does not close</h3><p>The neural tube does not close in the lower back of an embryo. Name the germ layer it comes from. Mark what it was going to become. Name the mesoderm structure that does not close over it. List the loss of function after birth.</p><p>Now do the same for these: Skin glands and hair do not form, heart wall does not close, limb bones do not form, kidneys do not form, esophagus ends in a pouch, pancreas does not form.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 1 answers page.</p>
+<div class="ft"><span>BIO 004 Module 1 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 15 of 25</span></div>
 </section>
 <section class="sheet" id="c16" aria-labelledby="h16">
-<div class="run"><span>Module 1 · Note sheet 16 of 25</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Tissues and Histology</p><h2 class="t" id="h16">Competency 16: Epithelial tissue identification</h2>
-<p class="can"><b>You should be able to:</b> Classify epithelial tissue by cell layers and cell shape and identify the basement membrane, apical specializations, and glandular epithelium on a slide.</p>
-<p class="pick">Pick one and draw that one</p><div class="pr"><h3>A. Slide gallery</h3><p>Draw eight small slide views: simple squamous, simple cuboidal, simple columnar, stratified squamous (keratinized and not), stratified cuboidal, pseudostratified ciliated columnar, transitional. In each, draw the basement membrane, the free surface, and the nuclei where they really sit. Label each one.</p><p>Then: Add microvilli, cilia, or goblet cells to the slides that have them.</p></div><div class="pr"><h3>B. Layers by shape grid</h3><p>Draw a grid with simple and stratified down the side and squamous, cuboidal, columnar across the top. In each cell, draw the tissue and write one place in the body it lines. Add a row for the two that break the rule, pseudostratified and transitional.</p><p>Then: Draw a gland beside the grid and label the epithelium it is made from.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompt needs.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 1 note sheet 16 of 25</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">16</div><p class="up">Comp</p></div><div><p class="topic up">Tissues and histology</p><h2 class="t" id="h16">Epithelial tissue identification</h2>
+<p class="can"><b>You should be able to:</b> Classify epithelial tissue by cell layers and cell shape and identify the basement membrane, apical specializations, and glandular epithelium on a slide.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw every epithelium as it looks on a slide. Label the layers, the cell shape, the nuclei, the free surface and the basement membrane. Add cilia, microvilli, goblet cells and keratin where they belong. Name one place you find each. Draw one gland.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Acid in the esophagus</h3><p>Years of stomach acid change the lining of the lower esophagus from stratified squamous to simple columnar with goblet cells. Draw before and after, side by side. Mark everything that changed. List the loss of function.</p><p>Now do the same for these: Damage to each of the other epithelia: simple squamous, simple cuboidal, simple columnar, pseudostratified, keratinized stratified squamous, stratified cuboidal, stratified columnar, transitional. Also the basement membrane.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p><p class="up">Also a lab skill</p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 1 answers page.</p>
+<div class="ft"><span>BIO 004 Module 1 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 16 of 25</span></div>
 </section>
 <section class="sheet" id="c17" aria-labelledby="h17">
-<div class="run"><span>Module 1 · Note sheet 17 of 25</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Tissues and Histology</p><h2 class="t" id="h17">Competency 17: Cell junctions</h2>
-<p class="can"><b>You should be able to:</b> Identify the five epithelial cell junctions, what each does, what it links to, and its major protein.</p>
-<p class="pick">Pick one and draw that one</p><div class="pr"><h3>A. Two cells side by side</h3><p>Draw two tall epithelial cells side by side on a basement membrane. Draw every junction between them and beneath them where it belongs, top to bottom, and label each with its name and its protein.</p><p>Then: Draw an arrow showing what each junction stops or lets through.</p></div><div class="pr"><h3>B. Junction table</h3><p>Draw a table with the five junctions down the side. Across the top: what it does, what it links to, its main protein, and a tiny sketch of its shape.</p><p>Then: Mark the junction that links cell to basement membrane rather than cell to cell.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompt needs.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 1 note sheet 17 of 25</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">17</div><p class="up">Comp</p></div><div><p class="topic up">Tissues and histology</p><h2 class="t" id="h17">Cell junctions</h2>
+<p class="can"><b>You should be able to:</b> Identify the five epithelial cell junctions, what each does, what it links to, and its major protein.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw two epithelial cells on a basement membrane. Label all five junctions. Name the protein in each one. Name the purpose of each one. Name one place in the body you find it.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Hemidesmosomes fail</h3><p>The hemidesmosomes in the skin fail. Mark where the skin comes apart. Name what you would see. List the loss of function.</p><p>Now do the same for the other junctions: Tight junction, adherens junction, desmosome, gap junction.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p><p class="up">Also a lab skill</p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 1 answers page.</p>
+<div class="ft"><span>BIO 004 Module 1 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 17 of 25</span></div>
 </section>
 <section class="sheet" id="c18" aria-labelledby="h18">
-<div class="run"><span>Module 1 · Note sheet 18 of 25</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Tissues and Histology</p><h2 class="t" id="h18">Competency 18: Connective tissue identification</h2>
-<p class="can"><b>You should be able to:</b> Describe connective tissue as cells, fibers, and ground substance and recognize the connective tissue proper subtypes, cartilage, bone, and blood on a slide.</p>
-<p class="pick">Pick one and draw that one</p><div class="pr"><h3>A. Slide gallery</h3><p>Draw small slide views of areolar, adipose, reticular, dense regular, dense irregular, elastic, hyaline cartilage, elastic cartilage, fibrocartilage, bone, and blood. In each, draw the cells, the fibers, and the ground substance so the three parts are visible. Label each tissue.</p><p>Then: Circle the one feature on each slide that tells you which tissue it is.</p></div><div class="pr"><h3>B. Family tree</h3><p>Draw a tree that starts at connective tissue and branches into connective tissue proper, cartilage, bone, and blood, then branches again to every subtype. At the end of each branch, draw the tissue small and name one place it lives.</p><p>Then: Write the three parts every connective tissue has at the top of the tree, with a sketch of each.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompt needs.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 1 note sheet 18 of 25</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">18</div><p class="up">Comp</p></div><div><p class="topic up">Tissues and histology</p><h2 class="t" id="h18">Connective tissue identification</h2>
+<p class="can"><b>You should be able to:</b> Describe connective tissue as cells, fibers, and ground substance and recognize the connective tissue proper subtypes, cartilage, bone, and blood on a slide.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw every connective tissue as it looks on a slide. In each one, show the cells, the fibers and the ground substance. Circle the one feature that tells you which tissue it is. Name one place you find each.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Torn calcaneal tendon</h3><p>The calcaneal (Achilles) tendon tears all the way through. Name the tissue. Draw it before and after. Mark the part that failed. Name why it heals slowly. List the loss of function.</p><p>Now do the same for these: Damage to each of the others: areolar, adipose, reticular, dense irregular, elastic, hyaline cartilage, elastic cartilage, fibrocartilage, bone, blood. Also weak collagen.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p><p class="up">Also a lab skill</p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 1 answers page.</p>
+<div class="ft"><span>BIO 004 Module 1 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 18 of 25</span></div>
 </section>
 <section class="sheet" id="c19" aria-labelledby="h19">
-<div class="run"><span>Module 1 · Note sheet 19 of 25</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Tissues and Histology</p><h2 class="t" id="h19">Competency 19: Muscle tissue identification</h2>
-<p class="can"><b>You should be able to:</b> Recognize the three muscle tissue types, skeletal, cardiac, and smooth, by striations, cell shape, and number of nuclei.</p>
-<p class="pick">Pick one and draw that one</p><div class="pr"><h3>A. Three slides side by side</h3><p>Draw skeletal, cardiac, and smooth muscle as three slide views side by side. Draw the striations where they exist, the cell shape, the nuclei in the right number and position, and the intercalated discs in cardiac. Label each.</p><p>Then: Under each, write one organ where you would find it.</p></div><div class="pr"><h3>B. Tell-them-apart table</h3><p>Draw a table with the three muscle types down the side. Across the top: striations, cell shape, number and position of nuclei, one special feature, and a tiny sketch.</p><p>Then: Circle the one cell in the table that lets you tell cardiac from skeletal at a glance.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompt needs.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 1 note sheet 19 of 25</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">19</div><p class="up">Comp</p></div><div><p class="topic up">Tissues and histology</p><h2 class="t" id="h19">Muscle tissue identification</h2>
+<p class="can"><b>You should be able to:</b> Recognize the three muscle tissue types, skeletal, cardiac, and smooth, by striations, cell shape, and number of nuclei.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw skeletal, cardiac and smooth muscle side by side as they look on a slide. Label the cell shape, the striations, the number of nuclei and where they sit. Label the intercalated discs. Name voluntary or involuntary. Name one place you find each.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Heart attack</h3><p>A blocked artery kills part of the wall of the left ventricle. Name the muscle tissue. Draw it before the heart attack. Draw it weeks later and name the tissue that replaced it. List the loss of function.</p><p>Now do the same for these: Torn hamstring, nerve to a skeletal muscle cut, smooth muscle tightens in the airways, smooth muscle stops in the intestine, smooth muscle weak in the bladder wall, gap junctions fail in the heart.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p><p class="up">Also a lab skill</p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 1 answers page.</p>
+<div class="ft"><span>BIO 004 Module 1 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 19 of 25</span></div>
 </section>
 <section class="sheet" id="c20" aria-labelledby="h20">
-<div class="run"><span>Module 1 · Note sheet 20 of 25</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Tissues and Histology</p><h2 class="t" id="h20">Competency 20: Nervous tissue identification</h2>
-<p class="can"><b>You should be able to:</b> Identify neurons and neuroglia in nervous tissue and the parts of a multipolar neuron.</p>
-<p class="pick">Pick one and draw that one</p><div class="pr"><h3>A. Labeled neuron on a slide</h3><p>Draw a multipolar neuron large as it looks on the slide: cell body, nucleus, nucleolus, dendrites, axon hillock, axon, axon terminals. Draw several small neuroglia around it and label them as glia.</p><p>Then: Mark which direction a signal travels along your drawing.</p></div><div class="pr"><h3>B. Two-box comparison</h3><p>Draw a line down the middle. Left, a neuron with every part labeled. Right, neuroglia drawn small and numerous. Under each, write what you look for on the slide to tell them apart.</p><p>Then: Draw the one part of the neuron that can be very long, and mark how long it can get relative to the cell body.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompt needs.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 1 note sheet 20 of 25</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">20</div><p class="up">Comp</p></div><div><p class="topic up">Tissues and histology</p><h2 class="t" id="h20">Nervous tissue identification</h2>
+<p class="can"><b>You should be able to:</b> Identify neurons and neuroglia in nervous tissue and the parts of a multipolar neuron.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw a multipolar neuron as it looks on a slide. Label the cell body, nucleus, nucleolus, dendrites, axon hillock, axon and axon terminals. Name the job of each part. Draw neuroglia around it. Draw an arrow for the direction the signal travels.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Axon cut in half</h3><p>The axon of a neuron that controls a hand muscle is cut halfway down. Mark the cut. Shade the part cut off from the cell body. Draw what happens to the signal. List the loss of function.</p><p>Now do the same for these: Dendrites lost, cell body dies, axon hillock fails, axon terminals fail, myelin lost, neuroglia lost.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p><p class="up">Also a lab skill</p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 1 answers page.</p>
+<div class="ft"><span>BIO 004 Module 1 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 20 of 25</span></div>
 </section>
 <section class="sheet" id="c21" aria-labelledby="h21">
-<div class="run"><span>Module 1 · Note sheet 21 of 25</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Tissues and Histology</p><h2 class="t" id="h21">Competency 21: Body membranes</h2>
-<p class="can"><b>You should be able to:</b> Distinguish the cutaneous, mucous, serous, and synovial membranes by composition and location.</p>
-<p class="pick">Pick one and draw that one</p><div class="pr"><h3>A. Four membranes in section</h3><p>Draw the four membranes as four small cross sections: cutaneous, mucous, serous, synovial. In each, draw the epithelium if there is one and the connective tissue under it. Label the layers and write where in the body it is found.</p><p>Then: Mark the one membrane that has no epithelium.</p></div><div class="pr"><h3>B. Sorting table</h3><p>Draw a table with the four membranes down the side. Across the top: the epithelium, the connective tissue, whether it faces the outside world or a closed space, and one location. Draw the layers in the first two columns.</p><p>Then: Circle the membrane that lines a cavity that opens to the outside.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompt needs.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 1 note sheet 21 of 25</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">21</div><p class="up">Comp</p></div><div><p class="topic up">Tissues and histology</p><h2 class="t" id="h21">Body membranes</h2>
+<p class="can"><b>You should be able to:</b> Distinguish the cutaneous, mucous, serous, and synovial membranes by composition and location.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw the four body membranes in section: cutaneous, mucous, serous, synovial. Label the epithelium and the connective tissue in each. Name one place you find each. Name the purpose of each. Mark the one with no epithelium.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Inflamed synovial membrane</h3><p>In rheumatoid arthritis, the synovial membrane of the knee is inflamed. Draw the joint before and after. Mark the membrane. Draw what happens to the fluid and the cartilage. List the loss of function.</p><p>Now do the same for these: Cutaneous membrane burned, mucous membrane of the stomach damaged, mucous membrane of the airway dried out, serous membrane inflamed, bite all the way through the cheek.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 1 answers page.</p>
+<div class="ft"><span>BIO 004 Module 1 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 21 of 25</span></div>
 </section>
 <section class="sheet" id="c22" aria-labelledby="h22">
-<div class="run"><span>Module 1 · Note sheet 22 of 25</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Integumentary</p><h2 class="t" id="h22">Competency 22: Skin layers and hypodermis</h2>
-<p class="can"><b>You should be able to:</b> Name the epidermis and dermis and the hypodermis beneath them and identify the tissue that composes each.</p>
-<p class="pick">Pick one and draw that one</p><div class="pr"><h3>A. Skin in cross section</h3><p>Draw a block of skin cut through. Draw the epidermis, the dermis, and the hypodermis under them at their real relative thicknesses. Label each layer and write the tissue it is made of beside it.</p><p>Then: Draw the wavy border between epidermis and dermis and label the papillae.</p></div><div class="pr"><h3>B. Three-row table</h3><p>Draw a table with epidermis, dermis, hypodermis down the side. Across the top: the tissue it is made of, whether it is part of the skin, what lives in it, and a tiny sketch.</p><p>Then: Mark which layer has blood vessels and which does not.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompt needs.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 1 note sheet 22 of 25</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">22</div><p class="up">Comp</p></div><div><p class="topic up">Integumentary</p><h2 class="t" id="h22">Skin layers and hypodermis</h2>
+<p class="can"><b>You should be able to:</b> Name the epidermis and dermis and the hypodermis beneath them and identify the tissue that composes each.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw the skin in section. Label the epidermis, dermis and hypodermis. Name the tissue in each one. Name the purpose of each one. Name where you find thick skin.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Full-thickness burn</h3><p>A patient has a full-thickness burn on the forearm. Mark every layer that is destroyed. List the structures lost with the dermis. List the loss of function. Name why it needs a graft.</p><p>Now do the same for these: Superficial burn, partial-thickness burn, loss of sweat glands, loss of dermal blood vessels, loss of the hypodermis.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p><p class="up">Also a lab skill</p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 1 answers page.</p>
+<div class="ft"><span>BIO 004 Module 1 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 22 of 25</span></div>
 </section>
 <section class="sheet" id="c23" aria-labelledby="h23">
-<div class="run"><span>Module 1 · Note sheet 23 of 25</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Integumentary</p><h2 class="t" id="h23">Competency 23: Epidermal strata and cells</h2>
-<p class="can"><b>You should be able to:</b> List the five epidermal strata in order deep to superficial and identify the keratinocytes, melanocytes, tactile cells, and dendritic cells.</p>
-<p class="pick">Pick one and draw that one</p><div class="pr"><h3>A. Labeled epidermis</h3><p>Draw the epidermis as five stacked layers, basale at the bottom, corneum at the top, and label each. Draw a keratinocyte in every layer changing shape as it rises. Draw a melanocyte, a tactile cell, and a dendritic cell where each one lives and label them.</p><p>Then: Mark the one layer that is only in thick skin.</p></div><div class="pr"><h3>B. Ladder and cell table</h3><p>Draw a ladder with five rungs, deep to superficial, and label each stratum with what the cells are doing there. Beside it, a four-row table for the four cell types: where it sits, what it does, and a tiny sketch.</p><p>Then: Draw an arrow up the ladder and label how long a keratinocyte takes to travel it.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompt needs.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 1 note sheet 23 of 25</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">23</div><p class="up">Comp</p></div><div><p class="topic up">Integumentary</p><h2 class="t" id="h23">Epidermal strata and cells</h2>
+<p class="can"><b>You should be able to:</b> List the five epidermal strata in order deep to superficial and identify the keratinocytes, melanocytes, tactile cells, and dendritic cells.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw the epidermis from the palm. Label the five strata, deep to superficial. Draw the four cell types where they live. Name the job of each stratum and each cell. Mark the stratum you only find in thick skin.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Melanocytes are gone</h3><p>In vitiligo, the melanocytes are gone from one patch of skin. Mark where they were. Name what still works in that patch. Draw what happens to the DNA in the cells above. List the loss of function.</p><p>Now do the same for these: Loss or damage of each one: stratum basale, spinosum, granulosum, lucidum, corneum. Also tactile cells, dendritic cells, and keratinocytes that divide too fast.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p><p class="up">Also a lab skill</p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 1 answers page.</p>
+<div class="ft"><span>BIO 004 Module 1 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 23 of 25</span></div>
 </section>
 <section class="sheet" id="c24" aria-labelledby="h24">
-<div class="run"><span>Module 1 · Note sheet 24 of 25</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Integumentary</p><h2 class="t" id="h24">Competency 24: Dermis layers</h2>
-<p class="can"><b>You should be able to:</b> Distinguish the papillary and reticular layers of the dermis by tissue and identify the structures and sensory corpuscles each contains.</p>
-<p class="pick">Pick one and draw that one</p><div class="pr"><h3>A. Labeled dermis</h3><p>Draw the dermis in cross section with the epidermis above it. Draw the papillary layer as a thin wavy band and the reticular layer as the thick band below. In the papillary layer draw a dermal papilla with its capillary loop, a tactile corpuscle, and free nerve endings. In the reticular layer draw the thick collagen, a lamellated corpuscle, and a gland.</p><p>Then: Write the connective tissue type of each layer beside it.</p></div><div class="pr"><h3>B. Two-column comparison</h3><p>Draw a line down the middle. Left, the papillary layer: its tissue, its thickness, and everything in it drawn and labeled. Right, the reticular layer the same way.</p><p>Then: Circle the two sensory corpuscles and write what each one senses.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompt needs.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 1 note sheet 24 of 25</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">24</div><p class="up">Comp</p></div><div><p class="topic up">Integumentary</p><h2 class="t" id="h24">Dermis layers</h2>
+<p class="can"><b>You should be able to:</b> Distinguish the papillary and reticular layers of the dermis by tissue and identify the structures and sensory corpuscles each contains.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw the dermis with the epidermis on top. Label the papillary layer and the reticular layer. Name the tissue in each. Draw the structures and receptors in each one. Name what each receptor senses.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Dermal papillae flatten</h3><p>In an older adult, the dermal papillae flatten. Draw the border between the epidermis and dermis before and after. Mark what is lost in the papillary layer. List the loss of function. Name what happens when tape is pulled off the skin.</p><p>Now do the same for these: Loss or damage of each one: capillary loops, tactile corpuscles, free nerve endings, lamellated corpuscles, collagen, elastic fibers, reticular layer vessels.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p><p class="up">Also a lab skill</p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 1 answers page.</p>
+<div class="ft"><span>BIO 004 Module 1 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 24 of 25</span></div>
 </section>
 <section class="sheet" id="c25" aria-labelledby="h25">
-<div class="run"><span>Module 1 · Note sheet 25 of 25</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Integumentary</p><h2 class="t" id="h25">Competency 25: Accessory structures of the skin</h2>
-<p class="can"><b>You should be able to:</b> Identify the accessory structures of the skin including the parts of a hair and follicle, the parts of a nail, and the five gland types and their secretion modes.</p>
-<p class="pick">Pick one and draw that one</p><div class="pr"><h3>A. Three labeled drawings</h3><p>Draw a hair in its follicle cut lengthwise and label the shaft, root, bulb, papilla, matrix, follicle sheaths, and arrector pili. Draw a nail from above and in section and label the body, free edge, root, lunula, cuticle, nail bed, and matrix. Draw the five glands small and label each.</p><p>Then: Beside each gland, draw how it releases its product: the whole cell, the top of the cell, or through the membrane.</p></div><div class="pr"><h3>B. Sorting tables</h3><p>Draw three tables. Hair: each part down the side, what it is, and a sketch. Nail: the same. Glands: the five types, where each is found, what it makes, and how it secretes.</p><p>Then: Circle the gland that opens into a hair follicle and the gland that is a modified sweat gland.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompt needs.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 1 note sheet 25 of 25</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">25</div><p class="up">Comp</p></div><div><p class="topic up">Integumentary</p><h2 class="t" id="h25">Accessory structures of the skin</h2>
+<p class="can"><b>You should be able to:</b> Identify the accessory structures of the skin including the parts of a hair and follicle, the parts of a nail, and the five gland types and their secretion modes.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw a hair in its follicle, a nail from above and from the side, and the five glands. Label every part. Name what each gland makes and how it releases it.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Blocked hair follicle</h3><p>A plug of sebum and dead cells blocks the opening of a hair follicle on the face. Mark the plug. Shade where the sebum collects. Draw a nearby eccrine gland and show if it is blocked. List the loss of function.</p><p>Now do the same for these: Loss or damage of each one: arrector pili, hair matrix, melanocytes in the bulb, nail matrix, cuticle, eccrine glands, apocrine glands, sebaceous glands, ceruminous glands, mammary glands.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p><p class="up">Also a lab skill</p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 1 answers page.</p>
+<div class="ft"><span>BIO 004 Module 1 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 25 of 25</span></div>
 </section>
 </main>
 <script>

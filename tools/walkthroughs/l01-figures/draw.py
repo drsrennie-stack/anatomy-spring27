@@ -5,42 +5,24 @@ import os,sys
 sys.path.insert(0,os.path.join(os.path.dirname(os.path.abspath(__file__)),".."))
 from figkit import *
 from figkit import G_
+from tones import bw
 import cavities
-STOM="M-8 -92 C-4 -60 -10 -48 -2 -40 C2 -70 40 -78 58 -48 C78 -8 62 40 20 58 C-10 70 -44 60 -62 50 L-60 30 C-36 38 -14 32 -4 14 C4 -4 -12 -24 -24 -44 C-28 -60 -24 -80 -24 -92 Z"
-def stomach(fill="#E9C9BF"): return P(STOM,fill)
 def text(x,y,s,z=24,w=600): return TX(x,y,s,z,w=w)
 # 1 levels: each picture holds the one before it, marked in dark red ----
-def cell(x,y,s,hot=False): return G_(x,y,s,P("M-110 0 Q0 -46 110 0 Q0 46 -110 0Z","#D98F7F" if hot else "#F3DDD6",w=3/s if s<1 else 3)+E(0,0,20,11,O,w=2))
-def water(x,y,s): return G_(x,y,s,C(-46,30,26)+C(46,30,26)+C(0,-14,44,"#D98F7F")+TX(0,-2,"O",34)+TX(-46,39,"H",26)+TX(46,39,"H",26))
-def chest():
-    lung="M10 206 Q12 176 34 172 Q62 180 70 246 Q42 262 14 250Z"
-    o=P(lung,"#CDD6DF")+f'<g transform="scale(-1,1)">{P(lung,"#CDD6DF")}</g>'
-    return o+P("M-10 206 Q8 194 28 208 Q36 232 18 252 Q-10 240 -10 206Z","#B4584A")
-def gut(hot="#D98F7F",w=3):
-    """Digestive tract in the coordinates of the standing figure."""
-    o=P("M0 104 L2 268",w=13)+P("M0 104 L2 268",w=8,st="#F3DDD6")
-    o+=P("M-70 268 Q-66 250 -30 250 Q12 252 30 262 Q8 292 -30 300 Q-66 306 -70 268Z","#CFC3BD",w=w)
-    big="M-46 408 L-48 344 Q-46 332 -30 334 Q0 344 34 332 Q50 328 50 346 L50 400 Q48 420 26 422 Q6 424 4 444"
-    o+=P(big,w=21)+P(big,w=16,st="#F3DDD6")
-    small="M-26 352 Q0 364 28 352 Q34 368 4 370 Q-32 368 -28 382 Q0 392 30 380 Q32 396 4 398 Q-26 396 -24 408 Q-10 416 6 410"
-    o+=P(small,w=12)+P(small,w=8,st="#E9C9BF")
-    return o+G_(20,292,.36,P(STOM,hot,w=w/.36))
-W,H=470,400; b=""
-cols=[15,515,1015]; rows=[20,480]
-pics=[water(235,170,1.9),
- cell(235,170,1.85)+C(392,92,44,"#fff",O,3)+water(392,90,.42)+L(300,158,352,112,O,3),
- "".join(cell(x,y,.95,(x,y)==(235,129)) for x,y in [(128,86),(342,86),(21,129),(235,129),(449,129),(128,172),(342,172),(21,215),(235,215),(449,215),(128,258),(342,258)]),
- G_(250,185,1.62,P(STOM,"#F3DDD6")+P("M-14 -40 C6 -52 34 -50 44 -30 C58 -2 44 28 14 40",w=13)+P("M-14 -40 C6 -52 34 -50 44 -30 C58 -2 44 28 14 40",w=9,st="#D98F7F")),
- G_(235,-178,1.02,front(shorts=False,face=True,detail=False)+gut()),
- G_(235,14,.345,front()+chest()+gut())]
-clue=["atoms joined together","one muscle cell","many of the same cell","stomach (muscle layer in red)","stomach and the organs it works with","all the systems together"]
-for i in range(6):
-    x,y=cols[i%3],rows[i//3]
-    b+=f'<clipPath id="k{i}"><rect x="1" y="1" width="{W-2}" height="{H-62}"/></clipPath>'
-    b+=f'<g transform="translate({x},{y})"><g clip-path="url(#k{i})">{pics[i]}</g><rect width="{W}" height="{H}" fill="none" stroke="{K}" stroke-width="2"/><line x1="0" y1="{H-60}" x2="{W}" y2="{H-60}" stroke="{K}" stroke-width="1.5"/>{text(W/2,H-21,clue[i],24)}</g>'
+# The six pictures are Dr. Rennie's sheet (returned/intro-sheet1-levels.png), cut at the frames.
+W=470; cols=[15,515,1015]; rows=[(20,345),(435,455)]
+crops=[(20,60,464,296),(516,60,474,296),(1018,22,502,350),(18,436,468,560),(518,436,470,560),(1018,436,502,568)]
+clue=["atoms joined together","one muscle cell","many of the same cell","stomach (muscle layer in gray)","stomach and the organs it works with","all the systems together"]
+b='<defs><filter id="clean"><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncR type="linear" slope="1.12" intercept="-.04"/><feFuncG type="linear" slope="1.12" intercept="-.04"/><feFuncB type="linear" slope="1.12" intercept="-.04"/></feComponentTransfer></filter></defs>'
+for i,(cx,cy,cw,ch) in enumerate(crops):
+    x=cols[i%3]; y,H=rows[i//3]; k=min((W-8)/cw,(H-68)/ch); w,h=cw*k,ch*k
+    b+=f'<svg x="{x+(W-w)/2:.1f}" y="{y+4+(H-64-h)/2:.1f}" width="{w:.1f}" height="{h:.1f}" viewBox="{cx} {cy} {cw} {ch}"><image href="returned/intro-sheet1-levels.png" width="1536" height="1024" filter="url(#clean)"/></svg>'
+    b+=f'<g transform="translate({x},{y})"><rect width="{W}" height="{H}" fill="none" stroke="{K}" stroke-width="2"/><line x1="0" y1="{H-54}" x2="{W}" y2="{H-54}" stroke="{K}" stroke-width="1.5"/>{text(W/2,H-19,clue[i],24)}</g>'
+hal='<g style="paint-order:stroke;stroke:#fff;stroke-width:10px;stroke-linejoin:round">'
+b+=hal+TX(250,152,"O",48)+TX(130,250,"H",36)+TX(367,250,"H",36)+"</g>"
 for x in (485,985):
-    for y in (220,680): b+=P(f"M{x+2} {y-16} L{x+28} {y} L{x+2} {y+16}Z",O,O,2)
-b+=P("M1250 420 V450 H250 V462",w=4,st=O)+P("M236 460 L264 460 L250 479Z",O,O,2)
+    for y in (192,662): b+=P(f"M{x+2} {y-16} L{x+28} {y} L{x+2} {y+16}Z",K,K,2)
+b+=P("M1250 365 V398 H250 V414",w=4)+P("M236 412 L264 412 L250 431Z",K,K,2)
 svg("levels",1500,900,b)
 # 2 position ----------------------------------------------------------
 b=G_(290,4,.99,front())+L(120,891,460,891)+G_(610,330,1,side("supine"))+L(590,330,1470,330)+G_(610,740,1,side("prone"))+L(590,740,1470,740)
@@ -138,3 +120,16 @@ def sag(x): return sheet([(x,-14),(x+95,-84),(x+95,850),(x,920)])+fig+sheet([(x,
 P5=[sheet([(-225,-30),(225,-30),(225,915),(-225,915)])+fig, level(330,0), level(330,-105), sag(0), sag(62)]
 for i,p in enumerate(P5): b+=G_(154+i*298,66,.58,p)
 svg("planes",1500,740,b)
+
+# black and white copies for the packet: each part gets its own tone or pattern ----
+WH="#ffffff"; MID="#8E8E90"; DK="#4A4A4C"; LT="#D2D2D4"
+bw("planes",{})
+bw("directions2",{"#E8C7A6":"hatch","#F6E3A8":WH,"#B4584A":"#6E6E70","#F3E0D8":WH,"#F7F1E2":WH,"#E9C98F":LT})
+bw("mediastinum-side",{"#F0E6D2":WH,"#B4584A":K,"#E9C9BF":LT})
+def two_line(name):
+    """The visceral layer prints as a double line, the parietal layer as one solid line."""
+    import re
+    s=open(name+".svg.html").read()
+    return [(m,m.replace('stroke-width="8"','stroke-width="13"').replace(cavities.GOLD_,K)+m.replace('stroke-width="8"','stroke-width="6"').replace(cavities.GOLD_,WH)) for m in set(re.findall(r'<path [^>]*stroke="'+cavities.GOLD_+r'"[^>]*/>',s))]
+SER={cavities.WALL:"hatch",cavities.FLUID:"dots",cavities.ORG:LT,"#C98A78":DK,"#F5EFE2":WH}
+bw("serous",SER,two_line("serous"),halo=True); bw("peritoneum",SER,two_line("peritoneum"),halo=True)

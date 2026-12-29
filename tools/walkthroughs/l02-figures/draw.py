@@ -7,6 +7,7 @@ import sys
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 from figkit import *
 from figkit import G_
+from tones import bw
 
 CY, MB, NU, PK = "#FBF3EE", "#C98A78", "#E6D9EA", "#D98F7F"
 
@@ -125,3 +126,14 @@ for a, c in ((492, 526), (596, 664), (882, 954), (1026, 1180)):
     b += L(a, 420, c - 12, 420, O, 5) + P(f"M{c-14} 408 L{c+6} 420 L{c-14} 432Z", O, O, 1)
 b += TX(1400, 120, "outside", 24) + TX(1400, 148, "the cell", 24) + TX(700, 110, "Follow one protein from left to right", 28)
 svg("path", 1470, 830, b)
+
+# black and white copies for the packet: each part gets its own tone or pattern ----
+W_, MID, DK, LT = "#ffffff", "#8E8E90", "#4A4A4C", "#D2D2D4"
+RIB = [(f'r="3.6" fill="{K}" stroke="{K}" stroke-width="1"', f'r="4.6" fill="#fff" stroke="{K}" stroke-width="2.4"')]  # ribosomes open, cargo solid
+ORGS = {"#F3DDD6": W_, "#EBC7A5": W_, "#E3B95A": MID, "#CDD6DF": "fine"}
+bw("regions", {**ORGS, CY: W_, MB: DK, NU: MID, "#F2EAF4": "#E6E6E8", "#7A5B86": K, "#A98BB3": K})
+bw("membrane", {PK: MID, "#8A6A1F": K, "#B7C4D3": "hatch", "#9FB59F": "fine", "#E3B95A": W_, "#F2D98A": K})
+bw("surface", {CY: W_, NU: LT, "#A98BB3": K, "#F3DDD6": W_, "#EBC7A5": "hatch", "#CDD6DF": DK})
+bw("dna", {NU: MID, "#F7F2F8": W_, "#7A5B86": K, "#A98BB3": "#B4B4B6"})
+bw("cyto", {PK: DK, "#F3DDD6": W_, "#E3B95A": MID, "#F2D98A": W_, "#D9B45A": DK, "#F6E3A8": LT, "#B7C4D3": MID, "#DCE4EC": W_})
+bw("path", {**ORGS, "#F2EAF4": "dots", PK: "#6E6E70"}, RIB, halo=True)
