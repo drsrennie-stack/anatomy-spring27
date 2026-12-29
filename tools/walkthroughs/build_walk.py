@@ -107,6 +107,8 @@ main{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(300px,1fr);gap:2
 .card dl{margin:0;display:grid;grid-template-columns:minmax(0,max-content) minmax(0,1fr);gap:0 14px}
 .card dt{font-weight:700;color:var(--ox);padding:9px 0;border-bottom:1px solid var(--line);font-size:15px}
 .card dd{margin:0;padding:9px 0;border-bottom:1px solid var(--line);font-size:15.5px}
+@media(max-width:700px){nav.route ol{flex-wrap:nowrap;overflow-x:auto}nav.route li{flex:none}}
+.card dl.stack{grid-template-columns:minmax(0,1fr)}.card dl.stack dt{border-bottom:0;padding-bottom:0}.card dl.stack dd{padding-top:2px}
 @media(max-width:480px){.card dl{grid-template-columns:minmax(0,1fr)}.card dt{border-bottom:0;padding-bottom:0}}
 .card ul{margin:0 0 12px;padding-left:20px}.card li{margin:4px 0}
 .write{margin:14px 0 0;padding:10px 0 0;border-top:1px solid var(--line);font-weight:600}
@@ -243,7 +245,7 @@ function card(){
     if(s.list)h+='<ul>'+s.list.map(x=>`<li>${md(x)}</li>`).join('')+'</ul>';
     if(s.checks)h+=s.checks.map((g,gi)=>`<fieldset class="chk"><legend>${esc(g[0])}</legend>`+g[1].map((c,ci)=>`<label for="c${gi}-${ci}"><input type="checkbox" id="c${gi}-${ci}"><span>${md(c)}</span></label>`).join('')+'</fieldset>').join('')+'<p class="write" id="chkcount" aria-live="polite"></p>';
     if(s.marks)h+='<dl>'+s.marks.filter((m,k,a)=>a.findIndex(x=>x.n===m.n)===k).map(m=>`<dt>${m.n}</dt><dd>${$('practice').checked?'Name it':esc(m.name)}</dd>`).join('')+'</dl>';
-    if(s.rows)h+='<dl>'+s.rows.map(r=>`<dt>${md(r[0])}</dt><dd>${md(r[1])}</dd>`).join('')+'</dl>';
+    if(s.rows)h+=(s.rows.some(r=>r[0].length>19)?'<dl class="stack">':'<dl>')+s.rows.map(r=>`<dt>${md(r[0])}</dt><dd>${md(r[1])}</dd>`).join('')+'</dl>';
     if(s.n)h+=`<p class="write">Write it in packet box ${s.n}.</p>`;
     if(s.kind==='notes')h+='<p class="write">Write it under Lecture notes in your packet.</p>';
     if(s.write)h+=`<p class="write">${md(s.write)}</p>`;
@@ -267,6 +269,7 @@ function go(k,focusCard){
   $('barfill').style.width=((i+1)/D.steps.length*100)+'%';
   const cur=stopIdx(s.stop);
   document.querySelectorAll('#route button').forEach((b,k2)=>{if(k2===cur)b.setAttribute('aria-current','step');else b.removeAttribute('aria-current');b.classList.toggle('done',k2<cur);});
+  const on=document.querySelector('#route [aria-current]'),ol=$('route');if(on)ol.scrollLeft=on.offsetLeft-ol.offsetLeft-12;
   if(location.hash!=='#'+(i+1))history.replaceState(null,'','#'+(i+1));
   if(focusCard)$('cardtitle').focus();
 }
@@ -417,7 +420,7 @@ def build_walk(sp):
   </div>
   </div>
 </main>
-<p class="keys optional">Keyboard: right and left arrow keys move through the steps. Plus and minus zoom the picture, and 0 shows all of it.</p>
+<footer class="keys optional"><p style="margin:0">Keyboard: right and left arrow keys move through the steps. Plus and minus zoom the picture, and 0 shows all of it.</p></footer>
 <nav class="links optional" aria-label="Related pages">{''.join(f'<a href="{h}" target="_top">{html.escape(t)}</a>' for h, t in links)}</nav>
 </div>
 <script type="application/json" id="walk-data">{json.dumps(data, ensure_ascii=False)}</script>
@@ -541,7 +544,8 @@ def lecture_notes(sp, stop, used):
         if s["img"] not in used:
             used.add(s["img"])
             fn, w, h, alt = sp.IMAGES[s["img"]]
-            fig = f'<figure><div class="fr"><img src="../{sp.LESSON["img_dir"]}/{fn}" alt="{html.escape(alt)}"></div></figure>'
+            size = f' style="max-height:{s["fig_h"]}px"' if s.get("fig_h") else ""  # a map to write on prints bigger
+            fig = f'<figure><div class="fr"><img src="../{sp.LESSON["img_dir"]}/{fn}" alt="{html.escape(alt)}"{size}></div></figure>'
         # long answers get the full width of the box
         lines = "".join(f'<div class="line{" full" if len(r[0] + r[1]) > 62 else ""}"><b>{html.escape(r[0])}</b><span></span></div>' for r in s.get("rows", []))
         out += f'<div class="keep lec">{head if not out else ""}{fig}<div class="box wide"><div class="bh"><span>{html.escape(s["name"])}</span></div><div class="ls">{lines}</div></div></div>'
@@ -573,15 +577,17 @@ def build_packet(sp):
             images, screen = on_screen(sp)
             nums = {s["n"] for s in steps}
             steps = [s for s in screen if s.get("n") in nums]
+        fh = stop.get("fig_h", fig_h)  # a stop can print its pictures at its own height
+        fst = f' style="max-height:{fh}px"' if fh != fig_h else ""
         for img_key in dict.fromkeys(s["img"] for s in steps):
             fn, w, h, alt = images[img_key]
             ps = [p for s in steps if s["img"] == img_key for p in pins(s)]
             big = sum(s["img"] == img_key for s in steps) > 10
             if any(p["tips"] for p in ps):
-                pic = arrow_figure(f'../{L["img_dir"]}/{fn}', w, h, alt, ps, big, fig_h)
+                pic = arrow_figure(f'../{L["img_dir"]}/{fn}', w, h, alt, ps, big, fh)
             else:
                 marks = "".join(f'<span class="m" style="left:{min(97, max(3, p["x"]))}%;top:{min(96, max(4, p["y"]))}%">{p["n"]}</span>' for p in ps)
-                pic = f'<img src="../{L["img_dir"]}/{fn}" alt="{html.escape(alt)}">{marks}'
+                pic = f'<img src="../{L["img_dir"]}/{fn}" alt="{html.escape(alt)}"{fst}>{marks}'
             figs.append(f'<figure{" class=\"big\"" if big else ""}><div class="fr">{pic}</div></figure>')
         boxes = {}
         for s in steps:
@@ -607,7 +613,7 @@ def build_packet(sp):
             pic = f'{h2 if k == 0 else ""}{figs[k]}'
             body += (f'<div class="unit long"><div class="keep">{pic}{grid(b[:first])}</div>{grid(b[first:])}</div>' if tall
                      else f'<div class="unit"><div class="keep">{pic}</div>{grid(b)}</div>')
-        body += lecture_notes(sp, stop, set(boxes))
+        body += lecture_notes(sp, stop, set(boxes) | {s["img"] for s in steps})
         nxt = f'<p class="next"><b>Draw it next:</b> {md(stop["dump"])}</p>' if stop.get("dump") else ""
         secs.append(f'<section>{body}'
                     f'<div class="notes"><b>My notes</b></div>{nxt}</section>')

@@ -319,7 +319,7 @@ OUTRO = [
               "Brain dump sheets 26 to 32 are drawn", "The questions at the end of the packet are answered"],
      "write": "Due Monday, February 8, before class. Bring your packet and brain dump sheets."},
     {"stop": "end", "kind": "check", "img": "family", "name": "What each sheet should show",
-     "lead": "Each sheet lets you pick one drawing. Tick what your sheet should have, whichever one you picked.",
+     "lead": "Tick a line only if it is in your drawing **and** in the right place.",
      "checks": [
          ["Sheet 26: cartilage types", [
              "Do your **three types** look different because of their **fibers**?",

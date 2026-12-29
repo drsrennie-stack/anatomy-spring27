@@ -24,3 +24,12 @@
 - PDFs: veraPDF PDF/UA-1, pass on all eight. Every page checked by eye for layout.
 - Not yet done: a check with a screen reader.
 - Reviewer: Dr. Sharilyn Rennie (pending)
+
+## Tissues walkthrough and packet, L03 (Dec 28, 2026)
+
+- Files: walkthroughs/walk-l03-tissues.html, walk-l03-tissues-packet.html, walk-l03-tissues-packet.pdf
+- Web pages: axe-core, 0 violations at 1280 and 360 pixels wide. Every picture has alt text. No sideways scrolling on any step at 390 or 1280.
+- PDF: veraPDF PDF/UA-1, pass. All 24 pages and all walkthrough steps checked by eye for layout and arrow placement.
+- Same builder change on L01, L02, L04 and L06: on phones the stop list is one scrolling row, and the keyboard hint now sits in a footer landmark.
+- Not yet done: a check with a screen reader.
+- Reviewer: Dr. Sharilyn Rennie (pending)
