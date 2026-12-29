@@ -1,0 +1,2551 @@
+{
+ "1": {
+  "ask": "What are the six levels of structural organization, from smallest to largest, and what is in each one?",
+  "questions": [
+   "What are the six levels, in order from smallest to largest?",
+   "What is in each level?",
+   "Which level is the smallest one that is alive?",
+   "What is the difference between a tissue and an organ?",
+   "What are the eleven organ systems?",
+   "In sickle cell disease, hemoglobin is built wrong. At which level does the problem start, and why does the whole person feel it?"
+  ]
+ },
+ "2": {
+  "ask": "What is anatomical position, and why does every directional term depend on it?",
+  "questions": [
+   "How is the body placed in anatomical position?",
+   "What is the difference between supine and prone?",
+   "Why do we need one fixed position?",
+   "Whose right and left do we use?",
+   "A patient is lying supine. Is the chest now superior to the back?",
+   "A patient turns their palm to face backward. There is a cut on the thumb side of the wrist. Is the cut medial or lateral?"
+  ]
+ },
+ "3": {
+  "ask": "What are the planes of the body, and what two parts does each one make?",
+  "questions": [
+   "What is the difference between a plane and a section?",
+   "What does each plane divide the body into?",
+   "Are midsagittal and parasagittal both sagittal planes?",
+   "A scan of the head shows both eyes and both ears in the same picture, with the top of the skull missing. Which plane made it, and how do you know?",
+   "A cut through the upper arm shows one round bone with a ring of muscle around it. Which plane?",
+   "You need to see how close the front of the heart is to the sternum. Which planes could show you?"
+  ]
+ },
+ "4": {
+  "ask": "How do you use each pair of directional terms correctly?",
+  "questions": [
+   "What does each pair mean?",
+   "Which pair is used on the limbs only?",
+   "What is wrong with saying the nose is proximal to the chin?",
+   "In anatomical position, is the thumb medial or lateral to the little finger?",
+   "What does intermediate mean?",
+   "A stroke in the left side of the brain causes weakness on the right side of the body. Is the weakness ipsilateral or contralateral to the stroke?",
+   "A nail goes into the front of the thigh, halfway down, and stops at the femur. Describe it with three pairs of terms."
+  ]
+ },
+ "5": {
+  "ask": "What are the regional terms on the front and back of the body, and which are axial or appendicular?",
+  "questions": [
+   "What do axial and appendicular mean?",
+   "What are the terms for the head and neck?",
+   "What are the terms for the trunk?",
+   "What are the terms for the upper limb?",
+   "What are the terms for the lower limb?",
+   "Which pairs are easy to mix up?",
+   "In anatomy, is the arm the same as the upper limb?",
+   "Sort these: brachial, thoracic, popliteal, vertebral, carpal."
+  ]
+ },
+ "6": {
+  "ask": "What are the dorsal and ventral body cavities, and what are the parts of each?",
+  "questions": [
+   "What are the two major cavities?",
+   "What are the parts of the dorsal cavity, and what is in each?",
+   "What are the parts of the ventral cavity, and what is in each?",
+   "What separates the thoracic cavity from the abdominopelvic cavity?",
+   "Is there a wall between the abdominal cavity and the pelvic cavity?",
+   "A knife goes in low on the right side of the chest and angles down through the diaphragm. Which cavities does it enter?"
+  ]
+ },
+ "7": {
+  "ask": "What is a serous membrane, and how do its two layers fit around the lungs, the heart and the abdominal organs?",
+  "questions": [
+   "What is a serous membrane?",
+   "What is the difference between the parietal and visceral layers?",
+   "What is between the two layers, and what is it for?",
+   "What are the three serous membranes?",
+   "Put these in order, from the chest wall inward: lung, parietal pleura, pleural cavity, visceral pleura.",
+   "A stab wound lets air into the pleural cavity. What happens to the lung on that side?",
+   "A friction rub is heard over the heart. Which two layers are rubbing, and what is the condition?",
+   "Why does a ruptured appendix make the whole abdomen sick?"
+  ]
+ },
+ "8": {
+  "ask": "Where is the mediastinum, what are its borders, and what is in each of its four compartments?",
+  "questions": [
+   "What is the mediastinum?",
+   "What are its borders?",
+   "What line separates the superior mediastinum from the inferior mediastinum?",
+   "What are the four compartments, and what is in each?",
+   "Which structure is in both the superior and the posterior mediastinum?",
+   "Are the lungs in the mediastinum?",
+   "The left atrium is enlarged and pushes backward. Which structure does it press on, and what does the patient notice?"
+  ]
+ },
+ "9": {
+  "ask": "Which abdominal organs are intraperitoneal, which are retroperitoneal, and what holds them in place?",
+  "questions": [
+   "What do intraperitoneal and retroperitoneal mean?",
+   "Which organs are intraperitoneal?",
+   "What does SADPUCKER stand for?",
+   "Which organs are only partly retroperitoneal?",
+   "What is each fold of the peritoneum?",
+   "Is the ascending colon wrapped the same way as the transverse colon?",
+   "A surgeon wants to reach the right kidney from the back. Do they have to go through the peritoneal cavity?"
+  ]
+ },
+ "10": {
+  "ask": "Where are the abdominal organs on the four quadrants and the nine regions, and which planes draw each grid?",
+  "questions": [
+   "Which planes make the four quadrants?",
+   "Which organs are in each quadrant?",
+   "Which planes make the nine regions?",
+   "Which organs are in each region?",
+   "Where are the kidneys?",
+   "When would you use quadrants, and when would you use regions?",
+   "A patient has pain in the right lower quadrant. Which two organs do you think of first, and which region is that?"
+  ]
+ },
+ "11": {
+  "ask": "What are the three basic parts of a cell, and what is in each one?",
+  "questions": [
+   "What are the three basic parts of a cell?",
+   "What does the plasma membrane separate?",
+   "What is in the cytoplasm?",
+   "What is the difference between cytoplasm and cytosol?",
+   "What is in the nucleus?",
+   "What do semipermeable, permeable and impermeable mean?",
+   "Which human cell has no nucleus when it is mature? What takes up the space instead?",
+   "Which cells have more than one nucleus?"
+  ]
+ },
+ "12": {
+  "ask": "What is the plasma membrane made of, and what structures are on its surface?",
+  "questions": [
+   "How are the phospholipids arranged? Which part faces water and which part faces away from it?",
+   "What does cholesterol do in the membrane?",
+   "What is the difference between an integral protein and a peripheral protein?",
+   "Where are glycoproteins and glycolipids found, and what are they for?",
+   "What does “fluid mosaic model” mean?",
+   "What are microvilli, and where would you find them?",
+   "What are cilia, and where would you find them?",
+   "What is a flagellum, and which human cell has one?",
+   "What is the microtubule arrangement in cilia and flagella? How is it different from a centriole?",
+   "A patient’s cilia do not move. Which body system shows it first, and what builds up?"
+  ]
+ },
+ "13": {
+  "ask": "What are the structures of the nucleus, and what is each one for?",
+  "questions": [
+   "What is the nuclear envelope, and how many membranes does it have?",
+   "What goes in and out through the nuclear pores?",
+   "What is the nucleolus, and what is made there?",
+   "What is the nucleoplasm?",
+   "What is chromatin made of?",
+   "What is the difference between chromatin and a chromosome?",
+   "When can you see chromosomes?",
+   "A cell has a very large nucleolus. What is that cell making a lot of?"
+  ]
+ },
+ "14": {
+  "ask": "What are the organelles, and what is the job of each one?",
+  "questions": [
+   "Which organelles have a membrane, and which do not?",
+   "How can you tell rough ER from smooth ER?",
+   "What is made in the rough ER? What is made in the smooth ER?",
+   "What does the Golgi apparatus look like, and what does it do?",
+   "Which organelles belong to the endomembrane system?",
+   "What path does a protein take from the ribosome to the outside of the cell? Put the stops in order.",
+   "What is the difference between a free ribosome and a bound ribosome?",
+   "What is the difference between a lysosome and a peroxisome?",
+   "What are the parts of a mitochondrion, and why is the inner membrane folded?",
+   "What are the three parts of the cytoskeleton, and what is each one made of?",
+   "What are centrioles, and what is the centrosome?",
+   "In Tay-Sachs disease, lipids build up inside nerve cells. Which organelle is not doing its job?",
+   "A gland cell makes protein for export all day. Which organelles would be large and easy to see?"
+  ]
+ },
+ "15": {
+  "ask": "What are the three germ layers, and what does each one become?",
+  "questions": [
+   "What are the three primary germ layers, from outside to inside?",
+   "Which tissues and organs come from ectoderm?",
+   "Which tissues and organs come from mesoderm?",
+   "Which tissues and organs come from endoderm?",
+   "Which germ layer makes the epidermis? Which one makes the dermis?",
+   "Which germ layer makes the brain and spinal cord?",
+   "Which germ layer makes the lining of the gut? Which one makes the muscle around it?"
+  ]
+ },
+ "16": {
+  "ask": "How do you name an epithelial tissue when you see it on a slide?",
+  "questions": [
+   "What do all epithelial tissues have in common?",
+   "What is the difference between the apical surface and the basal surface?",
+   "What is the basement membrane, and where do you look for it?",
+   "What do simple, stratified and pseudostratified mean?",
+   "What are the three cell shapes, and how does the nucleus help you tell them apart?",
+   "In a stratified epithelium, which layer of cells gives the tissue its name?",
+   "Where do you find each simple epithelium: squamous, cuboidal and columnar?",
+   "Where do you find stratified squamous epithelium? Where is it keratinized, and where is it not?",
+   "Where do you find pseudostratified columnar epithelium, and what is on its surface?",
+   "Where do you find transitional epithelium, and how does it change when the organ fills?",
+   "What is a goblet cell, and where do you see it?",
+   "What is the difference between an exocrine gland and an endocrine gland?",
+   "What are the three ways an exocrine gland can release its product?",
+   "You see one layer of flat cells. Name the tissue and two places it could be from.",
+   "Every cell touches the basement membrane, but the nuclei are at different heights. Which tissue is it?"
+  ]
+ },
+ "17": {
+  "ask": "What are the five cell junctions, and what does each one do?",
+  "questions": [
+   "What are the five cell junctions?",
+   "Which junction seals the space between two cells?",
+   "Which junction makes a belt near the top of the cell?",
+   "Which junction is like a spot weld and resists pulling?",
+   "Which junction holds an epithelial cell to the basement membrane?",
+   "Which junction lets small ions and molecules pass from cell to cell?",
+   "What is the major protein in each junction?",
+   "Where in the body would you find each junction?",
+   "What is the difference between a desmosome and a hemidesmosome?",
+   "A patient’s epidermis peels away from the layer below it. Which junction has failed?",
+   "A patient’s skin cells come apart from each other. Which junction has failed?"
+  ]
+ },
+ "18": {
+  "ask": "What is connective tissue made of, and how do you tell the types apart on a slide?",
+  "questions": [
+   "What are the three things every connective tissue has?",
+   "What are the three fibers, and what does each one do?",
+   "What does a fibroblast do? A macrophage? A mast cell? An adipocyte?",
+   "What is ground substance?",
+   "What are the loose connective tissues, and where is each one found?",
+   "What are the dense connective tissues, and where is each one found?",
+   "How can you tell dense regular from dense irregular on a slide?",
+   "What are the three types of cartilage, and what is different about the fibers in each?",
+   "How do you recognize compact bone on a slide?",
+   "Why is blood a connective tissue?",
+   "Which connective tissues have a good blood supply, and which have a poor one or none?",
+   "Why does a torn tendon heal more slowly than a cut in the skin?",
+   "How is connective tissue different from epithelial tissue?"
+  ]
+ },
+ "19": {
+  "ask": "How do you tell the three muscle tissues apart?",
+  "questions": [
+   "What are the three types of muscle tissue?",
+   "Which ones have striations?",
+   "What is the shape of each cell?",
+   "How many nuclei does each cell have, and where in the cell are they?",
+   "Where in the body is each type found?",
+   "Which type is voluntary, and which types are involuntary?",
+   "What is an intercalated disc, and which tissue has it?",
+   "Which two junctions are in an intercalated disc?",
+   "You see long, straight fibers with stripes and many nuclei at the edge. Which tissue is it?",
+   "You see spindle-shaped cells with one nucleus in the middle and no stripes. Which tissue is it, and where could it be from?",
+   "You see branching cells with stripes. What else do you look for to be sure?"
+  ]
+ },
+ "20": {
+  "ask": "What are the cells of nervous tissue, and what are the parts of a neuron?",
+  "questions": [
+   "What are the two kinds of cells in nervous tissue?",
+   "What does a neuron do? What do neuroglia do?",
+   "Where is nervous tissue found?",
+   "What are the parts of a multipolar neuron?",
+   "How many axons does it have? How many dendrites?",
+   "What is in the cell body?",
+   "Which part brings a signal toward the cell body, and which part carries it away?",
+   "On a slide, how can you tell a neuron from the neuroglia around it?",
+   "Why is this neuron called multipolar?"
+  ]
+ },
+ "21": {
+  "ask": "What are the four body membranes, and where is each one?",
+  "questions": [
+   "What are the four body membranes?",
+   "Which three are made of epithelium and connective tissue?",
+   "Which one has no epithelium?",
+   "Where is each membrane found?",
+   "Which membranes line a space that opens to the outside of the body?",
+   "Which membranes line a closed space?",
+   "What fluid does each wet membrane make?",
+   "Which membrane lines the mouth? The knee joint? The space around the lungs?"
+  ]
+ },
+ "22": {
+  "ask": "What are the layers of the skin, what is under them, and what tissue is each one made of?",
+  "questions": [
+   "What are the two layers of the skin?",
+   "What is the hypodermis, and is it part of the skin?",
+   "What tissue makes up the epidermis?",
+   "What tissue makes up the dermis?",
+   "What tissue makes up the hypodermis?",
+   "Which layers have blood vessels, and which one does not?",
+   "How does the epidermis get its nutrients?",
+   "A paper cut stings but does not bleed. Which layer did it stay in?",
+   "A subcutaneous injection goes into which layer? Which layers does the needle pass through first?"
+  ]
+ },
+ "23": {
+  "ask": "What are the layers and cells of the epidermis?",
+  "questions": [
+   "What are the five strata, from deep to superficial?",
+   "What are the main features of each stratum?",
+   "Which stratum is found only in thick skin? Where is thick skin?",
+   "In which stratum do the cells divide?",
+   "In which strata are the cells dead?",
+   "What are the four cells of the epidermis, and what does each one do?",
+   "Which stratum holds the melanocytes and the tactile cells?",
+   "Which stratum has most of the dendritic cells?",
+   "What happens to a keratinocyte as it moves toward the surface?",
+   "What are the ABCDE signs of melanoma, and which cell does melanoma start in?",
+   "In a deep cut, which layer has to survive for the epidermis to grow back?"
+  ]
+ },
+ "24": {
+  "ask": "How are the two layers of the dermis different, and what is in each one?",
+  "questions": [
+   "What are the two layers of the dermis, and which one is on top?",
+   "What tissue makes up each layer?",
+   "What are dermal papillae, and what do they have to do with fingerprints?",
+   "Which layer makes up most of the dermis?",
+   "Which structures are in the papillary layer?",
+   "Which structures are in the reticular layer?",
+   "Where is a tactile (Meissner) corpuscle, and what does it feel?",
+   "Where is a lamellar (Pacinian) corpuscle, and what does it feel?",
+   "Which fibers make the skin strong? Which ones let it spring back?",
+   "What are stretch marks, and which layer are they in?",
+   "A patient cannot feel light touch on the fingertips but still feels deep pressure. Which corpuscle is affected?"
+  ]
+ },
+ "25": {
+  "ask": "What are the accessory structures of the skin, and what are the parts of each one?",
+  "questions": [
+   "What are the accessory structures of the skin?",
+   "What are the parts of a hair, from the surface down?",
+   "What are the parts of a hair follicle?",
+   "Where are the cells that make the hair grow?",
+   "What does the arrector pili muscle attach to, and what happens when it shortens?",
+   "What are the parts of a nail?",
+   "Where does nail growth happen?",
+   "What are the five gland types in the skin?",
+   "Where is each gland found, and what does it release?",
+   "Where does the duct of each gland open?",
+   "What are merocrine, apocrine and holocrine secretion?",
+   "How does a sebaceous gland release sebum?",
+   "A nail is torn off, but the matrix is not damaged. Will it grow back? Why?"
+  ]
+ },
+ "26": {
+  "ask": "What are the three types of cartilage, and where is each one?",
+  "questions": [
+   "What are the three types of cartilage?",
+   "Which fibers are in each one?",
+   "Where is each one found?",
+   "What is a chondrocyte, and what is a lacuna?",
+   "What is the matrix?",
+   "What is the perichondrium, and which cartilage does not have one?",
+   "Does cartilage have blood vessels? What does that mean for healing?",
+   "Which cartilage is in the outer ear? In an intervertebral disc? On the end of a long bone?",
+   "A patient’s meniscus tears. Which type of cartilage is it?"
+  ]
+ },
+ "27": {
+  "ask": "What are the two ways cartilage grows?",
+  "questions": [
+   "What are the two ways cartilage grows?",
+   "Where does appositional growth begin?",
+   "Where does interstitial growth begin?",
+   "Which one makes cartilage wider, and which one makes it longer from the inside?",
+   "Which cells do the work in each one?",
+   "Which kind of growth happens in the growth plate?",
+   "In achondroplasia, the cartilage in the growth plates does not grow normally. Which kind of growth is affected, and what happens to the long bones?"
+  ]
+ },
+ "28": {
+  "ask": "How do you classify a bone by its shape?",
+  "questions": [
+   "What are the five bone shapes?",
+   "What makes a bone fit each group?",
+   "What is one example of each?",
+   "Is a finger bone long or short? Why?",
+   "What is a sesamoid bone, and where does it form?",
+   "Which group does a vertebra belong to? A rib? A carpal? The patella?"
+  ]
+ },
+ "29": {
+  "ask": "What are the parts of a long bone?",
+  "questions": [
+   "What are the diaphysis, the epiphysis and the metaphysis?",
+   "What is in the medullary cavity of an adult?",
+   "Where is the articular cartilage, and what type of cartilage is it?",
+   "What is the periosteum, and where is it missing?",
+   "What is the endosteum, and what does it line?",
+   "What is the difference between an epiphyseal plate and an epiphyseal line?",
+   "Where is red marrow in an adult? Where is yellow marrow?",
+   "Which parts of a long bone are compact bone, and which are spongy?",
+   "A femur breaks across the middle of the shaft. Which layers does the break go through, from outside to inside?"
+  ]
+ },
+ "30": {
+  "ask": "How are compact bone and spongy bone built?",
+  "questions": [
+   "What is an osteon?",
+   "What is in the central canal?",
+   "What are lamellae, lacunae and canaliculi?",
+   "What do the canaliculi connect?",
+   "What is a perforating canal, and which way does it run?",
+   "What are trabeculae?",
+   "Does spongy bone have osteons? How do its cells get nutrients?",
+   "Where is compact bone found? Where is spongy bone found?",
+   "Which one is heavier and stronger along the shaft?",
+   "In osteoporosis, which kind of bone is usually lost first, and which bones break?"
+  ]
+ },
+ "31": {
+  "ask": "What are the four bone cells, and what does each one do?",
+  "questions": [
+   "What are the four bone cells?",
+   "Which one is a stem cell?",
+   "Which one builds bone?",
+   "Which one lives in a lacuna and keeps the bone healthy?",
+   "Which one breaks bone down?",
+   "Which three are in the same family line, and in what order do they develop?",
+   "Where does the osteoclast come from, and why does it have many nuclei?",
+   "Where in the bone would you find each cell?",
+   "If osteoclasts work faster than osteoblasts, what happens to the bone?"
+  ]
+ },
+ "32": {
+  "ask": "How does bone form, and what are the zones of the growth plate?",
+  "questions": [
+   "What is ossification?",
+   "What does the bone start from in intramembranous ossification? In endochondral ossification?",
+   "Which bones form each way?",
+   "What are the steps of endochondral ossification, in order?",
+   "Where is the primary ossification center? Where are the secondary ones?",
+   "What are the five zones of the growth plate, from the epiphysis to the diaphysis?",
+   "What is happening to the cartilage cells in each zone?",
+   "What is left when the growth plate closes?",
+   "A child breaks a bone through the growth plate. What could happen to that bone?"
+  ]
+ },
+ "33": {
+  "ask": "What are the bones of the skull, and what does each one form?",
+  "questions": [
+   "How many bones are in the skull? How many are cranial, and how many are facial?",
+   "What are the eight cranial bones? Which ones are single, and which are paired?",
+   "What part of the cranium does each cranial bone form?",
+   "What are the fourteen facial bones? Which two are single?",
+   "What part of the face does each facial bone form?",
+   "What is the calvaria? What is the cranial base?",
+   "What are the three cranial fossae?",
+   "Which skull bone moves freely?",
+   "Where is the hyoid bone, and what is unusual about it?",
+   "A patient breaks a cheekbone. Which bone is it? Is it cranial or facial?"
+  ]
+ },
+ "34": {
+  "ask": "What are the important markings on each skull bone?",
+  "questions": [
+   "Frontal bone: where are the supraorbital margin, the supraorbital foramen and the glabella?",
+   "Temporal bone: where are the zygomatic process, the mandibular fossa, the external acoustic meatus, the mastoid process and the styloid process?",
+   "What is inside the petrous part of the temporal bone?",
+   "Occipital bone: where are the foramen magnum, the occipital condyles and the external occipital protuberance?",
+   "Which vertebra do the occipital condyles sit on?",
+   "Sphenoid bone: where are the body, the greater wings, the lesser wings and the pterygoid processes?",
+   "What is the sella turcica, and what sits in it?",
+   "Ethmoid bone: where are the crista galli, the cribriform plate, the perpendicular plate and the superior and middle conchae?",
+   "Maxilla: where are the alveolar process, the palatine process and the infraorbital foramen?",
+   "Mandible: where are the body, the ramus, the condylar process, the coronoid process and the mandibular notch?",
+   "Which two markings meet to form the jaw joint?",
+   "You feel a bump behind your ear. Which marking is it, and which bone is it on?"
+  ]
+ },
+ "35": {
+  "ask": "Where are the sutures and fontanelles of the skull?",
+  "questions": [
+   "What is a suture?",
+   "Which bones does the coronal suture join? The sagittal? The lambdoid? The squamous?",
+   "What is the pterion, and which four bones meet there?",
+   "Why is the pterion a weak spot? Which artery runs under it?",
+   "What is a fontanelle, and what is it made of?",
+   "What are the four fontanelles, and where is each one? Which ones are paired?",
+   "Which fontanelle is the largest? Which one is the last to close?",
+   "What do fontanelles allow during birth and in the first years of life?",
+   "A newborn has a sunken anterior fontanelle. What could that mean? What could a bulging one mean?"
+  ]
+ },
+ "36": {
+  "ask": "Which bones form the orbit, the nasal cavity and the hard palate, and where are the sinuses?",
+  "questions": [
+   "What are the seven bones of the orbit?",
+   "Which bones and cartilage form the nasal septum?",
+   "What are the nasal conchae? Which ones belong to the ethmoid, and which one is its own bone?",
+   "Which bones form the front of the hard palate? Which bones form the back?",
+   "What are the four paranasal sinuses, and which bone is each one in?",
+   "Which sinus is the largest?",
+   "Where do the sinuses drain?",
+   "A baby is born with a cleft palate. Which bones did not join in the midline?",
+   "Why can a cold turn into sinusitis? Why can an upper tooth infection reach a sinus?"
+  ]
+ },
+ "37": {
+  "ask": "What are the major foramina of the skull, and what passes through each one?",
+  "questions": [
+   "What is a foramen?",
+   "Which bone has the foramen magnum? What passes through it?",
+   "Which bone has the optic canal? Which nerve passes through it?",
+   "Which bone has the superior orbital fissure? What do the nerves in it do?",
+   "Which bone has the foramen ovale? Which nerve sends a branch through it?",
+   "What passes through the cribriform foramina, and which bone are they in?",
+   "What passes through the internal acoustic meatus?",
+   "What passes through the carotid canal? The jugular foramen?",
+   "Which two bones form the jugular foramen?",
+   "Where are the stylomastoid foramen and the hypoglossal canal, and which nerve uses each one?",
+   "Where are the mandibular foramen and the mental foramen?",
+   "A dentist numbs the lower teeth on one side. Which foramen is the target?",
+   "A fracture through the cribriform plate can take away which sense?"
+  ]
+ },
+ "38": {
+  "ask": "What are the regions and curvatures of the vertebral column?",
+  "questions": [
+   "What are the five regions, from top to bottom?",
+   "How many vertebrae are in each region?",
+   "Which regions are fused in an adult?",
+   "How many vertebrae are there early in development? How many separate bones are in the adult column?",
+   "What are the four curvatures?",
+   "Which curvatures are primary, and which are secondary?",
+   "When does each secondary curvature develop?",
+   "What do the curvatures do for the spine?",
+   "What are scoliosis, kyphosis and lordosis?",
+   "A baby has just learned to hold up its head. Which curvature is forming?"
+  ]
+ },
+ "39": {
+  "ask": "What are the parts of a typical vertebra and an intervertebral disc?",
+  "questions": [
+   "Which part of a vertebra carries weight?",
+   "What are the pedicles and the laminae, and what do they form together?",
+   "What is the vertebral foramen? What do the stacked vertebral foramina form?",
+   "Which way does the spinous process point? Which way do the transverse processes point?",
+   "What do the superior and inferior articular processes join?",
+   "What is an intervertebral foramen, and what leaves through it?",
+   "What is the difference between a vertebral foramen and an intervertebral foramen?",
+   "What are the two parts of an intervertebral disc, and where is each one?",
+   "Which type of cartilage is in a disc?",
+   "In a herniated disc, which part pushes out, and which part tears?",
+   "Why can a herniated disc in the lower back cause pain down the leg?"
+  ]
+ },
+ "40": {
+  "ask": "How do you tell the vertebrae of each region apart?",
+  "questions": [
+   "What do only cervical vertebrae have in their transverse processes? What passes through?",
+   "What do only thoracic vertebrae have, and what attaches there?",
+   "What makes a lumbar vertebra easy to pick out?",
+   "Compare the body and the spinous process in each of the three regions.",
+   "What is missing from the atlas (C1)?",
+   "What is the dens, and which vertebra has it?",
+   "Which joint lets you nod yes? Which joint lets you turn your head no?",
+   "What is the vertebra prominens?",
+   "Where are the sacral promontory, the median sacral crest, the sacral foramina, the sacral canal and the sacral hiatus?",
+   "What does the auricular surface of the sacrum join?",
+   "What is the coccyx, and what attaches to it?",
+   "You pick up a vertebra with a heart-shaped body and a long spinous process that points down. Which region is it from?",
+   "Why is a broken dens so dangerous?"
+  ]
+ },
+ "41": {
+  "ask": "What are the parts of the sternum and the ribs?",
+  "questions": [
+   "What are the three parts of the sternum, from top to bottom?",
+   "Where are the jugular notch and the sternal angle?",
+   "Which rib is level with the sternal angle, and why is that useful?",
+   "Which bones meet the manubrium?",
+   "Where are the head and the tubercle of a rib, and what does each one meet?",
+   "What is costal cartilage, and which type of cartilage is it?",
+   "Which ribs are true? Which are false? Which are floating?",
+   "What decides which group a rib belongs to?",
+   "How do ribs 8 to 10 connect to the sternum?",
+   "Why are the floating ribs also called false ribs?",
+   "In CPR, why do you keep your hands off the xiphoid process?"
+  ]
+ },
+ "42": {
+  "ask": "What are the bones and markings of the pectoral girdle?",
+  "questions": [
+   "Which two bones form the pectoral girdle?",
+   "Which end of the clavicle is medial, and what does it meet?",
+   "Which end of the clavicle is lateral, and what does it meet?",
+   "Why is the clavicle called the only bony link between the upper limb and the axial skeleton?",
+   "Where are the three borders of the scapula?",
+   "Where are the spine, the acromion and the coracoid process?",
+   "Which one is on the anterior side, the acromion or the coracoid process? Which one is the point of the shoulder?",
+   "Which fossa is above the spine? Which is below it? Which is on the anterior surface?",
+   "What is the glenoid cavity, and what fits into it?",
+   "You are holding a scapula. How do you tell if it is a right or a left?",
+   "A person falls on an outstretched arm. Why does the clavicle often break?"
+  ]
+ },
+ "43": {
+  "ask": "What are the markings of the humerus, the radius and the ulna?",
+  "questions": [
+   "Where are the head, the anatomical neck and the surgical neck of the humerus?",
+   "Where are the greater tubercle, the lesser tubercle and the intertubercular sulcus? What runs in the sulcus?",
+   "What attaches to the deltoid tuberosity?",
+   "Which bone meets the capitulum? Which bone meets the trochlea?",
+   "Where are the medial and lateral epicondyles?",
+   "What fits into the olecranon fossa when the elbow is straight?",
+   "In anatomical position, which forearm bone is lateral, and which is medial?",
+   "Which forearm bone forms the hinge of the elbow? Which markings make the hinge?",
+   "Where are the head, the neck and the tuberosity of the radius?",
+   "Where are the olecranon, the coronoid process, the trochlear notch and the radial notch of the ulna?",
+   "Where is the styloid process of each forearm bone?",
+   "What does the interosseous membrane join?",
+   "Which nerve runs in the radial groove? Which nerve runs behind the medial epicondyle?",
+   "The surgical neck of the humerus breaks. Which nerve do you check?"
+  ]
+ },
+ "44": {
+  "ask": "What are the bones of the hand?",
+  "questions": [
+   "What are the three groups of hand bones, and how many are in each group?",
+   "What are the four carpals in the proximal row, from lateral to medial?",
+   "What are the four carpals in the distal row, from lateral to medial?",
+   "How are the metacarpals numbered?",
+   "How many phalanges does the thumb have? How many does each finger have?",
+   "What forms the floor of the carpal tunnel, and what forms the roof?",
+   "What passes through the carpal tunnel?",
+   "Which carpal is the largest?",
+   "Which nerve is pressed in carpal tunnel syndrome?",
+   "Which carpal breaks most often? Why can it heal poorly?",
+   "A person falls on an outstretched hand and is tender in the anatomical snuffbox. Which bone may be broken?"
+  ]
+ },
+ "45": {
+  "ask": "What do the names of bone markings tell you?",
+  "questions": [
+   "What are the three groups of bone markings?",
+   "What is a process?",
+   "What is the difference between a tubercle and a tuberosity?",
+   "What is a trochanter, and which bone has them?",
+   "What is the difference between a condyle and an epicondyle?",
+   "What is a head? What is a facet?",
+   "What is the difference between a fossa and a sulcus?",
+   "What is a foramen? What is a meatus?",
+   "Which markings are for muscles or ligaments to attach to? Which ones form joints? Which ones let nerves and vessels pass?",
+   "What is one example of each marking, with the bone it is on?",
+   "Sort these into projection, depression or opening: mastoid process, olecranon fossa, foramen magnum, deltoid tuberosity, intertubercular sulcus."
+  ]
+ },
+ "46": {
+  "ask": "What are the parts of the hip bone and the pelvis?",
+  "questions": [
+   "Which three bones fuse to form the hip bone? Where do they meet?",
+   "Which part of the hip bone is superior? Which part do you sit on? Which part is in front?",
+   "Where are the iliac crest, the anterior superior iliac spine, the posterior superior iliac spine and the iliac fossa?",
+   "What passes through the greater sciatic notch?",
+   "Where are the ischial tuberosity and the ischial spine?",
+   "Where are the pubic crest and the superior and inferior pubic rami?",
+   "What type of joint is the pubic symphysis?",
+   "What is the acetabulum, and what fits into it?",
+   "Which bones frame the obturator foramen?",
+   "Which bones form the bony pelvis?",
+   "What is the difference between the true pelvis and the false pelvis?",
+   "How is a female pelvis different from a male pelvis? Why?",
+   "You find a pelvis with a wide pubic angle and a large outlet. Is it more likely female or male?"
+  ]
+ },
+ "47": {
+  "ask": "What are the markings of the femur and the patella?",
+  "questions": [
+   "Where are the head, the fovea capitis and the neck of the femur?",
+   "What attaches at the fovea capitis?",
+   "Which trochanter is lateral, and which is medial?",
+   "Where is the linea aspera, and what attaches there?",
+   "Where are the medial and lateral condyles, and what do they meet?",
+   "What is the difference between the condyles and the epicondyles?",
+   "Where is the intercondylar fossa? Is it anterior or posterior?",
+   "What type of bone is the patella, and which tendon is it in?",
+   "Which end of the patella is the base, and which is the apex?",
+   "You are holding a femur. How do you tell if it is a right or a left?",
+   "An older adult falls and has a broken hip. Which part of the femur usually breaks? Why can the head of the femur be at risk?"
+  ]
+ },
+ "48": {
+  "ask": "What are the markings of the tibia and the fibula, and how do you tell them apart?",
+  "questions": [
+   "Which leg bone is medial, and which is lateral?",
+   "Which one carries body weight?",
+   "What do the medial and lateral condyles of the tibia meet?",
+   "Where is the tibial tuberosity, and what attaches there?",
+   "Which part of the tibia do you feel as the shin?",
+   "Which malleolus is on the tibia, and which is on the fibula?",
+   "Where is the head of the fibula?",
+   "How do you tell a tibia from a fibula by its size and by its ends?",
+   "Why can part of the fibula be taken for a bone graft?",
+   "A person rolls an ankle and breaks the bump on the outside. Which marking, on which bone?"
+  ]
+ },
+ "49": {
+  "ask": "What are the bones and the arches of the foot?",
+  "questions": [
+   "What are the three groups of foot bones, and how many are in each group?",
+   "What are the seven tarsals?",
+   "Which tarsal meets the tibia and the fibula?",
+   "Which tarsal is the heel? Which one is the largest?",
+   "Where are the navicular, the cuboid and the three cuneiforms?",
+   "How are the metatarsals numbered? Is number 1 medial or lateral?",
+   "How many phalanges does the great toe have? How many does each other toe have?",
+   "What are the three arches of the foot?",
+   "What do the arches do when you stand and walk?",
+   "How are the tarsals like the carpals, and how are they different?",
+   "In flat feet, which arch has dropped?"
+  ]
+ },
+ "50": {
+  "ask": "How do you classify a joint by structure and by function?",
+  "questions": [
+   "What are the three structural types of joints?",
+   "What do you look at to decide the structural type?",
+   "What are the three functional types, and how much does each one move?",
+   "Which structural type has a joint cavity?",
+   "Which functional type are all synovial joints?",
+   "Classify a suture, the pubic symphysis and the knee both ways."
+  ]
+ },
+ "51": {
+  "ask": "What are the types of fibrous and cartilaginous joints?",
+  "questions": [
+   "What are the three types of fibrous joints?",
+   "What holds the bones together in each one?",
+   "Where is each fibrous joint found?",
+   "What are the two types of cartilaginous joints?",
+   "Which type of cartilage is in each one?",
+   "Where is each cartilaginous joint found?",
+   "Which of these joints move a little, and which do not move at all?",
+   "Which cartilaginous joint is temporary, and what does it become?",
+   "The tibia and fibula are pulled apart just above the ankle. Which type of joint was injured?"
+  ]
+ },
+ "52": {
+  "ask": "What are the parts of a synovial joint?",
+  "questions": [
+   "What are the structures every synovial joint has?",
+   "What are the two layers of the articular capsule, and what does each one do?",
+   "What is in the joint cavity?",
+   "Which cartilage covers the ends of the bones?",
+   "What are menisci, labra and articular discs, and where would you find one of each?",
+   "What is a bursa? What is a tendon sheath?",
+   "What is the difference between a ligament and a tendon?",
+   "Which parts of the joint have a nerve supply, and which part does not?",
+   "How does articular cartilage get its nutrients?",
+   "A patient has a warm, swollen joint with too much fluid. Which layer makes that fluid?",
+   "In osteoarthritis, which structure wears away first?"
+  ]
+ },
+ "53": {
+  "ask": "What are the movements at synovial joints, and what does each one look like?",
+  "questions": [
+   "What is gliding, and where does it happen?",
+   "What are the angular movements, and in which plane does each one happen?",
+   "What is the difference between flexion and extension?",
+   "What is the difference between abduction and adduction?",
+   "What is circumduction?",
+   "What is rotation? What is the difference between medial and lateral rotation?",
+   "What do supination and pronation do to the palm, and which two bones move?",
+   "What are inversion and eversion?",
+   "What are dorsiflexion and plantar flexion?",
+   "What are elevation, depression, protraction and retraction, and where can you see each one?",
+   "What is opposition, and which joint does it?",
+   "You stand on your toes to reach a shelf. Which ankle movement is that?"
+  ]
+ },
+ "54": {
+  "ask": "What are the six types of synovial joints, and how does each one move?",
+  "questions": [
+   "What are the six types of synovial joints?",
+   "What do the bone surfaces look like in each one?",
+   "How many axes does each one move around?",
+   "Where in the body is each one found?",
+   "Which type has the most movement?",
+   "Which type lets you shake your head “no”?",
+   "Which type is at the base of the thumb, and why does it matter for grip?"
+  ]
+ },
+ "55": {
+  "ask": "What holds the shoulder and the knee together?",
+  "questions": [
+   "Which bones meet at the glenohumeral joint?",
+   "What is the glenoid labrum, and what does it do?",
+   "What are the ligaments of the shoulder joint?",
+   "What are the four rotator cuff muscles, and how do they hold the joint?",
+   "Which bones meet at the tibiofemoral joint?",
+   "What are the medial and lateral menisci made of, and what do they do?",
+   "Where do the ACL and PCL attach, and what does each one stop?",
+   "What do the medial and lateral collateral ligaments stop?",
+   "Why is the shoulder dislocated more often than the hip?",
+   "In which direction does the shoulder usually dislocate?",
+   "A player is hit on the outside of the knee. Which ligament on the inside is stretched?",
+   "The tibia slides too far forward on the femur. Which ligament is torn?"
+  ]
+ },
+ "56": {
+  "ask": "What are the layers of the heart wall and the pericardium, and what do you see inside the heart?",
+  "questions": [
+   "Where in the chest is the heart? Which way does the apex point?",
+   "What are the layers of the pericardium, from outside to inside?",
+   "What is in the pericardial cavity?",
+   "What are the three layers of the heart wall, and what tissue is in each one?",
+   "Which layer is also the visceral layer of the serous pericardium?",
+   "What is an auricle?",
+   "Where are the pectinate muscles?",
+   "What is the fossa ovalis, and what was it before birth?",
+   "Where are the trabeculae carneae?",
+   "Fluid fills the pericardial cavity quickly. What happens to the heart, and what is it called?"
+  ]
+ },
+ "57": {
+  "ask": "What are the four chambers, and where does each one get its blood and send it?",
+  "questions": [
+   "What are the four chambers?",
+   "Which chambers receive blood, and which ones pump it out of the heart?",
+   "What separates the two atria? What separates the two ventricles?",
+   "Which vessels bring blood to the right atrium? To the left atrium?",
+   "Where does each ventricle send its blood?",
+   "Which side carries oxygen-poor blood, and which side carries oxygen-rich blood?",
+   "Why is the wall of the left ventricle thicker than the right?",
+   "There is a hole in the interventricular septum. Which way does the blood usually move, and why?"
+  ]
+ },
+ "58": {
+  "ask": "What are the four valves, and what does each one separate?",
+  "questions": [
+   "What are the four valves?",
+   "Which two are atrioventricular, and which two are semilunar?",
+   "What does each valve separate?",
+   "How many cusps does each valve have?",
+   "When the ventricles contract, which valves close and which ones open?",
+   "Where would blood back up if the mitral valve leaks? If the tricuspid valve leaks?",
+   "What is stenosis, and how is it different from a leaking valve?",
+   "Where on the chest do you listen for each valve?"
+  ]
+ },
+ "59": {
+  "ask": "What are the chordae tendineae and papillary muscles, and how do they hold a valve shut?",
+  "questions": [
+   "What are the chordae tendineae made of?",
+   "What do they connect?",
+   "What are the papillary muscles, and which chambers are they in?",
+   "What do the papillary muscles do when the ventricle contracts?",
+   "Do they pull the valve closed, or do they stop it from turning inside out?",
+   "Do the semilunar valves have chordae tendineae? What closes them?",
+   "A papillary muscle tears after a heart attack. Which valve is affected if it is in the left ventricle, and where does the blood go?"
+  ]
+ },
+ "60": {
+  "ask": "What does cardiac muscle look like, and what is in an intercalated disc?",
+  "questions": [
+   "What is the shape of a cardiomyocyte?",
+   "How many nuclei does it have?",
+   "Is it striated? Is it voluntary?",
+   "What is an intercalated disc?",
+   "What do the desmosomes do?",
+   "What do the gap junctions do?",
+   "Why does cardiac muscle need so many mitochondria?",
+   "Which layer of the heart wall is made of cardiac muscle?",
+   "How is cardiac muscle different from skeletal muscle on a slide?",
+   "What replaces cardiac muscle after a heart attack, and why is that a problem?"
+  ]
+ },
+ "61": {
+  "ask": "What path does one drop of blood take through the heart?",
+  "questions": [
+   "Start in the venae cavae. What are the stops, in order, until the blood reaches the lungs?",
+   "Start in the pulmonary veins. What are the stops, in order, until the blood reaches the aorta?",
+   "Where in the path does each of the four valves come?",
+   "Where does the blood pick up oxygen?",
+   "Which arteries carry oxygen-poor blood? Which veins carry oxygen-rich blood?",
+   "Do the two sides of the heart pump one after the other or at the same time?",
+   "A clot from a leg vein travels to the heart. Which chambers and valves does it pass, and where does it get stuck?"
+  ]
+ },
+ "62": {
+  "ask": "What are the great vessels, and where does each one take blood?",
+  "questions": [
+   "What are the great vessels of the heart?",
+   "Which ones bring blood to the heart, and which ones take it away?",
+   "Which ones belong to the pulmonary circuit, and which ones to the systemic circuit?",
+   "What are the parts of the aorta, in order?",
+   "What are the three branches of the aortic arch, from right to left in the patient?",
+   "What does each of those branches supply?",
+   "Why is there a brachiocephalic trunk on the right but not on the left?",
+   "What is the ligamentum arteriosum, and what does it connect?",
+   "Where does the base of the heart face?"
+  ]
+ },
+ "63": {
+  "ask": "How does the heart muscle get its own blood?",
+  "questions": [
+   "Where do the coronary arteries begin?",
+   "What are the main branches of the left coronary artery?",
+   "What are the main branches of the right coronary artery?",
+   "Which part of the heart does each branch supply?",
+   "Which cardiac veins drain the heart?",
+   "What is the coronary sinus, and where does it empty?",
+   "Trace blood from the aorta, through the heart muscle, and back to the right atrium.",
+   "What is an anastomosis, and how does it help the heart?",
+   "The left anterior descending artery is blocked. Which walls of the heart lose their blood supply?",
+   "Which artery usually supplies the SA node and the AV node?"
+  ]
+ },
+ "64": {
+  "ask": "What are the parts of the conduction system, and what path does the signal take?",
+  "questions": [
+   "What are the parts of the conduction system, in order?",
+   "Where is the SA node? Why is it called the pacemaker?",
+   "Where is the AV node?",
+   "Where does the AV bundle go?",
+   "Where do the right and left bundle branches run?",
+   "Where do the Purkinje fibers end?",
+   "Which part is the only normal electrical connection between the atria and the ventricles?",
+   "Why do the ventricles contract from the apex up?",
+   "What stops the signal from crossing from the atria to the ventricles anywhere else?",
+   "The left bundle branch is damaged. Which ventricle contracts late?"
+  ]
+ },
+ "65": {
+  "ask": "Which nerves supply the heart?",
+  "questions": [
+   "What is the cardiac plexus, and where is it?",
+   "Which nerve brings parasympathetic fibers to the heart?",
+   "Where do the sympathetic fibers come from?",
+   "Which parts of the heart does each division reach?",
+   "Does the heart need these nerves in order to beat?",
+   "Which division speeds the heart up, and which one slows it down?",
+   "A transplanted heart has had its nerves cut. Will it still beat? Why?"
+  ]
+ },
+ "66": {
+  "ask": "What are the three layers of a blood vessel wall?",
+  "questions": [
+   "What are the three tunics, from the lumen outward?",
+   "What tissue is in each one?",
+   "Which tunic has the smooth muscle?",
+   "What is the endothelium?",
+   "Which layer makes up the wall of a capillary?",
+   "What are the vasa vasorum, and which vessels need them?",
+   "Which tunic is thickest in an artery? In a vein?",
+   "Why does an artery keep its round shape on a slide when a vein looks flat?"
+  ]
+ },
+ "67": {
+  "ask": "What are the five types of blood vessels, and how are they different?",
+  "questions": [
+   "What are the five types of vessels, in the order blood passes through them?",
+   "Which ones carry blood away from the heart, and which ones carry it back?",
+   "How is the wall of each one different?",
+   "Which vessels control how much blood enters a capillary bed?",
+   "Where does exchange with the tissues happen?",
+   "Which vessels hold the most blood at rest?",
+   "Are all arteries oxygen-rich? Explain.",
+   "You see a vessel with a thin wall, a wide lumen and a valve. What is it?"
+  ]
+ },
+ "68": {
+  "ask": "What are the kinds of arteries, capillaries and veins?",
+  "questions": [
+   "What is the difference between an elastic artery and a muscular artery? What is an example of each?",
+   "What are the three kinds of capillaries, and how is the wall of each one different?",
+   "Where in the body is each kind of capillary found?",
+   "Which kind of capillary lets whole cells through?",
+   "What are venous valves made from, and what do they do?",
+   "What helps blood in the leg veins get back to the heart?",
+   "What is a venous sinus?",
+   "A valve in a leg vein fails. What happens to the blood, and what do you see on the skin?"
+  ]
+ },
+ "69": {
+  "ask": "What are the circulatory routes, and what are portal systems and anastomoses?",
+  "questions": [
+   "What path does blood take in the pulmonary circuit?",
+   "What path does blood take in the systemic circuit?",
+   "How many capillary beds does blood usually pass through before it returns to the heart?",
+   "What is different about a portal system?",
+   "What are the two main portal systems in the body, and what does each one connect?",
+   "What is an anastomosis?",
+   "Where would you find an arterial anastomosis?",
+   "What is an end artery, and why is a blockage there so serious?"
+  ]
+ },
+ "70": {
+  "ask": "What are the common vessel disorders, and which part of the vessel does each one affect?",
+  "questions": [
+   "What is atherosclerosis, and which tunic does it start in?",
+   "How does a plaque change the lumen?",
+   "What is the difference between atherosclerosis and arteriosclerosis?",
+   "What is an aneurysm, and which vessels are most often affected?",
+   "What is an aortic dissection, and between which layers does the blood go?",
+   "What are varicose veins, and which structure has failed?",
+   "What is a deep vein thrombosis, and where can the clot travel?",
+   "What is the difference between phlebitis and thrombophlebitis?",
+   "Sort these as arterial or venous: varicose veins, aneurysm, deep vein thrombosis, peripheral artery disease."
+  ]
+ },
+ "71": {
+  "ask": "How is blood flow different before birth, and what does each fetal vessel become?",
+  "questions": [
+   "Where does the fetus get its oxygen?",
+   "How many umbilical veins and arteries are there, and which way does each one carry blood?",
+   "What are the three shunts?",
+   "What does each shunt bypass?",
+   "Trace oxygen-rich blood from the placenta to the fetal brain.",
+   "What does each fetal vessel and shunt become after birth?",
+   "What changes at the first breath?",
+   "The foramen ovale does not close. Which two chambers are still connected?",
+   "The ductus arteriosus stays open. Which two vessels are still connected?"
+  ]
+ },
+ "72": {
+  "ask": "What are the connective tissue layers of a skeletal muscle?",
+  "questions": [
+   "What are the three layers, from outside to inside?",
+   "What does each layer wrap?",
+   "What tissue makes up each layer?",
+   "What happens to the three layers at the end of the muscle?",
+   "What is the difference between a tendon and an aponeurosis?",
+   "Where do the blood vessels and nerves run?",
+   "How does the pull from one muscle fiber reach the bone?"
+  ]
+ },
+ "73": {
+  "ask": "What are the levels of a skeletal muscle, from largest to smallest?",
+  "questions": [
+   "What are the levels, in order from the whole muscle to the myofilament?",
+   "What is a fascicle?",
+   "What is a muscle fiber?",
+   "What is a myofibril?",
+   "What are the two main myofilaments?",
+   "Which level is one cell?",
+   "Which level can you see without a microscope?",
+   "A biopsy shows a bundle of cells wrapped in perimysium. What is that bundle called?"
+  ]
+ },
+ "74": {
+  "ask": "What is inside a muscle fiber?",
+  "questions": [
+   "What is the sarcolemma?",
+   "What is the sarcoplasm?",
+   "Why does a muscle fiber have many nuclei, and where are they?",
+   "What are the myofibrils made of?",
+   "What is the sarcoplasmic reticulum, and what does it store?",
+   "What are the terminal cisternae?",
+   "What is a T tubule, and which membrane is it part of?",
+   "Which three structures make a triad?",
+   "Why does a muscle fiber need so many mitochondria?"
+  ]
+ },
+ "75": {
+  "ask": "What are the parts of a sarcomere, and which filaments are in each part?",
+  "questions": [
+   "Where does one sarcomere begin and end?",
+   "What is the Z disc?",
+   "What is the A band? Which filaments are in it?",
+   "What is the I band? Which filament is in it?",
+   "What is the H zone? Which filament is in it?",
+   "What is the M line?",
+   "What is the zone of overlap?",
+   "Which bands look dark, and which look light?",
+   "When the muscle shortens, which parts get narrower, and which part stays the same?",
+   "A cross-section shows only thin filaments. Which part of the sarcomere is it from?",
+   "A cross-section shows both thick and thin filaments. Where is it from?"
+  ]
+ },
+ "76": {
+  "ask": "Which proteins make up the filaments, and which ones hold the sarcomere together?",
+  "questions": [
+   "Which protein makes the thick filament?",
+   "Which three proteins make the thin filament?",
+   "What does each filament attach to?",
+   "What does titin connect?",
+   "What does nebulin do?",
+   "Where is alpha-actinin?",
+   "Where is myomesin?",
+   "What does dystrophin connect?",
+   "Which protein is missing in Duchenne muscular dystrophy, and which part of the cell is damaged?"
+  ]
+ },
+ "77": {
+  "ask": "How are skeletal, cardiac and smooth muscle different?",
+  "questions": [
+   "Where is each type found?",
+   "Which types are striated?",
+   "What is the shape of each cell, and how many nuclei does it have?",
+   "Which types are under voluntary control?",
+   "Which type has intercalated discs, and what is in them?",
+   "What does smooth muscle have in place of Z discs?",
+   "Which types have sarcomeres?",
+   "Make one table that compares all three.",
+   "A slide shows short branching cells with one or two nuclei and stripes. Which type is it?"
+  ]
+ },
+ "78": {
+  "ask": "What are the fascicle patterns, and what is each one good for?",
+  "questions": [
+   "What are the fascicle patterns?",
+   "What does each one look like?",
+   "What is one example muscle for each?",
+   "What are unipennate, bipennate and multipennate?",
+   "Which patterns give the most power?",
+   "Which patterns give the most range of motion?",
+   "Where in the body would you find a circular muscle, and what does it do?",
+   "Why is the deltoid stronger than a parallel muscle of the same length?"
+  ]
+ },
+ "79": {
+  "ask": "What role does each muscle play in a movement, and what does a muscle’s name tell you?",
+  "questions": [
+   "What is the difference between an origin and an insertion?",
+   "What are the agonist, antagonist, synergist and fixator?",
+   "When you bend your elbow, which muscle is the agonist and which is the antagonist?",
+   "What happens to those roles when you straighten the elbow?",
+   "Which seven things can a muscle name describe?",
+   "What do rectus, oblique and transversus mean?",
+   "What do maximus, minimus, longus and brevis mean?",
+   "What do biceps, triceps and quadriceps mean?",
+   "What does each part of the name “flexor carpi radialis” tell you?",
+   "What does the name “sternocleidomastoid” tell you?"
+  ]
+ },
+ "80": {
+  "ask": "What are the three classes of levers in the body?",
+  "questions": [
+   "What are the fulcrum, the effort and the load?",
+   "In the body, what acts as the fulcrum? What supplies the effort?",
+   "What is in the middle in a first-class lever? A second-class? A third-class?",
+   "What is one body example of each class?",
+   "Which class is the most common in the body?",
+   "Which class favors speed and range of motion over force?",
+   "You hold a book with your elbow bent. Where are the fulcrum, the effort and the load? Which class is it?"
+  ]
+ },
+ "81": {
+  "ask": "What is blood made of?",
+  "questions": [
+   "Why is blood a connective tissue? What are its cells and its matrix?",
+   "After blood is spun in a tube, what are the three layers, from top to bottom?",
+   "What is plasma mostly made of?",
+   "What are the three main plasma proteins, and what is each one for?",
+   "What is hematocrit, and what are normal values for adults?",
+   "What is in the buffy coat?",
+   "What is the difference between plasma and serum?",
+   "A patient’s hematocrit is low. Which layer of the tube is too small?",
+   "Which organ makes most of the plasma proteins?"
+  ]
+ },
+ "82": {
+  "ask": "How do you identify each formed element on a blood smear?",
+  "questions": [
+   "What are the three kinds of formed elements?",
+   "What is the shape of a red blood cell, and why does that shape help it?",
+   "What does a mature red blood cell not have?",
+   "What does a red blood cell carry, and in which protein?",
+   "What are platelets, and what cell do they come from?",
+   "What are the five white blood cells, from most common to least common?",
+   "Which three are granulocytes, and which two are agranulocytes?",
+   "What does the nucleus of each white blood cell look like?",
+   "What color are the granules in each granulocyte?",
+   "What is the main job of each white blood cell?",
+   "You see a large cell with a kidney-shaped nucleus. What is it, and what does it become in the tissues?",
+   "Which white blood cell goes up in a bacterial infection? In an allergy or a parasite infection?"
+  ]
+ },
+ "83": {
+  "ask": "Where do blood cells form, and from which cells?",
+  "questions": [
+   "What is hematopoiesis?",
+   "Where does it happen in an adult? Where does it happen before birth?",
+   "What is a hemocytoblast?",
+   "What are the two main lines that come from it?",
+   "Which cells come from the myeloid line?",
+   "Which cells come from the lymphoid line?",
+   "What is a megakaryocyte, and what does it make?",
+   "What is a reticulocyte?",
+   "What happens to the nucleus as a red blood cell matures?",
+   "Why is a bone marrow sample often taken from the hip bone?",
+   "If the bone marrow stops working, which cells will be low?"
+  ]
+ },
+ "84": {
+  "ask": "What are the common blood disorders, and which part of the blood does each one affect?",
+  "questions": [
+   "What is anemia, and which formed element does it affect?",
+   "In sickle cell disease, what is wrong with the hemoglobin, and what happens to the shape of the cell?",
+   "What is polycythemia, and what does it do to the thickness of the blood?",
+   "What is leukemia, and where does it start?",
+   "What is leukopenia, and what is the patient at risk for?",
+   "What is thrombocytopenia, and what might you see on the skin?",
+   "What is missing in hemophilia? Is it a cell or a plasma protein?",
+   "A patient bleeds into the joints, but the platelet count is normal. Which disorder fits?",
+   "A patient has a high count of immature white blood cells. Which disorder fits?"
+  ]
+ },
+ "95": {
+  "ask": "What are the muscles of the neck?",
+  "questions": [
+   "What are the attachments of the sternocleidomastoid?",
+   "What happens when one sternocleidomastoid shortens? When both do?",
+   "What are the three scalenes, and where do they attach?",
+   "Which vessel and which nerve roots pass between the anterior and middle scalenes?",
+   "What are the four suprahyoid muscles?",
+   "What are the four infrahyoid muscles?",
+   "Which group lifts the hyoid bone, and which group pulls it down?",
+   "A patient’s right sternocleidomastoid is too tight. Which way does the head tilt, and which way does the face turn?"
+  ]
+ },
+ "96": {
+  "ask": "What are the muscles that move the eye and the upper eyelid?",
+  "questions": [
+   "What are the four rectus muscles?",
+   "What are the two oblique muscles?",
+   "Which way does each rectus muscle move the eye?",
+   "What do the two oblique muscles do?",
+   "Which muscle goes through a pulley, and what is the pulley called?",
+   "What does the levator palpebrae superioris lift?",
+   "Which cranial nerve supplies each of these muscles?",
+   "A patient cannot turn the right eye outward. Which muscle and which nerve are affected?",
+   "A patient’s upper eyelid droops and the eye points down and out. Which nerve is affected?"
+  ]
+ },
+ "97": {
+  "ask": "How is the respiratory system divided?",
+  "questions": [
+   "What is in the upper respiratory tract?",
+   "What is in the lower respiratory tract?",
+   "What is the conducting zone, and which structures are in it?",
+   "What is the respiratory zone, and which structures are in it?",
+   "Where does the conducting zone end?",
+   "Which zone has gas exchange?",
+   "Is the larynx in the upper or the lower tract in our course?",
+   "How does the lining of the airway change from the nose to the alveoli?"
+  ]
+ },
+ "98": {
+  "ask": "What are the parts of the nose, nasal cavity and pharynx?",
+  "questions": [
+   "What are the nostrils called? What are the openings at the back of the nasal cavity called?",
+   "What makes up the nasal septum?",
+   "What are the three nasal conchae, and what is a meatus?",
+   "What do the conchae do to the air?",
+   "Where is the olfactory epithelium?",
+   "What are the four paranasal sinuses, and which bone is each one in?",
+   "What are the three regions of the pharynx, from top to bottom?",
+   "What are the borders of each region?",
+   "Which regions carry only air, and which carry air and food?",
+   "Which tonsils are in each region?",
+   "Where does the auditory tube open, and why can a sore throat lead to an ear infection?"
+  ]
+ },
+ "99": {
+  "ask": "What are the cartilages and folds of the larynx?",
+  "questions": [
+   "Where is the larynx, and what does it connect?",
+   "What are the three single cartilages?",
+   "What are the three paired cartilages?",
+   "Which cartilage forms the laryngeal prominence (Adam’s apple)?",
+   "Which cartilage is a complete ring?",
+   "Which type of cartilage is the epiglottis made of, and what does it cover during swallowing?",
+   "What is the difference between the vocal folds and the vestibular folds?",
+   "What is the glottis?",
+   "Which cartilages do the vocal folds attach to?",
+   "Where is the cricothyroid ligament, and why would someone cut through it in an emergency?",
+   "Which nerve supplies most of the muscles of the larynx, and what happens if it is cut?"
+  ]
+ },
+ "100": {
+  "ask": "What path does air take from the trachea to the terminal bronchioles?",
+  "questions": [
+   "Where is the trachea compared with the esophagus?",
+   "What shape are the tracheal cartilages, and why is the back open?",
+   "Which muscle closes the back of the ring?",
+   "What is the carina?",
+   "What are the branches of the bronchial tree, in order?",
+   "How many lobar bronchi are on each side?",
+   "How is the right main bronchus different from the left?",
+   "What happens to the cartilage and the smooth muscle as the airways get smaller?",
+   "What is the last part of the conducting zone?",
+   "A child inhales a peanut. Which lung is it more likely to go into, and why?",
+   "In asthma, which part of the airway wall tightens?"
+  ]
+ },
+ "101": {
+  "ask": "What are the parts of the lungs, and what covers them?",
+  "questions": [
+   "How many lobes does each lung have, and what are they?",
+   "Which fissures separate them?",
+   "What are the apex and the base?",
+   "What are the surfaces of each lung, and what does each one face?",
+   "What goes in and out at the hilum?",
+   "What are the cardiac notch and the lingula, and which lung are they in?",
+   "What are the parietal and visceral pleurae?",
+   "What is in the pleural cavity?",
+   "Which pleura feels pain?",
+   "Air gets into the pleural cavity. What happens to the lung, and what is it called?"
+  ]
+ },
+ "102": {
+  "ask": "How is an alveolus built?",
+  "questions": [
+   "What path does air take from the respiratory bronchiole to an alveolus?",
+   "What are type I alveolar cells, and what do they do?",
+   "What are type II alveolar cells, and what do they make?",
+   "What do alveolar macrophages do?",
+   "What are the layers of the respiratory membrane, in order from air to blood?",
+   "Why does the membrane need to be thin?",
+   "Which vessels wrap around the alveoli?",
+   "Which vessel brings oxygen-poor blood to them?",
+   "A baby is born too early to make enough surfactant. Which cell is not ready, and what happens to the alveoli?"
+  ]
+ },
+ "103": {
+  "ask": "What makes up the wall of the chest, and what passes through the diaphragm?",
+  "questions": [
+   "Which bones make up the thoracic cage?",
+   "What are the attachments of the diaphragm? What is the central tendon?",
+   "What does the diaphragm do when it contracts?",
+   "Which nerve supplies the diaphragm, and which spinal levels does it come from?",
+   "How do the fibers of the external intercostals run? How do the internal intercostals run?",
+   "What do the external and internal intercostals do to the ribs?",
+   "Which structure passes through at T8? At T10? At T12?",
+   "What else passes through with each one?",
+   "Where do the intercostal vessels and nerve run, and why does a chest needle go in above a rib?",
+   "The spinal cord is cut above C3. What happens to the diaphragm?"
+  ]
+ },
+ "104": {
+  "ask": "What are the common respiratory disorders, and which structure does each one affect?",
+  "questions": [
+   "Which structure is affected in asthma?",
+   "Which structure is affected in chronic bronchitis?",
+   "What happens to the alveoli in emphysema?",
+   "What fills the alveoli in pneumonia?",
+   "What is a pneumothorax? What is a hemothorax?",
+   "What is a pleural effusion?",
+   "What is atelectasis?",
+   "What is a pulmonary embolism, and which vessel is blocked?",
+   "Where does most lung cancer start?",
+   "Sort these by structure, as airway, alveoli or pleura: asthma, emphysema, pneumothorax, pneumonia, pleural effusion, bronchitis."
+  ]
+ },
+ "105": {
+  "ask": "What path does lymph take back to the blood?",
+  "questions": [
+   "What is lymph, and where does it come from?",
+   "What are the vessels and structures in the path, in order, from the tissues to the subclavian veins?",
+   "Why is the lymphatic system called a one-way system?",
+   "What are the main lymphatic trunks?",
+   "What is the cisterna chyli?",
+   "Which parts of the body drain into the right lymphatic duct?",
+   "Which parts drain into the thoracic duct?",
+   "Where does each duct empty?",
+   "What moves lymph along, since there is no pump?",
+   "A patient has an infection in the left foot. Which nodes swell first, and which duct will carry the lymph?"
+  ]
+ },
+ "106": {
+  "ask": "How are lymphatic vessels and lymph nodes built?",
+  "questions": [
+   "How is a lymphatic capillary different from a blood capillary?",
+   "What do the flaps in its wall do?",
+   "What is a lacteal, and where is it?",
+   "How is a collecting vessel like a vein?",
+   "What are the parts of a lymph node, from outside to inside?",
+   "Which cells are in the cortex, and which cells are in the medulla?",
+   "What is a germinal center?",
+   "Which vessels bring lymph into the node, and which vessels take it out?",
+   "Why are there more vessels coming in than going out?",
+   "What passes through the hilum?"
+  ]
+ },
+ "107": {
+  "ask": "What are the primary and secondary lymphoid organs?",
+  "questions": [
+   "What makes an organ primary or secondary?",
+   "What are the two primary lymphoid organs?",
+   "Which cells mature in each one?",
+   "Where is the thymus, and what happens to it with age?",
+   "What are the secondary lymphoid organs?",
+   "Where is the spleen, and what is the difference between red pulp and white pulp?",
+   "What are the tonsils, and where is each one?",
+   "What is MALT, and where is it found?",
+   "Which organ filters lymph, and which one filters blood?",
+   "Which organ is most likely to bleed badly after a blow to the left lower ribs?"
+  ]
+ },
+ "108": {
+  "ask": "What are the common lymphatic disorders, and which structure does each one affect?",
+  "questions": [
+   "What is edema?",
+   "What is lymphedema, and how is it different from edema?",
+   "What is lymphadenopathy?",
+   "What is lymphoma, and what is the difference between Hodgkin and non-Hodgkin?",
+   "What is splenomegaly, and where would you feel for it?",
+   "What is tonsillitis, and which tonsils are usually affected?",
+   "A patient’s arm swells after the axillary nodes are removed. Which disorder is it, and why did it happen?",
+   "A swollen node is soft and sore. Another is hard and does not move. Which one worries you more?"
+  ]
+ },
+ "109": {
+  "ask": "What are the four layers of the gut wall?",
+  "questions": [
+   "What are the four layers, from the lumen outward?",
+   "What tissue is in each layer?",
+   "What are the three parts of the mucosa?",
+   "Which layer has the large blood vessels and glands?",
+   "How do the two layers of the muscularis run?",
+   "What is the difference between a serosa and an adventitia, and where do you find each one?",
+   "Which layer changes from stratified squamous to simple columnar, and where?",
+   "An ulcer goes all the way through the wall. Which layers did it pass, in order?"
+  ]
+ },
+ "110": {
+  "ask": "Where are the nerve plexuses in the gut wall?",
+  "questions": [
+   "What are the two enteric plexuses?",
+   "Which layer is the submucosal plexus in?",
+   "Where is the myenteric plexus?",
+   "What does each one control?",
+   "What is the enteric nervous system?",
+   "In Hirschsprung disease, a part of the colon has no enteric ganglia. What happens at that part, and what happens to the colon above it?"
+  ]
+ },
+ "111": {
+  "ask": "What is the peritoneum, and what does each fold connect?",
+  "questions": [
+   "What is the difference between the parietal and visceral peritoneum?",
+   "What is in the peritoneal cavity?",
+   "What does the greater omentum connect, and what does it look like?",
+   "What does the lesser omentum connect?",
+   "What does the falciform ligament connect?",
+   "What does the mesentery connect?",
+   "What does the mesocolon connect?",
+   "Why do the intestines need a mesentery?",
+   "What is peritonitis, and why does it spread so easily?"
+  ]
+ },
+ "112": {
+  "ask": "Which abdominal organs are behind the peritoneum?",
+  "questions": [
+   "What does retroperitoneal mean? What does intraperitoneal mean?",
+   "What does each letter in SADPUCKER stand for?",
+   "Which parts of the colon are retroperitoneal, and which parts are not?",
+   "Which part of the duodenum is intraperitoneal?",
+   "Which part of the pancreas is intraperitoneal?",
+   "Sort these: stomach, kidneys, spleen, ascending colon, jejunum, aorta, transverse colon.",
+   "Why can a bleeding kidney cause bruising on the side instead of blood in the peritoneal cavity?"
+  ]
+ },
+ "113": {
+  "ask": "What are the structures of the mouth, pharynx and esophagus?",
+  "questions": [
+   "What are the borders of the oral cavity?",
+   "What is the difference between the vestibule and the oral cavity proper?",
+   "Which bones make the hard palate? What is the soft palate made of?",
+   "What does the uvula do when you swallow?",
+   "What are the fauces?",
+   "Which tonsils can you see through an open mouth?",
+   "What are the three regions of the pharynx, and which two does food pass through?",
+   "Where does the esophagus begin and end?",
+   "What is the esophageal hiatus, and at which vertebra is it?",
+   "How does the muscle in the esophagus change from top to bottom?",
+   "In a hiatal hernia, what has moved, and through which opening?"
+  ]
+ },
+ "114": {
+  "ask": "What are the sphincters of the canal, and what does each one separate?",
+  "questions": [
+   "What is a sphincter?",
+   "What are the sphincters, in order from the mouth to the anus?",
+   "Which two regions does each one separate?",
+   "Which one is voluntary?",
+   "What is the difference between the internal and the external anal sphincter?",
+   "Which sphincter is weak in GERD, and what goes the wrong way?",
+   "A baby has a thick, tight pyloric sphincter. What cannot get through, and what will you see?"
+  ]
+ },
+ "115": {
+  "ask": "What are the regions and features of the stomach?",
+  "questions": [
+   "Where is the stomach?",
+   "What are the four regions of the stomach, and where is each one?",
+   "What are the greater and lesser curvatures, and which omentum attaches to each?",
+   "What are the parts of the pyloric region?",
+   "What are rugae, and what happens to them when the stomach fills?",
+   "What are the three layers of the muscularis, and which one is found only in the stomach?",
+   "What are gastric pits and gastric glands?",
+   "What are the main cells of the gastric glands, and what does each one make?",
+   "What protects the stomach lining from its own acid?"
+  ]
+ },
+ "116": {
+  "ask": "What are the parts of the small intestine, and how does it get so much surface area?",
+  "questions": [
+   "What are the three parts, in order?",
+   "Which part is the shortest, and which is the longest?",
+   "What enters the duodenum, and where?",
+   "What are circular folds, villi and microvilli, from largest to smallest?",
+   "Which layers of the wall make up a circular fold? What makes up a villus?",
+   "What is inside a villus?",
+   "What is a lacteal, and what does it take in?",
+   "Where are the duodenal glands? Where are the Peyer patches?",
+   "How can you tell the jejunum from the ileum?",
+   "In celiac disease the villi become flat. What does the patient lose?"
+  ]
+ },
+ "117": {
+  "ask": "What are the parts and features of the large intestine?",
+  "questions": [
+   "What are the parts of the large intestine, in order?",
+   "Where is the appendix attached?",
+   "What are the four parts of the colon?",
+   "What are the right and left colic flexures, and which organ is near each one?",
+   "What are the teniae coli, haustra and omental appendices?",
+   "How is the lining of the colon different from the lining of the small intestine?",
+   "Where does the lining change in the anal canal, and what is that line called?",
+   "How can you tell the large intestine from the small intestine on a cadaver?",
+   "Where is McBurney’s point, and what is under it?"
+  ]
+ },
+ "118": {
+  "ask": "What path does a bite of food take from the mouth to the anus?",
+  "questions": [
+   "What are all the parts of the canal, in order?",
+   "Which sphincter or valve is between each part?",
+   "Where do bile and pancreatic juice join the path?",
+   "Where does most absorption happen?",
+   "Where does the canal pass from the thorax into the abdomen?",
+   "A capsule camera is swallowed. What does it see on the wall of each part?"
+  ]
+ },
+ "119": {
+  "ask": "What are the common disorders of the canal, and which structure does each one affect?",
+  "questions": [
+   "Which structure is affected in GERD?",
+   "What moves in a hiatal hernia?",
+   "Where do most peptic ulcers form?",
+   "What blocks the appendix in appendicitis, and where does the pain move?",
+   "What is a diverticulum, and which part of the colon has the most?",
+   "What is the difference between diverticulosis and diverticulitis?",
+   "How are Crohn disease and ulcerative colitis different in location and depth?",
+   "Which vessels are swollen in hemorrhoids? What is the difference between internal and external?",
+   "Where does colorectal cancer start, and what is a polyp?"
+  ]
+ },
+ "120": {
+  "ask": "What are the parts of the teeth and tongue?",
+  "questions": [
+   "What are the crown, neck and root of a tooth?",
+   "What are enamel, dentin, cementum and pulp?",
+   "What holds the tooth in its socket?",
+   "What is in the root canal?",
+   "What are the four types of teeth, and what is each one for?",
+   "How many baby teeth are there, and how many adult teeth?",
+   "What is the difference between the intrinsic and extrinsic muscles of the tongue?",
+   "What are the papillae of the tongue, and which ones have taste buds?",
+   "What is the lingual frenulum?",
+   "A cavity hurts only when it reaches a certain layer. Which layers has it passed?"
+  ]
+ },
+ "121": {
+  "ask": "What are the salivary glands, and where does each duct open?",
+  "questions": [
+   "What are the three pairs of major salivary glands?",
+   "Where is each gland?",
+   "What is the duct of each gland, and where does it open?",
+   "Which gland is the largest?",
+   "Which gland makes the most saliva at rest?",
+   "What is the difference between serous and mucous cells?",
+   "Which cranial nerve supplies each gland?",
+   "Which gland swells in mumps?",
+   "A stone blocks a duct under the tongue, and the jaw swells at meals. Which gland is it most likely to be?"
+  ]
+ },
+ "122": {
+  "ask": "How is the liver built, from the outside and inside a lobule?",
+  "questions": [
+   "Where is the liver?",
+   "What are the four lobes, and where is each one?",
+   "Which ligaments hold the liver in place? What is the round ligament left over from?",
+   "What goes in and out at the porta hepatis?",
+   "What is the shape of a liver lobule, and what is in the center?",
+   "Which three structures are in a portal triad?",
+   "What are sinusoids, and which two vessels bring blood into them?",
+   "Which way does blood flow in a lobule? Which way does bile flow?",
+   "What are hepatocytes, and what are Kupffer cells?",
+   "Trace blood from the hepatic portal vein to the inferior vena cava."
+  ]
+ },
+ "123": {
+  "ask": "What are the parts of the gallbladder, and what path does bile take?",
+  "questions": [
+   "Where is the gallbladder, and what is it for?",
+   "What are the fundus, body and neck?",
+   "Which cells make bile?",
+   "What path does bile take from a canaliculus to the duodenum?",
+   "Which two ducts join to make the common hepatic duct?",
+   "Which two ducts join to make the common bile duct?",
+   "How does bile get into the gallbladder?",
+   "What is the hepatopancreatic ampulla?",
+   "A stone is stuck in the cystic duct. Can bile still get from the liver to the duodenum?",
+   "A stone is stuck in the common bile duct. What happens to the skin and the stool?"
+  ]
+ },
+ "124": {
+  "ask": "What are the parts of the pancreas?",
+  "questions": [
+   "Where is the pancreas, and what does the head sit in?",
+   "What are the head, body and tail? Which organ does the tail reach?",
+   "What are the main and accessory pancreatic ducts, and where does each one open?",
+   "What is the major duodenal papilla?",
+   "What is the sphincter of Oddi, and what does it control?",
+   "What are acini, and what do they make?",
+   "What are the pancreatic islets, and where do their products go?",
+   "Which part of the pancreas is exocrine, and which part is endocrine?",
+   "A tumor in the head of the pancreas can cause yellow skin. Which duct is being pressed on?"
+  ]
+ },
+ "125": {
+  "ask": "What are the common disorders of the accessory organs, and which organ does each one affect?",
+  "questions": [
+   "What are gallstones, and where do they form?",
+   "What is cholecystitis?",
+   "What is hepatitis?",
+   "What happens to the liver tissue in cirrhosis, and what happens to the portal vein?",
+   "What is jaundice, and what is building up?",
+   "What is pancreatitis?",
+   "Which gland is affected in mumps?",
+   "Why can one stone at the ampulla block both bile and pancreatic juice?",
+   "A patient has jaundice and pancreatitis at the same time. Where is the stone?"
+  ]
+ },
+ "128": {
+  "ask": "What are the major endocrine glands, and where is each one?",
+  "questions": [
+   "What makes a gland endocrine?",
+   "What are the major endocrine glands, from the head down?",
+   "Where is each one?",
+   "Which glands are in the brain or just below it?",
+   "Which glands are in the neck?",
+   "Which glands sit on top of the kidneys?",
+   "Which glands are paired?",
+   "Which endocrine organ also makes digestive juice?",
+   "Why do endocrine glands have so many capillaries?"
+  ]
+ },
+ "129": {
+  "ask": "How is the pituitary gland built?",
+  "questions": [
+   "Which bone holds the pituitary, and what is that seat called?",
+   "What connects the pituitary to the hypothalamus?",
+   "What are the two lobes called? (Give both names for each.)",
+   "What tissue is each lobe made of?",
+   "What did each lobe develop from?",
+   "How does the hypothalamus reach the anterior lobe?",
+   "How does it reach the posterior lobe?",
+   "What is the hypophyseal portal system?",
+   "Which hormones come from the anterior lobe?",
+   "Which two hormones are released from the posterior lobe, and where are they made?",
+   "A pituitary tumor grows upward and the patient loses side vision. What is it pressing on?"
+  ]
+ },
+ "130": {
+  "ask": "How are the thyroid and parathyroid glands built?",
+  "questions": [
+   "Where is the thyroid gland?",
+   "What are the lobes and the isthmus?",
+   "What is a follicle, and what is the colloid inside it?",
+   "What do the follicular cells make?",
+   "Where are the parafollicular cells, and what do they make?",
+   "Which arteries supply the thyroid?",
+   "How many parathyroid glands are there usually, and where are they?",
+   "What are chief cells and oxyphil cells?",
+   "Which nerve runs behind the thyroid, and what happens if it is cut in surgery?",
+   "The parathyroid glands are removed by accident. Which mineral in the blood falls?"
+  ]
+ },
+ "131": {
+  "ask": "What are the zones of the adrenal gland?",
+  "questions": [
+   "Where are the adrenal glands?",
+   "What is the difference between the cortex and the medulla?",
+   "What are the three zones of the cortex, from outside to inside?",
+   "What do the cells look like in each zone?",
+   "What does each zone make?",
+   "What are chromaffin cells, and what do they make?",
+   "What did the medulla develop from? What did the cortex develop from?",
+   "Why is the medulla like part of the nervous system?",
+   "A patient makes too much aldosterone. Which zone is the tumor in?"
+  ]
+ },
+ "132": {
+  "ask": "Where is endocrine tissue in the pancreas, the gonads and other organs?",
+  "questions": [
+   "Where are the pancreatic islets?",
+   "What are the main islet cells, and what does each one make?",
+   "Which cells in the testis make testosterone?",
+   "Which parts of the ovary make estrogen and progesterone?",
+   "Which hormone does each of these organs make: heart, kidney, skin, stomach, fat tissue, placenta?",
+   "Why are these called organs with endocrine tissue and not endocrine glands?",
+   "In type 1 diabetes, which cells are destroyed?",
+   "The kidneys fail and the patient becomes anemic. Which hormone is missing?"
+  ]
+ },
+ "133": {
+  "ask": "Where are the kidneys, and what covers them?",
+  "questions": [
+   "Where are the kidneys, and at which vertebral levels?",
+   "Are they retroperitoneal or intraperitoneal?",
+   "Which kidney is lower, and why?",
+   "What are the three layers around the kidney, from inside to outside?",
+   "What does each layer do?",
+   "What goes in and out at the hilum?",
+   "What is the renal sinus?",
+   "What sits on top of each kidney?",
+   "A very thin patient’s kidney drops when they stand. Which layer has been lost?"
+  ]
+ },
+ "134": {
+  "ask": "What are the regions inside the kidney?",
+  "questions": [
+   "What are the cortex and the medulla?",
+   "What are renal pyramids, and which way do they point?",
+   "What is a renal column?",
+   "What is a papilla?",
+   "What is a renal lobe?",
+   "What is the parenchyma?",
+   "What path does urine take from the papilla to the ureter?",
+   "How can you tell a minor calyx from a major calyx?",
+   "A large stone fills the renal pelvis and calyces. Which structures can no longer drain?"
+  ]
+ },
+ "135": {
+  "ask": "What are the parts of a nephron?",
+  "questions": [
+   "What is a nephron?",
+   "What are the two parts of the renal corpuscle?",
+   "What is the glomerulus?",
+   "What are the two layers of the glomerular capsule?",
+   "What are podocytes, and what are pedicels?",
+   "What are the parts of the renal tubule, in order?",
+   "What does the epithelium look like in the PCT, the thin limb, the DCT and the collecting duct?",
+   "How can you tell a PCT from a DCT on a slide?",
+   "Which parts are in the cortex, and which parts are in the medulla?",
+   "Is the collecting duct part of the nephron?"
+  ]
+ },
+ "136": {
+  "ask": "How are cortical and juxtamedullary nephrons different?",
+  "questions": [
+   "Where is the renal corpuscle of each one?",
+   "How far does the loop go in each one?",
+   "Which one is more common?",
+   "Which capillaries go with each one?",
+   "What are the vasa recta?",
+   "Which one lets the kidney make concentrated urine?",
+   "An animal that lives in the desert has very long loops. Which type of nephron does it have more of?"
+  ]
+ },
+ "137": {
+  "ask": "What are the juxtaglomerular apparatus and the filtration membrane?",
+  "questions": [
+   "Where is the juxtaglomerular apparatus?",
+   "What is the macula densa, and which tubule is it in?",
+   "What are JG cells, and which vessel wall are they in?",
+   "What do JG cells release?",
+   "What are the three layers of the filtration membrane, in order from blood to capsule?",
+   "What does each layer hold back?",
+   "What gets through easily?",
+   "Protein is in the urine. Which structure is damaged?",
+   "Red blood cells are in the urine, and the ureters and bladder are normal. Which layer could be broken?"
+  ]
+ },
+ "138": {
+  "ask": "What path does blood take through the kidney?",
+  "questions": [
+   "What are the vessels, in order, from the renal artery to the renal vein?",
+   "Which vessel runs between the pyramids?",
+   "Which vessel runs over the base of the pyramids?",
+   "Which vessel goes into the glomerulus, and which one leaves it?",
+   "What is unusual about a capillary bed between two arterioles?",
+   "Which two capillary beds does blood pass through?",
+   "Which arteries have no matching vein?",
+   "A clot blocks one interlobar artery. Which part of the kidney loses its blood supply?"
+  ]
+ },
+ "139": {
+  "ask": "What path does urine take, and how are the ureters, bladder and urethra built?",
+  "questions": [
+   "What is the path of urine from the collecting duct to the outside?",
+   "How long are the ureters, and what are the layers of the wall?",
+   "Where are the three narrow places where a stone gets stuck?",
+   "What epithelium lines the ureters and bladder, and why does it suit them?",
+   "What are the layers of the bladder wall?",
+   "What is the detrusor?",
+   "What is the trigone, and which three openings make its corners?",
+   "What are the internal and external urethral sphincters? Which one is voluntary?",
+   "How is the female urethra different from the male urethra?",
+   "What are the parts of the male urethra?",
+   "What keeps urine from going back up the ureters?"
+  ]
+ },
+ "140": {
+  "ask": "What are the common urinary disorders, and which structure does each one affect?",
+  "questions": [
+   "What is nephroptosis, and what can happen to the ureter?",
+   "Where do kidney stones form, and where do they get stuck?",
+   "Why does a kidney stone cause so much pain?",
+   "What is hydronephrosis?",
+   "What is cystitis? What is pyelonephritis?",
+   "Why are bladder infections more common in females?",
+   "What path does an infection take from the urethra to the kidney?",
+   "What is glomerulonephritis, and which part of the nephron does it affect?",
+   "What happens to the kidney in polycystic kidney disease?"
+  ]
+ },
+ "141": {
+  "ask": "How are the scrotum and testis built?",
+  "questions": [
+   "What is the scrotum, and why are the testes outside the body?",
+   "What do the dartos and cremaster muscles do? Which one is skeletal muscle?",
+   "What are the tunica vaginalis and the tunica albuginea?",
+   "What are the lobules of the testis, and what is in them?",
+   "What happens in the seminiferous tubules?",
+   "What do sustentacular (Sertoli) cells do?",
+   "Where are the interstitial (Leydig) cells, and what do they make?",
+   "What are the rete testis and the efferent ductules?",
+   "The testis twists on its cord. Which vessels are cut off, and why is it an emergency?"
+  ]
+ },
+ "142": {
+  "ask": "What path do sperm take, and what is in the spermatic cord?",
+  "questions": [
+   "What are the structures, in order, from the seminiferous tubules to the outside?",
+   "What are the head, body and tail of the epididymis, and what happens to sperm there?",
+   "Where does the ductus deferens go after it leaves the scrotum?",
+   "What is the ampulla of the ductus deferens?",
+   "Which two ducts join to make the ejaculatory duct?",
+   "Where does the ejaculatory duct open?",
+   "What are the three parts of the male urethra?",
+   "What is in the spermatic cord?",
+   "What is the inguinal canal, and why can a hernia happen there?",
+   "Which structure is cut in a vasectomy? Does the patient still make semen?"
+  ]
+ },
+ "143": {
+  "ask": "What are the parts of a sperm cell?",
+  "questions": [
+   "What are the parts of a sperm, from front to back?",
+   "What is in the head?",
+   "What is the acrosome, and what is it for?",
+   "What is in the neck?",
+   "What is packed into the middle piece, and why?",
+   "What are the principal piece and the end piece?",
+   "How is the tail built on the inside? (Think back to cilia and flagella.)",
+   "How many chromosomes does a sperm have?",
+   "A sperm has no acrosome. What can it not do?"
+  ]
+ },
+ "144": {
+  "ask": "What are the accessory glands and the parts of the penis?",
+  "questions": [
+   "Where are the seminal vesicles, and what do they add to semen?",
+   "Where is the prostate, and what runs through it?",
+   "Where are the bulbourethral glands, and what do they release?",
+   "Which gland adds the most fluid?",
+   "What are the root, body and glans of the penis?",
+   "What is the prepuce?",
+   "What are the three erectile columns, and which one holds the urethra?",
+   "What are the crura and the bulb?",
+   "What happens to the blood vessels during an erection?",
+   "Why can a doctor feel the prostate through the rectum?"
+  ]
+ },
+ "145": {
+  "ask": "What are the common male reproductive disorders, and which structure does each one affect?",
+  "questions": [
+   "What is cryptorchidism, and where can the testis stop on its way down?",
+   "What are the risks if the testis stays in the body?",
+   "What is benign prostatic hyperplasia, and why does it make it hard to urinate?",
+   "Which zone of the prostate grows in BPH, and in which zone does most cancer start?",
+   "What is testicular torsion?",
+   "What is a varicocele, and which vessels are swollen?",
+   "What is a hydrocele, and where is the fluid?",
+   "What is an inguinal hernia?",
+   "Why does testicular cancer spread to lymph nodes near the aorta first?"
+  ]
+ },
+ "146": {
+  "ask": "What are the parts of the ovary, and what are the stages of a follicle?",
+  "questions": [
+   "Where are the ovaries?",
+   "Which ligaments hold the ovary, and what does each one connect?",
+   "What are the germinal epithelium and the tunica albuginea?",
+   "What is in the cortex? What is in the medulla?",
+   "What are the follicle stages, in order?",
+   "What does each stage look like?",
+   "What is the antrum, and in which stage do you first see a large one?",
+   "What happens to the follicle at ovulation?",
+   "What is the corpus luteum, and what does it make?",
+   "What is the corpus albicans?",
+   "In PMOS (the new name for PCOS), what do you see around the edge of the ovary on ultrasound?"
+  ]
+ },
+ "147": {
+  "ask": "What are the parts of the uterine tube, and what path does the oocyte take?",
+  "questions": [
+   "What are the four regions of the uterine tube, from the ovary to the uterus?",
+   "What are the fimbriae, and which region are they part of?",
+   "Is the tube attached to the ovary?",
+   "Where does fertilization usually happen?",
+   "What epithelium lines the tube, and what moves the oocyte along?",
+   "What path does the oocyte take from the ovary to the uterus?",
+   "What is an ectopic pregnancy, and where does it usually happen?",
+   "Why can an infection in the uterine tube spread into the pelvic cavity?"
+  ]
+ },
+ "148": {
+  "ask": "What are the regions, ligaments and layers of the uterus?",
+  "questions": [
+   "Where is the uterus compared with the bladder and the rectum?",
+   "What are the fundus, body, isthmus and cervix?",
+   "What are the internal os and the external os?",
+   "What does each ligament do: broad, round, uterosacral and cardinal?",
+   "What are the three layers of the wall?",
+   "What are the two layers of the endometrium, and which one is shed?",
+   "Which arteries supply the uterus, and which ones supply the layer that is shed?",
+   "Which structure runs just under the uterine artery and can be injured in a hysterectomy?",
+   "What is endometriosis? What are fibroids, and which layer do they grow in?"
+  ]
+ },
+ "149": {
+  "ask": "What are the parts of the vagina and the vulva?",
+  "questions": [
+   "Where is the vagina compared with the urethra and the rectum?",
+   "What is the fornix?",
+   "What epithelium lines the vagina, and why does it suit it?",
+   "What are the vaginal rugae?",
+   "What is the hymen?",
+   "What are the structures of the vulva?",
+   "What are the labia majora and the labia minora?",
+   "What is the vestibule, and what opens into it?",
+   "What are the parts of the clitoris?",
+   "Where are the greater vestibular glands, and what do they do?",
+   "Put these in order from front to back: anus, vaginal opening, clitoris, urethral opening.",
+   "What is the perineum?"
+  ]
+ },
+ "150": {
+  "ask": "How is the mammary gland built?",
+  "questions": [
+   "Which muscle is behind the breast?",
+   "What are the lobes, lobules and alveoli?",
+   "Which cells make milk, and which cells squeeze it out?",
+   "What path does milk take from an alveolus to the nipple?",
+   "What are the nipple and the areola?",
+   "What are the suspensory ligaments?",
+   "What makes up most of the size of the breast when it is not making milk?",
+   "Where does most of the lymph from the breast drain?",
+   "Why can breast cancer make the skin dimple?",
+   "Why are the axillary nodes checked in breast cancer?"
+  ]
+ },
+ "151": {
+  "ask": "What are the four main parts of the brain?",
+  "questions": [
+   "What are the four main parts, and where is each one?",
+   "What is gray matter made of? What is white matter made of?",
+   "Where is the gray matter in the cerebrum? Where is the white matter?",
+   "What is gray matter deep inside the brain called?",
+   "Which part is the largest?",
+   "How is this arrangement different from the spinal cord?"
+  ]
+ },
+ "152": {
+  "ask": "How does the brain develop from the neural tube?",
+  "questions": [
+   "What is the neural tube, and which germ layer does it come from?",
+   "What are the three primary vesicles?",
+   "What are the five secondary vesicles, and which primary vesicle does each one come from?",
+   "What adult structures does each secondary vesicle become?",
+   "Which ventricle or space goes with each one?",
+   "What happens if the front end of the neural tube does not close? What if the back end does not close?",
+   "Which vitamin lowers the risk?"
+  ]
+ },
+ "153": {
+  "ask": "What are the lobes and landmarks on the surface of the brain?",
+  "questions": [
+   "What is a gyrus? What is a sulcus? What is a fissure?",
+   "What are the five lobes, and which one is hidden?",
+   "What does the longitudinal fissure separate?",
+   "What does the transverse fissure separate?",
+   "What does the central sulcus separate?",
+   "What does the lateral sulcus separate?",
+   "What does the parieto-occipital sulcus separate?",
+   "Which gyrus is just in front of the central sulcus, and which one is just behind it?",
+   "Why is the surface folded?"
+  ]
+ },
+ "154": {
+  "ask": "Which area of the cortex does which job?",
+  "questions": [
+   "Where is the primary motor cortex?",
+   "Where is the primary somatosensory cortex?",
+   "Where are the primary visual, auditory, gustatory and olfactory areas?",
+   "What is an association area?",
+   "Where is Broca’s area, and what is lost if it is damaged?",
+   "Where is Wernicke’s area, and what is lost if it is damaged?",
+   "What does the prefrontal cortex do?",
+   "Which body parts take up the most space on the motor cortex?",
+   "Which hemisphere usually holds the language areas?",
+   "A patient understands you but cannot get the words out. Which area is damaged?",
+   "A patient’s right hand is weak after a stroke. Which gyrus, and on which side?"
+  ]
+ },
+ "155": {
+  "ask": "What are the three kinds of white matter in the cerebrum?",
+  "questions": [
+   "What are the three kinds of fibers?",
+   "What does each kind connect?",
+   "What is the corpus callosum, and what are its parts?",
+   "What is the internal capsule, and what is on each side of it?",
+   "What kind of fibers are in the internal capsule?",
+   "What is the corona radiata?",
+   "Why does a small stroke in the internal capsule cause so much weakness?",
+   "The corpus callosum is cut. What can the two hemispheres no longer do?"
+  ]
+ },
+ "156": {
+  "ask": "What are the basal ganglia, and where is each part?",
+  "questions": [
+   "What are the caudate nucleus, the putamen and the globus pallidus, and where is each one?",
+   "Which two make up the striatum? Which two make up the lentiform nucleus?",
+   "Where are the substantia nigra and the subthalamic nucleus?",
+   "Why are these two grouped with the basal ganglia?",
+   "What do the basal ganglia help with?",
+   "What separates the lentiform nucleus from the thalamus?",
+   "In Parkinson disease, which cells are lost?",
+   "In Huntington disease, which nucleus shrinks first?"
+  ]
+ },
+ "157": {
+  "ask": "What are the parts of the diencephalon?",
+  "questions": [
+   "What are the three main parts of the diencephalon?",
+   "Which ventricle do they surround?",
+   "What does the thalamus do?",
+   "What is the massa intermedia?",
+   "Where is the hypothalamus, and what does it control?",
+   "What are the infundibulum and the mammillary bodies?",
+   "What is in the epithalamus, and what does the pineal gland make?",
+   "Which sense does not pass through the thalamus first?",
+   "A small stroke in one thalamus causes loss of feeling. On which side of the body?"
+  ]
+ },
+ "158": {
+  "ask": "What are the parts of the cerebellum?",
+  "questions": [
+   "Where is the cerebellum?",
+   "What are the hemispheres and the vermis?",
+   "What are folia?",
+   "What is the arbor vitae?",
+   "What are the deep nuclei?",
+   "What are the three cerebellar peduncles, and which part of the brainstem does each one join?",
+   "What does the cerebellum do for movement?",
+   "A patient’s right cerebellar hemisphere is damaged. Which side of the body is clumsy?",
+   "What kind of movement problem do you see when the vermis is damaged?"
+  ]
+ },
+ "159": {
+  "ask": "What are the parts of the limbic system?",
+  "questions": [
+   "What are the main limbic structures?",
+   "Where is the cingulate gyrus?",
+   "Where is the amygdala, and what is it for?",
+   "Where is the hippocampus, and what is it for?",
+   "What does the fornix connect?",
+   "Which structure do the limbic structures form a ring around?",
+   "Why can a smell bring back a memory?",
+   "Both hippocampi are damaged. What can the patient no longer do?"
+  ]
+ },
+ "160": {
+  "ask": "How does blood reach the brain?",
+  "questions": [
+   "Which two pairs of arteries bring blood to the brain?",
+   "Which arteries make up the anterior circulation?",
+   "Which arteries make up the posterior circulation?",
+   "What do the two vertebral arteries join to form?",
+   "Which arteries make up the circle of Willis?",
+   "Which part of the brain does the anterior cerebral artery supply? The middle? The posterior?",
+   "What do the anterior and posterior communicating arteries connect?",
+   "Which arteries supply the cerebellum?",
+   "Where is the most common place for a berry aneurysm?",
+   "A patient’s leg is weaker than the arm after a stroke. Which cerebral artery?",
+   "A patient’s face and arm are weak and they cannot speak. Which cerebral artery, and on which side?"
+  ]
+ },
+ "161": {
+  "ask": "What are the three parts of the brainstem?",
+  "questions": [
+   "What are the three parts, from top to bottom?",
+   "What is just above the brainstem? What is just below it?",
+   "Where does the brainstem become the spinal cord?",
+   "What passes through the brainstem?",
+   "Which part is connected to the cerebellum by the largest peduncles?",
+   "Why can a small injury here be so dangerous?"
+  ]
+ },
+ "162": {
+  "ask": "What are the structures of the midbrain?",
+  "questions": [
+   "What is the tectum?",
+   "What do the superior colliculi do? What do the inferior colliculi do?",
+   "What are the cerebral peduncles, and what runs in them?",
+   "Where is the substantia nigra, and why is it dark?",
+   "What is the red nucleus?",
+   "What is the cerebral aqueduct, and which ventricles does it connect?",
+   "Which cranial nerves leave the midbrain?",
+   "Cells in the substantia nigra die. Which disease is this, and what happens to movement?"
+  ]
+ },
+ "163": {
+  "ask": "What are the structures of the pons?",
+  "questions": [
+   "Where is the pons?",
+   "What are the pontine nuclei, and what do they connect?",
+   "What are the middle cerebellar peduncles?",
+   "Which ventricle is behind the pons?",
+   "Which cranial nerves are linked to the pons?",
+   "Which breathing centers are in the pons?",
+   "A stroke damages the front of the pons on both sides. The patient is awake but can move only the eyes. What is this called, and which tracts were cut?"
+  ]
+ },
+ "164": {
+  "ask": "What are the structures of the medulla oblongata?",
+  "questions": [
+   "What are the pyramids, and what runs in them?",
+   "What is the decussation of the pyramids?",
+   "What are the olives?",
+   "What are the three vital centers in the medulla?",
+   "Which cranial nerves leave the medulla?",
+   "Which hole in the skull does the medulla pass through?",
+   "Brain swelling pushes the medulla down through that hole. What can stop?",
+   "A stroke is above the decussation on the left. Which side of the body is weak?"
+  ]
+ },
+ "165": {
+  "ask": "Where in the brainstem are the cranial nerve nuclei?",
+  "questions": [
+   "Which cranial nerve nuclei are in the midbrain?",
+   "Which are in the pons?",
+   "Which are in the medulla?",
+   "Which nerve has part of its nucleus in the spinal cord?",
+   "Which two cranial nerves do not come from the brainstem?",
+   "Which nerve leaves from the back of the brainstem?",
+   "Which nerve has nuclei in more than one part of the brainstem?",
+   "A patient cannot close the right eye or smile on the right. Which nerve, and which part of the brainstem?"
+  ]
+ },
+ "166": {
+  "ask": "What is the reticular formation?",
+  "questions": [
+   "What is the reticular formation made of?",
+   "Where is it?",
+   "What is the reticular activating system, and which way does it send signals?",
+   "What does the descending part do?",
+   "Which senses can wake you up through this system? Which one usually cannot?",
+   "What happens if the reticular activating system is damaged on both sides?",
+   "Why do sedating drugs affect this system?"
+  ]
+ },
+ "167": {
+  "ask": "What covers the brain, and how does its blood drain?",
+  "questions": [
+   "What are the three meninges, from outside to inside?",
+   "What are the two layers of the cranial dura?",
+   "What is between those two layers in some places?",
+   "What are the falx cerebri, falx cerebelli and tentorium cerebelli, and what does each one separate?",
+   "Which meninx follows every fold of the brain?",
+   "What is in the subarachnoid space?",
+   "What path does blood take from the superior sagittal sinus to the internal jugular vein?",
+   "What is the confluence of sinuses?",
+   "Which vessel tears in an epidural hematoma? In a subdural hematoma?",
+   "Which space fills with blood when a brain aneurysm bursts?"
+  ]
+ },
+ "168": {
+  "ask": "What covers the spinal cord, and what is in each space?",
+  "questions": [
+   "What are the three spinal meninges?",
+   "How is the spinal dura different from the cranial dura?",
+   "What is in the epidural space?",
+   "What is the subdural space?",
+   "What is in the subarachnoid space?",
+   "What are the denticulate ligaments, and what do they do?",
+   "What is the filum terminale, and where does it attach?",
+   "Which space does an epidural injection go into?",
+   "Which space does a spinal block go into?"
+  ]
+ },
+ "169": {
+  "ask": "Where does the spinal cord end, and what does a lumbar puncture go through?",
+  "questions": [
+   "What is the conus medullaris, and at which vertebral level is it in an adult?",
+   "What is the cauda equina?",
+   "What is the lumbar cistern, and what is in it?",
+   "At which levels is a lumbar puncture done, and why there?",
+   "Which layers does the needle cross, in order, from the skin to the subarachnoid space?",
+   "What happens to the cauda equina when the needle goes in?",
+   "Where would you go in on a baby, and why is it different?",
+   "A patient loses bladder control and feeling in the saddle area. Which structure is being pressed on?"
+  ]
+ },
+ "170": {
+  "ask": "What are the ventricles, and how are they connected?",
+  "questions": [
+   "What are the four ventricles, and where is each one?",
+   "What connects the lateral ventricles to the third ventricle?",
+   "What connects the third ventricle to the fourth?",
+   "What are the three openings of the fourth ventricle?",
+   "Where does the central canal begin?",
+   "Which part of the brain surrounds the third ventricle?",
+   "What is in front of the fourth ventricle, and what is behind it?",
+   "Which cells line the ventricles?",
+   "The cerebral aqueduct is blocked. Which ventricles get bigger, and which one does not?"
+  ]
+ },
+ "171": {
+  "ask": "What path does CSF take?",
+  "questions": [
+   "Where is CSF made?",
+   "What is the choroid plexus made of?",
+   "What path does CSF take, in order, from the lateral ventricles to the blood?",
+   "Where does CSF leave the ventricles?",
+   "Where does it go back into the blood?",
+   "What does CSF do for the brain?",
+   "What is hydrocephalus?",
+   "Why does a baby’s head get bigger in hydrocephalus when an adult’s does not?",
+   "The arachnoid granulations are scarred after meningitis. What happens to the CSF?"
+  ]
+ },
+ "172": {
+  "ask": "What is the blood-brain barrier made of?",
+  "questions": [
+   "What are the three parts of the blood-brain barrier?",
+   "Which junction seals the endothelial cells?",
+   "What do the astrocyte end-feet do?",
+   "What gets through easily, and what does not?",
+   "Where in the brain is the barrier missing, and why?",
+   "Why are brain infections hard to treat with some antibiotics?"
+  ]
+ },
+ "173": {
+  "ask": "How is the nervous system organized?",
+  "questions": [
+   "What is in the CNS? What is in the PNS?",
+   "What is the difference between the sensory and the motor division?",
+   "What does the somatic motor division control?",
+   "What does the autonomic motor division control?",
+   "What are the two main parts of the autonomic division?",
+   "What is the enteric nervous system, and where is it?",
+   "Which division is voluntary?",
+   "Draw the whole system as one chart.",
+   "You step on a tack and pull your foot away. Which divisions were used?"
+  ]
+ },
+ "174": {
+  "ask": "What are the parts of a neuron, and which way does the signal travel?",
+  "questions": [
+   "What are the parts of a neuron?",
+   "What are Nissl bodies made of?",
+   "Which part receives signals?",
+   "What is the axon hillock, and what starts there?",
+   "What do the axon terminals do?",
+   "Which way does the signal travel, from start to finish?",
+   "Where are most of the organelles?",
+   "How does material move between the cell body and the axon terminals?",
+   "On a slide, how do you tell the axon from a dendrite?",
+   "An axon is cut. Which piece dies, and why?"
+  ]
+ },
+ "175": {
+  "ask": "What are the parts of a synapse, and what are the types?",
+  "questions": [
+   "What are the presynaptic and postsynaptic cells?",
+   "What is in the synaptic end bulb?",
+   "What is the synaptic cleft?",
+   "Where are the receptors?",
+   "What are the three types of synapses, named for where they contact the next cell?",
+   "Which type is the most common?",
+   "What is the difference between a chemical synapse and an electrical synapse?",
+   "In myasthenia gravis, the receptors are blocked. Which side of the synapse is affected?"
+  ]
+ },
+ "176": {
+  "ask": "How do you classify a neuron?",
+  "questions": [
+   "What are the three structural types, and how many processes does each one have?",
+   "Where would you find each structural type?",
+   "What are the three functional types, and which way does each one carry a signal?",
+   "Which structural type are most sensory neurons?",
+   "Which structural type are motor neurons?",
+   "Where are the interneurons?",
+   "A neuron has its cell body in a posterior root ganglion. What are its structural and functional types?"
+  ]
+ },
+ "177": {
+  "ask": "What are the six neuroglia, and what does each one do?",
+  "questions": [
+   "What are the four glia of the CNS?",
+   "What are the two glia of the PNS?",
+   "What does each one do?",
+   "Which one helps form the blood-brain barrier?",
+   "Which one lines the ventricles?",
+   "Which one cleans up damaged tissue?",
+   "Which two make myelin?",
+   "Why do most adult brain tumors come from glia and not from neurons?",
+   "In multiple sclerosis, which cell’s myelin is damaged?"
+  ]
+ },
+ "178": {
+  "ask": "What is myelin, and why does the PNS repair better than the CNS?",
+  "questions": [
+   "What is the myelin sheath made of?",
+   "What are the nodes of Ranvier?",
+   "What is the neurolemma, and which cell has it?",
+   "How does a Schwann cell wrap an axon? How does an oligodendrocyte do it?",
+   "How many axons can each of those cells wrap?",
+   "Why does the neurolemma matter for repair?",
+   "What are the steps of repair after a nerve in the arm is cut?",
+   "Why does the spinal cord not repair the same way?",
+   "What does myelin do to the color of nervous tissue?",
+   "In Guillain-Barré syndrome, the myelin of peripheral nerves is attacked. Which cell is affected?"
+  ]
+ },
+ "179": {
+  "ask": "What is the difference between a nucleus, a ganglion, a tract and a nerve?",
+  "questions": [
+   "What is a nucleus?",
+   "What is a ganglion?",
+   "What is a tract?",
+   "What is a nerve?",
+   "Which two are cell bodies, and which two are axons?",
+   "Which two are in the CNS, and which two are in the PNS?",
+   "Make a two-by-two table with all four.",
+   "Why is the name “basal ganglia” not quite right?"
+  ]
+ },
+ "180": {
+  "ask": "What are gray matter and white matter, and where is each one?",
+  "questions": [
+   "What is in gray matter?",
+   "What is in white matter, and what makes it white?",
+   "Where is the gray matter in the brain? In the spinal cord?",
+   "Where is the white matter in the brain? In the spinal cord?",
+   "What are the gray horns? What are the white columns?",
+   "Polio destroys cells in the anterior gray horn. What does the patient lose?"
+  ]
+ },
+ "181": {
+  "ask": "What are the five parts of a reflex arc?",
+  "questions": [
+   "What is a reflex?",
+   "What are the five parts, in order?",
+   "Where is the cell body of the sensory neuron?",
+   "Where is the integrating center?",
+   "Where is the cell body of the motor neuron?",
+   "What can the effector be?",
+   "Trace the signal in the knee-jerk reflex.",
+   "The posterior root is cut. Which part of the arc is lost?",
+   "The anterior root is cut. Which part of the arc is lost?"
+  ]
+ },
+ "182": {
+  "ask": "What are the types of reflexes?",
+  "questions": [
+   "What is the difference between a somatic and an autonomic reflex?",
+   "What is the difference between a monosynaptic and a polysynaptic reflex?",
+   "What is the difference between an innate and a learned reflex?",
+   "What is one example of each type?",
+   "What is the difference between a spinal and a cranial reflex?",
+   "Classify the knee-jerk reflex all three ways.",
+   "Classify the pupil’s reaction to light.",
+   "What does a missing knee-jerk reflex tell you?"
+  ]
+ },
+ "183": {
+  "ask": "How are neurons wired together, and how do pathways cross?",
+  "questions": [
+   "What is convergence?",
+   "What is divergence?",
+   "What is an ascending pathway, and what does it carry?",
+   "What is a descending pathway, and what does it carry?",
+   "What is decussation?",
+   "Where does the main motor pathway cross?",
+   "Where does the pathway for fine touch cross? Where does the pathway for pain cross?",
+   "The left half of the cord is cut. On which side does the patient lose movement? On which side does the patient lose pain?"
+  ]
+ },
+ "184": {
+  "ask": "What does the outside of the spinal cord look like?",
+  "questions": [
+   "Where does the spinal cord begin and end?",
+   "What are the cervical and lumbar enlargements, and why are they there?",
+   "What is the conus medullaris?",
+   "What is the cauda equina?",
+   "What is the filum terminale?",
+   "How do you tell the anterior median fissure from the posterior median sulcus?",
+   "Why is the cord shorter than the vertebral column?",
+   "How can you tell which side of a cord section is the front?",
+   "A patient cannot use the legs but has full use of the arms. Which levels could be injured?"
+  ]
+ },
+ "185": {
+  "ask": "How do the roots connect to the spinal cord?",
+  "questions": [
+   "What are rootlets?",
+   "What does the posterior root carry?",
+   "What does the anterior root carry?",
+   "What is the posterior root ganglion, and which cell bodies are in it?",
+   "Where do the two roots join?",
+   "Which opening does the spinal nerve leave through?",
+   "Is a spinal nerve sensory, motor or mixed?",
+   "A disc pushes into the intervertebral foramen. Why can the patient have both numbness and weakness?",
+   "Shingles follows one strip of skin. Where was the virus hiding?"
+  ]
+ },
+ "187": {
+  "ask": "What wraps a nerve?",
+  "questions": [
+   "What are the three connective tissue layers of a nerve, from inside to outside?",
+   "What does each layer wrap?",
+   "What is a fascicle?",
+   "What is inside a nerve besides axons?",
+   "Which layers of a muscle have a matching name?",
+   "Which layer does a surgeon stitch to repair a cut nerve?",
+   "In which type of injury is the axon cut but the wrappings are still in place, and why does it heal better?"
+  ]
+ },
+ "188": {
+  "ask": "What are the spinal nerves, and where do their branches go?",
+  "questions": [
+   "How many pairs of spinal nerves are there, and how many are in each region?",
+   "Why are there eight cervical nerves but only seven cervical vertebrae?",
+   "Where does the posterior ramus go?",
+   "Where does the anterior ramus go?",
+   "What does the meningeal branch supply?",
+   "What are the rami communicantes, and which system do they belong to?",
+   "What is the difference between a root and a ramus?",
+   "What is a dermatome?",
+   "Which dermatome is at the nipple? Which one is at the umbilicus?",
+   "Which anterior rami do not form a plexus?"
+  ]
+ },
+ "189": {
+  "ask": "How do you classify a sensory receptor?",
+  "questions": [
+   "What are the types of receptors by stimulus?",
+   "What are the types by location?",
+   "What are the types by structure?",
+   "What is the difference between a free nerve ending and an encapsulated ending?",
+   "Where is each of these, and what does it detect: tactile corpuscle, lamellar corpuscle, bulbous corpuscle, tactile disc?",
+   "Where is a muscle spindle, and what does it detect?",
+   "Where is a tendon organ, and what does it detect?",
+   "Which receptors tell you where your hand is with your eyes closed?",
+   "Classify a pain receptor in the skin all three ways."
+  ]
+ },
+ "190": {
+  "ask": "What are the twelve cranial nerves, and what does each one do?",
+  "questions": [
+   "What are the twelve cranial nerves, in order, with the Roman numerals?",
+   "Which ones are sensory only?",
+   "Which ones are mainly motor?",
+   "Which ones are mixed?",
+   "What is the main job of each one?",
+   "Which opening in the skull does each one use?",
+   "Which three nerves move the eye?",
+   "Which nerve feels the face, and what are its three branches?",
+   "Which nerve moves the muscles of facial expression?",
+   "Which nerve reaches the chest and abdomen?",
+   "Which four nerves carry parasympathetic fibers?",
+   "How would you test each nerve at the bedside?",
+   "A patient’s tongue points to the left when it comes out. Which nerve, and on which side?",
+   "A patient cannot shrug the right shoulder. Which nerve?"
+  ]
+ },
+ "191": {
+  "ask": "What are the nerve plexuses, and what does each one supply?",
+  "questions": [
+   "What is a plexus, and which rami form it?",
+   "What are the five plexuses, and which spinal nerves form each one?",
+   "What does each plexus supply?",
+   "What is the most important nerve of the cervical plexus?",
+   "What are the five main nerves of the brachial plexus?",
+   "What are the two main nerves of the lumbar plexus?",
+   "What is the largest nerve of the sacral plexus, and which two nerves does it split into?",
+   "Which nerve is injured in each of these: wrist drop, claw hand, foot drop?",
+   "Which nerve is pressed in carpal tunnel syndrome?",
+   "A patient cannot straighten the knee and has a numb front of the thigh. Which nerve, and which plexus?",
+   "A baby’s arm hangs at the side, turned in, after a hard birth. Which plexus, and which roots?"
+  ]
+ },
+ "192": {
+  "ask": "How is the autonomic pathway different from the somatic pathway?",
+  "questions": [
+   "What does each system control?",
+   "How many motor neurons are in each pathway?",
+   "What are the preganglionic neuron, the autonomic ganglion and the postganglionic neuron?",
+   "Where is the cell body of each neuron?",
+   "Which one is myelinated, and which one is not?",
+   "What are the effectors of each system?",
+   "Trace the path from the CNS to the smooth muscle of the gut.",
+   "Trace the path from the CNS to the biceps.",
+   "Which organ gets preganglionic fibers directly, with no postganglionic neuron?"
+  ]
+ },
+ "193": {
+  "ask": "How are the sympathetic and parasympathetic divisions different?",
+  "questions": [
+   "Which levels of the CNS does each division come from?",
+   "Why are they called thoracolumbar and craniosacral?",
+   "Which division has short preganglionic fibers, and which one has long ones?",
+   "What is the sympathetic trunk, and where is it?",
+   "What are the prevertebral ganglia, and what does each one supply?",
+   "What are terminal ganglia, and where are they?",
+   "What are the three choices a sympathetic fiber has when it reaches the trunk?",
+   "Which four cranial nerves are parasympathetic?",
+   "What do the pelvic splanchnic nerves supply?",
+   "What are the main autonomic plexuses in the thorax and abdomen?",
+   "What is the enteric nervous system, and what are its two plexuses?",
+   "What does each division do to the heart, the pupils, the lungs and the gut?",
+   "A patient has a small pupil, a drooping eyelid and no sweat on one side of the face. Which division is damaged?"
+  ]
+ }
+}

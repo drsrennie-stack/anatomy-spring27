@@ -1,0 +1,1353 @@
+{
+ "1": {
+  "topic": "Foundations",
+  "normal": "Draw the six levels of organization in order, smallest to largest. Label each one. Draw one body example at each level. Now use the stomach: draw one molecule, one cell and one tissue that belong to it.",
+  "problem": "Sickle cell disease",
+  "task": "In sickle cell disease, one molecule is built wrong. Name the molecule. Draw what changes at each of the six levels, starting at the chemical level. List the loss of function.",
+  "more": "Now do the same for these: Tay-Sachs disease, torn meniscus, heart attack, kidney failure."
+ },
+ "2": {
+  "topic": "Foundations",
+  "normal": "Draw a body in anatomical position. Label the feet, eyes, arms, palms and thumbs with how each one is placed. Draw a second body supine and a third body prone. Name why we need one fixed position.",
+  "problem": "Palms turned back",
+  "task": "The patient turns both palms to face back. Draw the right forearm before and after. Label the radius, the ulna and the thumb. Mark what crossed. There is a cut on the thumb side of the wrist. Name its directional term before and after.",
+  "more": "Now do the same for these: Patient supine, patient prone, patient facing you, arm raised overhead, patient upside down."
+ },
+ "3": {
+  "topic": "Foundations",
+  "normal": "Draw a body. Draw each plane through it: midsagittal, parasagittal, frontal, transverse and oblique. Label each one. Name the two parts it makes. Then draw a kidney cut in the frontal plane and one cut in the transverse plane.",
+  "problem": "A scan with no label",
+  "task": "A scan slice shows the front wall of the abdomen at the top, a vertebra near the bottom, and one kidney on each side. Nobody wrote the plane on it. Draw the slice. Draw the plane that made it on a whole body. Name what this slice cannot show you.",
+  "more": "Now name the plane for each of these slices: Both lungs top to bottom with the heart between them. Nose, spinal cord and navel in one slice. One lung only, ribs in front and behind. One kidney cut near its top and the other near its bottom. Heart in the middle, a lung on each side, sternum in front and vertebra behind."
+ },
+ "4": {
+  "topic": "Foundations",
+  "normal": "Draw a body in anatomical position. Draw one double-headed arrow for each pair of directional terms and label both ends. Put proximal and distal on a limb. Put superficial and deep on a cross section of the arm.",
+  "problem": "Nail in the thigh",
+  "task": "A nail goes into the front of the right thigh, halfway down, and stops at the femur. There is a bruise at the same spot on the left thigh. Draw both. Describe the nail with three pairs of terms. Name how the bruise relates to the nail. List the layers the nail went through and the loss of function.",
+  "more": "Now do the same for these: Cut on the front of the wrist, bruise beside the sternum, broken hip and sprained ankle on the same leg, stroke on the left side of the brain, pressure sore over the sacrum."
+ },
+ "5": {
+  "topic": "Foundations",
+  "normal": "Draw one body from the front and one from the back. Label every regional term from your notes. Use one color for axial and a second color for appendicular. Draw a line around the axial part.",
+  "problem": "Swelling in the popliteal region",
+  "task": "A patient has a swelling in the popliteal region. Mark it. Name the view you need to see it. Name axial or appendicular. Name the joint. List the loss of function.",
+  "more": "Now do the same for these: An injury in each of these: orbital, buccal, cervical, axillary, antecubital, carpal, pollex, lumbar, inguinal, patellar, sural, calcaneal, hallux."
+ },
+ "6": {
+  "topic": "Body cavities and regions",
+  "normal": "Draw a body from the side, cut down the middle. Shade the dorsal cavity one color and the ventral cavity another. Label every subdivision. Draw the diaphragm. Draw one organ in each cavity.",
+  "problem": "Stab wound through the diaphragm",
+  "task": "A knife enters low on the right side of the chest and angles down through the diaphragm. Draw the path. Shade every cavity it enters. Mark the wall it crosses. Name the organs in its way. List the loss of function.",
+  "more": "Now do the same for these: Bleeding inside each cavity: cranial, vertebral, pericardial, pleural, abdominal, pelvic."
+ },
+ "7": {
+  "topic": "Body cavities and regions",
+  "normal": "Draw the pleura around a lung. Label both layers, the space between them and the fluid in it. Name the purpose of the fluid. Now do the same for the heart and for the abdominal organs.",
+  "problem": "Air in the pleural cavity",
+  "task": "A knife goes between the ribs and lets air into the left pleural cavity. It does not touch the lung. Mark the layer it cut. Shade where the air is. Draw what happens to the lung. List the loss of function.",
+  "more": "Now do the same for these: Pleurisy, blood around the heart, pericarditis, ruptured appendix, fluid in the peritoneal cavity."
+ },
+ "8": {
+  "topic": "Body cavities and regions",
+  "normal": "Draw the chest from the side. Draw the mediastinum as a box. Label its borders. Divide it into superior, anterior, middle and posterior. Draw the main structures in each one.",
+  "problem": "Tumor of the thymus",
+  "task": "A tumor of the thymus grows in the anterior mediastinum and up into the superior mediastinum. Shade it. Mark the vein and the airway it presses on. Name what is behind it in the middle mediastinum. List the loss of function.",
+  "more": "Now do the same for these: Enlarged thyroid growing down, enlarged left atrium, swollen lymph nodes at the bronchi, aneurysm of the descending aorta, tumor of the esophagus."
+ },
+ "9": {
+  "topic": "Body cavities and regions",
+  "normal": "Draw the abdomen in cross section. Draw the peritoneum as one line. Draw one intraperitoneal organ and one retroperitoneal organ. Label the mesentery and the peritoneal cavity. Beside it, draw the stomach with the greater omentum, the lesser omentum and the transverse mesocolon. Write out SADPUCKER.",
+  "problem": "Hole in the stomach",
+  "task": "An ulcer makes a hole in the front wall of the stomach. Mark the hole. Shade where the contents go. Name intraperitoneal or retroperitoneal. List the loss of function. Then put a second hole in the back wall of the ascending colon and shade where that leak starts.",
+  "more": "Now do the same for these: The same injury in each organ: spleen, liver, small intestine, transverse colon, suprarenal glands, aorta, duodenum, pancreas, ureter, kidney, esophagus, rectum. Also a twisted mesentery."
+ },
+ "10": {
+  "topic": "Body cavities and regions",
+  "normal": "Draw two torsos. On the first, draw the four quadrants. On the second, draw the nine regions. Label every space. Name the planes that make each grid. Draw one organ in each space.",
+  "problem": "Appendicitis",
+  "task": "The appendix is inflamed. Mark it on both grids. Pain often starts around the umbilicus and then moves. Draw an arrow from where it starts to where it ends. The appendix ruptures. Name the cavity it spills into and what you would see.",
+  "more": "Now do the same for these organs: Gallbladder, liver, stomach, spleen, kidney, small intestine, sigmoid colon, urinary bladder."
+ },
+ "11": {
+  "topic": "Cell anatomy",
+  "normal": "Draw one large cell. Label the plasma membrane, cytoplasm and nucleus. Draw what each one contains. Shade the three regions three ways. Name the job of each one.",
+  "problem": "Torn plasma membrane",
+  "task": "The plasma membrane tears open and does not reseal. The nucleus is not damaged. Mark the tear. Draw what leaks out and what rushes in. Name what stays enclosed. List the loss of function.",
+  "more": "Now do the same for these: Nucleus lost, nuclear envelope torn, mitochondria in the cytoplasm fail, water floods in."
+ },
+ "12": {
+  "topic": "Cell anatomy",
+  "normal": "Draw the plasma membrane in section. Label the phospholipid heads and tails, cholesterol, an integral protein, a peripheral protein and a glycoprotein. Name the job of each. Above it, draw microvilli, a cilium and a flagellum. Name one place you find each.",
+  "problem": "Missing chloride channel",
+  "task": "In cystic fibrosis, the chloride channel is missing from cells that line the airway. Mark it. Name the type of membrane protein. Draw what can no longer cross. Draw what happens to the mucus and the cilia. List the loss of function.",
+  "more": "Now do the same for these: Phospholipid bilayer torn, cholesterol lost, receptor missing, peripheral protein missing, glycoprotein changed, microvilli flattened, cilia stop moving, flagellum does not move."
+ },
+ "13": {
+  "topic": "Cell anatomy",
+  "normal": "Draw a large nucleus. Label the nuclear envelope, nuclear pores, nucleolus, nucleoplasm, chromatin and one chromosome. Name the job of each. Draw an arrow in and an arrow out through a pore and label what moves.",
+  "problem": "Nuclear pores blocked",
+  "task": "Every nuclear pore is blocked. Mark them. Draw what is trapped inside. Draw what is stuck outside. List the loss of function.",
+  "more": "Now do the same for these: Nuclear envelope breaks, nucleolus fails, nucleoplasm lost, chromatin damaged, chromosomes separate unevenly."
+ },
+ "14": {
+  "topic": "Cell anatomy",
+  "normal": "Draw one large cell with every organelle. Label each one and name its job. Mark which ones have a membrane. Number the path of a secreted protein from rough ER to outside the cell.",
+  "problem": "Lysosome enzyme missing",
+  "task": "In Tay-Sachs disease, one lysosomal enzyme is missing. Mark the organelle. Draw what builds up in it. Name the cell type that fails. List the loss of function.",
+  "more": "Now do the same for the others: Failure of each one: ribosomes, rough ER, smooth ER, Golgi, vesicles, mitochondria, peroxisomes, centrosome, microfilaments, intermediate filaments, microtubules."
+ },
+ "15": {
+  "topic": "Tissues and histology",
+  "normal": "Draw an embryo as three stacked layers. Label ectoderm, mesoderm and endoderm. Draw arrows from each one to the tissues it becomes.",
+  "problem": "Neural tube does not close",
+  "task": "The neural tube does not close in the lower back of an embryo. Name the germ layer it comes from. Mark what it was going to become. Name the mesoderm structure that does not close over it. List the loss of function after birth.",
+  "more": "Now do the same for these: Skin glands and hair do not form, heart wall does not close, limb bones do not form, kidneys do not form, esophagus ends in a pouch, pancreas does not form."
+ },
+ "16": {
+  "topic": "Tissues and histology",
+  "normal": "Draw every epithelium as it looks on a slide. Label the layers, the cell shape, the nuclei, the free surface and the basement membrane. Add cilia, microvilli, goblet cells and keratin where they belong. Name one place you find each. Draw one gland.",
+  "problem": "Acid in the esophagus",
+  "task": "Years of stomach acid change the lining of the lower esophagus from stratified squamous to simple columnar with goblet cells. Draw before and after, side by side. Mark everything that changed. List the loss of function.",
+  "more": "Now do the same for these: Damage to each of the other epithelia: simple squamous, simple cuboidal, simple columnar, pseudostratified, keratinized stratified squamous, stratified cuboidal, stratified columnar, transitional. Also the basement membrane."
+ },
+ "17": {
+  "topic": "Tissues and histology",
+  "normal": "Draw two epithelial cells on a basement membrane. Label all five junctions. Name the protein in each one. Name the purpose of each one. Name one place in the body you find it.",
+  "problem": "Hemidesmosomes fail",
+  "task": "The hemidesmosomes in the skin fail. Mark where the skin comes apart. Name what you would see. List the loss of function.",
+  "more": "Now do the same for the other junctions: Tight junction, adherens junction, desmosome, gap junction."
+ },
+ "18": {
+  "topic": "Tissues and histology",
+  "normal": "Draw every connective tissue as it looks on a slide. In each one, show the cells, the fibers and the ground substance. Circle the one feature that tells you which tissue it is. Name one place you find each.",
+  "problem": "Torn calcaneal tendon",
+  "task": "The calcaneal (Achilles) tendon tears all the way through. Name the tissue. Draw it before and after. Mark the part that failed. Name why it heals slowly. List the loss of function.",
+  "more": "Now do the same for these: Damage to each of the others: areolar, adipose, reticular, dense irregular, elastic, hyaline cartilage, elastic cartilage, fibrocartilage, bone, blood. Also weak collagen."
+ },
+ "19": {
+  "topic": "Tissues and histology",
+  "normal": "Draw skeletal, cardiac and smooth muscle side by side as they look on a slide. Label the cell shape, the striations, the number of nuclei and where they sit. Label the intercalated discs. Name voluntary or involuntary. Name one place you find each.",
+  "problem": "Heart attack",
+  "task": "A blocked artery kills part of the wall of the left ventricle. Name the muscle tissue. Draw it before the heart attack. Draw it weeks later and name the tissue that replaced it. List the loss of function.",
+  "more": "Now do the same for these: Torn hamstring, nerve to a skeletal muscle cut, smooth muscle tightens in the airways, smooth muscle stops in the intestine, smooth muscle weak in the bladder wall, gap junctions fail in the heart."
+ },
+ "20": {
+  "topic": "Tissues and histology",
+  "normal": "Draw a multipolar neuron as it looks on a slide. Label the cell body, nucleus, nucleolus, dendrites, axon hillock, axon and axon terminals. Name the job of each part. Draw neuroglia around it. Draw an arrow for the direction the signal travels.",
+  "problem": "Axon cut in half",
+  "task": "The axon of a neuron that controls a hand muscle is cut halfway down. Mark the cut. Shade the part cut off from the cell body. Draw what happens to the signal. List the loss of function.",
+  "more": "Now do the same for these: Dendrites lost, cell body dies, axon hillock fails, axon terminals fail, myelin lost, neuroglia lost."
+ },
+ "21": {
+  "topic": "Tissues and histology",
+  "normal": "Draw the four body membranes in section: cutaneous, mucous, serous, synovial. Label the epithelium and the connective tissue in each. Name one place you find each. Name the purpose of each. Mark the one with no epithelium.",
+  "problem": "Inflamed synovial membrane",
+  "task": "In rheumatoid arthritis, the synovial membrane of the knee is inflamed. Draw the joint before and after. Mark the membrane. Draw what happens to the fluid and the cartilage. List the loss of function.",
+  "more": "Now do the same for these: Cutaneous membrane burned, mucous membrane of the stomach damaged, mucous membrane of the airway dried out, serous membrane inflamed, bite all the way through the cheek."
+ },
+ "22": {
+  "topic": "Integumentary",
+  "normal": "Draw the skin in section. Label the epidermis, dermis and hypodermis. Name the tissue in each one. Name the purpose of each one. Name where you find thick skin.",
+  "problem": "Full-thickness burn",
+  "task": "A patient has a full-thickness burn on the forearm. Mark every layer that is destroyed. List the structures lost with the dermis. List the loss of function. Name why it needs a graft.",
+  "more": "Now do the same for these: Superficial burn, partial-thickness burn, loss of sweat glands, loss of dermal blood vessels, loss of the hypodermis."
+ },
+ "23": {
+  "topic": "Integumentary",
+  "normal": "Draw the epidermis from the palm. Label the five strata, deep to superficial. Draw the four cell types where they live. Name the job of each stratum and each cell. Mark the stratum you only find in thick skin.",
+  "problem": "Melanocytes are gone",
+  "task": "In vitiligo, the melanocytes are gone from one patch of skin. Mark where they were. Name what still works in that patch. Draw what happens to the DNA in the cells above. List the loss of function.",
+  "more": "Now do the same for these: Loss or damage of each one: stratum basale, spinosum, granulosum, lucidum, corneum. Also tactile cells, dendritic cells, and keratinocytes that divide too fast."
+ },
+ "24": {
+  "topic": "Integumentary",
+  "normal": "Draw the dermis with the epidermis on top. Label the papillary layer and the reticular layer. Name the tissue in each. Draw the structures and receptors in each one. Name what each receptor senses.",
+  "problem": "Dermal papillae flatten",
+  "task": "In an older adult, the dermal papillae flatten. Draw the border between the epidermis and dermis before and after. Mark what is lost in the papillary layer. List the loss of function. Name what happens when tape is pulled off the skin.",
+  "more": "Now do the same for these: Loss or damage of each one: capillary loops, tactile corpuscles, free nerve endings, lamellated corpuscles, collagen, elastic fibers, reticular layer vessels."
+ },
+ "25": {
+  "topic": "Integumentary",
+  "normal": "Draw a hair in its follicle, a nail from above and from the side, and the five glands. Label every part. Name what each gland makes and how it releases it.",
+  "problem": "Blocked hair follicle",
+  "task": "A plug of sebum and dead cells blocks the opening of a hair follicle on the face. Mark the plug. Shade where the sebum collects. Draw a nearby eccrine gland and show if it is blocked. List the loss of function.",
+  "more": "Now do the same for these: Loss or damage of each one: arrector pili, hair matrix, melanocytes in the bulb, nail matrix, cuticle, eccrine glands, apocrine glands, sebaceous glands, ceruminous glands, mammary glands."
+ },
+ "26": {
+  "topic": "Bone histology",
+  "normal": "Draw hyaline cartilage, elastic cartilage and fibrocartilage as they look on a slide. Label the chondrocytes, lacunae, matrix and fibers in each. Label the perichondrium where there is one. Name one place you find each.",
+  "problem": "Worn articular cartilage",
+  "task": "The cartilage on the ends of the bones in a knee wears away. Name the type of cartilage. Draw the joint before and after. Mark what is lost. Name why it does not grow back. List the loss of function.",
+  "more": "Now do the same for these: Soft cartilage rings in the trachea, blood under the perichondrium of the ear, swollen epiglottis, torn disc, torn meniscus."
+ },
+ "27": {
+  "topic": "Bone histology",
+  "normal": "Draw one piece of cartilage growing two ways. On the left, appositional. On the right, interstitial. Label the cells that do the work. Mark where the new cartilage goes. Draw arrows for the direction it expands.",
+  "problem": "Achondroplasia",
+  "task": "In achondroplasia, chondrocytes in the growth plate do not divide enough. Name the type of growth that fails. Mark where. Draw a normal femur and an affected femur. List the loss of function.",
+  "more": "Now do the same for these: Perichondrium lost, growth plate closes early, chondrocytes die in adult articular cartilage."
+ },
+ "28": {
+  "topic": "Bone histology",
+  "normal": "Draw a rough skeleton. Draw one long, one short, one flat, one irregular and one sesamoid bone in place. Label each with its name and its shape. Name what makes it that shape.",
+  "problem": "Broken patella",
+  "task": "A patient falls on the knee and the patella breaks across. Name the shape class. Draw the tendon it sits in. Mark the break. Draw what the muscle does to the top half. List the loss of function.",
+  "more": "Now do the same for these: Broken femur, broken scaphoid, broken skull bone, crushed vertebra."
+ },
+ "29": {
+  "topic": "Bone histology",
+  "normal": "Draw a long bone cut down its length. Label the diaphysis, epiphyses, metaphyses, medullary cavity, articular cartilage, periosteum, endosteum, epiphyseal line and nutrient foramen. Shade compact and spongy bone two ways. Mark the red and yellow marrow.",
+  "problem": "Broken femoral shaft",
+  "task": "The femur breaks straight across the middle of the shaft. Mark the break. Name every layer it goes through, outside to inside. Name what leaks from the medullary cavity. List the loss of function.",
+  "more": "Now do the same for these: Damage to each part: articular cartilage, periosteum, metaphysis of a child, growth plate, red marrow, nutrient artery."
+ },
+ "30": {
+  "topic": "Bone histology",
+  "normal": "Draw one osteon in cross section. Label the central canal, lamellae, lacunae, osteocytes and canaliculi. Draw a perforating canal and interstitial lamellae. Beside it, draw spongy bone and label a trabecula and the marrow. Name where you find each kind of bone.",
+  "problem": "Osteoporosis",
+  "task": "An older adult has osteoporosis. Draw the spongy bone in a vertebra before and after. Mark what changed. Draw what happens to the vertebral body. List the loss of function.",
+  "more": "Now do the same for these: Vessels in the central canal blocked, canaliculi blocked, matrix not mineralized, collagen made wrong, red marrow lost."
+ },
+ "31": {
+  "topic": "Bone histology",
+  "normal": "Draw the osteogenic cell, osteoblast, osteocyte and osteoclast where each one sits in bone. Name the job of each. Draw arrows to show where each one comes from.",
+  "problem": "Osteoclasts do not work",
+  "task": "In osteopetrosis, the osteoclasts cannot break bone down. Mark the cell. Draw what happens to the medullary cavity. Draw what happens to the holes the nerves go through. List the loss of function.",
+  "more": "Now do the same for these: Osteoclasts too active, osteoblasts make weak matrix, osteogenic cells lost, osteocytes die."
+ },
+ "32": {
+  "topic": "Bone histology",
+  "normal": "Draw the two ways bone forms, side by side. Name the starting tissue and the bones each one makes. Then draw a growth plate. Label the five zones in order from epiphysis to diaphysis. Draw what the cells look like in each.",
+  "problem": "Break through the growth plate",
+  "task": "A child breaks the wrist. The break runs through the growth plate and out through a corner of the metaphysis (Salter-Harris type II). Mark the break. Name the zone that is weakest. Name why the plate looks like a gap on an X-ray. List the loss of function.",
+  "more": "Now do the same for these: Proliferation zone fails, calcification zone fails, skull suture closes early, clavicles do not form, growth plate closes early, too much growth hormone before the plate closes."
+ },
+ "33": {
+  "topic": "Axial skeleton, skull",
+  "normal": "Draw the skull from the side and from the front. Label the 8 cranial bones and the 14 facial bones. Use one color for cranial and a second for facial. Mark which ones are paired. Name the region each one forms.",
+  "problem": "Broken zygomatic bone",
+  "task": "A punch breaks the left zygomatic bone and pushes it in. Mark it. Name cranial or facial. Name the two spaces it borders. Draw what the face looks like. List the loss of function.",
+  "more": "Now do the same for these: Break in each of these: frontal, parietal, temporal, occipital, sphenoid, ethmoid, nasal, maxilla, palatine, mandible, lacrimal, vomer."
+ },
+ "34": {
+  "topic": "Axial skeleton, skull",
+  "normal": "Draw the sphenoid, ethmoid, temporal, occipital, maxilla and mandible, each one on its own. Label the key markings. Name what each marking does or what attaches to it.",
+  "problem": "Broken cribriform plate",
+  "task": "A blow to the front of the head breaks the cribriform plate. Mark it. Name the bone. Name what passes through it. Draw where the fluid around the brain leaks. List the loss of function.",
+  "more": "Now do the same for these: Damage to each marking: sella turcica, external acoustic meatus, mastoid process, mandibular fossa or condylar process, occipital condyles, alveolar process, palatine process, coronoid process."
+ },
+ "35": {
+  "topic": "Axial skeleton, skull",
+  "normal": "Draw an adult skull from the top and the side. Label the coronal, sagittal, lambdoid and squamous sutures and the pterion. Name the bones each one joins. Draw a newborn skull and label the four fontanelles. Name the purpose of the fontanelles.",
+  "problem": "Broken pterion",
+  "task": "A baseball hits the side of the head and breaks the pterion. Mark it. Name the four bones. Name the artery under it. Draw where the blood collects. List the loss of function.",
+  "more": "Now do the same for these: Sagittal suture closes early, coronal suture closes early on one side, lambdoid suture closes early on one side, anterior fontanelle sunken, anterior fontanelle bulging, anterior fontanelle stays open late."
+ },
+ "36": {
+  "topic": "Axial skeleton, skull",
+  "normal": "Draw the orbit from the front and label the seven bones. Draw the nasal septum from the side and label its two bones and its cartilage. Draw the hard palate from below and label its two bones. Draw a face and mark the four sinuses. Name what the sinuses do.",
+  "problem": "Broken orbital floor",
+  "task": "A ball hits the eye. The orbital floor breaks and drops. Mark it. Name the bone. Name the sinus under it. Draw the muscle caught in the break. List the loss of function.",
+  "more": "Now do the same for these: Bent nasal septum, cleft palate, blocked maxillary sinus, blocked frontal sinus, infected ethmoid sinus, infected sphenoid sinus, broken medial wall of the orbit."
+ },
+ "37": {
+  "topic": "Axial skeleton, skull",
+  "normal": "Draw the floor of the skull from above. Draw every foramen in the right bone. Label each one with the nerve or vessel that goes through it. Name what that nerve or vessel does.",
+  "problem": "Tumor in the jugular foramen",
+  "task": "A tumor fills the right jugular foramen. Mark it. Name the two bones around it. Name the three nerves and the vein inside. List the loss of function for each nerve.",
+  "more": "Now do the same for these: The same problem in each opening: cribriform foramina, optic canal, superior orbital fissure, foramen rotundum, foramen ovale, foramen spinosum, internal acoustic meatus, carotid canal, hypoglossal canal, foramen magnum, mental foramen."
+ },
+ "38": {
+  "topic": "Axial skeleton, spine",
+  "normal": "Draw the vertebral column from the side. Label the five regions with the number of vertebrae in each. Draw the four curvatures. Mark each one primary or secondary. Name when each secondary curve forms. Name the purpose of the curves.",
+  "problem": "Rounded upper back",
+  "task": "Several thoracic vertebrae collapse in front from osteoporosis. Mark them. Draw the column before and after. Name the curve that changed. List the loss of function.",
+  "more": "Now do the same for these: Lumbar curve exaggerated, column curves sideways, spinal cord crushed at the cervical, thoracic or upper lumbar level, sacral nerves injured, broken coccyx."
+ },
+ "39": {
+  "topic": "Axial skeleton, spine",
+  "normal": "Draw a vertebra from above. Label the body, pedicles, laminae, spinous process, transverse processes, articular processes and vertebral foramen. Draw two vertebrae from the side with the disc between them. Label the two parts of the disc and the intervertebral foramen. Name the job of each part.",
+  "problem": "Herniated disc",
+  "task": "The disc between L4 and L5 herniates backward and to the right. Mark the part that tears. Mark the part that pushes out. Name the nerve root it presses on. List the loss of function.",
+  "more": "Now do the same for these: Vertebral body crushed, vertebral foramen narrowed, intervertebral foramen narrowed, laminae do not join, crack between the articular processes, spinous process broken, disc dries out."
+ },
+ "40": {
+  "topic": "Axial skeleton, spine",
+  "normal": "Draw a cervical, a thoracic and a lumbar vertebra from above. Circle the feature that tells you which one it is. Draw the atlas and axis together and label the dens. Draw the sacrum and coccyx. Name the movement or job of each.",
+  "problem": "Broken dens",
+  "task": "In a car crash, the dens breaks at its base and slides back. Mark the break. Name the vertebra. Draw what is behind it. Name the movement that is lost. List the loss of function.",
+  "more": "Now do the same for these: Atlas broken, transverse foramen broken, thoracic vertebra broken, lumbar vertebra broken, sacrum broken, coccyx broken."
+ },
+ "41": {
+  "topic": "Axial skeleton, spine",
+  "normal": "Draw the thoracic cage from the front. Label the manubrium, sternal angle, body and xiphoid process. Number the ribs. Mark true, false and floating three ways. Draw one rib and label the head, neck, tubercle, angle and shaft. Name the purpose of the cage.",
+  "problem": "Ribs broken in two places",
+  "task": "Ribs 4, 5 and 6 on the right each break in two places. Mark the breaks. Shade the loose piece. Draw which way it moves when the patient breathes in. Name the organ under it. List the loss of function.",
+  "more": "Now do the same for these: Broken sternum, broken xiphoid process, broken rib 1, broken lower ribs on the left, broken lower ribs on the right, broken ribs 11 and 12, costal cartilage torn from a rib."
+ },
+ "42": {
+  "topic": "Appendicular, upper extremity",
+  "normal": "Draw the scapula from the back and label its markings. Draw the clavicle above it and label both ends. Draw the sternum and the joint where the clavicle meets it. Name what attaches to or fits each marking.",
+  "problem": "Broken clavicle",
+  "task": "A cyclist falls on the shoulder and breaks the clavicle in the middle. Mark the break. Draw which way each piece moves. Name the vessel and nerves under it. List the loss of function.",
+  "more": "Now do the same for these: Acromioclavicular joint torn, sternoclavicular joint pushed back, glenoid cavity broken, coracoid process broken, body of the scapula broken, muscle in the supraspinous fossa lost, muscle on the medial border lost."
+ },
+ "43": {
+  "topic": "Appendicular, upper extremity",
+  "normal": "Draw the humerus, radius and ulna in anatomical position. Label every marking from your notes. Mark which forearm bone is lateral. Circle the two markings that make the elbow hinge. Name what fits or attaches to each marking.",
+  "problem": "Broken humeral shaft",
+  "task": "The humerus breaks in the middle of the shaft. Mark the break. Name the nerve that runs in the groove there. Draw the hand when the arm is held out. List the loss of function.",
+  "more": "Now do the same for these: Damage at each of these: surgical neck, greater tubercle, lesser tubercle, deltoid tuberosity, medial epicondyle, olecranon, coronoid process, head of the radius, radial tuberosity, lower end of the radius."
+ },
+ "44": {
+  "topic": "Appendicular, upper extremity",
+  "normal": "Draw the hand from the palm side. Label the eight carpals in two rows. Number the metacarpals. Label the phalanges. Then draw the wrist in cross section and label the carpal tunnel, its floor, its roof and what goes through it.",
+  "problem": "Carpal tunnel syndrome",
+  "task": "The tendon sheaths in the carpal tunnel swell. Draw the tunnel before and after. Mark the structure that gets squeezed. Shade the part of the hand that goes numb. List the loss of function.",
+  "more": "Now do the same for these: Scaphoid broken, lunate pushed forward, hook of the hamate broken, trapezium joint worn, fifth metacarpal broken, flexor tendon cut in a finger."
+ },
+ "45": {
+  "topic": "Appendicular skeleton",
+  "normal": "Draw three groups: projections, depressions, openings. Draw a small example of every term in its group. Name one real marking for each.",
+  "problem": "Tuberosity pulled loose",
+  "task": "A teenager jumps and the patellar ligament pulls the tibial tuberosity off the tibia. Mark it. Name projection, depression or opening. Draw which way the piece moves. Name the muscle that pulled it. List the loss of function.",
+  "more": "Now do the same for these: Trochanter pulled off, head of the femur loses its blood supply, condyle broken, epicondyle inflamed, facet worn, sulcus too shallow, foramen narrowed, meatus blocked, sinus blocked."
+ },
+ "46": {
+  "topic": "Appendicular, lower extremity",
+  "normal": "Draw one hip bone from the side. Shade the ilium, ischium and pubis three ways. Label the acetabulum and every marking from your notes. Draw the female and male pelvis from the front and label the differences. Name the purpose of the pelvis.",
+  "problem": "Pelvis broken open",
+  "task": "In a motorcycle crash, the pubic symphysis tears apart and one sacroiliac joint opens. Mark both. Draw how the ring changes shape. Name the organ behind the pubis. List the loss of function.",
+  "more": "Now do the same for these: Damage at each of these: acetabulum, anterior superior iliac spine, iliac crest, ischial tuberosity, greater sciatic notch. Also a pelvic inlet that is too narrow for birth."
+ },
+ "47": {
+  "topic": "Appendicular, lower extremity",
+  "normal": "Draw the femur from the front and the back. Label every marking from your notes. Draw the patella in place and label the base and the apex. Name what fits or attaches to each marking.",
+  "problem": "Broken femoral neck",
+  "task": "An older adult falls and breaks the neck of the femur. Mark the break. Draw the vessels that run along the neck to the head. Draw how the leg lies. List the loss of function.",
+  "more": "Now do the same for these: Damage at each of these: greater trochanter, lesser trochanter, shaft, condyles, medial epicondyle, patellar surface, patella."
+ },
+ "48": {
+  "topic": "Appendicular, lower extremity",
+  "normal": "Draw the tibia and fibula in place, front view. Label every marking from your notes. Mark which bone carries the weight. Name what fits or attaches to each marking.",
+  "problem": "Broken neck of the fibula",
+  "task": "A car bumper hits the outside of the leg and breaks the fibula just below its head. Mark the break. Name the nerve that wraps around it. Draw the foot when the leg is lifted. List the loss of function.",
+  "more": "Now do the same for these: Damage at each of these: tibial condyles, tibial tuberosity, tibial shaft, medial malleolus, lateral malleolus, interosseous membrane."
+ },
+ "49": {
+  "topic": "Appendicular, lower extremity",
+  "normal": "Draw the foot from above. Label the seven tarsals. Number the metatarsals. Label the phalanges. Then draw the foot from the inside, the outside and across, and label the three arches. Name the purpose of the arches.",
+  "problem": "Fallen arch",
+  "task": "The tendon that holds up the medial arch tears, and the arch falls. Mark the arch. Name the bones in it. Draw the footprint before and after. List the loss of function.",
+  "more": "Now do the same for these: Talus broken, calcaneus broken, navicular stress fracture, joint between the cuneiforms and metatarsals torn, fifth metatarsal base pulled off, arch too high, joint at the base of the big toe inflamed."
+ },
+ "50": {
+  "topic": "Articulations and joints",
+  "normal": "Draw one fibrous, one cartilaginous and one synovial joint. Label what holds the bones together in each. Then sort them by movement: synarthrosis, amphiarthrosis, diarthrosis. Name one body example of each.",
+  "problem": "Joints of the spine fuse",
+  "task": "In ankylosing spondylitis, bone grows across the joints of the spine and pelvis. Mark an intervertebral joint. Name its class by structure and by function before the disease. Draw what is between the bones after. Name its new functional class. List the loss of function.",
+  "more": "Now do the same for these: Suture closes too early, tooth ligament destroyed, ankle syndesmosis torn, growth plate slips, pubic symphysis separates, shoulder dislocates."
+ },
+ "51": {
+  "topic": "Articulations and joints",
+  "normal": "Draw five joints in section: suture, syndesmosis, gomphosis, synchondrosis, symphysis. Label what is between the bones. Name one body example of each. Name how much each one moves.",
+  "problem": "High ankle sprain",
+  "task": "A football player plants the foot and the leg twists. The ligaments between the tibia and fibula tear just above the ankle. Mark them. Name the joint type. Draw what happens to the two bones when the player stands. List the loss of function.",
+  "more": "Now do the same for these: Problem in each of these: suture, gomphosis, synchondrosis, intervertebral disc, pubic symphysis, interosseous membrane of the forearm."
+ },
+ "52": {
+  "topic": "Articulations and joints",
+  "normal": "Draw a synovial joint cut through the middle. Label the articular cartilage, joint cavity, synovial fluid, synovial membrane, fibrous capsule and ligament. Add a meniscus, a bursa and a tendon sheath. Draw the nerve and blood supply. Name the job of each part.",
+  "problem": "Infected joint",
+  "task": "Bacteria get into the knee joint. Mark the space they are in. Draw what happens to the fluid. Draw what happens to the articular cartilage. Name why the joint hurts when the cartilage has no nerves. List the loss of function.",
+  "more": "Now do the same for these: Damage to each part: articular cartilage, synovial membrane, capsule, ligament, meniscus, labrum, bursa, tendon sheath, nerves. Also crystals in the fluid."
+ },
+ "53": {
+  "topic": "Articulations and joints",
+  "normal": "Draw a stick figure for every movement, before and after, with an arrow. Label each one. Group them: gliding, angular, rotational, special. Name one joint for each.",
+  "problem": "Foot drop",
+  "task": "A patient cannot lift the front of the right foot. Name the movement that is lost. Name the joint. Draw a normal step and this patient's step. Name one other movement of the foot this nerve injury usually affects. List the loss of function.",
+  "more": "Now do the same for these: Loss of each movement: shoulder abduction, elbow extension, wrist extension, forearm supination, thumb opposition, scapula protraction, hip flexion, hip abduction, knee extension, plantar flexion, jaw elevation, neck rotation."
+ },
+ "54": {
+  "topic": "Articulations and joints",
+  "normal": "Draw the bone ends of the six synovial joint types. Label each type. Draw arrows for the ways it moves. Name the number of axes. Name one place you find each.",
+  "problem": "Worn saddle joint",
+  "task": "The saddle joint at the base of the thumb wears out. Mark it. Name the two bones. Draw the joint surface before and after. Name the movements that are lost. List the loss of function.",
+  "more": "Now do the same for these: Problem in each of the others: plane, hinge, pivot at the neck, pivot at the elbow, condylar, ball-and-socket."
+ },
+ "55": {
+  "topic": "Articulations and joints",
+  "normal": "Draw the shoulder joint from the front and the knee joint from the front with the patella removed. Label the bones, ligaments and cartilage in each. Label the four rotator cuff muscles. Name what each structure stops or does.",
+  "problem": "Torn ACL",
+  "task": "A soccer player lands, twists and tears the ACL. Mark it. Draw which way the tibia slides. Name the test direction that shows it. List the other two structures that are often hurt too. List the loss of function.",
+  "more": "Now do the same for these: Damage to each of these: PCL, medial collateral ligament, lateral collateral ligament, menisci, supraspinatus, infraspinatus and teres minor, subscapularis, glenoid labrum. Also shoulder dislocated forward."
+ },
+ "56": {
+  "topic": "The heart",
+  "normal": "Draw a wedge of the heart wall with its coverings. Label every layer from the outside in. Mark the space that holds fluid. Then draw the inside of the right atrium and right ventricle. Label the auricle, pectinate muscles, fossa ovalis and trabeculae carneae.",
+  "problem": "Cardiac tamponade",
+  "task": "A stab wound bleeds into the pericardial cavity. Shade where the blood collects. Name the layer that will not stretch. Draw what happens to the chambers. List the loss of function.",
+  "more": "Now do the same for these: Pericardium inflamed, myocardium inflamed, endocardium infected, myocardium dies, clot in the left auricle, foramen ovale stays open."
+ },
+ "57": {
+  "topic": "The heart",
+  "normal": "Draw the heart cut from the front so all four chambers show. Label the chambers and both septa. Draw the ventricle walls at their true thickness. Name what each chamber receives and where it sends it.",
+  "problem": "Hole between the ventricles",
+  "task": "A baby is born with a large hole in the interventricular septum. Mark the hole. Draw an arrow for the way blood crosses. Name why it goes that way. Draw what happens to the lungs. List the loss of function.",
+  "more": "Now do the same for these: Hole between the atria, right atrium enlarged, right ventricle fails, left atrium enlarged, left ventricle fails, left ventricle wall too thick."
+ },
+ "58": {
+  "topic": "The heart",
+  "normal": "Draw the heart from above with the atria removed so all four valves show. Label each valve. Draw the right number of cusps. Beside each one, name what it separates and where it stops backflow.",
+  "problem": "Narrow aortic valve",
+  "task": "An older adult has a stiff aortic valve that does not open all the way. Mark the valve. Draw the opening before and after. Name the chamber that has to push harder. Draw what happens to its wall. List the loss of function.",
+  "more": "Now do the same for these: Aortic valve leaks, mitral valve narrow, mitral valve leaks, tricuspid valve leaks, pulmonary valve narrow."
+ },
+ "59": {
+  "topic": "The heart",
+  "normal": "Draw an opened left ventricle. Draw the mitral valve, the chordae tendineae and the papillary muscles. Label the tissue of each. Name what each one does when the ventricle contracts.",
+  "problem": "Papillary muscle tears",
+  "task": "A few days after a heart attack, a papillary muscle in the left ventricle tears. Mark it. Draw what the cusp does when the ventricle contracts. Draw where the blood goes. List the loss of function.",
+  "more": "Now do the same for these: One cord snaps, cords too long, cords thick and short, papillary muscle weak but not torn, same tear on the right side."
+ },
+ "60": {
+  "topic": "The heart",
+  "normal": "Draw cardiac muscle as it looks on a slide. Label one cardiomyocyte, a nucleus, the striations and an intercalated disc. Zoom in on the disc. Label the desmosomes and gap junctions. Name the job of each.",
+  "problem": "Weak desmosomes",
+  "task": "In arrhythmogenic cardiomyopathy, the desmosomes are built wrong. Mark them. Draw what happens to two cells when the heart contracts hard. Draw what fills the space. List the loss of function.",
+  "more": "Now do the same for these: Gap junctions do not work, cells lose blood supply, contractile proteins made wrong, cells replaced by scar."
+ },
+ "61": {
+  "topic": "The heart",
+  "normal": "Draw the heart with its great vessels. Number each step as one drop of blood goes from the venae cavae to the aorta. Name every chamber and valve. Color oxygen-poor and oxygen-rich blood two ways.",
+  "problem": "Left ventricle fails",
+  "task": "The left ventricle is too weak to empty. Mark it on your pathway. Draw arrows going backward to show where blood backs up. Name the first organ that fills with fluid. List the loss of function.",
+  "more": "Now do the same for these: Block or failure at each of these: tricuspid valve, right ventricle, pulmonary arteries, mitral valve, aortic valve."
+ },
+ "62": {
+  "topic": "The heart",
+  "normal": "Draw the heart from the front with its great vessels. Label each one and the three branches of the aortic arch. Mark each vessel pulmonary or systemic. Name what each branch supplies.",
+  "problem": "Narrow aorta",
+  "task": "A child is born with a narrow spot in the aorta just past the left subclavian artery. Mark it. Name the vessels before it and after it. Mark high pressure and low pressure. List the loss of function.",
+  "more": "Now do the same for these: Problem in each of these: superior vena cava, inferior vena cava, pulmonary artery, pulmonary vein, ascending aorta, brachiocephalic trunk, left common carotid, left subclavian."
+ },
+ "63": {
+  "topic": "The heart",
+  "normal": "Draw the heart from the front and the back. Draw the coronary arteries in one color and the cardiac veins in another. Label each one. Name the part of the heart each artery feeds. Mark where the coronary sinus empties.",
+  "problem": "LAD blocked",
+  "task": "A clot blocks the anterior interventricular artery (LAD) near its start. Mark it. Shade the heart muscle it feeds. Name the chamber hurt the most. List the loss of function.",
+  "more": "Now do the same for these: Block in each of these: right coronary, posterior interventricular, circumflex, left coronary before it splits. Also coronary sinus blocked."
+ },
+ "64": {
+  "topic": "The heart",
+  "normal": "Draw the heart cut from the front. Place and label each part of the conduction system. Number the order of the signal. Name the job of each part.",
+  "problem": "AV node stops conducting",
+  "task": "No signals get through the AV node. Mark it. Draw how far the signal gets. Name what the atria do. Name what the ventricles do. List the loss of function.",
+  "more": "Now do the same for these: SA node fails, atria fire at random, right bundle branch blocked, left bundle branch blocked, extra pathway from atria to ventricles, ventricles fire at random."
+ },
+ "65": {
+  "topic": "The heart",
+  "normal": "Draw the heart with the cardiac plexus at its base. Draw the parasympathetic supply in one color and the sympathetic supply in another. Label where each one starts and what it reaches. Name what each one does to heart rate.",
+  "problem": "Heart transplant",
+  "task": "In a heart transplant, every nerve to the heart is cut. Mark the cuts. Draw what still makes the heart beat. Name what happens to the resting heart rate and why. List the loss of function.",
+  "more": "Now do the same for these: Vagus nerve cut, vagus too active, sympathetic supply lost in a high spinal cord injury, sympathetic too active."
+ },
+ "66": {
+  "topic": "Blood vessels",
+  "normal": "Draw an artery cut across. Label the three tunics, the two elastic laminae, the vasa vasorum and the lumen. Name the tissue of each tunic. Beside it, draw a capillary and label the one layer it has. Name why it has only one.",
+  "problem": "Aortic dissection",
+  "task": "The tunica intima of the aorta tears. Blood pushes into the wall. Mark the tear. Shade where the blood goes. Draw what happens to the true lumen. List the loss of function.",
+  "more": "Now do the same for these: Endothelium damaged, elastic fibers weak, smooth muscle too tight, collagen made wrong, vasa vasorum blocked, capillary basement membrane thick."
+ },
+ "67": {
+  "topic": "Blood vessels",
+  "normal": "Draw five vessels cut across in the order blood reaches them. Draw each wall at its true thickness. Label the tunics in each. Draw the direction of flow. Name the job of each vessel.",
+  "problem": "All the arterioles widen",
+  "task": "In septic shock, arterioles all over the body widen. Mark the vessel type. Draw one before and after. Draw what happens to the pressure in the arteries. List the loss of function.",
+  "more": "Now do the same for these: Artery blocked, artery cut, arterioles too narrow, capillaries leak, venules inflamed, vein blocked, vein cut."
+ },
+ "68": {
+  "topic": "Blood vessels",
+  "normal": "Draw an elastic artery and a muscular artery. Draw the three kinds of capillary. Draw a vein with a valve and skeletal muscle on both sides. Name one place you find each. Name what makes each one different.",
+  "problem": "Failed venous valves",
+  "task": "The valves in the great saphenous vein stop closing. Mark them. Draw which way the blood goes when the person stands. Draw what happens to the vein. List the loss of function.",
+  "more": "Now do the same for these: Aorta stiffens, muscular artery blocked, brain capillaries leak, kidney capillaries leak protein, liver sinusoids lose their pores, calf muscles do not move."
+ },
+ "69": {
+  "topic": "Blood vessels",
+  "normal": "Draw the pulmonary circuit and the systemic circuit as two loops. Add the hepatic portal system. Label the two capillary beds. Beside it, draw an arterial anastomosis. Name what each arrangement is for.",
+  "problem": "Portal vein pressure too high",
+  "task": "The liver is scarred, and blood cannot get through it. Mark the liver. Draw where the blood backs up. Draw the other ways it goes to get back to the heart. List the loss of function.",
+  "more": "Now do the same for these: Pulmonary circuit pressure too high, systemic circuit pressure too high, pituitary portal vessels cut, end artery blocked, palmar arch missing its second supply."
+ },
+ "70": {
+  "topic": "Blood vessels",
+  "normal": "Draw a healthy artery and the same artery with atherosclerosis. Label the endothelium, the plaque, the fibrous cap and the narrowed lumen. Number the steps that got it there. Name the layer where plaque builds up.",
+  "problem": "Plaque breaks open",
+  "task": "A plaque in the left internal carotid artery breaks open. Draw what forms on it. Draw where a piece can travel. Name the side of the body that is affected. List the loss of function.",
+  "more": "Now do the same for these: Aneurysm, peripheral artery disease, artery blocked by a clot from the heart, vasculitis, deep vein thrombosis, varicose veins, superficial vein inflamed."
+ },
+ "71": {
+  "topic": "Blood vessels",
+  "normal": "Draw the fetal heart, liver and umbilical vessels. Label the umbilical vein, two umbilical arteries and the three shunts. Draw arrows for the way blood goes. Name what each shunt skips. Name what each one becomes in the adult.",
+  "problem": "Ductus arteriosus stays open",
+  "task": "A premature baby is born, and the ductus arteriosus does not close. Mark it. Draw the way blood goes through it now. Name why it changed direction. List the loss of function.",
+  "more": "Now do the same for these: Foramen ovale stays open, foramen ovale closes too early, ductus venosus stays open, ductus arteriosus closes before birth, umbilical vein squeezed, only one umbilical artery."
+ },
+ "72": {
+  "topic": "Muscle structure",
+  "normal": "Draw a skeletal muscle cut across. Label the epimysium, perimysium and endomysium and what each one wraps. Draw the end of the muscle. Show how the three join to make the tendon. Attach it to bone.",
+  "problem": "Biceps tendon torn",
+  "task": "The long head of the biceps tears off at the shoulder. Mark the tear. Draw what the muscle does. Name why the muscle still contracts. List the loss of function.",
+  "more": "Now do the same for these: Bleeding inside the epimysium, perimysium torn, endomysium replaced by scar, deep fascia too tight, Achilles tendon torn."
+ },
+ "73": {
+  "topic": "Muscle structure",
+  "normal": "Draw five zoomed pictures in order: whole muscle, fascicle, muscle fiber, myofibril, myofilaments. Label each one. Name what wraps it. Name what it is made of.",
+  "problem": "Muscle shrinks in a cast",
+  "task": "A leg is in a cast for six weeks. Name what gets smaller and what stays about the same at each level. Draw one muscle fiber before and after. List the loss of function.",
+  "more": "Now do the same for these: Damage at each level: whole muscle, fascicle, fiber, myofibril, myofilament."
+ },
+ "74": {
+  "topic": "Muscle structure",
+  "normal": "Draw one skeletal muscle fiber with a piece cut out. Label the sarcolemma, sarcoplasm, myonuclei, myofibrils, sarcoplasmic reticulum, terminal cisternae and T tubules. Zoom in on one triad. Name the job of each part.",
+  "problem": "Calcium will not stop leaking out",
+  "task": "A patient has malignant hyperthermia. A drug used to put them to sleep makes the sarcoplasmic reticulum dump its calcium. Mark where it leaks. Draw what the myofibrils do. Name what the cell runs out of. List the loss of function.",
+  "more": "Now do the same for these: Sarcolemma tears, T tubules do not carry the signal, mitochondria fail, glycogen cannot be used, nucleus gives a wrong instruction."
+ },
+ "75": {
+  "topic": "Muscle structure",
+  "normal": "Draw one sarcomere from Z disc to Z disc. Label the Z discs, M line, A band, I band, H zone and zone of overlap. Name the filaments in each. Draw it again, contracted. Mark what gets narrower.",
+  "problem": "Muscle stretched too far",
+  "task": "A sarcomere is stretched until the thick and thin filaments barely overlap. Draw it next to a normal one. Mark which bands got wider. Name why it makes less force. List the loss of function.",
+  "more": "Now do the same for these: Sarcomere too short, Z disc broken, thick filaments lost, sarcomeres lost end to end, no ATP."
+ },
+ "76": {
+  "topic": "Muscle structure",
+  "normal": "Draw half a sarcomere up close. Label myosin, actin, titin, nebulin, alpha-actinin and myomesin where each one sits. Draw the edge of the fiber and add dystrophin. Name the job of each.",
+  "problem": "No dystrophin",
+  "task": "A boy with Duchenne muscular dystrophy makes no dystrophin. Mark where it should be. Draw what happens to the sarcolemma when the fiber contracts. Draw the muscle years later. List the loss of function.",
+  "more": "Now do the same for these: Problem with each of these: myosin, actin, titin, nebulin, alpha-actinin, myomesin."
+ },
+ "77": {
+  "topic": "Muscle structure",
+  "normal": "Draw skeletal, cardiac and smooth muscle side by side. Label the nuclei, striations and any intercalated discs. Name where each one is found. Name voluntary or involuntary.",
+  "problem": "Myasthenia gravis",
+  "task": "In myasthenia gravis, antibodies block the receptors where nerves signal skeletal muscle. Mark which of the three tissues is affected. Name why the other two are spared. Draw the face at the end of the day. List the loss of function.",
+  "more": "Now do the same for these: Duchenne muscular dystrophy, heart attack, asthma, bowel stops moving after surgery, motor nerve cut, uterus does not contract after birth."
+ },
+ "78": {
+  "topic": "Fascicle arrangement",
+  "normal": "Draw one small muscle for each pattern: parallel, fusiform, circular, convergent, unipennate, bipennate, multipennate. Draw the fascicles as lines. Name one muscle for each. Mark which ones favor power and which favor range.",
+  "problem": "Rectus femoris torn",
+  "task": "A sprinter tears the rectus femoris in the front of the thigh. Draw its fascicle pattern. Mark the tear. Name power or range. Name the two joints it crosses. List the loss of function.",
+  "more": "Now do the same for these: Damage to a muscle of each pattern: sartorius, biceps brachii, orbicularis oris, orbicularis oculi, pectoralis major, extensor digitorum longus, deltoid."
+ },
+ "79": {
+  "topic": "Fascicle arrangement",
+  "normal": "Draw an arm bending at the elbow. Label the agonist, antagonist, a synergist and a fixator. Draw which way each one pulls. Then write four muscle names and break each one into its parts. Name what each part tells you.",
+  "problem": "Triceps does not work",
+  "task": "A nerve injury high in the arm stops the triceps. Name its role when the elbow straightens. Name its role when the elbow bends. Draw what the arm can still do. Name what can straighten the elbow without it. List the loss of function.",
+  "more": "Now do the same for these: One role lost at a time: agonist weak, antagonist too tight, antagonist lost, synergist lost, fixator lost."
+ },
+ "80": {
+  "topic": "Fascicle arrangement",
+  "normal": "Draw a first, second and third class lever as seesaws. Label the fulcrum, effort and load. Beside each one, draw the body example. Name the joint, the muscle and the load. Name what each class is good for.",
+  "problem": "Achilles tendon torn",
+  "task": "A person jumps, hears a pop and cannot stand on the toes. Draw the lever. Name the class. Mark the part that is lost: fulcrum, effort or load. List the loss of function.",
+  "more": "Now do the same for these: Neck extensors weak, triceps torn, biceps torn, quadriceps weak, elbow joint worn, load moved farther from the elbow."
+ },
+ "81": {
+  "topic": "Blood",
+  "normal": "Draw a tube of blood after it is spun. Label the plasma, buffy coat and red blood cells with the percent of each. Label what is in plasma. Name the three plasma proteins and the job of each. Name why blood is a connective tissue.",
+  "problem": "Albumin too low",
+  "task": "A patient with liver disease does not make enough albumin. Mark the layer of the tube. Draw a capillary and show which way the water goes. Draw the ankles and abdomen. List the loss of function.",
+  "more": "Now do the same for these: Globulins low, fibrinogen low, plasma lost in a burn, hematocrit low, hematocrit high, buffy coat too thick."
+ },
+ "82": {
+  "topic": "Blood",
+  "normal": "Draw a blood smear. Draw and label a red blood cell, platelets and the five white blood cells. Draw the nucleus and granules of each. Group them as granulocytes and agranulocytes. Name the job of each.",
+  "problem": "No neutrophils",
+  "task": "Chemotherapy wipes out a patient's neutrophils. Mark the cell on your smear. Name its group. Draw a cut in the skin with bacteria in it. Show what does not happen. List the loss of function.",
+  "more": "Now do the same for these: Problem with each of these: red blood cells, platelets, eosinophils, basophils, lymphocytes, monocytes."
+ },
+ "83": {
+  "topic": "Blood",
+  "normal": "Draw red bone marrow in a hip bone. Draw the family tree of blood cells. Start with the hemocytoblast. Label the myeloid line and the lymphoid line. Draw a megakaryocyte making platelets. Name where this happens in adults.",
+  "problem": "Bone marrow stops working",
+  "task": "In aplastic anemia, the stem cells in the marrow are destroyed. Mark the cell. Draw what fills the marrow instead. Cross out every cell that is not made. List the loss of function.",
+  "more": "Now do the same for these: Problem at each of these: kidney hormone lost, vitamin B12 lost, megakaryocytes lost, myeloid line grows out of control, lymphoid line grows out of control, T cells cannot mature."
+ },
+ "84": {
+  "topic": "Blood",
+  "normal": "Draw a normal blood smear in the center. Around it, draw a smear for anemia, sickle cell disease, polycythemia, leukemia, leukopenia and thrombocytopenia. Circle the part that is wrong in each. Add hemophilia and name the part you cannot see.",
+  "problem": "Hemophilia",
+  "task": "A boy with hemophilia A bumps his knee. Name what is missing and where in the blood it belongs. Draw the knee joint and shade where the blood collects. Name why platelets are not enough. List the loss of function.",
+  "more": "Now do the same for these: Iron deficiency anemia, sickle cell disease, polycythemia, leukemia, leukopenia, thrombocytopenia."
+ },
+ "85": {
+  "topic": "Lab: upper extremity muscles",
+  "normal": "Draw the chest and arm from the front. Draw and label all seven muscles. Show what lies under the pectoralis major. Draw an arrow for the way each one pulls. Name its action.",
+  "problem": "Pectoralis major torn",
+  "task": "A weight lifter tears the pectoralis major off the humerus during a bench press. Mark the tear. Draw what the muscle does. Draw the front of the armpit before and after. List the loss of function.",
+  "more": "Now do the same for these: Same for each: pectoralis minor, serratus anterior, deltoid, biceps brachii, brachialis, coracobrachialis."
+ },
+ "86": {
+  "topic": "Lab: upper extremity muscles",
+  "normal": "Draw the forearm from the front and from the back. Draw and label the muscles in each compartment. Mark the medial and lateral epicondyles. Name the action and main nerve of each compartment.",
+  "problem": "Pressure in the front of the forearm",
+  "task": "After a broken arm, the front compartment of the forearm swells inside a tight cast. Shade the compartment. Mark the nerves and artery inside it. Name which finger movement hurts the most. Draw the hand if it is not treated. List the loss of function.",
+  "more": "Now do the same for these: Same for each: pronator teres, flexor carpi radialis, palmaris longus, flexor carpi ulnaris, flexor digitorum superficialis, extensor carpi radialis, extensor digitorum, extensor carpi ulnaris."
+ },
+ "87": {
+  "topic": "Lab: upper extremity muscles",
+  "normal": "Draw the back of the shoulder in two layers. Label the trapezius and latissimus dorsi on top. Underneath, label the levator scapulae, rhomboids, supraspinatus, infraspinatus and teres minor. Draw the front of the scapula and add subscapularis. Name the action of each.",
+  "problem": "Accessory nerve cut",
+  "task": "During surgery on the neck, the right accessory nerve is cut. Mark the muscle on the back that is lost. Draw both shoulders from behind. Name what the arm cannot do. List the loss of function.",
+  "more": "Now do the same for these: Same for each: supraspinatus, infraspinatus, teres minor, subscapularis, latissimus dorsi, rhomboids, levator scapulae."
+ },
+ "88": {
+  "topic": "Lab: upper extremity vessels",
+  "normal": "Draw the upper limb twice. On one, draw the arteries in order from the subclavian to the hand. On the other, draw the cephalic, basilic and median cubital veins. Label where each artery changes its name. Name what each one supplies or drains.",
+  "problem": "Brachial artery blocked",
+  "task": "A child breaks the humerus just above the elbow. The bone presses on the brachial artery. Mark it. Shade everything past it. Name the pulse you cannot feel. List the loss of function.",
+  "more": "Now do the same for these: Problem in each of these: subclavian artery, axillary artery, radial artery, ulnar artery, axillary vein, cephalic vein, median cubital vein."
+ },
+ "89": {
+  "topic": "Lab: upper extremity nerves",
+  "normal": "Draw the brachial plexus from roots to nerves. Label the roots, trunks, cords and the five nerves. Name the muscles each nerve moves and the skin it feels.",
+  "problem": "Upper trunk torn",
+  "task": "In a hard birth, the baby's head is pulled away from the shoulder. The upper trunk tears. Mark it. Name the roots. Name the nerves that lose the most. Draw how the arm hangs. List the loss of function.",
+  "more": "Now do the same for these: Damage to each of these: lower trunk, musculocutaneous, axillary, radial in the arm, median at the wrist, median above the elbow, ulnar at the elbow."
+ },
+ "90": {
+  "topic": "Lab: muscles of the abdominal wall, hip and lower limb",
+  "normal": "Draw the abdominal wall from the front in layers. Label the rectus abdominis, external oblique, internal oblique and transversus abdominis. Draw the fibers in the right direction. Draw the pelvic floor from above. Name the action of each.",
+  "problem": "Inguinal hernia",
+  "task": "Lifting a heavy box pushes a loop of small intestine through the wall near the groin. Mark the inguinal canal. Draw the loop. Name what makes the pressure go up. Draw what happens if the loop gets stuck. List the loss of function.",
+  "more": "Now do the same for these: Problem with each of these: rectus abdominis, linea alba, obliques, transversus abdominis, levator ani, external anal sphincter."
+ },
+ "91": {
+  "topic": "Lab: muscles of the abdominal wall, hip and lower limb",
+  "normal": "Draw the hip and thigh from the front and the back. Label the gluteal group, quadriceps, hamstrings and adductor group. Name each muscle in the group. Name the action and the nerve of each group.",
+  "problem": "Gluteus medius does not work",
+  "task": "An injection in the wrong part of the buttock damages the right superior gluteal nerve. Mark the muscles that are lost. Draw the person standing on the right leg. Show which side of the pelvis drops. List the loss of function.",
+  "more": "Now do the same for these: Problem with each of these: gluteus maximus, quadriceps, vastus medialis, hamstrings, adductors, gracilis."
+ },
+ "92": {
+  "topic": "Lab: muscles of the abdominal wall, hip and lower limb",
+  "normal": "Draw the leg from the front, the side and the back. Label the muscles in the anterior, lateral and posterior compartments. Name the action and the nerve of each compartment.",
+  "problem": "Pressure in the anterior compartment",
+  "task": "A soccer player is kicked in the shin. The anterior compartment swells. Mark it. Name the nerve and artery inside. Name which movement hurts and which is lost. Name the skin that goes numb. List the loss of function.",
+  "more": "Now do the same for these: Problem with each of these: tibialis anterior, extensor hallucis longus, fibularis longus and brevis, gastrocnemius and soleus, tibialis posterior, flexor hallucis longus."
+ },
+ "93": {
+  "topic": "Head and neck lab muscles",
+  "normal": "Draw a face from the front. Draw a small side view for the back of the head. Draw and label the muscles in your notes. Draw an arrow for the way each one pulls. Name the expression. Name the nerve.",
+  "problem": "Bell palsy",
+  "task": "The right facial nerve stops working. Draw the face at rest. Draw the person trying to smile and close both eyes. Name the muscle behind each loss. List the loss of function.",
+  "more": "Now do the same for these: One muscle at a time: frontal belly, orbicularis oculi, orbicularis oris, zygomaticus major, buccinator, depressor anguli oris, mentalis, platysma."
+ },
+ "94": {
+  "topic": "Head and neck lab muscles",
+  "normal": "Draw the skull from the side. Draw and label the temporalis and masseter. In a second drawing, cut away the ramus and label the medial and lateral pterygoids. Draw an arrow for the way each one moves the mandible. Name the nerve.",
+  "problem": "Nerve to the right side lost",
+  "task": "The mandibular nerve (V3) on the right stops working. Mark the four muscles. Draw the jaw when the patient opens the mouth. Name why it goes to one side. List the loss of function.",
+  "more": "Now do the same for these: One muscle at a time: masseter, temporalis, medial pterygoid, lateral pterygoid. Also spasm of the masseter."
+ },
+ "95": {
+  "topic": "Head and neck lab muscles",
+  "normal": "Draw the neck from the front with the hyoid bone and thyroid cartilage. Draw and label the sternocleidomastoid, scalenes, suprahyoid group and infrahyoid group. Shade the anterior and posterior triangles. Name the action of each.",
+  "problem": "Tight sternocleidomastoid",
+  "task": "A baby is born with a short, tight right sternocleidomastoid. Mark the muscle. Draw which way the head tilts. Draw which way the chin points. List the loss of function.",
+  "more": "Now do the same for these: One group at a time: sternocleidomastoid lost, scalenes too tight, suprahyoids weak, infrahyoids weak, muscles between the ribs and neck overused in lung disease."
+ },
+ "96": {
+  "topic": "Cranial nerves, plexuses and autonomic nerves",
+  "normal": "Draw the right eye from the front with the six muscles attached. Draw an arrow for the way each one turns the eye. Draw the eyelid and add the levator palpebrae superioris. Name the nerve for each muscle.",
+  "problem": "CN VI stops working",
+  "task": "The right CN VI stops working. Mark the muscle. Draw both eyes looking straight ahead. Draw both eyes trying to look right. Name what the person sees. List the loss of function.",
+  "more": "Now do the same for these: Same for each: medial rectus, superior rectus, inferior rectus, superior oblique, inferior oblique, levator palpebrae superioris, all of CN III."
+ },
+ "97": {
+  "topic": "Respiratory system",
+  "normal": "Draw the airway from the nose to the alveoli. Draw a line between the upper and lower tracts. Shade the conducting zone one way and the respiratory zone another. Label every structure. Name the job of each zone.",
+  "problem": "Food stuck in the larynx",
+  "task": "A child chokes on a grape. It lodges in the larynx. Mark it. Name the tract and the zone. Shade everything past it that gets no air. List the loss of function.",
+  "more": "Now do the same for these: Problem at each of these: nasal cavity, pharynx, trachea, one main bronchus, bronchioles, alveoli."
+ },
+ "98": {
+  "topic": "Respiratory system",
+  "normal": "Draw the head cut down the middle. Label the parts of the nasal cavity and the sinuses you can see. Label the three regions of the pharynx and what opens into each. Name the epithelium of each region. Name what the conchae do.",
+  "problem": "Swollen adenoids",
+  "task": "A child's pharyngeal tonsil is very large. Mark it. Name the region. Draw the two openings it blocks. List the loss of function.",
+  "more": "Now do the same for these: Problem at each of these: septum, conchae, olfactory epithelium, sinus opening, palatine tonsils, laryngopharynx."
+ },
+ "99": {
+  "topic": "Respiratory system",
+  "normal": "Draw the larynx from the front and from above. Label the cartilages in the front view. Label the folds and the opening in the top view. Name the job of each part.",
+  "problem": "One vocal fold does not move",
+  "task": "During thyroid surgery, the left recurrent laryngeal nerve is cut. Mark the fold. Draw the glottis when the patient tries to speak. Draw it when they swallow. List the loss of function.",
+  "more": "Now do the same for these: Problem with each of these: both vocal folds, epiglottis, arytenoid, thyroid cartilage, cricoid cartilage, vocal fold covering."
+ },
+ "100": {
+  "topic": "Respiratory system",
+  "normal": "Draw the trachea and bronchial tree. Label each branch in order from the trachea to the terminal bronchioles. Mark the carina. Draw the cartilage at each level. Name what happens to cartilage and smooth muscle as the tubes get smaller.",
+  "problem": "Peanut in the airway",
+  "task": "A toddler inhales a peanut. Mark the side it most likely goes down in an adult. Name why. Shade the part of the lung past it. Draw what happens to that part. List the loss of function.",
+  "more": "Now do the same for these: Problem at each of these: tracheal cartilage, cilia, main bronchus, bronchi widened, bronchioles tightened, bronchioles swollen in a baby."
+ },
+ "101": {
+  "topic": "Respiratory system",
+  "normal": "Draw both lungs from the front. Label the lobes, fissures, apex, base, hilum and cardiac notch. Draw the two pleurae and the space between them. Name what the pleural fluid does.",
+  "problem": "Collapsed lung",
+  "task": "A knife goes between two ribs on the right. Air enters the pleural cavity. Mark the hole. Shade the air. Draw the lung before and after. Name why the left lung is fine. List the loss of function.",
+  "more": "Now do the same for these: Fluid in the pleural cavity, blood in the pleural cavity, pleura inflamed, right middle lobe infected, left lower lobe removed, tumor at the apex."
+ },
+ "102": {
+  "topic": "Respiratory system",
+  "normal": "Draw a cluster of alveoli with a pulmonary capillary. Zoom in on one wall. Label the type I cell, type II cell, macrophage and respiratory membrane. Draw arrows for oxygen and carbon dioxide. Name the job of each cell.",
+  "problem": "No surfactant",
+  "task": "A baby is born at 27 weeks. The type II cells do not make enough surfactant. Mark the cell. Draw the alveoli when the baby breathes out. Draw the next breath in. List the loss of function.",
+  "more": "Now do the same for these: Alveolar walls destroyed, alveoli filled with pus, alveoli filled with watery fluid, membrane thick with scar, capillary blocked by a clot, macrophages overloaded with dust."
+ },
+ "103": {
+  "topic": "Respiratory system",
+  "normal": "Draw the diaphragm from below. Mark the three openings. Name the level and what goes through each. Draw the external and internal intercostals between two ribs. Draw the chest breathing in and breathing out. Name the nerves.",
+  "problem": "Phrenic nerve cut",
+  "task": "The left phrenic nerve is cut during chest surgery. Mark the half of the diaphragm that is lost. Draw it when the patient breathes in. Name where that nerve starts. List the loss of function.",
+  "more": "Now do the same for these: Both phrenic nerves lost, intercostals lost, stomach pushes through the esophageal hiatus, hole in the diaphragm at birth, vena cava opening squeezed, aorta tears at T12."
+ },
+ "104": {
+  "topic": "Respiratory system",
+  "normal": "Draw one lung with a large airway, a small airway, a cluster of alveoli and the pleura. Beside each one, write the disorders in your notes that affect it. Draw one small picture of what each disorder does.",
+  "problem": "Asthma attack",
+  "task": "Pollen sets off an asthma attack. Mark the structure. Draw the airway cut across, before and during. Label the three things that narrow it. Name which is harder, breathing in or out. List the loss of function.",
+  "more": "Now do the same for these: Chronic bronchitis, emphysema, pneumonia, tuberculosis, cystic fibrosis, pulmonary embolism, pneumothorax, lung cancer."
+ },
+ "105": {
+  "topic": "Lymphatic system",
+  "normal": "Draw a body outline. Trace lymph from a tissue in the foot back to the blood. Label each vessel in order. Shade the part of the body each duct drains. Name what lymph is.",
+  "problem": "Thoracic duct cut",
+  "task": "During neck surgery, the thoracic duct is cut on the left. Mark it. Shade the part of the body it drains. Draw where the lymph goes. Name why it looks milky. List the loss of function.",
+  "more": "Now do the same for these: Block at each of these: lymphatic capillaries, collecting vessels of the leg, axillary nodes, right lymphatic duct, valves, intestinal lymphatics."
+ },
+ "106": {
+  "topic": "Lymphatic system",
+  "normal": "Draw a lymphatic capillary, a collecting vessel and a lymph node. Label the flaps, valves, capsule, cortex, follicles, medulla, sinuses, hilum, afferent and efferent vessels. Draw arrows for the flow. Name what lives in the cortex and the medulla.",
+  "problem": "Cancer in the first node",
+  "task": "Breast cancer cells break loose and enter the lymph. Mark where they get into a lymphatic capillary. Draw the way to the node. Mark where they stop first. Name why the surgeon removes this node. List the loss of function.",
+  "more": "Now do the same for these: Problem with each part: capillary flaps, valves, cortex follicles, T cells in the cortex, medulla, afferent vessels, efferent vessels."
+ },
+ "107": {
+  "topic": "Lymphatic system",
+  "normal": "Draw a body outline. Place the red bone marrow, thymus, lymph nodes, spleen, tonsils and MALT. Mark each one primary or secondary. Name the job of each.",
+  "problem": "Ruptured spleen",
+  "task": "A driver hits the steering wheel, and the spleen ruptures. It has to come out. Mark it. Draw where the blood goes. Name what other organs take over. List the loss of function that stays after surgery.",
+  "more": "Now do the same for these: Loss of each of these: red bone marrow, thymus before birth, lymph nodes in the armpit, palatine tonsils, MALT in the small intestine."
+ },
+ "108": {
+  "topic": "Lymphatic system",
+  "normal": "Draw a body outline. Mark where each disorder in your notes shows up: edema, lymphedema, lymphadenopathy, lymphoma, splenomegaly, tonsillitis. Beside each one, name the structure and draw what it looks like.",
+  "problem": "Lymphedema after breast surgery",
+  "task": "A patient has the right axillary nodes removed. A year later, the right arm swells. Mark what is missing. Draw where the lymph stops. Draw both arms. Name why the arm gets infected easily. List the loss of function.",
+  "more": "Now do the same for these: Edema from a weak heart, swollen node from an infection, lymphoma, large spleen, tonsillitis."
+ },
+ "109": {
+  "topic": "Alimentary canal",
+  "normal": "Draw a tube of gut cut across. Label the four layers from the lumen out. Label the three parts of the mucosa and the two layers of muscle. Name the tissue and the job of each layer.",
+  "problem": "Ulcer goes through the wall",
+  "task": "An ulcer in the duodenum gets deeper. Draw it at three depths: in the mucosa, in the submucosa, and through the serosa. Name what is lost or damaged at each depth. List the loss of function at the last one.",
+  "more": "Now do the same for these: Loss of each layer: epithelium, lamina propria, submucosa, circular muscle, longitudinal muscle, serosa."
+ },
+ "110": {
+  "topic": "Alimentary canal",
+  "normal": "Draw the gut wall cut lengthwise. Place the submucosal plexus and the myenteric plexus in the right layers. Name what each one controls. Draw how the vagus and sympathetic nerves connect to them.",
+  "problem": "No nerve cells in the end of the colon",
+  "task": "A newborn has no enteric nerve cells in the last part of the colon. Mark where they are missing. Draw that part of the colon. Draw the part before it. List the loss of function.",
+  "more": "Now do the same for these: Myenteric plexus lost in the esophagus, submucosal plexus lost, nerves damaged by diabetes, vagus cut, opioids slow the plexus."
+ },
+ "111": {
+  "topic": "Alimentary canal",
+  "normal": "Draw the abdomen from the side, cut down the middle. Draw the peritoneum as one line. Label the parietal layer, visceral layer and cavity. Label the five folds. Name what each fold connects.",
+  "problem": "Twisted mesentery",
+  "task": "A loop of small intestine twists around its mesentery. Mark the twist. Name what runs in the mesentery. Draw what happens to the loop. List the loss of function.",
+  "more": "Now do the same for these: Problem with each of these: parietal peritoneum, peritoneal cavity, greater omentum, lesser omentum, falciform ligament, mesocolon."
+ },
+ "112": {
+  "topic": "Alimentary canal",
+  "normal": "Draw the abdomen cut across at the level of the kidneys. Draw the peritoneum as one line. Put each organ in front of it or behind it. Label them. Name the retroperitoneal organs in your notes.",
+  "problem": "Blood behind the peritoneum",
+  "task": "A fall injures the left kidney. It bleeds. Mark the kidney. Shade where the blood goes. Name why the belly feels soft at first. Draw where a bruise might show later. List the loss of function.",
+  "more": "Now do the same for these: Problem in each of these: pancreas, duodenum, ascending colon, ureter, abdominal aorta. Compare with the stomach."
+ },
+ "113": {
+  "topic": "Alimentary canal",
+  "normal": "Draw the mouth from the front and the head from the side. Label the palate, uvula, fauces and tonsils. Label the three regions of the pharynx and the esophagus. Mark the hiatus. Draw what each part does during a swallow.",
+  "problem": "Stroke weakens the swallow",
+  "task": "After a stroke, the muscles of the throat are weak. Mark the muscles that raise the palate and the larynx. Draw where liquid goes when the patient swallows. List the loss of function.",
+  "more": "Now do the same for these: Problem with each of these: hard palate, soft palate, palatine tonsils, upper esophagus, lower esophagus, esophageal hiatus."
+ },
+ "114": {
+  "topic": "Alimentary canal",
+  "normal": "Draw the alimentary canal as one long tube. Place each sphincter on it. Name the two regions each one separates. Mark each one smooth or skeletal muscle.",
+  "problem": "Pylorus too thick",
+  "task": "A 4 week old baby has a thick pyloric sphincter. Mark it. Name the two regions. Draw the stomach after a feeding. Name why the vomit is not green. List the loss of function.",
+  "more": "Now do the same for these: Problem with each of these: upper esophageal, lower esophageal too loose, lower esophageal too tight, ileocecal valve, internal anal, external anal."
+ },
+ "115": {
+  "topic": "Alimentary canal",
+  "normal": "Draw the stomach. Label the regions, curvatures and rugae. Cut a window in the wall and draw the three muscle layers in the right directions. Name the job of each part.",
+  "problem": "Stomach removed",
+  "task": "A patient has the whole stomach removed because of cancer. Name what connects to the small intestine now. List every job that is lost. Name the vitamin that needs a protein from the stomach. List the loss of function.",
+  "more": "Now do the same for these: Problem with each part: cardia, fundus above the diaphragm, parietal cells, mucous lining, muscle of the antrum, body wall full of cancer."
+ },
+ "116": {
+  "topic": "Alimentary canal",
+  "normal": "Draw the small intestine. Label the duodenum, jejunum and ileum. Zoom in three times: circular fold, villus, microvilli. Label the capillary and lacteal in the villus. Name what each part of the intestine absorbs.",
+  "problem": "Flat villi",
+  "task": "A patient with celiac disease eats wheat. The immune system damages the villi. Mark the villi. Draw the wall before and after. Name what happens to the surface area. List the loss of function.",
+  "more": "Now do the same for these: Loss of each of these: duodenum, jejunum, ileum, lacteals, microvilli enzymes, Peyer's patches."
+ },
+ "117": {
+  "topic": "Alimentary canal",
+  "normal": "Draw the large intestine as a frame around the small intestine. Label the cecum, appendix, four parts of the colon, two flexures, rectum and anal canal. Label the teniae coli, haustra and omental appendices. Name the job of the large intestine.",
+  "problem": "Appendicitis",
+  "task": "A hard piece of stool blocks the appendix. Mark it. Draw what happens inside. Mark where the pain starts and where it moves. Name why it moves. List what happens if it bursts.",
+  "more": "Now do the same for these: Problem in each of these: cecum, ascending colon, transverse colon, descending colon, sigmoid colon, rectum, haustra and teniae."
+ },
+ "118": {
+  "topic": "Alimentary canal",
+  "normal": "Draw the whole alimentary canal. Number each segment in order as a bite of food goes from mouth to anus. Label each sphincter. Mark where bile and pancreatic juice enter. Name one thing that happens at each stop.",
+  "problem": "Blocked small intestine",
+  "task": "A scar band blocks the ileum. Mark it on your path. Shade every segment that fills up. Name what still passes at first. List the loss of function.",
+  "more": "Now do the same for these: Block at each of these: esophagus, pylorus, duodenum past the bile duct, sigmoid colon, anus at birth."
+ },
+ "119": {
+  "topic": "Alimentary canal",
+  "normal": "Draw the alimentary canal. Mark where each disorder in your notes happens. Beside each one, draw what the wall looks like and name the layer.",
+  "problem": "Colon cancer",
+  "task": "A polyp in the sigmoid colon turns into cancer. Draw it at three stages: in the mucosa, through the wall, in the liver. Name the layers it goes through. Name the vessel that takes it to the liver. List the loss of function.",
+  "more": "Now do the same for these: GERD, hiatal hernia, peptic ulcer, diverticulitis, Crohn disease, ulcerative colitis, hemorrhoids."
+ },
+ "120": {
+  "topic": "Accessory digestive organs",
+  "normal": "Draw the upper teeth from below and label each type. Draw one tooth cut in half and label the layers. Draw the tongue from above and from the front, lifted. Label the papillae and the frenulum. Name the job of each type of tooth.",
+  "problem": "Cavity reaches the pulp",
+  "task": "A cavity starts on a molar. Draw it at three depths: enamel, dentin, pulp. Name what the patient feels at each depth. Draw where the infection goes next. List the loss of function.",
+  "more": "Now do the same for these: Problem with each of these: enamel, periodontal ligament, incisors lost, molars lost, short lingual frenulum, papillae smooth, hypoglossal nerve."
+ },
+ "121": {
+  "topic": "Accessory digestive organs",
+  "normal": "Draw the side of the face. Place the parotid, submandibular and sublingual glands. Draw the duct of each one to where it opens. Name the kind of saliva each one makes. Name the nerve.",
+  "problem": "Stone in the submandibular duct",
+  "task": "A stone blocks the left submandibular duct. Mark it. Draw the gland. Name what happens when the patient smells food. List the loss of function.",
+  "more": "Now do the same for these: Problem with each of these: parotid gland infected, parotid duct cut, parotid tumor, sublingual gland blocked, all glands dry."
+ },
+ "122": {
+  "topic": "Accessory digestive organs",
+  "normal": "Draw the liver from the front and from below. Label the four lobes, falciform ligament and ligamentum teres. Zoom in on one lobule. Label the central vein, hepatocytes, sinusoids, canaliculi and portal triad. Draw arrows for blood and bile.",
+  "problem": "Cirrhosis",
+  "task": "Years of alcohol use fill the liver with scar. Mark the lobules. Draw a normal one and a scarred one. Name what happens to blood coming in. Name the jobs of the hepatocytes that are lost. List the loss of function.",
+  "more": "Now do the same for these: Problem with each of these: hepatocytes killed by a virus, hepatocytes full of fat, canaliculi blocked, Kupffer cells lost, hepatic vein blocked, hepatic artery blocked, right lobe torn."
+ },
+ "123": {
+  "topic": "Accessory digestive organs",
+  "normal": "Draw the liver, gallbladder, duodenum and head of the pancreas. Label the fundus, body and neck of the gallbladder. Trace bile from the hepatocyte to the duodenum. Label each duct in order. Draw the way bile goes to be stored.",
+  "problem": "Stone in the common bile duct",
+  "task": "A gallstone is stuck in the common bile duct. Mark it. Shade every duct behind it. Name what cannot reach the duodenum. Draw the skin, urine and stool. List the loss of function.",
+  "more": "Now do the same for these: Block at each of these: cystic duct, common hepatic duct, ampulla. Also gallbladder removed, gallbladder does not squeeze."
+ },
+ "124": {
+  "topic": "Accessory digestive organs",
+  "normal": "Draw the pancreas in the curve of the duodenum. Label the head, neck, body and tail. Draw the main and accessory ducts and the major duodenal papilla. Zoom in on an acinus and an islet. Name what each one makes and where it goes.",
+  "problem": "Cancer in the head of the pancreas",
+  "task": "A tumor grows in the head of the pancreas. Mark it. Name the duct that runs through it. Draw what backs up. Draw the skin and the gallbladder. List the loss of function.",
+  "more": "Now do the same for these: Problem with each of these: acini, duct cells in cystic fibrosis, beta cells, alpha cells, tail, main duct."
+ },
+ "125": {
+  "topic": "Accessory digestive organs",
+  "normal": "Draw the liver, gallbladder, pancreas and salivary glands. Put each disorder in your notes on the organ it affects. Draw what each one does. Mark the one spot where a stone can block two organs.",
+  "problem": "Stone at the ampulla",
+  "task": "A gallstone stops at the hepatopancreatic ampulla. Mark it. Name the two ducts it blocks. Draw what backs up into the liver. Draw what happens in the pancreas. List the loss of function for each organ.",
+  "more": "Now do the same for these: Gallstones in the gallbladder, cholecystitis, hepatitis, cirrhosis, jaundice from broken red blood cells, pancreatitis from alcohol, mumps."
+ },
+ "126": {
+  "topic": "Lab: vessels and nerves of the abdomen and lower limb",
+  "normal": "Draw the abdominal aorta. Label its main branches from top to bottom and what each one feeds. In a second drawing, draw the hepatic portal vein and the veins that make it. Draw where it ends.",
+  "problem": "Superior mesenteric artery blocked",
+  "task": "A clot from the heart blocks the superior mesenteric artery. Mark it. Shade every organ it feeds. Name why the belly feels soft at first. List the loss of function.",
+  "more": "Now do the same for these: Problem in each of these: celiac trunk, splenic artery, renal artery, gonadal artery, inferior mesenteric artery, common iliac artery, portal vein, splenic vein."
+ },
+ "127": {
+  "topic": "Lab: vessels and nerves of the abdomen and lower limb",
+  "normal": "Draw the lower limb from the front and back. Trace the arteries from the external iliac to the foot. Trace the great saphenous vein. Draw the femoral, obturator, sciatic, tibial and common fibular nerves. Name what each nerve moves.",
+  "problem": "Femoral nerve injured",
+  "task": "The femoral nerve is injured during hip surgery. Mark it. Shade the muscles and skin it supplies. Name the reflex that is lost. Draw the person on stairs. List the loss of function.",
+  "more": "Now do the same for these: Problem in each of these: obturator nerve, sciatic nerve, tibial nerve, common fibular nerve, femoral artery, popliteal artery, dorsalis pedis artery, great saphenous vein, femoral vein."
+ },
+ "128": {
+  "topic": "Endocrine system",
+  "normal": "Draw a body outline. Place every endocrine gland in your notes. Label each one. Name one main hormone for each. Name what makes a gland endocrine.",
+  "problem": "Pituitary gland destroyed",
+  "task": "A tumor destroys the whole anterior pituitary. Mark it. Draw an arrow to each gland that loses its signal. Cross out the hormones that drop. List the loss of function for each one.",
+  "more": "Now do the same for these: One gland lost at a time: pineal, thyroid, parathyroids, adrenal glands, pancreatic islets, ovaries, testes."
+ },
+ "129": {
+  "topic": "Endocrine system",
+  "normal": "Draw the hypothalamus and pituitary cut down the middle. Label the sella turcica, infundibulum, anterior lobe and posterior lobe. Draw how the hypothalamus connects to each lobe. Name the tissue of each and the hormones it releases.",
+  "problem": "Posterior lobe damaged",
+  "task": "A head injury damages the infundibulum and posterior lobe. Mark it. Name the two hormones that drop. Draw what happens in the kidney. List the loss of function.",
+  "more": "Now do the same for these: Too much or too little of each: growth hormone too high in an adult, ACTH too high, prolactin too high, TSH lost, blood supply lost after birth. Also tumor pushing up on the optic chiasm."
+ },
+ "130": {
+  "topic": "Endocrine system",
+  "normal": "Draw the neck from the front with the thyroid in place. Label the lobes and isthmus. Draw the back view with the four parathyroids. Zoom in on one follicle. Label the follicular cells, colloid and parafollicular cells. Name what each cell makes.",
+  "problem": "Parathyroids removed by accident",
+  "task": "A surgeon removes the thyroid, and all four parathyroids come out with it. Mark them. Name the cell and the hormone. Name what happens to blood calcium. Draw the hand. List the loss of function.",
+  "more": "Now do the same for these: Problem with each of these: follicular cells too active, follicular cells attacked, no iodine, parafollicular cells lost, parathyroid tumor, large thyroid pressing back."
+ },
+ "131": {
+  "topic": "Endocrine system",
+  "normal": "Draw an adrenal gland on top of a kidney. Cut it in half. Label the capsule, the three zones of the cortex in order and the medulla. Name the hormone of each. Draw what the cells look like in each zone.",
+  "problem": "Cortex destroyed",
+  "task": "In Addison disease, the immune system destroys the cortex of both glands. Mark the zones. Name the hormones that drop. Name what happens to salt, sugar and blood pressure. List the loss of function.",
+  "more": "Now do the same for these: Problem in each zone: glomerulosa too active, fasciculata too active, reticularis too active, medulla tumor, one gland removed."
+ },
+ "132": {
+  "topic": "Endocrine system",
+  "normal": "Draw a body outline. Place the pancreatic islets and the gonads. Then place the heart, kidneys, skin, fat, stomach, small intestine and thymus. Name one hormone from each and what it does.",
+  "problem": "Kidneys fail",
+  "task": "Both kidneys fail. The patient's blood is cleaned by a machine, but the hormones are still missing. Mark the kidneys. Name each hormone lost. Draw what happens in the marrow and bone. List the loss of function.",
+  "more": "Now do the same for these: Hormone lost or changed in each of these: beta cells, alpha cells, ovaries, testes, heart stretched, skin without sun, fat without leptin, stomach gastrin too high."
+ },
+ "133": {
+  "topic": "Urinary system",
+  "normal": "Draw the back wall of the abdomen from T12 to L3 with both kidneys. Label the hilum and everything that goes through it. Label the three layers around the kidney from the inside out. Name the job of each layer. Name why the right kidney sits lower.",
+  "problem": "Kidney drops",
+  "task": "A person loses a large amount of weight very fast, and the right kidney drops. Mark the layer that got thin. Draw the kidney lying down and standing up. Draw the ureter. List the loss of function.",
+  "more": "Now do the same for these: Problem with each part: renal capsule, renal artery, renal vein, ureter at the hilum, infection in the adipose capsule, one kidney removed."
+ },
+ "134": {
+  "topic": "Urinary system",
+  "normal": "Draw a kidney cut in half from top to bottom. Label the cortex, medulla, pyramids, columns, papillae, minor and major calyces, renal pelvis and ureter. Shade the parenchyma. Draw arrows for urine.",
+  "problem": "Stone fills the renal pelvis",
+  "task": "A large stone blocks the renal pelvis of the left kidney. Mark it. Shade every space behind it. Draw what happens to the parenchyma over months. List the loss of function.",
+  "more": "Now do the same for these: Problem in each of these: cortex, medulla, papillae, one minor calyx, renal column."
+ },
+ "135": {
+  "topic": "Urinary system",
+  "normal": "Draw one nephron and its collecting duct. Label the glomerulus, glomerular capsule, podocytes, capsular space, proximal tubule, nephron loop, distal tubule and collecting duct. Name the epithelium and job of each part. Draw arrows for the filtrate.",
+  "problem": "Podocytes damaged",
+  "task": "A child's podocytes lose their foot processes. Mark them. Draw what gets through the filter now. Draw the child's face in the morning. List the loss of function.",
+  "more": "Now do the same for these: Problem with each part: glomerulus, proximal tubule, nephron loop, distal tubule, collecting duct."
+ },
+ "136": {
+  "topic": "Urinary system",
+  "normal": "Draw a strip of kidney with the cortex on top and the medulla below. Draw a cortical nephron and a juxtamedullary nephron side by side. Add the capillaries around each loop. Write the percent of each. Name the job of each.",
+  "problem": "Long loops damaged",
+  "task": "Sickled red blood cells plug the vasa recta. Mark the vessels. Name the type of nephron. Draw the urine on a hot day with no water to drink. List the loss of function.",
+  "more": "Now do the same for these: Cortical nephrons lost, peritubular capillaries lost, medulla washed out, half of all nephrons lost, no ADH."
+ },
+ "137": {
+  "topic": "Urinary system",
+  "normal": "Draw a renal corpuscle with its two arterioles and the distal tubule touching them. Label the macula densa, JG cells and juxtaglomerular apparatus. Zoom in on the filter. Label its three layers. Draw what each layer stops.",
+  "problem": "Renal artery too narrow",
+  "task": "The left renal artery is narrow. Mark the cells that sense low pressure. Name what they release. Draw what happens to the pressure in the whole body. List the loss of function.",
+  "more": "Now do the same for these: Problem with each part: macula densa, endothelium, basement membrane, slit membranes, efferent arteriole."
+ },
+ "138": {
+  "topic": "Urinary system",
+  "normal": "Draw a kidney cut in half. Draw the blood vessels from the renal artery to the renal vein. Number them in order. Name where each one runs. Mark the two capillary beds.",
+  "problem": "Clot in a segmental artery",
+  "task": "A clot from the heart lodges in one segmental artery. Mark it. Shade the part of the kidney it feeds. Name why the rest of the kidney cannot help. List the loss of function.",
+  "more": "Now do the same for these: Problem in each of these: renal artery, arcuate arteries, afferent arteriole, glomerulus, peritubular capillaries, renal vein."
+ },
+ "139": {
+  "topic": "Urinary system",
+  "normal": "Draw a kidney, ureter and bladder cut open. Number the path of urine from the collecting duct to the outside. Label the trigone, detrusor and two sphincters. Draw the male and female urethra side by side.",
+  "problem": "Stone in the ureter",
+  "task": "A stone gets stuck where the ureter enters the bladder. Mark it. Name the other two narrow spots. Draw what backs up. Draw where the pain goes. List the loss of function.",
+  "more": "Now do the same for these: Problem with each of these: detrusor weak, detrusor too active, trigone infected, external sphincter weak, prostatic urethra squeezed, membranous urethra torn."
+ },
+ "140": {
+  "topic": "Urinary system",
+  "normal": "Draw the urinary tract from the kidneys to the urethra. Put each disorder in your notes on the structure it affects. Draw one small picture of what each one does.",
+  "problem": "Bladder infection climbs",
+  "task": "A woman has a bladder infection that is not treated. Draw the path of the bacteria. Name each structure in order. Name why it is more common in women. Mark the kidney. List the loss of function at each stop.",
+  "more": "Now do the same for these: Nephroptosis, kidney stone, glomerulonephritis, polycystic kidney disease, sudden kidney failure, long-term kidney failure."
+ },
+ "141": {
+  "topic": "Male reproductive system",
+  "normal": "Draw the scrotum with one testis cut open. Label the dartos, cremaster, tunica vaginalis, tunica albuginea, seminiferous tubules, rete testis and efferent ductules. Zoom in on one tubule. Label the sustentacular and interstitial cells. Name the job of each.",
+  "problem": "Testis twists",
+  "task": "A teenager wakes up with sudden, severe pain in the left testis. It twisted on its cord. Mark the twist. Name what is squeezed. Draw what happens to the testis. List the loss of function.",
+  "more": "Now do the same for these: Problem with each part: cremaster and dartos, tunica vaginalis, seminiferous tubules, sustentacular cells, interstitial cells, efferent ductules."
+ },
+ "142": {
+  "topic": "Male reproductive system",
+  "normal": "Draw a side view of the male pelvis. Number the path of sperm from the seminiferous tubules to the outside. Draw the spermatic cord cut across and label what is in it. Name what happens at each stop.",
+  "problem": "Vasectomy",
+  "task": "Both ductus deferens are cut and tied. Mark the cuts. Draw where the sperm stop. Name what still comes out. Name what happens to testosterone and why. List the loss of function.",
+  "more": "Now do the same for these: Problem at each of these: epididymis, one ductus deferens, ejaculatory ducts, spermatic cord veins, urethra, ductus deferens missing."
+ },
+ "143": {
+  "topic": "Male reproductive system",
+  "normal": "Draw one large sperm cell. Label the head, nucleus, acrosome, neck, middle piece, principal piece and end piece. Name what each part holds or does.",
+  "problem": "No acrosome",
+  "task": "A man's sperm have round heads with no acrosome. Mark what is missing. Draw the sperm at the oocyte. Name what it can still do. List the loss of function.",
+  "more": "Now do the same for these: Problem with each part: nucleus, neck, middle piece, principal piece."
+ },
+ "144": {
+  "topic": "Male reproductive system",
+  "normal": "Draw the seminal vesicles, prostate and bulbourethral glands around the urethra. Name what each one adds. Draw the penis from the side and cut across. Label the root, body, glans, prepuce and three erectile columns.",
+  "problem": "Blood cannot fill the penis",
+  "task": "A man with diabetes has narrow arteries and damaged nerves. Mark the columns that do not fill. Draw a normal one and this one. Name what else this could warn of. List the loss of function.",
+  "more": "Now do the same for these: Problem with each of these: seminal vesicles, prostate, bulbourethral glands, corpora cavernosa stay full, corpus spongiosum, prepuce."
+ },
+ "145": {
+  "topic": "Male reproductive system",
+  "normal": "Draw a side view of the male pelvis with the testis, inguinal canal, prostate and urethra. Put each disorder in your notes on the structure it affects. Draw one small picture of each.",
+  "problem": "Prostate gets large",
+  "task": "A 70 year old man gets up four times a night to urinate. The inner part of the prostate has grown. Mark it. Draw the urethra. Draw the bladder wall. List the loss of function.",
+  "more": "Now do the same for these: Cryptorchidism, hydrocele, varicocele, inguinal hernia, prostate cancer, testicular cancer."
+ },
+ "146": {
+  "topic": "Female reproductive system",
+  "normal": "Draw the uterus with one ovary cut open. Label the ligaments and the layers of the ovary. In the cortex, draw the follicle stages in order. Number them. Mark where the oocyte leaves. Name the hormone of each stage.",
+  "problem": "Ovulation does not happen",
+  "task": "A woman has polycystic ovary syndrome (PCOS). Many follicles start, but none releases an oocyte. Mark where the sequence stops. Cross out what never forms. Name the hormone that is low. List the loss of function.",
+  "more": "Now do the same for these: Problem with each part: primordial follicles run out, mature follicle does not burst, corpus luteum fails early, ovary twists, surface epithelium, one ovary removed."
+ },
+ "147": {
+  "topic": "Female reproductive system",
+  "normal": "Draw the uterus with one tube and ovary. Label the fimbriae, infundibulum, ampulla and isthmus. Number the path of the oocyte. Star where fertilization happens. Draw the lining. Name the two things that move the oocyte.",
+  "problem": "Ectopic pregnancy",
+  "task": "An embryo implants in the ampulla. Mark it. Draw the wall of the tube next to the wall of the uterus. Draw what happens as it grows. Name where the blood goes. List the loss of function.",
+  "more": "Now do the same for these: Problem with each part: fimbriae stuck, cilia lost, isthmus blocked, tube filled with pus, both tubes cut, one tube removed."
+ },
+ "148": {
+  "topic": "Female reproductive system",
+  "normal": "Draw the uterus cut open from the front. Label the fundus, body, cervix, internal and external os. Label the three layers of the wall. Add the four ligaments. Zoom in on the endometrium and label its two layers.",
+  "problem": "Uterus drops",
+  "task": "After several births, a woman feels a bulge in the vagina. The uterus has dropped. Mark the ligaments and muscles that failed. Draw the uterus before and after. Draw the bladder. List the loss of function.",
+  "more": "Now do the same for these: Problem with each part: endometrium grows outside the uterus, myometrium grows lumps, basal layer scarred, cervix opens too early, cervix covering, perimetrium."
+ },
+ "149": {
+  "topic": "Female reproductive system",
+  "normal": "Draw the vulva from below. Label the mons pubis, labia majora and minora, clitoris, vestibule, urethral opening, vaginal opening, hymen and greater vestibular glands. Outline the perineum. Add a side view of the vagina and label the fornix.",
+  "problem": "Torn perineum",
+  "task": "During a birth, the perineum tears from the vagina back to the anus. Mark the tear. Name the muscles it goes through. Draw it at four depths. List the loss of function if it reaches the anus.",
+  "more": "Now do the same for these: Problem with each part: greater vestibular gland, hymen with no opening, vaginal epithelium after menopause, labia, clitoris, posterior fornix."
+ },
+ "150": {
+  "topic": "Female reproductive system",
+  "normal": "Draw a side view of a breast cut open over the chest muscles. Label the lobes, lobules, alveoli, lactiferous ducts, nipple, areola and suspensory ligaments. Draw arrows for milk. Name the two hormones and what each one does.",
+  "problem": "Breast cancer",
+  "task": "A cancer starts in a duct in the upper outer breast. Mark it. Draw what happens to a suspensory ligament. Draw what happens to the skin. Draw where the cells go first. List the loss of function.",
+  "more": "Now do the same for these: Problem with each part: lactiferous duct blocked, lobule infected, prolactin low, oxytocin low, suspensory ligaments stretched, areolar skin with a scaly rash."
+ },
+ "151": {
+  "topic": "Brain",
+  "normal": "Draw the brain cut down the middle. Label the cerebrum, diencephalon, brainstem and cerebellum. Shade the gray matter of the cerebrum one way and the white matter another. Name the job of each division.",
+  "problem": "Brain pushed downward",
+  "task": "Bleeding inside the skull raises the pressure. The brain is pushed down through the foramen magnum. Mark the part that is squeezed. Name what it controls. Draw the pupils. List the loss of function in order.",
+  "more": "Now do the same for these: Damage to one division: cerebrum on the left, diencephalon, midbrain, pons, cerebellum. Also cortex only, white matter only."
+ },
+ "152": {
+  "topic": "Brain",
+  "normal": "Draw the neural tube. Draw the three primary vesicles and the five secondary vesicles that come from them. Name what each one becomes in the adult and the ventricle inside it. Name the germ layer.",
+  "problem": "Neural tube does not close",
+  "task": "In week 4, the lower end of the neural tube does not close. Mark it. Draw the baby's back. Name what is above it and still works. Name the vitamin that lowers the risk. List the loss of function.",
+  "more": "Now do the same for these: Problem at each of these: upper end does not close, prosencephalon does not split, mesencephalon channel narrow, cerebellum does not form well."
+ },
+ "153": {
+  "topic": "Brain",
+  "normal": "Draw the left side of the brain. Label the four lobes, insula, central sulcus, lateral sulcus, parieto-occipital sulcus, precentral gyrus and postcentral gyrus. Add a top view with the longitudinal fissure. Name the job of each lobe.",
+  "problem": "Frontal lobe injured",
+  "task": "A person hits the front of the head in a crash. Both frontal lobes are bruised. Mark them. Name what still works. Describe the person a month later. List the loss of function.",
+  "more": "Now do the same for these: Damage to each of these: left temporal lobe, right parietal lobe, occipital lobe, insula, precentral gyrus, postcentral gyrus."
+ },
+ "154": {
+  "topic": "Brain",
+  "normal": "Draw the left side of the brain. Place and label the primary motor, primary somatosensory, Broca, Wernicke, prefrontal, auditory and visual areas. Add the taste and smell areas. Mark each one motor, sensory or association.",
+  "problem": "Broca area stroke",
+  "task": "A stroke damages Broca's area. Mark it. Write one sentence the way the patient would say it. Name what the patient still understands. Name the nearby area that is often hurt too. List the loss of function.",
+  "more": "Now do the same for these: Damage to each of these: Wernicke, primary motor (leg part), primary somatosensory, prefrontal, auditory on both sides, visual on both sides."
+ },
+ "155": {
+  "topic": "Brain",
+  "normal": "Draw a front view of the brain cut across. Draw one association fiber, the corpus callosum and the internal capsule with projection fibers. Name what each kind connects. Label the thalamus and basal ganglia next to the internal capsule.",
+  "problem": "Small stroke in the internal capsule",
+  "task": "A tiny vessel blocks in the left internal capsule. Mark it. Draw the fibers that go through. Name why such a small stroke does so much. Shade the body. List the loss of function.",
+  "more": "Now do the same for these: Damage to each kind: corpus callosum cut, association fibers between Wernicke and Broca, projection fibers from the eye, white matter all over."
+ },
+ "156": {
+  "topic": "Brain",
+  "normal": "Draw a front view of the brain cut across. Label the caudate, putamen, globus pallidus, thalamus and internal capsule. Below, draw the midbrain and mark the subthalamic nucleus and substantia nigra. Name the job of the basal ganglia.",
+  "problem": "Dopamine cells die",
+  "task": "In Parkinson disease, the substantia nigra loses its cells. Mark it. Name the chemical and where it goes. Draw how the person stands and walks. List the loss of function.",
+  "more": "Now do the same for these: Damage to each of these: caudate, putamen, globus pallidus, subthalamic nucleus."
+ },
+ "157": {
+  "topic": "Brain",
+  "normal": "Draw the brain cut down the middle. Label the thalamus, hypothalamus, epithalamus with the pineal gland, third ventricle, infundibulum and optic chiasm. Name the job of each part.",
+  "problem": "Thalamus stroke",
+  "task": "A small stroke hits the right thalamus. Mark it. Draw the signal from the left hand and show where it stops. Shade the body. Name what can come weeks later. List the loss of function.",
+  "more": "Now do the same for these: Problem with each part: hypothalamus, pineal gland, infundibulum, optic chiasm, mammillary bodies, third ventricle."
+ },
+ "158": {
+  "topic": "Brain",
+  "normal": "Draw the cerebellum from behind. Label the hemispheres, vermis and folia. Draw it cut down the middle. Label the cortex, arbor vitae, a deep nucleus and the three peduncles. Name what each peduncle joins.",
+  "problem": "Right hemisphere stroke",
+  "task": "A stroke hits the right hemisphere of the cerebellum. Mark it. Name which side of the body is affected and why. Draw the path of the finger as the person reaches for a cup. List the loss of function.",
+  "more": "Now do the same for these: Damage to each part: vermis, floccular part, superior peduncle, middle peduncle, inferior peduncle, whole cerebellum by alcohol."
+ },
+ "159": {
+  "topic": "Brain",
+  "normal": "Draw the brain cut down the middle. Label the corpus callosum. Draw the cingulate gyrus, hippocampus, amygdala and hypothalamus. Name the job of each one.",
+  "problem": "Both hippocampi lost",
+  "task": "A patient loses the hippocampus on both sides. Mark them. Draw a timeline and shade the memories that stay and the ones that never form. Name what the patient can still learn. List the loss of function.",
+  "more": "Now do the same for these: Damage to each of these: amygdala on both sides, amygdala too active, cingulate gyrus, hippocampus early in Alzheimer disease, abnormal firing in the temporal lobe."
+ },
+ "160": {
+  "topic": "Brain",
+  "normal": "Draw the circle of Willis. Label every artery in it, every artery that feeds it, and every artery that branches off it. Label the optic chiasm. Name the purpose of the circle. Name where it is.",
+  "problem": "Berry aneurysm",
+  "task": "Mark the most common location of a berry aneurysm. Now put one on the left middle cerebral artery and rupture it. Shade the part of the brain affected. List the loss of function.",
+  "more": "Now do the same for the other vessels: Internal carotid, anterior cerebral, anterior communicating, posterior communicating, posterior cerebral, basilar, vertebral, superior cerebellar, AICA, PICA, anterior spinal."
+ },
+ "161": {
+  "topic": "Brainstem",
+  "normal": "Draw the brainstem from the side with the cerebellum behind it. Label the midbrain, pons, medulla, basilar pons, pontomedullary junction and foramen magnum. Name the job of each region. Draw one tract going up and one going down.",
+  "problem": "Stroke in the front of the pons",
+  "task": "The basilar artery is blocked, and the front of the pons dies on both sides. Mark it. Draw which tracts are cut. Name what still works and why. List the loss of function.",
+  "more": "Now do the same for these: Damage to each region: midbrain, one side of the pons, side of the medulla, whole medulla."
+ },
+ "162": {
+  "topic": "Brainstem",
+  "normal": "Draw the midbrain from behind. Label the four colliculi. Draw it cut across. Label the tectum, cerebral aqueduct, periaqueductal gray, red nucleus, substantia nigra and cerebral peduncles. Name the job of each.",
+  "problem": "Aqueduct blocked",
+  "task": "A tumor squeezes the cerebral aqueduct. Mark it. Shade the ventricles that get large. Name the one that does not. List the loss of function.",
+  "more": "Now do the same for these: Damage to each part: superior colliculi, inferior colliculi, substantia nigra, cerebral peduncle, red nucleus."
+ },
+ "163": {
+  "topic": "Brainstem",
+  "normal": "Draw the brainstem from the side. Label the basilar pons, pontine nuclei, middle cerebellar peduncle and fourth ventricle. Draw the path from the cortex to the cerebellum. Name the four cranial nerves and the job of each part.",
+  "problem": "Tumor beside the pons",
+  "task": "A slow tumor grows on CN VIII, where the pons meets the cerebellum. Mark it. Name the nerves it presses on in order. List the loss of function in the order it comes.",
+  "more": "Now do the same for these: Damage to each part: basilar pons on one side, middle cerebellar peduncle, CN V nucleus, CN VI nucleus, CN VII nucleus, myelin in the center of the pons."
+ },
+ "164": {
+  "topic": "Brainstem",
+  "normal": "Draw the brainstem from the front. Label the pyramids, decussation and olives. Inside the medulla, draw the cardiac, respiratory and vasomotor centers. Draw the motor fibers crossing. Name the job of each part.",
+  "problem": "Injury above and below the crossing",
+  "task": "Draw two injuries: one in the left pyramid above the decussation, one in the left side of the spinal cord in the neck. Mark both. Shade the side of the body that is weak for each. Explain with arrows.",
+  "more": "Now do the same for these: Damage to each part: cardiac center, vasomotor center, respiratory center, olive, CN XII nucleus, vomiting center."
+ },
+ "165": {
+  "topic": "Brainstem",
+  "normal": "Draw the brainstem from the front in three parts. Write each cranial nerve beside the part that holds its nuclei. Mark the pontomedullary junction. Write the nerves that have no nuclei in the brainstem.",
+  "problem": "Side of the medulla dies",
+  "task": "PICA is blocked on the left, and the left side of the medulla dies. Mark it. Name the nuclei that are lost. Draw the palate and uvula when the patient says ah. List the loss of function.",
+  "more": "Now do the same for these: Nucleus lost for each of these: III, IV, VI, VII, X, XII."
+ },
+ "166": {
+  "topic": "Brainstem",
+  "normal": "Draw the brainstem cut open from the side. Draw the reticular formation as a net through all three regions. Draw arrows up to the cortex and down to the cord. Name the jobs of each.",
+  "problem": "Upper part destroyed",
+  "task": "A bleed destroys the reticular formation in the upper pons and midbrain. The cortex is not touched. Mark it. Draw which arrows stop. Name what the patient does when you shout. List the loss of function.",
+  "more": "Now do the same for these: Problem in each of these: a concussion, sleeping pills, down pathway lost, caffeine, filter does not work well."
+ },
+ "167": {
+  "topic": "Meninges, ventricles and blood-brain barrier",
+  "normal": "Draw the skull cut down the middle with the brain removed. Label the falx cerebri, falx cerebelli and tentorium cerebelli. Draw the sinuses and number the way blood drains. In a corner, draw the three meninges and the spaces between them.",
+  "problem": "Subdural hematoma",
+  "task": "An older adult falls, and a bridging vein tears. Mark the vein. Shade where the blood collects. Name why signs can come days or weeks later. Draw the shape of the blood. List the loss of function.",
+  "more": "Now do the same for these: Bleeding or a problem in each of these: epidural space, subarachnoid space, meninges infected, superior sagittal sinus clot, tentorium notch, tumor of the arachnoid."
+ },
+ "168": {
+  "topic": "Meninges, ventricles and blood-brain barrier",
+  "normal": "Draw a vertebra cut across with the cord inside. Label the epidural space, dura, arachnoid, subarachnoid space and pia from the outside in. Draw a denticulate ligament. Draw the filum terminale to the coccyx. Name what is in each space.",
+  "problem": "Epidural abscess",
+  "task": "Bacteria from the skin reach the spine. Pus fills the epidural space at T8. Mark it. Draw the cord. Shade the body below. Name why it is an emergency. List the loss of function.",
+  "more": "Now do the same for these: Problem in each of these: medicine in the epidural space, medicine in the subarachnoid space, dura leaks, subarachnoid space infected, filum terminale too tight."
+ },
+ "169": {
+  "topic": "Meninges, ventricles and blood-brain barrier",
+  "normal": "Draw the lower spine from the side with the cord inside. Label the conus medullaris, cauda equina, filum terminale and lumbar cistern. Draw a needle between L3 and L4. Label every layer it goes through, in order.",
+  "problem": "Cauda equina squeezed",
+  "task": "A large disc at L4 to L5 pushes straight back into the canal. Mark it. Name the roots it squeezes. Shade the skin that goes numb. List the loss of function.",
+  "more": "Now do the same for these: Problem at each of these: conus medullaris, one root pushed by a disc, needle placed at T12, needle with high skull pressure from a tumor, blood in the CSF."
+ },
+ "170": {
+  "topic": "Meninges, ventricles and blood-brain barrier",
+  "normal": "Draw the side of the brain with the ventricles inside. Label the lateral ventricles, interventricular foramina, third ventricle, cerebral aqueduct, fourth ventricle, apertures and central canal. Name the part of the brain around each one. Name the lining.",
+  "problem": "Interventricular foramen blocked",
+  "task": "A cyst blocks the left interventricular foramen. Mark it. Shade the ventricle that swells. Name which ones stay normal. Draw what it does to the brain around it. List the loss of function.",
+  "more": "Now do the same for these: Block at each of these: third ventricle, cerebral aqueduct, fourth ventricle apertures, arachnoid granulations. Also central canal gets large."
+ },
+ "171": {
+  "topic": "Meninges, ventricles and blood-brain barrier",
+  "normal": "Draw the brain and upper cord cut down the middle. Draw the choroid plexus. Number the path of CSF from the lateral ventricles to the blood. Name the cells that make it. Name what CSF does.",
+  "problem": "CSF cannot get back into the blood",
+  "task": "Meningitis scars the arachnoid granulations. Mark them. Shade every space that fills. Draw the brain. Name why every ventricle gets large. List the loss of function.",
+  "more": "Now do the same for these: Problem at each of these: choroid plexus tumor, aqueduct blocked, CSF leaks from the nose, too little CSF, CSF infected."
+ },
+ "172": {
+  "topic": "Meninges, ventricles and blood-brain barrier",
+  "normal": "Draw a brain capillary cut across. Label the endothelial cells, tight junctions, basement membrane and astrocyte feet. Draw a neuron outside. Draw what gets through and what does not.",
+  "problem": "Tight junctions open",
+  "task": "A stroke damages the capillaries in one part of the brain. Mark the tight junctions. Draw what leaks out. Draw what happens to the brain inside the skull. List the loss of function.",
+  "more": "Now do the same for these: Problem with each part: astrocyte feet, glucose carrier, barrier in meningitis, barrier around a tumor, areas with no barrier, newborn with high bilirubin."
+ },
+ "173": {
+  "topic": "Nervous tissue",
+  "normal": "Draw a tree. Start with the nervous system. Split it into the CNS and PNS. Split the PNS into sensory and motor. Split motor into somatic, autonomic and enteric. Split autonomic into sympathetic and parasympathetic. Name what each one controls.",
+  "problem": "PNS attacked, CNS spared",
+  "task": "In Guillain-Barre syndrome, the immune system attacks the myelin of the PNS. Mark the part of your tree. Name what still works. Draw a body and shade it in the order it gets weak. List the loss of function.",
+  "more": "Now do the same for these: One division lost at a time: CNS on one side, sensory, somatic motor, sympathetic, parasympathetic, enteric."
+ },
+ "174": {
+  "topic": "Nervous tissue",
+  "normal": "Draw a multipolar neuron. Label the cell body, nucleus, Nissl bodies, dendrites, axon hillock, axon, axon terminals and synaptic bulbs. Draw arrows for the signal. Name the job of each part.",
+  "problem": "Axon cut",
+  "task": "A cut on the wrist goes through the axons of the median nerve. Mark the cut on one neuron. Name where the cell body is. Draw what happens to the piece past the cut. Draw what the cell body does. List the loss of function.",
+  "more": "Now do the same for these: Problem with each part: dendrites, cell body, axon hillock, axon transport, myelin, terminals."
+ },
+ "175": {
+  "topic": "Nervous tissue",
+  "normal": "Draw an axon terminal and the next cell. Label the synaptic bulb, vesicles, neurotransmitter, synaptic cleft and receptors. Number what happens. Draw the three places an axon can end on another neuron.",
+  "problem": "Botulism",
+  "task": "A person eats food with botulinum toxin. Vesicles cannot release acetylcholine. Mark the step. Draw the muscle. Name which muscles go first. List the loss of function.",
+  "more": "Now do the same for these: Problem at each step: calcium cannot enter, receptors blocked, neurotransmitter not broken down, not taken back up, brakes not released."
+ },
+ "176": {
+  "topic": "Nervous tissue",
+  "normal": "Draw a multipolar, bipolar and unipolar neuron. Label the dendrites, cell body and axon. Write how many processes leave the cell body. Name where each is found and whether it is sensory, motor or an interneuron. Add a Purkinje cell and a pyramidal cell.",
+  "problem": "Shingles",
+  "task": "The chickenpox virus has been asleep in a dorsal root ganglion at T6. It wakes up. Mark the neuron type. Draw the path of the virus to the skin. Shade the skin. List the loss of function.",
+  "more": "Now do the same for these: Loss of each of these: lower motor neurons, interneurons in the cord, bipolar cells in the inner ear, bipolar cells for smell, Purkinje cells, pyramidal cells."
+ },
+ "177": {
+  "topic": "Nervous tissue",
+  "normal": "Draw a piece of the CNS with a neuron, a capillary and the edge of a ventricle. Draw and label the four CNS glial cells. In a second box, draw the two PNS glial cells. Name the job of each.",
+  "problem": "Multiple sclerosis",
+  "task": "In multiple sclerosis, the immune system attacks one kind of glial cell. Mark it. Draw one axon before and after. Name why PNS nerves are spared. List the loss of function.",
+  "more": "Now do the same for these: Problem with each cell: astrocyte, microglia, ependymal cell, Schwann cell, satellite cell."
+ },
+ "178": {
+  "topic": "Nervous tissue",
+  "normal": "Draw a PNS axon with Schwann cells. Label the myelin, nodes of Ranvier and neurolemma. Beside it, draw one oligodendrocyte wrapping several CNS axons. Cut both. Draw which one grows back and name why.",
+  "problem": "Same cut, two places",
+  "task": "One person cuts the ulnar nerve at the elbow. Another cuts the spinal cord at T10. Mark both. Draw each axon six months later. Name what comes back. List the loss of function that stays.",
+  "more": "Now do the same for these: Problem with each part: nodes of Ranvier, myelin in the PNS, myelin in the CNS, neurolemma tube missing, cell body dies, axon crushed but tube whole."
+ },
+ "179": {
+  "topic": "Nervous tissue",
+  "normal": "Draw a grid. Put CNS and PNS across the top. Put cell bodies and axons down the side. Write nucleus, ganglion, tract and nerve in the right boxes. Draw each one. Give one example of each.",
+  "problem": "Same signal, four places",
+  "task": "A person cannot feel the right index finger. Draw the path from the finger to the brain. Mark four places it could be cut: nerve, ganglion, tract and nucleus. Name how each one looks different.",
+  "more": "Now do the same for these: Damage to each of these: facial nerve, trigeminal ganglion, corticospinal tract, red nucleus, celiac ganglion."
+ },
+ "180": {
+  "topic": "Nervous tissue",
+  "normal": "Draw the spinal cord cut across and a slice of the cerebrum. Shade the gray matter one way and the white matter another. Label the cortex, the horns and the central canal. Add the cerebellum. Name what each is made of.",
+  "problem": "Center of the cord damaged",
+  "task": "An older adult falls forward and the neck bends back hard. The center of the cervical cord is bruised. Mark it. Name gray or white. Shade the body. Name why the arms are worse than the legs. List the loss of function.",
+  "more": "Now do the same for these: Damage to each of these: ventral horn, dorsal horn, white matter of the cord, cortex, white matter of the cerebrum, deep gray nuclei."
+ },
+ "181": {
+  "topic": "Nervous tissue",
+  "normal": "Draw a tendon being tapped at the knee, the spinal cord and the quadriceps. Draw and number the five parts of the reflex. Draw arrows for the signal. Name the cord level.",
+  "problem": "Knee reflex is gone",
+  "task": "You tap the right knee, and nothing happens. The left is normal. Draw an X on every part of the arc that could be the cause. Write how you would tell a sensory problem from a motor one. List the loss of function.",
+  "more": "Now do the same for these: Reflex changes at each of these: biceps, triceps, ankle, upper cord cut, right after a cord injury, sensory nerves in diabetes."
+ },
+ "182": {
+  "topic": "Nervous tissue",
+  "normal": "Draw a table with somatic, autonomic, monosynaptic, polysynaptic, innate and learned. Write what each name is based on. Give one example of each. Draw the arc for one monosynaptic and one polysynaptic reflex.",
+  "problem": "Pupil does not react",
+  "task": "You shine a light in the right eye. Neither pupil gets small. You shine it in the left eye. Both get small. Draw the arc. Mark the part that is broken. List the loss of function.",
+  "more": "Now do the same for these: Loss of each reflex: withdrawal, stretch, blink when the cornea is touched, gag, pupil on one side, bladder emptying, sucking in a newborn."
+ },
+ "183": {
+  "topic": "Nervous tissue",
+  "normal": "Draw a converging circuit and a diverging circuit. Give one example of each. Draw the brain and cord with one pathway going up and one going down. Show where each one crosses. Name each crossing.",
+  "problem": "Half of the cord cut",
+  "task": "A knife cuts the right half of the spinal cord at T10. Mark it. Draw the three pathways and where each one crosses. Shade the body for each loss. List the loss of function.",
+  "more": "Now do the same for these: Damage to one pathway or circuit: corticospinal in the brain, corticospinal in the neck, fine touch pathway, pain pathway, diverging pain signals."
+ },
+ "184": {
+  "topic": "Spinal cord and spinal nerves",
+  "normal": "Draw the whole cord from the back inside the vertebral column. Label the two enlargements, conus medullaris, cauda equina and filum terminale. Write the levels. Draw the cord cut across and label the two grooves.",
+  "problem": "Cord cut at T4",
+  "task": "A motorcycle crash cuts the cord at T4. Mark it. Shade the body below. Name which enlargement still works. Name what happens to the bladder. List the loss of function.",
+  "more": "Now do the same for these: Cut or damage at each of these: above C3, C6, T10, lumbar enlargement, conus medullaris, cauda equina."
+ },
+ "185": {
+  "topic": "Spinal cord and spinal nerves",
+  "normal": "Draw the cord cut across with rootlets, both roots, the root ganglion and the spinal nerve. Label the intervertebral foramen. Mark each root sensory or motor. Draw arrows for the signals. Name where the cell bodies are.",
+  "problem": "Posterior root cut, then anterior root cut",
+  "task": "Draw the C6 level twice. Cut the posterior root in the first. Cut the anterior root in the second. Shade what is lost in each one. Name how you would tell them apart.",
+  "more": "Now do the same for these: Problem at each of these: root squeezed by a disc, root ganglion infected, rootlets torn off the cord, foramen narrow, whole spinal nerve cut."
+ },
+ "186": {
+  "topic": "Spinal cord and spinal nerves",
+  "normal": "Draw a thoracic segment of the cord cut across. Label the horns, gray commissure, central canal, anterior white commissure and the three white columns. Write what is in each horn. Write one tract in each column.",
+  "problem": "Anterior spinal artery blocked",
+  "task": "The artery on the front of the cord is blocked at T8. Shade the part of the cord that dies. Name what is in that part. Name what is spared. Shade the body. List the loss of function.",
+  "more": "Now do the same for these: Damage to each part: posterior horn, anterior horn, lateral horn, anterior white commissure, posterior column, lateral column."
+ },
+ "187": {
+  "topic": "Spinal cord and spinal nerves",
+  "normal": "Draw a nerve cut across with several fascicles. Zoom in on one fascicle. Label the axons, endoneurium, perineurium and epineurium. Name what each one wraps. Name the tissue and the job of each.",
+  "problem": "Three injuries to one nerve",
+  "task": "Draw the radial nerve three times. In the first, squeeze it. In the second, crush the axons but leave the wrappings. In the third, cut it all. Name which one heals best and why. List the loss of function.",
+  "more": "Now do the same for these: Problem with each part: endoneurium scarred, perineurium broken, epineurial vessels blocked, swelling in the carpal tunnel, tumor in a nerve."
+ },
+ "188": {
+  "topic": "Spinal cord and spinal nerves",
+  "normal": "Draw the cord cut across with one spinal nerve. Label the posterior ramus, anterior ramus, meningeal branch and rami communicantes. Draw an arrow to what each one supplies. Write how many pairs are in each region.",
+  "problem": "Anterior ramus cut at T6",
+  "task": "Surgery on the chest cuts the anterior ramus of T6 on the right. Mark it. Name the nerve it becomes. Shade the skin. Name what the back can still feel and why. List the loss of function.",
+  "more": "Now do the same for these: Problem with each of these: posterior ramus, anterior ramus of C5, meningeal branch, rami communicantes, whole spinal nerve at S1."
+ },
+ "189": {
+  "topic": "Spinal cord and spinal nerves",
+  "normal": "Draw a block of skin with a hair and a muscle with its tendon under it. Draw and label the eight receptors in your notes where they belong. Name what each one detects. Mark each one exteroceptor or proprioceptor.",
+  "problem": "Diabetes damages the feet",
+  "task": "High blood sugar has damaged the longest sensory nerves for years. Mark the receptors that no longer send signals. Draw the foot. Draw what happens after the person steps on a tack. List the loss of function.",
+  "more": "Now do the same for these: Loss of one receptor at a time: free nerve endings, tactile corpuscle, lamellar corpuscle, muscle spindle, tendon organ. Also receptors in the carotid artery."
+ },
+ "190": {
+  "topic": "Cranial nerves, plexuses and autonomic nerves",
+  "normal": "Draw the brain and brainstem from below. Draw and label all twelve cranial nerves. Mark each one sensory, motor or both. Write the main job and the skull opening for each one.",
+  "problem": "Tumor at the jugular foramen",
+  "task": "A tumor fills the left jugular foramen. Mark it. Name the three nerves. Name one test for each nerve. Draw the palate and the shoulders. List the loss of function.",
+  "more": "Now do the same for these: Loss of each nerve, one at a time: I, II, III, IV, V, VI, VII, VIII, IX, X, XI, XII."
+ },
+ "191": {
+  "topic": "Cranial nerves, plexuses and autonomic nerves",
+  "normal": "Draw the cord with the spinal nerves on one side. Bracket and label the five plexuses. Write the roots of each. Name one main nerve and the area it serves. Draw the intercostal nerves and name why they are different.",
+  "problem": "Sacral plexus squeezed",
+  "task": "A tumor in the pelvis presses on the right sacral plexus. Mark it. Name the largest nerve that comes from it. Shade the skin. Name the muscles that get weak. List the loss of function.",
+  "more": "Now do the same for these: Damage to each of these: cervical plexus, phrenic nerve, brachial plexus, lumbar plexus, pudendal nerve, one intercostal nerve."
+ },
+ "192": {
+  "topic": "Cranial nerves, plexuses and autonomic nerves",
+  "normal": "Draw a somatic pathway and an autonomic pathway side by side. Label every cell body, axon and synapse. Mark which axons have myelin. Write the effector for each. Write the neurotransmitter at each synapse if it is in your notes.",
+  "problem": "Ganglion synapse blocked",
+  "task": "A drug blocks the synapse in every autonomic ganglion. Mark it on your drawing. Name what still works. Name what happens to the heart, pupils, gut and blood pressure. List the loss of function.",
+  "more": "Now do the same for these: Problem at each part: preganglionic neuron, postganglionic neuron, acetylcholine receptors on the effectors blocked, beta receptors on the heart blocked, somatic neuron."
+ },
+ "193": {
+  "topic": "Cranial nerves, plexuses and autonomic nerves",
+  "normal": "Draw the brainstem and cord with the sympathetic trunk beside it. Bracket where each division leaves the CNS. Draw the three kinds of ganglia. Place the cardiac, celiac and hypogastric plexuses. Name what each division does to the heart, pupil, gut and bladder.",
+  "problem": "Horner syndrome",
+  "task": "A tumor at the top of the left lung squeezes the sympathetic trunk. Mark it. Draw the path from T1 to the eye. Draw both eyes in a dark room. List the loss of function.",
+  "more": "Now do the same for these: Loss at each of these: vagus nerve, S2 to S4, celiac ganglion, hypogastric plexus, CN III parasympathetic fibers, whole sympathetic outflow."
+ }
+}

@@ -72,6 +72,7 @@ body{font-family:'DM Sans',sans-serif;font-weight:300;font-size:8.6pt;line-heigh
 .eb{font-size:6.5pt;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#444;margin:0}
 h1{font-family:'Plus Jakarta Sans';font-weight:300;font-size:24pt;letter-spacing:-.02em;margin:2pt 0 4pt;padding-bottom:4pt;border-bottom:2pt solid #111}
 .cols{columns:2;column-gap:22pt}
+.cols>:last-child,.cols>:last-child>:last-child{margin-bottom:0!important}  /* or a full last page spills onto a blank one */
 h2{font-family:'Plus Jakarta Sans';font-weight:500;font-size:12.5pt;border-top:1pt solid #111;padding-top:4pt;margin:12pt 0 4pt}
 h3{font-family:'Plus Jakarta Sans';font-weight:500;font-size:9.5pt;margin:8pt 0 2pt}
 h4{font-family:'Plus Jakarta Sans';font-weight:500;font-size:8.8pt;margin:6pt 0 2pt}
@@ -378,9 +379,10 @@ def module_index(mod, sub, exam, starts):
            '<main id="lsw-main"><p class="eb">BIO 004 Human Anatomy · Spring 2027 · Dr. Sharilyn Rennie</p>'
            '<h1>Module %d <span class="ls-acc">lecture notes</span></h1><p>%s. %s</p>'
            '<h2>Chapters</h2><ol>%s</ol>'
+           '<p><strong>You do not need to print these notes.</strong> Dr. Rennie gives you a printed copy %s.</p>'
            '<p>Each chapter opens as a web page that works with a screen reader and with Calm mode. Each Print (PDF) link is the same chapter, set up for printing.</p>'
            '</main>%s</body></html>') % (mod, WFONTS, DIGITS, SCREEN_CSS + "#lsw-main h1 .ls-acc{font-family:Outfit,system-ui,sans-serif!important;font-weight:200!important;color:#8B3A2E!important}",
-                                         CALM, mod, html.escape(sub.replace(" · ", ", ")), html.escape(exam), li, HEIGHT % ("module-%d" % mod))
+                                         CALM, mod, html.escape(sub.replace(" · ", ", ")), html.escape(exam), li, "on the first day of class" if mod == 1 else "at the start of the module", HEIGHT % ("module-%d" % mod))
     WEB_DIR.mkdir(exist_ok=True)
     (WEB_DIR / ("module-%d.html" % mod)).write_text(doc)
 
