@@ -124,6 +124,12 @@ main{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(300px,1fr);gap:2
 .chk label{display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid var(--line);cursor:pointer;font-size:15px;min-height:44px}
 .chk input{flex:none;width:20px;height:20px;margin-top:2px;accent-color:var(--ox)}
 .fromlec{margin:0 0 12px;padding:0 0 10px;border-bottom:1px solid var(--line);font-size:14.5px;color:var(--gray)}
+.ask label{display:block;font-weight:700;color:var(--ox);margin:10px 0 4px;font-size:15px}
+.ask textarea{display:block;width:100%;font:inherit;font-size:15.5px;padding:8px 10px;border:1px solid #77777c;background:#fff;color:var(--ink);min-height:44px;resize:vertical}
+.ask .reveal{margin-top:12px}
+.askmsg{color:var(--ox);font-weight:600;min-height:1.4em;margin:8px 0 0}
+.mine{display:block;font-size:14px;color:var(--gray);margin-top:3px}
+.mine b{font-weight:600}
 .tnote{display:none;margin:14px 0 0;padding:10px 12px;background:var(--tint);font-size:14.5px}
 .tnote b{color:var(--ox)}
 body.teach .tnote{display:block}
@@ -141,6 +147,7 @@ body.teach .tnote{display:block}
 .links a:hover{text-decoration:underline}
 .keys{font-size:13px;color:var(--gray);margin-top:8px}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+@media print{body>*{display:none!important}body::before{content:"This page does not print. Use your printed note packet.";display:block;font:16px sans-serif;padding:20mm}}
 body.calm{line-height:1.85;letter-spacing:.01em;word-spacing:.04em}
 body.calm *{transition:none!important;animation:none!important}
 body.calm .optional{display:none!important}
@@ -154,6 +161,14 @@ const D=JSON.parse(document.getElementById('walk-data').textContent);
 const $=id=>document.getElementById(id);
 const stage=$('stage'),frame=$('frame'),img=$('img'),ring=$('ring'),band=$('band'),view=$('view'),over=$('over');
 let i=0,revealed=false,curImg=null;
+// Students type their own answers before a numbered or lecture-notes box shows its answers. ?instructor shows everything.
+const INSTR=new URLSearchParams(location.search).has('instructor'),KEY='bio004-walk:'+D.file+':',MEM={};
+const asks=s=>s.kind!=='overview'&&(!!s.n||(s.kind==='notes'&&!!(s.rows||[]).length));
+const keyOf=s=>KEY+(s.n||s.name);
+const saved=s=>{let v=MEM[keyOf(s)];if(v)return v;try{v=JSON.parse(localStorage.getItem(keyOf(s)));}catch(e){v=null;}return v;};
+const save=(s,v)=>{MEM[keyOf(s)]=v;try{localStorage.setItem(keyOf(s),JSON.stringify(v));}catch(e){}};
+const firstOpen=()=>INSTR?-1:D.steps.findIndex(s=>asks(s)&&!saved(s));
+if(!INSTR){const t=document.getElementById('teach');if(t)t.closest('label').hidden=true;}
 const reduce=()=>matchMedia('(prefers-reduced-motion: reduce)').matches||document.body.classList.contains('calm');
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const md=s=>esc(s).replace(/\*\*(.+?)\*\*/g,'<strong>$1</strong>');
@@ -239,31 +254,48 @@ const up=e=>{if(!pt.delete(e.pointerId))return;stage.classList.remove('dragging'
 stage.addEventListener('pointerup',up);stage.addEventListener('pointercancel',up);}
 
 function card(){
-  const s=D.steps[i],st=D.stops[stopIdx(s.stop)],hide=$('practice').checked&&s.n&&!revealed;
+  const s=D.steps[i],st=D.stops[stopIdx(s.stop)],mine=saved(s),ask=!INSTR&&asks(s)&&(!mine||($('practice').checked&&!revealed));
+  const nameOf=n=>{const g=D.steps.find(x=>x.n===n&&x.kind!=='overview');return INSTR||(g&&saved(g))?esc(g?g.name:''):'Name it';};
   let h=`<p class="stopname">Stop ${stopIdx(s.stop)} &middot; ${esc(st.name)}</p><div class="head">`;
   if(s.n)h+=`<span class="num" aria-label="Packet box ${s.n}">${s.n}</span>`;
-  h+= hide?`<h2 id="cardtitle">Name number ${s.n}</h2>`:`<h2 id="cardtitle">${esc(s.name)}</h2>`;
+  h+= ask&&s.n?`<h2 id="cardtitle">Box ${s.n}: what is it?</h2>`:`<h2 id="cardtitle">${esc(s.name)}</h2>`;
   h+='</div>';
-  if(hide){h+=`<p class="lead">Say it or write it first, then check.</p><button type="button" class="reveal" id="reveal">Show the name and facts</button>`;}
+  if(ask){
+    h+=`<form class="ask" id="ask" novalidate><p class="lead">${s.n?`Fill in box ${s.n} in your packet, then type the same answers here.`:'Fill in this box under Lecture notes in your packet, then type the same answers here.'} The answers show after you check.</p>`;
+    if(s.n)h+=`<label for="a-name">Name</label><textarea id="a-name" rows="1" autocomplete="off"></textarea>`;
+    (s.rows||[]).forEach((r,k)=>{h+=`<label for="a-r${k}">${md(r[0])}</label><textarea id="a-r${k}" rows="1" autocomplete="off"></textarea>`;});
+    h+=`<button type="submit" class="reveal">Check my answers</button><p class="askmsg" id="askmsg" role="status"></p></form>`;
+  }
   else{
+    if(s.n&&mine&&mine.name)h+=`<span class="mine"><b>You wrote:</b> ${esc(mine.name)}</span>`;
     if(s.kind==='notes')h+=`<p class="fromlec">${esc(D.notesLine)}</p>`;
     if(s.lead)h+=`<p class="lead">${md(s.lead)}</p>`;
     if(s.list)h+='<ul>'+s.list.map(x=>`<li>${md(x)}</li>`).join('')+'</ul>';
     if(s.checks)h+=s.checks.map((g,gi)=>`<fieldset class="chk"><legend>${esc(g[0])}</legend>`+g[1].map((c,ci)=>`<label for="c${gi}-${ci}"><input type="checkbox" id="c${gi}-${ci}"><span>${md(c)}</span></label>`).join('')+'</fieldset>').join('')+'<p class="write" id="chkcount" aria-live="polite"></p>';
-    if(s.marks)h+='<dl>'+s.marks.filter((m,k,a)=>a.findIndex(x=>x.n===m.n)===k).map(m=>`<dt>${m.n}</dt><dd>${$('practice').checked?'Name it':esc(m.name)}</dd>`).join('')+'</dl>';
-    if(s.rows)h+=(s.rows.some(r=>r[0].length>19)?'<dl class="stack">':'<dl>')+s.rows.map(r=>`<dt>${md(r[0])}</dt><dd>${md(r[1])}</dd>`).join('')+'</dl>';
-    if(s.n)h+=`<p class="write">Write it in packet box ${s.n}.</p>`;
-    if(s.kind==='notes')h+='<p class="write">Write it under Lecture notes in your packet.</p>';
+    if(s.marks)h+='<dl>'+s.marks.filter((m,k,a)=>a.findIndex(x=>x.n===m.n)===k).map(m=>`<dt>${m.n}</dt><dd>${nameOf(m.n)}</dd>`).join('')+'</dl>';
+    if(s.rows)h+=(s.rows.some(r=>r[0].length>19)?'<dl class="stack">':'<dl>')+s.rows.map((r,k)=>`<dt>${md(r[0])}</dt><dd>${md(r[1])}${mine&&mine.rows&&mine.rows[k]?`<span class="mine"><b>You wrote:</b> ${esc(mine.rows[k])}</span>`:''}</dd>`).join('')+'</dl>';
+    if(s.n)h+=`<p class="write">Compare with what you wrote, and fix packet box ${s.n} if you need to.</p>`;
+    if(s.kind==='notes')h+='<p class="write">Compare with what you wrote, and fix your Lecture notes if you need to.</p>';
     if(s.write)h+=`<p class="write">${md(s.write)}</p>`;
   }
   if(s.note)h+=`<p class="tnote"><b>Teaching note.</b> ${md(s.note)}</p>`;
   $('card').innerHTML=h;
   if(s.checks){const all=[...document.querySelectorAll('.chk input')],upd=()=>{const n=all.filter(x=>x.checked).length;$('chkcount').textContent=`${n} of ${all.length} checked.`+(n===all.length?' Nice work.':' Add anything missing in a second color.');};all.forEach(x=>x.addEventListener('change',upd));upd();}
-  const rv=$('reveal');if(rv)rv.addEventListener('click',()=>{revealed=true;card();$('cardtitle').focus();});
+  const f=$('ask');
+  if(f){
+    f.querySelectorAll('textarea').forEach(t=>t.addEventListener('keydown',e=>{if(e.key==='Enter'&&!e.shiftKey){e.preventDefault();f.requestSubmit();}}));
+    f.addEventListener('submit',e=>{e.preventDefault();
+      const boxes=[...f.querySelectorAll('textarea')],empty=boxes.find(t=>t.value.replace(/\s/g,'').length<2);
+      if(empty){$('askmsg').textContent='Fill in every line first. Your packet box has the same lines.';empty.focus();return;}
+      save(s,{name:s.n?$('a-name').value.trim():'',rows:(s.rows||[]).map((r,k)=>$('a-r'+k).value.trim())});
+      revealed=true;card();$('cardtitle').focus();});
+  }
 }
 
 function go(k,focusCard){
   if(k<0||k>=D.steps.length)return;
+  const open=firstOpen();
+  if(open>-1&&k>open){if(i===open){history.replaceState(null,'','#'+(i+1));$('askmsg')&&($('askmsg').textContent='Type your answers and press Check my answers before you move on.');const t=document.querySelector('#ask textarea');if(t)t.focus();return;}k=open;focusCard=true;}
   const prev=D.steps[i];i=k;revealed=false;Z={z:1,cx:null,cy:null};frame.classList.remove('still');const s=D.steps[i],im=D.images[s.img];
   if(curImg!==s.img){
     const swap=()=>{img.src=D.dir+'/'+im[0];img.alt=im[3];curImg=s.img;frame.classList.add('still');fit();frame.style.opacity=1;over.style.opacity=1;};
@@ -370,7 +402,7 @@ def on_screen(sp):
 def build_walk(sp):
     L = sp.LESSON
     images, steps = on_screen(sp)
-    data = {"dir": "../" + L["img_dir"], "images": images, "notesLine": notes_line(L), "stops": sp.STOPS, "steps": with_overviews(steps)}
+    data = {"file": L["file"], "dir": "../" + L["img_dir"], "images": images, "notesLine": notes_line(L), "stops": sp.STOPS, "steps": with_overviews(steps)}
     title = f'{L["title"]} {L["accent"]}'
     packet = L["file"] + "-packet.html"
     links = [
@@ -399,7 +431,7 @@ def build_walk(sp):
   </div>
   <div class="toggles">
     <label class="calmsw" for="calm"><input type="checkbox" id="calm"> Calm mode</label>
-    <label for="practice"><input type="checkbox" id="practice"> Practice: hide the names</label>
+    <label for="practice"><input type="checkbox" id="practice"> Practice: ask me again</label>
     <label for="teach"><input type="checkbox" id="teach"> Teaching notes</label>
   </div>
 </header>
