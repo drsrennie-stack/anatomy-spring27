@@ -33,3 +33,10 @@
 - Same builder change on L01, L02, L04 and L06: on phones the stop list is one scrolling row, and the keyboard hint now sits in a footer landmark.
 - Not yet done: a check with a screen reader.
 - Reviewer: Dr. Sharilyn Rennie (pending)
+
+## Module 1 topic pages (December 29, 2026)
+
+- Files: week1-, cell-, tissues-, muscle-tissue-, nervous-tissue-, integumentary-concept-videos.html, built by tools/build_topic_videos.py.
+- axe-core, WCAG 2.0 to 2.2 A and AA rules, at 1280 and 360 pixels: no violations. No sideways scrolling at 360 pixels.
+- The Muscle and nervous walkthrough video has captions (walkthroughs/video/walk-l04-muscle-nervous.vtt), made by speech recognition and corrected for anatomy terms.
+- Known limits: the Loom lectures were not loaded in this check. No screen reader test has been done yet.
