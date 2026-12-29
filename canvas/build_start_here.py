@@ -15,7 +15,7 @@ NEWTAB = f'<p style="margin: 10px 0 0; color: {GRAY}; font-size: 14px;">Links to
 EXAMS = [("Monday, February 8", "Practical Exam I", "Lab structures for Practical I", "pI"),
          ("Wednesday, February 10", "Midterm Exam I", "Chapters 1, 2, 4 and 5", None),
          ("Wednesday, March 3", "Practical Exam II", "Lab structures for Practical II", "pII"),
-         ("Wednesday, March 10", "Midterm Exam II", "Chapters 6, 9, 18 and 19", None),
+         ("Wednesday, March 10", "Midterm Exam II", "Chapters 6, 7, 8, 9, 18 and 19", None),
          ("Monday, March 29", "Practical Exam III", "Lab structures for Practical III", "pIII"),
          ("Monday, April 12", "Midterm Exam III", "Chapters 10, 11, 20, 21, 22 and 23", None),
          ("Wednesday, April 28", "Practical Exam IV", "Lab structures for Practical IV", "pIV"),
@@ -96,8 +96,12 @@ def pages(shell):
              ("Exam dates", "Every exam and practical, with what it covers", "PAGE:Exam dates"),
              ("Office hours and contact", "When and how to reach me", "PAGE:Office hours and contact")]
     w = head(eb, "Welcome to", "Human Anatomy", "I'm Dr. Sharilyn Rennie, and I'm your instructor this semester.")
+    photo = (f'<div style="display: flex; flex-wrap: wrap; align-items: center; margin: 0 0 16px;">'
+             f'<img src="PHOTO" alt="Dr. Sharilyn Rennie" width="140" height="182" style="width: 140px; height: 182px; object-fit: cover; margin: 0 20px 10px 0; border: 1px solid {LINE};">'
+             f'<p style="flex: 1 1 220px; margin: 0 0 10px; color: {INK}; font-size: 16px; line-height: 1.6;">'
+             f'I teach anatomy and physiology here at Solano and at American River College.</p></div>')
     w += block(1, "Welcome", "A note from me before we start.",
-               para("This course is the structure of the human body: cells and tissues first, then each organ system. "
+               photo + para("This course is the structure of the human body: cells and tissues first, then each organ system. "
                     "You will learn what each structure is called, where it is and what it is next to. "
                     "Where it helps, I connect it to what you will see in a clinic or a hospital, because that is where you will use it.")
                + para("I give you everything you need to learn this. You do not have to hunt for it online. "

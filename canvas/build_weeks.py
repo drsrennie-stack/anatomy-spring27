@@ -36,11 +36,23 @@ SEM = "lab-packets/semester-lab-packet.html"
 # itself for anyone who lost theirs, then the full lecture as an optional extra. When a walkthrough recording
 # is posted, put its page in WVID and that row becomes the video.
 WVID = {}
+# Module 1 topic pages (PR 14): walkthrough first, full concept lecture under it on the same page.
+TOPIC = {"walk-l01": "week1-concept-videos.html", "walk-l02": "cell-concept-videos.html", "walk-l03": "tissues-concept-videos.html",
+         "walk-l04": "muscle-tissue-concept-videos.html", "walk-l05": "integumentary-concept-videos.html"}
+RECORDED = {"walk-l04"}  # her walkthrough recording is live
+EXTRA_LECTURE = {"walk-l04": [("Nervous tissue", "nervous-tissue-concept-videos.html")]}
 def packet_rows(pp, nm, vids):
-    w = WVID.get(pp)
-    rows = [(f"{nm} walkthrough" + (" video" if w else ""), "Fill in your printed packet as you go. The numbers match.", SP + (w or pp.replace("-packet.html", ".html"))),
-            (f"{nm} packet, blank PDF", "Lost it? Open and print.", SP + pp[:-5] + ".pdf")]
-    rows += [(f"Full concept lecture video: {vn}", "Optional. This is the traditional lecture. It does not follow the packet numbers.", SP + vh) for vn, vh in vids]
+    key = pp.split("/")[-1][:8]
+    page = TOPIC.get(key)
+    if page:
+        rows = [(f"{nm} walkthrough" + (" video" if key in RECORDED else ""),
+                 "Fill in your printed packet as you go. The numbers match. The full concept lecture is on the same page if you want it.", SP + page)]
+    else:
+        w = WVID.get(pp)
+        rows = [(f"{nm} walkthrough" + (" video" if w else ""), "Fill in your printed packet as you go. The numbers match.", SP + (w or pp.replace("-packet.html", ".html")))]
+    rows.append((f"{nm} packet, blank PDF", "Lost it? Open and print.", SP + pp[:-5] + ".pdf"))
+    extra = EXTRA_LECTURE.get(key, []) if page else vids
+    rows += [(f"Full concept lecture video: {vn}", "Optional. This is the traditional lecture. It does not follow the packet numbers.", SP + vh) for vn, vh in extra]
     return rows
 
 def lab_page(roman=None):
@@ -96,7 +108,7 @@ SECOND_DAY = {"L09": "L08", "L12": "L11", "L16": "L15", "L18": "L17", "L20": "L1
 UNIT_OF = {"Midterm Exam I": 1, "Midterm Exam II": 2, "Midterm Exam III": 3, "Midterm Exam IV": 4, "Final Lecture Exam": 5}
 ROM = ["I", "II", "III", "IV", "V"]
 PRAC_DATES = ["2027-02-08", "2027-03-03", "2027-03-29", "2027-04-28", "2027-05-24"]
-UNCONFIRMED_DUE = {"2027-01-27": "Confirm the Tissues packet is due Wednesday, Jan 27."}
+UNCONFIRMED_DUE = {}  # her answer Dec 29: Tissues packet is due Wed Jan 27
 DAY = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
 MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
 MONTH = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"]
@@ -237,7 +249,8 @@ def load():
         for col in r:
             v = r[col] or ""
             if v.startswith("MIDTERM EXAM") and (d.get("lec") or "").startswith("MIDTERM EXAM"):
-                d["lec"] = v
+                # her answer Dec 29: Chapters 7 and 8 (skeleton, competencies 33 to 49) are on Midterm II and Practical II
+                d["lec"] = v.replace("Chapters 6, 9, 18 and 19", "Chapters 6, 7, 8, 9, 18 and 19")
     sched = {r["Date"]: r for r in csv.DictReader(open(os.path.join(ROOT, "bio004-solano-spring2027-schedule.csv")))}
     comps = list(csv.DictReader(open(os.path.join(OUT, "competencies.csv"))))
     for d in days:
