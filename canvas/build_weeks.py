@@ -14,7 +14,7 @@ gold [TO CONFIRM] boxes, never guesses.
 
 Run: python3 canvas/build_weeks.py  -> canvas/weekly/weeks.json (+ preview/week-NN.html)
 """
-import csv, json, os, html, datetime as dt
+import csv, json, os, re, html, datetime as dt
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
@@ -29,6 +29,17 @@ LEC_TIME = "5:30 pm"
 # One printed lab packet for all five practicals (PR 11). Flip to True once PR 11 is merged.
 SEMESTER_PACKET = True
 SEM = "lab-packets/semester-lab-packet.html"
+# Packet days (her plan, Dec 29): walkthrough first (fill in the printed packet as you go), then the packet
+# itself for anyone who lost theirs, then the full lecture as an optional extra. When a walkthrough recording
+# is posted, put its page in WVID and that row becomes the video.
+WVID = {}
+def packet_rows(pp, nm, vids):
+    w = WVID.get(pp)
+    rows = [(f"{nm} walkthrough" + (" video" if w else ""), "Fill in your printed packet as you go. The numbers match.", SP + (w or pp.replace("-packet.html", ".html"))),
+            (f"{nm} packet", "Lost yours? Open it here", SP + pp)]
+    rows += [(f"{vn} lecture video", "Optional: the full lecture. It does not follow the packet numbers.", SP + vh) for vn, vh in vids]
+    return rows
+
 def lab_page(roman=None):
     if SEMESTER_PACKET: return SP + SEM + (f"#p{roman}" if roman else "")
     return SP + (f"lab-packets/practical-{roman.lower()}.html" if roman else "BIO004-Structure-List.html")
@@ -268,11 +279,11 @@ def class_day(d, n0, shell, first, carry, show_todo=True):
     pre = []
     if first:
         note = ("<strong>Optional head start.</strong> Nothing is due before the first class. "
-                "The Intro and Cell lecture videos and packets are due Monday, Jan 25. Start early if you want to.")
-        pre = [("Watch the Introduction lecture video", "Fill in the Intro to Anatomy packet as you watch", SP + "week1-concept-videos.html"),
-               ("Start the Intro to Anatomy packet", "Open it for the pictures. Write in your printed copy.", SP + "walkthroughs/walk-l01-introduction-packet.html"),
-               ("Watch the Cell lecture video", "Fill in the Cell packet as you watch", SP + "cell-concept-videos.html"),
-               ("Start the Cell packet", "Open it for the pictures. Write in your printed copy.", SP + "walkthroughs/walk-l02-cell-packet.html")]
+                "The Intro and Cell packets are due Monday, Jan 25. The lecture videos are optional. Start early if you want to.")
+        pre = []
+        for pp, nm, vids in (("walkthroughs/walk-l01-introduction-packet.html", "Intro to Anatomy", [("Introduction to anatomy", "week1-concept-videos.html")]),
+                             ("walkthroughs/walk-l02-cell-packet.html", "Cell", [("Cell", "cell-concept-videos.html")])):
+            pre += packet_rows(pp, nm, vids)
         pre_html = block(n0, "Pre-work", "Nothing is due before the first class.", todo_list(pre, ""), note)
     else:
         lessons = carry + ([lesson] if lesson else [])
@@ -285,17 +296,17 @@ def class_day(d, n0, shell, first, carry, show_todo=True):
             for L in lessons:
                 vids = VIDEOS.get(L)
                 p_for = [p for p in pk if p[0].split("/")[-1].startswith("walk-" + L.lower())]
+                if p_for:
+                    for p in p_for:
+                        nm = re.sub(r" packet$", "", p[1].replace("The ", ""))
+                        pre += packet_rows(p[0], nm, [(vn.replace(" lecture video", ""), vh) for vn, vh in (vids or [])])
+                    continue
                 if vids is None:
                     pre.append(("todo", f"No lecture video of yours yet for {L} ({lec}). Record one, or tell me what to link."))
                 else:
-                    for i, (vn, vh) in enumerate(vids):
-                        hint = ("Fill in the packet as you watch" if p_for else ("The TBL quiz is on this" if is_tbl else "Watch it before class"))
-                        pre.append((f"Watch the {vn}", hint, SP + vh))
-                if p_for:
-                    for p in p_for:
-                        nm = p[1].replace("The ", "")
-                        pre.append((f"Finish the {nm}", "Open it for the pictures. Write in your printed copy.", SP + p[0]))
-                elif L not in ("L01",):
+                    for vn, vh in vids:
+                        pre.append((f"Watch the {vn}", "The TBL quiz is on this" if is_tbl else "Watch it before class", SP + vh))
+                if L not in ("L01",):
                     pre.append(("todo", f"Packet for {L} is not built yet. Students have no packet for this lesson until it is."))
         elif lesson in SECOND_DAY:
             first_L = SECOND_DAY[lesson]
@@ -336,7 +347,7 @@ def class_day(d, n0, shell, first, carry, show_todo=True):
             cls.append((f"{fmt} quiz at the start of class",
                         f"A short quiz alone (iRAT), then with your team (tRAT). Topic: {esc(lec)}. Be on time: arrive after it starts and you get no credit for it. Phones go on top of your backpack at the front of the room."))
         elif d.get("wp"):
-            cls.append((f"Walkthrough: {esc(lec)}", "We work through it together in class", SP + d["wp"]))
+            cls.append((f"Short lecture and active learning: {esc(lec)}", "You practice it with your team in class", SP + d["wp"]))
         elif lec:
             cls.append((esc(lec), "Lecture topic"))
     cls_html = block(n0 + 1, "In class", f"{short(date)} · {LEC_TIME}, Room 118", todo_list(cls, "Come to class."))
@@ -363,7 +374,7 @@ def class_day(d, n0, shell, first, carry, show_todo=True):
     lab_html = block(n0 + 2, "In lab", f"{short(date)} · {shell['lab_start']}, Room 1137", todo_list(labs, "No lab this day."))
 
     day_head = (f'<h2 style="margin: 34px 0 4px; font-size: 26px; font-weight: 800; color: {INK};">{esc(longd(date))}</h2>'
-                f'<p style="margin: 0 0 6px; color: {GRAY}; font-size: 15px;">{esc(fmt + ": " if fmt else "")}{esc(lec)}</p>')
+                f'<p style="margin: 0 0 6px; color: {GRAY}; font-size: 15px;">{esc(("Short lecture and active learning" if fmt == "Walkthrough" else fmt) + ": " if fmt else "")}{esc(lec)}</p>')
     if lesson in ("L08", "L09"):
         day_head += (f'<p style="margin: 8px 0 6px; padding: 12px 14px; border: 1px solid {INK}; color: {INK}; font-size: 15px;">'
                      f'<strong>Muscle is Module 3.</strong> It is tested on Midterm III, not Midterm II.</p>')
