@@ -1,11 +1,13 @@
 #!/usr/bin/env python3
-"""Spring 2027 BIO 004 brain dump note sheets, Module 1 to 5.
+"""Spring 2027 BIO 004 brain dump sheets, Module 1 to 5, plus the lab sheets.
 
+Each sheet has two drawings: A, the normal anatomy, and B, a problem. Students do both.
 Writes, for each module N:
   note-sheets-module-N.html                      accessible web page (the main link for students)
   BIO004-UnitN-Note-Sheet-Packet.pdf             tagged PDF for printing, plus a copy in packets/
+and note-sheets-lab.html with BIO004-Lab-Note-Sheet-Packet.pdf for competencies with no lecture exam date.
 
-The sheet text comes from the BIO004-M1..5-Note-Sheet-Packet.html pages (Fall module order).
+The prompts come from packets/note-sheets-normal-problem.json (no answers in it, keep it that way: this repo is public).
 Which module a sheet goes in, and its number, come from bio004-solano-competencies-master.csv:
 Module 1 = Midterm Exam I ... Module 5 = Final Lecture Exam. Move a competency to another exam there and rerun.
 Students see Module N, never Unit N. File names keep Unit so links still work.
@@ -14,12 +16,11 @@ Run: python3 packets/build_note_sheets_spring.py      then check the PDFs with v
 """
 import csv
 import html
+import json
 import pathlib
 import re
 import shutil
 import sys
-
-from bs4 import BeautifulSoup
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "tools"))
@@ -33,6 +34,22 @@ MODULES = [
     (5, "Final Lecture Exam", "Wed May 26", "Nervous tissue · Brain · Spinal cord · Nerves · ANS"),
 ]
 
+TOPICS = {  # plain names for topics the CSV shortens
+    "Lab: BV/N 3": "Abdominal and lower limb vessels and nerves",
+    "Lab: Muscles": "Abdominal wall and lower limb muscles",
+    "Lab: Upper Extremity Muscles": "Upper extremity muscles",
+    "Lab: Upper Extremity Vessels": "Upper extremity vessels",
+    "Lab: Upper Extremity Nerves": "Upper extremity nerves",
+    "Head and Neck Lab Muscles": "Head and neck muscles",
+    "Alimentary Canal": "Digestive: alimentary canal",
+    "Accessory Organs": "Digestive: accessory organs",
+}
+
+
+def topic(t):
+    return TOPICS.get(t) or re.sub(r"^The ", "", t).capitalize().replace("csf", "CSF")
+
+
 HEAD = """<link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Plus+Jakarta+Sans:wght@300;600;700&display=swap" rel="stylesheet">
 <style>@font-face{font-family:'Plain Digits';src:url(fonts/plain-digits-400.ttf) format('truetype');font-weight:100 599;unicode-range:U+30-39;size-adjust:94%;font-display:block}
@@ -41,7 +58,7 @@ HEAD = """<link rel="preconnect" href="https://fonts.googleapis.com">
 CSS = """
 *{box-sizing:border-box}
 body{margin:0;background:#fff;color:#1B1B1D;font:17px/1.55 'Plain Digits','Atkinson Hyperlegible',sans-serif}
-h1,h2,h3{font-family:'Plain Digits','Plus Jakarta Sans',sans-serif;margin:0;text-wrap:balance}
+h1,h2,h3{font-family:'Plain Digits','Plus Jakarta Sans',sans-serif;margin:0;text-wrap:balance;word-spacing:.08em}
 a{color:#6F2D23}a:focus-visible,button:focus-visible,.pdf:focus-visible{outline:3px solid #1B1B1D;outline-offset:3px}
 .skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;background:#fff;padding:10px 14px;z-index:9}
 main{max-width:1040px;margin:0 auto;padding:40px 22px 60px}
@@ -70,7 +87,6 @@ h2.t{font-size:23px;line-height:1.2;font-weight:600}
 .box{border:1.5px solid #1B1B1D;border-radius:8px;min-height:380px;padding:10px 14px;display:flex;flex-direction:column;justify-content:space-between}
 .box p{margin:0;font-size:14px;color:#4A4A4F}.box p:first-child{font-weight:700;color:#1B1B1D}.box p+p{text-align:right}
 .passes{margin:12px 0 0;font-size:15px}.passes span{display:inline-block;margin-right:16px}.passes i{display:inline-block;width:52px;border-bottom:1.2px solid #1B1B1D}
-.key{margin:12px 0 0}.key svg{display:none}
 .ft{display:none}
 @media(max-width:760px){.cols{grid-template-columns:1fr}.toc{columns:1}.box{min-height:300px}}
 @page{size:letter;margin:.5in .55in .45in}
@@ -88,7 +104,6 @@ h2.t{font-size:23px;line-height:1.2;font-weight:600}
  .pr{padding:6pt 8pt;margin:0 0 6pt}.pr h3{font-size:9.6pt}.pr p{margin:3pt 0 0}
  .box{min-height:0;padding:7pt 9pt}.box p{font-size:8pt}
  .passes{font-size:9pt;margin:8pt 0 0}
- .key{display:flex;gap:8pt;align-items:center;font-size:8.5pt;margin:9pt 0 0}.key svg{display:block;width:.62in;height:.62in;flex:none}.key a{color:#1B1B1D;text-decoration:none}
  .long .cols{grid-template-columns:2.6in 1fr}.long .cols>div:first-child{font-size:8.9pt;line-height:1.33}.long .pr h3{font-size:9pt}.long h2.t{font-size:13pt}
  .longer .cols{grid-template-columns:2.85in 1fr}.longer .cols>div:first-child{font-size:8.6pt;line-height:1.3}
  .ft{display:flex;justify-content:space-between;font-size:8pt;margin:7pt 0 0;color:#1B1B1D}
@@ -100,104 +115,87 @@ HEIGHT_SENDER = """<script>
 if(parent!==window){new ResizeObserver(s).observe(document.body);addEventListener('load',s);addEventListener('resize',s)}})();
 </script>"""
 
-squash = lambda t: re.sub(r"\W", "", t.lower())
-text = lambda el: re.sub(r"\s+", " ", el.get_text()).strip() if el else ""
 e = html.escape
+HOW = "Draw, do not write sentences. Words go inside the drawing as labels, or in little boxes joined by arrows. Your own paper or a tablet works too."
 
 
 def load():
-    rows = {(r["Fall 2026 module"], squash(r["Competency"])): r
-            for r in csv.DictReader(open(ROOT / "bio004-solano-competencies-master.csv", encoding="utf8"))}
+    prompts = json.loads((ROOT / "packets/note-sheets-normal-problem.json").read_text("utf8"))
     groups = {}
-    for m in range(1, 6):
-        page = BeautifulSoup((ROOT / f"BIO004-M{m}-Note-Sheet-Packet.html").read_text("utf8"), "html.parser")
-        for s in page.select("section.sheetpage"):
-            for v in s.select(".vh"):
-                v.decompose()
-            r = rows.get((str(m), squash(text(s.h3))))
-            if not r or not r["Lecture exam"]:
-                continue  # lab only competencies have no lecture note sheet
-            topic = re.sub(r"^(Week|Module) \d+ · ", "", text(s.select_one(".wk")))
-            topic = re.sub(r" · Lecture( and Lab)?$", "", topic)
-            can = text(s.select_one(".can")).replace("You should be able to:", "").strip()
-            key = s.select_one(".sqr svg")
-            groups.setdefault(r["Lecture exam"], []).append(dict(
-                n=int(r["Number"]), t=text(s.h3), topic=topic, can=can, m=m,
-                prompts=[(text(p.select_one(".form")), text(p.select_one(".tx")), text(p.select_one(".push"))) for p in s.select(".pk")],
-                lab="lab skill" in text(s.select_one(".meta")), key=str(key) if key else ""))
+    for r in csv.DictReader(open(ROOT / "bio004-solano-competencies-master.csv", encoding="utf-8-sig")):
+        p = prompts[r["Number"]]
+        groups.setdefault(r["Lecture exam"] or "Lab", []).append(dict(
+            n=int(r["Number"]), t=r["Competency"], topic=topic(r["Topic"]), can=r["You should be able to"],
+            lab=bool(r["Practical exam"]), day=r["Lab date"], **p))
     return groups
 
 
-def sheet(s, i, total, n):
-    prompts = "".join(f'<div class="pr"><h3>{"AB"[k]}. {e(f)}</h3><p>{e(t)}</p><p>{e(p)}</p></div>' for k, (f, t, p) in enumerate(s["prompts"]))
-    key = ""
-    if s["key"]:
-        url = f"https://drsrennie-stack.github.io/new-build-bio4-solano/BIO004-M{s['m']}-Note-Sheet-Key.html#c{s['n']}"
-        svg = re.sub(r"viewbox=", "viewBox=", s["key"])
-        svg = re.sub(r"<svg[^>]*?(viewBox=\"[^\"]+\")[^>]*>", rf'<svg \1 role="img" aria-label="QR code for the key to competency {s["n"]}">', svg)
-        key = f'<div class="key">{svg}<a href="{url}" target="_blank" rel="noopener">Check your drawing: open the key to this sheet</a></div>'
-    lab = "<span>Also a lab skill</span>" if s["lab"] else ""
-    size = len(s["can"]) + sum(len("".join(p)) for p in s["prompts"]) + (170 if s["key"] else 0)
+def sheet(s, i, total, name):
+    prompts = (f'<div class="pr"><h3>A. Normal</h3><p>{e(s["normal"])}</p></div>'
+               f'<div class="pr"><h3>B. Problem: {e(s["problem"])}</h3><p>{e(s["task"])}</p>'
+               f'<p>{"" if s["more"].startswith("Now ") else "Now do the same for these. "}{e(s["more"])}</p></div>')
+    lab = "<span>Also a lab skill</span>" if s["lab"] and name != "Lab" else ""
+    size = len(s["can"]) + len(s["normal"] + s["task"] + s["more"])
     cls = " long longer" if size > 1430 else " long" if size > 1080 else ""
     return f"""<section class="sheet{cls}" id="c{s['n']}" aria-labelledby="h{s['n']}">
-<div class="run"><span>Module {n} · Note sheet {i} of {total}</span><span class="nd">Name<i></i>Date<i></i></span></div>
+<div class="run"><span>{name} · Brain dump sheet {i} of {total}</span><span class="nd">Name<i></i>Date<i></i></span></div>
 <div class="cols"><div>
-<p class="topic">{e(s['topic'])}</p><h2 class="t" id="h{s['n']}">Competency {s['n']}: {e(s['t'])}</h2>
+<p class="topic">{e(s['topic'])}</p><h2 class="t" id="h{s['n']}">Competency&nbsp;{s['n']}: {e(s['t'])}</h2>
 <p class="can"><b>You should be able to:</b> {e(s['can'])}</p>
-<p class="pick">Pick one and draw that one</p>{prompts}
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span>{lab}</p>{key}
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompt needs.</p></div></div>
+<p class="pick">Do both. A first, then B.</p>{prompts}
+<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span>{lab}</p>
+</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
 <div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
 </section>"""
 
 
 def build():
-    groups, pairs = load(), []
-    for n, exam, date, topics in MODULES:
-        sheets = sorted(groups[exam], key=lambda s: s["n"])
-        nums = [s["n"] for s in sheets]
-        assert len(set(nums)) == len(nums), nums
+    groups, pairs, counts = load(), [], []
+    packets = [(f"Module {n}", exam, f"{exam}, {date}", topics, f"note-sheets-module-{n}", f"BIO004-Unit{n}-Note-Sheet-Packet.pdf")
+               for n, exam, date, topics in MODULES]
+    packets.append(("Lab", "Lab", "Bones, muscles, vessels and nerves you learn in lab",
+                    "Skeleton · Muscles · Vessels · Nerves · Spinal cord", "note-sheets-lab", "BIO004-Lab-Note-Sheet-Packet.pdf"))
+    assert set(groups) == {p[1] for p in packets}
+    for name, exam, when, topics, stem, pdf in packets:
+        sheets = sorted(groups[exam], key=lambda s: (s["day"], s["n"]) if name == "Lab" else s["n"])
         toc = "".join(f'<li><a href="#c{s["n"]}"><b>{s["n"]}</b> {e(s["t"])}</a></li>' for s in sheets)
-        keyed = sum(bool(s["key"]) for s in sheets)
-        check = ("Check your drawing with the key. The QR code or link on each sheet opens it." if keyed == len(sheets) else
-                 "Check your drawing against your notes. If the sheet has a key, its QR code or link opens it." if keyed else
-                 "Check your drawing against your notes.")
-        pdf = f"BIO004-Unit{n}-Note-Sheet-Packet.pdf"
-        title = f"BIO 004 Module {n} Note Sheets · Spring 2027"
-        body = "\n".join(sheet(s, i, len(sheets), n) for i, s in enumerate(sheets, 1))
+        body = "\n".join(sheet(s, i, len(sheets), name) for i, s in enumerate(sheets, 1))
+        order = " They are in the order you do them in lab." if name == "Lab" else ""
         page = f"""<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{title}</title>
+<title>BIO 004 {name} Brain Dump Sheets · Spring 2027</title>
 {HEAD}
 <style>{CSS}</style></head><body>
-<a class="skip" href="#c{nums[0]}">Skip to the first note sheet</a>
+<a class="skip" href="#c{sheets[0]['n']}">Skip to the first sheet</a>
 <main>
 <section class="cover" aria-labelledby="top">
 <p class="eb">BIO 004 · Human Anatomy · Spring 2027</p>
-<h1 id="top">Module {n} Note Sheets</h1>
+<h1 id="top">{name} Brain Dump Sheets</h1>
 <p class="topics">{topics}</p>
-<p class="sub">One drawing sheet per competency, {len(sheets)} sheets. {exam}, {date}. Dr. Sharilyn Rennie</p>
+<p class="sub">{when}. One sheet per competency, {len(sheets)} sheets.{order} Dr. Sharilyn Rennie</p>
 <a class="pdf" href="{pdf}" target="_blank" rel="noopener">Print these sheets (PDF)</a>
 <h2>How to use them</h2>
-<ol class="how"><li>Pick one of the two prompts and draw it in the box from your notes, in one color.</li>
-<li>After the concept video, add and fix things in a second color, in the same box.</li><li>{check}</li></ol>
-<p class="sub">Draw, do not write sentences. Words go inside the drawing as labels, or in little boxes joined by arrows. Your own paper or a tablet works too.</p>
+<ol class="how"><li>Draw A, the normal anatomy, in the box from your notes. Use one color.</li>
+<li>Draw B, the problem. Show what changed and what function is lost.</li>
+<li>After the video, add and fix things in a second color, in the same box.</li><li>Check your drawings against your notes.</li></ol>
+<p class="sub">{HOW}</p>
 <h2>What is inside</h2><ul class="toc{' long' if len(sheets) > 38 else ''}">{toc}</ul>
 </section>
 {body}
 </main>
 {HEIGHT_SENDER}
 </body></html>"""
-        out = ROOT / f"note-sheets-module-{n}.html"
+        out = ROOT / f"{stem}.html"
         out.write_text(page, "utf8")
         pairs += [str(out), str(ROOT / pdf)]
-        print(f"Module {n}: {len(sheets)} sheets")
+        counts.append(len(sheets))
+        print(f"{name}: {len(sheets)} sheets")
     print_pdf.main(pairs)
     import pikepdf
-    for (n, exam, _, _), p in zip(MODULES, pairs[1::2]):
+    for k, p in zip(counts, pairs[1::2]):
         pages = len(pikepdf.open(p).pages)
-        if pages != len(groups[exam]) + 1:
-            print(f"  warning: Module {n} has {pages} pages for {len(groups[exam])} sheets and a cover: a sheet runs over")
+        if pages != k + 1:
+            print(f"  warning: {p} has {pages} pages for {k} sheets and a cover: a sheet runs over")
         shutil.copy(p, ROOT / "packets" / pathlib.Path(p).name)
 
 

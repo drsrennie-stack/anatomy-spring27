@@ -5,14 +5,13 @@ Reads bio004-solano-competencies-master.csv and writes
   competency-list.html              accessible web page, checks save on the device
   BIO004-Competency-List.pdf        tagged PDF for printing
 Module 1 = Midterm Exam I ... Module 5 = Final Lecture Exam. Competencies with no lecture exam
-are listed at the end by practical. Move a competency in the CSV and rerun.
+are listed at the end by practical. The Lecture and Lab tags come from the Type column. Move a competency in the CSV and rerun.
 
 Run: python3 tools/build_competency_list.py     then check the PDF with veraPDF (PDF/UA-1)
 """
 import csv
 import html
 import pathlib
-import re
 import sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -20,25 +19,15 @@ sys.path.insert(0, str(ROOT / "tools"))
 sys.path.insert(0, str(ROOT / "packets"))
 import pdf_footer_artifacts  # noqa: E402
 import print_pdf  # noqa: E402
-from build_note_sheets_spring import HEAD, HEIGHT_SENDER, MODULES  # noqa: E402
+from build_note_sheets_spring import HEAD, HEIGHT_SENDER, MODULES, topic  # noqa: E402
 
 PRACTICALS = {"I": "Mon Feb 8", "II": "Wed Mar 3", "III": "Mon Mar 29", "IV": "Wed Apr 28", "V": "Mon May 24"}
-TOPICS = {  # plain names for topics the CSV shortens
-    "Lab: BV/N 3": "Abdominal and lower limb vessels and nerves",
-    "Lab: Muscles": "Abdominal wall and lower limb muscles",
-    "Lab: Upper Extremity Muscles": "Upper extremity muscles",
-    "Lab: Upper Extremity Vessels": "Upper extremity vessels",
-    "Lab: Upper Extremity Nerves": "Upper extremity nerves",
-    "Head and Neck Lab Muscles": "Head and neck muscles",
-    "Alimentary Canal": "Digestive: alimentary canal",
-    "Accessory Organs": "Digestive: accessory organs",
-}
 e = html.escape
 
 CSS = """
 *{box-sizing:border-box}
 body{margin:0;background:#fff;color:#1B1B1D;font:17px/1.5 'Plain Digits','Atkinson Hyperlegible',sans-serif}
-h1,h2,h3{font-family:'Plain Digits','Plus Jakarta Sans',sans-serif;margin:0;text-wrap:balance}
+h1,h2,h3{font-family:'Plain Digits','Plus Jakarta Sans',sans-serif;margin:0;text-wrap:balance;word-spacing:.08em}
 a{color:#6F2D23}a:focus-visible,input:focus-visible{outline:3px solid #1B1B1D;outline-offset:3px}
 .skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;background:#fff;padding:10px 14px;z-index:9}
 main{max-width:900px;margin:0 auto;padding:40px 22px 60px}
@@ -52,11 +41,14 @@ h2{font-size:26px;font-weight:600;margin:46px 0 2px}
 h3{font-size:18px;font-weight:600;color:#6F2D23;margin:24px 0 4px}
 ul.c{list-style:none;margin:0;padding:0}
 ul.c li{display:grid;grid-template-columns:26px 40px 1fr;gap:8px;padding:9px 0;border-bottom:1px solid #D4D4D8;align-items:start}
-ul.c input{width:24px;height:24px;margin:0;accent-color:#6F2D23}
+ul.c input{appearance:none;width:24px;height:24px;margin:0;border:1.5px solid #1B1B1D;border-radius:50%;background:#fff;cursor:pointer}
+ul.c input:checked{background:#6F2D23;border-color:#6F2D23;box-shadow:inset 0 0 0 4px #fff}
+@media(forced-colors:active){ul.c input{appearance:auto}}
 .n{font-weight:700}label{font-weight:700;cursor:pointer}.can{display:block}
 .top{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
-.lab{font-size:14px;color:#4A4A4F}
-@page{size:letter;margin:.55in .6in .6in;@bottom-left{content:"BIO 004 Human Anatomy \\00B7 Competency List";font:8pt sans-serif}@bottom-right{content:"Dr. Sharilyn Rennie \\00B7 " counter(page) " of " counter(pages);font:8pt sans-serif}}
+.tags{display:flex;gap:6px;align-items:center;flex-wrap:wrap;font-size:14px;color:#4A4A4F}
+.tag{border:1px solid #55555A;border-radius:20px;padding:1px 10px;color:#1B1B1D}
+@page{size:letter;margin:.55in .6in .6in;@bottom-left{content:"BIO 004 Human Anatomy \\00B7  Competency List";font:8pt sans-serif}@bottom-right{content:"Dr. Sharilyn Rennie \\00B7  " counter(page) " of " counter(pages);font:8pt sans-serif}}
 @media print{
  body{font-size:9.4pt;line-height:1.28}main{max-width:none;padding:0}.skip,.pdf,.web{display:none}
  h1{font-size:28pt}.by{margin:4pt 0 8pt}.how li{margin:1pt 0}
@@ -64,8 +56,9 @@ ul.c input{width:24px;height:24px;margin:0;accent-color:#6F2D23}
  h3{font-size:10.6pt;color:#1B1B1D;margin:8pt 0 0}
  h2,.when,h3{break-after:avoid}
  ul.c li{grid-template-columns:13pt 21pt 1fr;gap:4pt;padding:2.6pt 0;break-inside:avoid;border-color:#A0A0A5}
- ul.c input{appearance:none;width:10pt;height:10pt;border:1px solid #1B1B1D;margin-top:1.5pt}
- .lab{font-size:8.4pt;color:#1B1B1D}.when,.by{color:#1B1B1D}
+ ul.c input{width:10pt;height:10pt;border-width:1px;margin-top:1.5pt}
+ .top{flex-wrap:nowrap}.tags{font-size:8.2pt;color:#1B1B1D;flex:none;gap:4pt;align-items:flex-start}.tag{padding:0 5pt;border-width:.8px;line-height:1.25}
+ .when,.by{color:#1B1B1D}
 }
 """
 
@@ -75,10 +68,6 @@ document.querySelectorAll('ul.c input').forEach(function(b){b.checked=!!d[b.id];
 </script>"""
 
 
-def topic(t):
-    return TOPICS.get(t) or re.sub(r"^The ", "", t).capitalize().replace("csf", "CSF")
-
-
 def items(rows):
     out, last = [], None
     for r in rows:
@@ -86,8 +75,9 @@ def items(rows):
             out.append(("</ul>" if last else "") + f'<h3>{e(topic(r["Topic"]))}</h3><ul class="c">')
             last = r["Topic"]
         n, p = r["Number"], r["Practical exam"].replace("Practical Exam", "Practical")
+        tags = "".join(f'<span class="tag">{t}</span>' for k, t in (("LEC", "Lecture"), ("LAB", "Lab")) if k in r["Type"])
         out.append(f'<li><input type="checkbox" id="c{n}"><span class="n">{n}</span>'
-                   f'<div><div class="top"><label for="c{n}">{e(r["Competency"])}</label> <span class="lab">{e(p)}</span></div>'
+                   f'<div><div class="top"><label for="c{n}">{e(r["Competency"])}</label> <span class="tags">{e(p)} {tags}</span></div>'
                    f'<span class="can">{e(r["You should be able to"])}</span></div></li>')
     return "".join(out) + "</ul>"
 
@@ -100,7 +90,7 @@ def main():
         used += len(part)
         body.append(f'<h2>Module {n}</h2><p class="when">{exam}, {date} · {len(part)} competencies</p>{items(part)}')
     only = [r for r in rows if not r["Lecture exam"]]
-    body.append(f'<h2>Lab practical only</h2><p class="when">Tested on a lab practical, not on a lecture exam · {len(only)} competencies</p>{items(only)}')
+    body.append(f'<h2>Lab practicals</h2><p class="when">Bones, muscles, vessels and nerves you learn in lab · {len(only)} competencies</p>{items(only)}')
     assert used + len(only) == len(rows), "a competency was left out"
     dates = ", ".join(f"Practical {k} {v}" for k, v in PRACTICALS.items())
     page = f"""<!DOCTYPE html>
@@ -114,8 +104,8 @@ def main():
 <ul class="how">
 <li>Every lecture exam and lab practical is written from this list. Each competency is one thing you should be able to do.</li>
 <li>The numbers match your brain dump sheets, notes and study tools.</li>
-<li>If a practical is named on the right, the competency is also tested in lab. {dates}.</li>
-<li>Check a box only when you can do it from memory, without your notes.<span class="web"> Your checks save on this device.</span></li>
+<li>The tags say where you learn it: Lecture, Lab, or both. If it is on a lab practical, the practical is named beside the tags. {dates}.</li>
+<li>Fill in a circle only when you can do it from memory, without your notes.<span class="web"> Your circles save on this device.</span></li>
 </ul>
 <a class="pdf" href="BIO004-Competency-List.pdf" target="_blank" rel="noopener">Print this list (PDF)</a>
 {"".join(body)}
