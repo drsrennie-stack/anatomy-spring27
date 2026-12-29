@@ -6,6 +6,7 @@ import sys
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 from figkit import *
+from tones import bw
 
 PK, TAIL, BL, GR, YL, CY, NU = "#D98F7F", "#8A6A1F", "#B7C4D3", "#9FB59F", "#E3B95A", "#FBF3EE", "#E6D9EA"
 
@@ -90,3 +91,6 @@ b += C(1070, 440, 16, "#F3DDD6") + C(1150, 456, 16, "#F3DDD6") + C(1230, 440, 16
 b += t(1150, 90, "cis face: receives, facing the ER", 25) + t(1150, 516, "trans face: ships, facing the membrane", 25)
 svg("inside", 1500, 560, b)
 
+# black and white copies for the packet ----
+bw("lipid", {PK: "#C4C4C6", TAIL: K, YL: "hatch"})
+bw("inside", {"#EBC7A5": "fine", "#F8E8D8": "#ffffff", YL: "#8E8E90", "#F3DDD6": "#ffffff"}, halo=True)

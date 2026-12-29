@@ -5,6 +5,7 @@ import os,sys
 sys.path.insert(0,os.path.join(os.path.dirname(os.path.abspath(__file__)),".."))
 from figkit import *
 from figkit import G_
+from tones import bw
 import cavities
 STOM="M-8 -92 C-4 -60 -10 -48 -2 -40 C2 -70 40 -78 58 -48 C78 -8 62 40 20 58 C-10 70 -44 60 -62 50 L-60 30 C-36 38 -14 32 -4 14 C4 -4 -12 -24 -24 -44 C-28 -60 -24 -80 -24 -92 Z"
 def stomach(fill="#E9C9BF"): return P(STOM,fill)
@@ -138,3 +139,19 @@ def sag(x): return sheet([(x,-14),(x+95,-84),(x+95,850),(x,920)])+fig+sheet([(x,
 P5=[sheet([(-225,-30),(225,-30),(225,915),(-225,915)])+fig, level(330,0), level(330,-105), sag(0), sag(62)]
 for i,p in enumerate(P5): b+=G_(154+i*298,66,.58,p)
 svg("planes",1500,740,b)
+
+# black and white copies for the packet: each part gets its own tone or pattern ----
+WH="#ffffff"; MID="#8E8E90"; DK="#4A4A4C"; LT="#D2D2D4"
+bw("levels",{"#D98F7F":"#9A9A9C","#F3DDD6":WH,"#E9C9BF":"#C4C4C6","#CFC3BD":"hatch","#CDD6DF":"fine","#B4584A":K},[("muscle layer in red","muscle layer in gray")])
+bw("planes",{})
+bw("directions2",{"#E8C7A6":"hatch","#F6E3A8":WH,"#B4584A":"#6E6E70","#F3E0D8":WH,"#F7F1E2":WH,"#E9C98F":LT})
+bw("mediastinum-side",{"#F0E6D2":WH,"#B4584A":K,"#E9C9BF":LT})
+CAV={cavities.DORSAL:DK,cavities.LUNG:"dots",cavities.VENTRAL:"cross",cavities.HEART:MID,cavities.ABD:"hatch",cavities.PELV:"#B4B4B6","#F5EFE2":WH}
+bw("cavities",CAV)
+def two_line(name):
+    """The visceral layer prints as a double line, the parietal layer as one solid line."""
+    import re
+    s=open(name+".svg.html").read()
+    return [(m,m.replace('stroke-width="8"','stroke-width="13"').replace(cavities.GOLD_,K)+m.replace('stroke-width="8"','stroke-width="6"').replace(cavities.GOLD_,WH)) for m in set(re.findall(r'<path [^>]*stroke="'+cavities.GOLD_+r'"[^>]*/>',s))]
+SER={cavities.WALL:"hatch",cavities.FLUID:"dots",cavities.ORG:LT,"#C98A78":DK,"#F5EFE2":WH}
+bw("serous",SER,two_line("serous"),halo=True); bw("peritoneum",SER,two_line("peritoneum"),halo=True)
