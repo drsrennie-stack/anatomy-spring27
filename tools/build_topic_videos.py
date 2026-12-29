@@ -24,10 +24,8 @@ REC = {  # walkthrough file: embed address of the recording
     "walk-l04-muscle-nervous": "walkthroughs/video/walk-l04-muscle-nervous.mp4",
 }
 NOTES = {  # walkthrough file: corrections shown under its recording
-    "walk-l04-muscle-nervous": """<div class="tv-n"><h3>Two corrections to this video</h3>
-<p><b>Box 11 is the axon, not a dendrite.</b> In your packet, write:</p>
-<ul><li><b>Name:</b> Axon</li><li><b>Look:</b> One long extension that leaves the cell body at the axon hillock</li><li><b>Direction:</b> Carries signals away from the cell body</li><li><b>How many:</b> One per neuron</li></ul>
-<p>The other branches coming off the cell body are dendrites. They carry signals toward the cell body.</p>
+    "walk-l04-muscle-nervous": """<div class="tv-n"><h3>Two notes about this video</h3>
+<p><b>Box 11: fill it in for a dendrite.</b> In this video and in your printed packet, the arrow points to what is probably the axon. The dendrites are the other branches coming off the cell body.</p>
 <p><b>&ldquo;Myofibril&rdquo; should be &ldquo;muscle fiber&rdquo; or &ldquo;muscle cell.&rdquo;</b> This is at about 2:45, 4:45, 5:30 and 6:10. A muscle fiber is the whole cell. Myofibrils are the thin strands inside it, made of actin and myosin.</p></div>""",
 }
 CSS = """<style id="tv-css">
