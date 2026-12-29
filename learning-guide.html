@@ -382,7 +382,7 @@ html.ls-calm .todo .hint{font-size:15px}
           var early = due.pk.map(function(p){ var nm=p[1].replace(/^The /,'').replace(/ packet$/,''); return {n:nm+': watch the video, start the packet', hint:'', links:[['bio004-videos.html', nm+' video'],['SP:'+p[0], nm+' packet']]}; });
           return '<p class="none"><b>Optional head start.</b> These are due '+nice(due.date)+', not before the first class. Start early if you want to.</p>'+DO(1, early, '');
         })() : DO(1, pre, preNote), 'At home')
-      + '<p class="afterline">Reference, if you need it: <a href="'+url('SP:notes/module-'+MODN+'.html')+'" target="_top">Module '+MODN+' lecture notes</a>. Not required.</p>'
+      + '<p class="afterline">Reference, if you need it: <a href="'+url('SP:notes/module-'+MODN+'.html')+'" target="_top">Module '+MODN+' lecture notes</a>. Not required. You do not need to print them. Dr. Rennie gives you a printed copy '+(String(MODN)==='1'?'on the first day of class':'at the start of the module')+'.</p>'
       + BLOCK(2, 'In class', 'Lecture, 5:30 pm.', DO(2, cls, 'Come to class.'), nice(nextC.date))
       + BLOCK(3, 'In lab', 'Your section\'s lab time is in the syllabus.', DO(3, lab, 'No lab this day.'), nice(nextC.date))
       + (afterC ? '<p class="afterline">'+days.filter(function(d){ return d.date > nextC.date && d.date < afterC.date && d.kind !== 'class'; }).map(function(h){ return 'No class '+nice(h.date)+'. '; }).join('')+'Then: <b>'+nice(afterC.date)+'</b>. <a href="course-map.html" target="_top">See the whole week</a></p>' : '');

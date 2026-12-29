@@ -378,9 +378,10 @@ def module_index(mod, sub, exam, starts):
            '<main id="lsw-main"><p class="eb">BIO 004 Human Anatomy · Spring 2027 · Dr. Sharilyn Rennie</p>'
            '<h1>Module %d <span class="ls-acc">lecture notes</span></h1><p>%s. %s</p>'
            '<h2>Chapters</h2><ol>%s</ol>'
+           '<p><strong>You do not need to print these notes.</strong> Dr. Rennie gives you a printed copy %s.</p>'
            '<p>Each chapter opens as a web page that works with a screen reader and with Calm mode. Each Print (PDF) link is the same chapter, set up for printing.</p>'
            '</main>%s</body></html>') % (mod, WFONTS, DIGITS, SCREEN_CSS + "#lsw-main h1 .ls-acc{font-family:Outfit,system-ui,sans-serif!important;font-weight:200!important;color:#8B3A2E!important}",
-                                         CALM, mod, html.escape(sub.replace(" · ", ", ")), html.escape(exam), li, HEIGHT % ("module-%d" % mod))
+                                         CALM, mod, html.escape(sub.replace(" · ", ", ")), html.escape(exam), li, "on the first day of class" if mod == 1 else "at the start of the module", HEIGHT % ("module-%d" % mod))
     WEB_DIR.mkdir(exist_ok=True)
     (WEB_DIR / ("module-%d.html" % mod)).write_text(doc)
 
