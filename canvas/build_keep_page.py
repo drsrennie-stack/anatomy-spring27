@@ -48,7 +48,7 @@ body = (
         row("Competency list", "Printed for you. 13 pages. Everything the exams can ask.", SP + "competency-list.html", SP + "BIO004-Competency-List.pdf"),
         row("Study questions", "Printed for you. 29 pages. Every competency as a question. Answer on your own paper, then try again without looking.", SP + "study-questions.html", SP + "BIO004-Study-Questions.pdf"),
         row("Syllabus", "The course rules, grades and schedule.", SP + "syllabus.html")])
-    + sec("Lecture notes", "One notes page for each module. Use them as reference while you study. You do not need to print these. Dr. Rennie gives you a printed copy of Module 1 on the first day of class, and of each other module at the start of the module.", [
+    + sec("Lecture notes", "One notes page for each module. Use them as reference while you study. You do not need to print them. Dr. Rennie gives you a printed copy of Module 1 on the first day of class, and of each other module at the start of the module.", [
         row(f"Module {m} lecture notes", ("Printed for you on the first day. 23 pages. " if m == 1 else "Printed for you at the start of the module. ") + t, SP + f"notes/module-{m}.html")
         for m, pp, t in [(1, 0, "Foundations, cell, tissues, skin."), (2, 0, "Bone, joints, muscle, blood, heart."),
                          (3, 75, "Vessels, lymphatic, respiratory, digestive."), (4, 55, "Endocrine, urinary, reproductive."),

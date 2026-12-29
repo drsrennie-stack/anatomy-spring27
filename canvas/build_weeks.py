@@ -420,8 +420,8 @@ def ref_line(unit, show_todo=True, lessons=()):
 
 
 def print_note(unit):
-    return ("You do not need to print these. Dr. Rennie gives you a printed copy on the first day of class." if unit == 1
-            else "You do not need to print these. Dr. Rennie gives you a printed copy at the start of the module.")
+    return ("You do not need to print them. Dr. Rennie gives you a printed copy on the first day of class." if unit == 1
+            else "You do not need to print them. Dr. Rennie gives you a printed copy at the start of the module.")
 
 
 def _ref_module(unit, show_todo=True):
