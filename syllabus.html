@@ -11,8 +11,9 @@
   @bottom-left{content:"BIO 004 Human Anatomy · Syllabus · Spring 2027";font:8pt 'Plus Jakarta Sans';color:#4A4A4F}
   @bottom-right{content:"Dr. Sharilyn Rennie · " counter(page) " of " counter(pages);font:8pt 'Plus Jakarta Sans';color:#4A4A4F}}
 @page cover{@bottom-left{content:none}@bottom-right{content:none}}
-@font-face{font-family:'Plain Digits';font-weight:100 599;unicode-range:U+30-39;src:url('fonts/plain-digits-400.ttf') format('truetype')}
-@font-face{font-family:'Plain Digits';font-weight:600 900;unicode-range:U+30-39;src:url('fonts/plain-digits-700.ttf') format('truetype')}
+@font-face{font-family:'Plain Digits';font-weight:100 499;unicode-range:U+30-39;src:url('fonts/plain-digits-400.ttf') format('truetype')}
+@font-face{font-family:'Plain Digits';font-weight:500 599;unicode-range:U+30-39;src:url('fonts/plain-digits-700.ttf') format('truetype')}
+@font-face{font-family:'Plain Digits';font-weight:600 900;unicode-range:U+30-39;src:url('fonts/plain-digits-800.ttf') format('truetype')}
 html{font-family:'Plain Digits','Atkinson Hyperlegible',sans-serif;font-size:10pt;line-height:1.55;color:#1B1B1D}
 body{margin:0}
 h1,h2,h3{font-family:'Plus Jakarta Sans',sans-serif;color:#1B1B1D}
@@ -61,6 +62,7 @@ table{width:100%;border-collapse:collapse;margin:4pt 0 10pt;font-size:9pt}
 th{text-align:left;font-size:7pt;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#4A4A4F;border-bottom:1px solid #1B1B1D;padding:4pt 6pt 4pt 0}
 td{border-bottom:1px solid #D4D4D8;padding:5pt 8pt 5pt 0;vertical-align:top}
 tr{break-inside:avoid}
+table{break-inside:avoid}table.comp,table.wk{break-inside:auto}.lede,.lede+.rule,.kn{break-after:avoid}
 table.kv td:first-child{width:1.55in;font-weight:700;color:#1B1B1D}
 table.wk td:nth-child(1){width:.3in;color:#4A4A4F}
 table.wk td:nth-child(2){width:.75in;white-space:nowrap}
@@ -193,7 +195,7 @@ section{scroll-margin-top:16px}
 </nav>
 <main id="main" tabindex="-1">
 <header class="hero">
-<div class="mark" role="img" aria-label="Syllabus icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h9l3 3v15H6z"/><path d="M9 9h6M9 13h6M9 17h4"/></svg></div>
+<div class="mark" role="img" aria-label="Syllabus icon"><i style="display:block;width:26px;height:26px;background:url(data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNiIgaGVpZ2h0PSIyNiIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiNGRkZGRkYiIHN0cm9rZS13aWR0aD0iMS42IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIGFyaWEtaGlkZGVuPSJ0cnVlIj48cGF0aCBkPSJNNiAzaDlsMyAzdjE1SDZ6Ii8+PHBhdGggZD0iTTkgOWg2TTkgMTNoNk05IDE3aDQiLz48L3N2Zz4=)"></i></div>
 <h1><span class="ls-acc">Syllabus</span></h1>
 <p class="tag">Prepare <b>·</b> Show up on time <b>·</b> Help your team</p>
 <p class="course">BIO 004 Human Anatomy</p>
@@ -267,6 +269,7 @@ section{scroll-margin-top:16px}
 <tr><td>Reply time</td><td>48 to 72 hours on weekdays. Please do not expect a same-day reply the night before a deadline.</td></tr>
 <tr><td>Virtual office</td><td>The Virtual Office discussion board in Canvas. If you have a question, a classmate almost certainly has the same one.</td></tr>
 <tr><td>Office hours</td><td>Tuesday 10:00 to 11:00 am, Wednesday 12:00 to 2:00 pm, and Thursday 11:00 am to 12:00 pm, in the conference room across from Room 1127. Also by appointment. If those times never work for you, message me and we will find another time.</td></tr>
+<tr><td>How to use them</td><td>This course moves fast. Do the work at home so class time can be practice. If you start to fall behind, come see me early. Office hours are not for re-teaching the lecture. Bring your packet, your notes and your brain dumps, and show me what you are doing and how you are doing it. Then we will build a plan to help you manage your time and study the material more efficiently.</td></tr>
 </tbody></table>
 <p class="note">Anatomy builds on itself, so a small gap in February becomes a large one by March. Come and talk to me before you fall behind, while the gap is still small.</p>
 </section><section id="s05" aria-labelledby="s05h">
@@ -316,13 +319,16 @@ section{scroll-margin-top:16px}
 <p>You still sit with your team and do the work. Your team needs your thinking, and you still need the material for the exam. Being late costs you the points. It does not excuse you from the work.</p></div>
 <div class="rule new"><span class="k">The 70 percent rule for the team boost <span class="newtag">NEW</span></span>
 <p>Your TBL score starts with your own iRAT. You earn your team's tRAT boost only if your iRAT score is <b>70 percent or higher</b>. Below 70 percent, your TBL score is your iRAT score alone.</p>
-<p>Why: the team score rewards people who came prepared and brought something to the discussion. A 70 percent on the iRAT shows you did the preparation that makes a meaningful contribution to your team possible. <span class="tbc">How the team boost is calculated (for example, the tRAT score replaces the iRAT, or adds to it)</span></p></div>
-<p>TBL starts at the start of class. <span class="tbc">Late means any arrival after the scheduled start time of lecture. Confirm there is no grace period.</span></p>
+<p><b>How the boost works.</b> When you earn it, your TBL score is 75 percent your iRAT and 25 percent your team's tRAT. The boost is only used when it raises your score, so a lower team score never pulls yours down.</p>
+<p>Why: the team score rewards people who came prepared and brought something to the discussion. A 70 percent on the iRAT shows you did the preparation that makes a meaningful contribution to your team possible.</p></div>
+<p>TBL starts at the start of class, and there is no grace period. The iRAT is a 10-minute quiz. If you arrive after the scheduled start time, you lose your iRAT score. Because the team boost requires 70 percent on the iRAT, you lose the boost too.</p>
 <div class="rule new"><span class="k">No devices on TBL days <span class="newtag">NEW</span></span>
 <p>On TBL days, no devices out at all. That means phones, smart watches, tablets, laptops and earbuds. Silence them before class starts and keep them put away until class ends. That includes the iRAT, the tRAT and the application activity.</p>
-<p><b>Phones up front.</b> When you arrive, leave your backpack at the front of the room with your phone, silenced, on top of it where it can be seen. It stays there for the whole TBL. <span class="tbc">What happens if a device is out (for example, no credit for that TBL)</span></p></div>
+<p><b>Phones up front.</b> When you arrive, leave your backpack at the front of the room with your phone, silenced, on top of it where it can be seen. It stays there for the whole TBL.</p>
+<p><b>If a device is out.</b> Every device must be put away, and that includes earbuds such as AirPods and smart watches. If a device is out during the iRAT, you get a zero on the iRAT. If a device is out while your team is working, the whole team gets a zero on the tRAT, and I may give the whole team a zero for that entire day's TBL for not following directions.</p>
+<p>Medical devices, such as a glucose monitor, an insulin pump or hearing aids, are allowed, and so is anything covered by an approved accommodation (Section 19). Tell me before the TBL so I know it is there.</p></div>
 <div class="rule new"><span class="k">Bonus TBLs <span class="newtag">NEW</span></span>
-<p>On some class days, without warning, I will run a bonus TBL. It works like a regular TBL and the on-time rule applies to it too. A bonus TBL score can replace one of your lowest regular TBL scores, including a zero from a missed or late TBL. It only replaces a score when that helps you. <span class="tbc">How many low scores can bonus TBLs replace in total? (for example, up to 2)</span></p>
+<p>On some class days, without warning, I will run a bonus TBL. It works like a regular TBL and the on-time rule applies to it too. A bonus TBL score can replace one of your lowest regular TBL scores, including a zero from a missed or late TBL. It only replaces a score when that helps you. Bonus TBLs can replace up to three low scores in total, one per bonus TBL.</p>
 <p>Because bonus TBLs are not announced, the only way to be ready for one is to prepare for every class.</p></div>
 </section><section id="s09" aria-labelledby="s09h">
 <div class="sec "><span class="num" aria-hidden="true">09</span><div><span class="eb">How it works</span><h2 id="s09h">Course materials and technology</h2></div></div>
@@ -349,14 +355,15 @@ section{scroll-margin-top:16px}
 </section><section id="s10" aria-labelledby="s10h">
 <div class="sec "><span class="num" aria-hidden="true">10</span><div><span class="eb">Grades</span><h2 id="s10h">How your grade is built</h2></div></div>
 
-<p class="lede">Five parts that add up to 100 percent.</p>
-<div class="weights"><div style="flex:30"><span class="p">30%</span><span class="l">TBL</span></div><div style="flex:30"><span class="p">30%</span><span class="l">Lecture exams</span></div><div style="flex:25"><span class="p">25%</span><span class="l">Lab practicals</span></div><div style="flex:9"><span class="p">5%</span><span class="l">Lab quizzes</span></div><div style="flex:14"><span class="p">10%</span><span class="l">Brain dumps and clickers</span></div></div>
+<p class="lede">Six parts that add up to 100 percent.</p>
+<div class="weights"><div style="flex:25"><span class="p">25%</span><span class="l">TBL</span></div><div style="flex:30"><span class="p">30%</span><span class="l">Lecture exams</span></div><div style="flex:30"><span class="p">30%</span><span class="l">Lab practicals</span></div><div style="flex:9"><span class="p">5%</span><span class="l">Walkthrough check-offs</span></div><div style="flex:9"><span class="p">5%</span><span class="l">Lab quizzes</span></div><div style="flex:9"><span class="p">5%</span><span class="l">Brain dumps</span></div></div>
 <table><thead><tr><th scope="col">Part</th><th scope="col">What it is</th><th scope="col">Weight</th></tr></thead><tbody>
-<tr><td><b>Team-Based Learning</b></td><td>14 TBLs. Your iRAT, plus your team's tRAT boost when your iRAT is 70 percent or higher. On-time rule applies. Bonus TBLs can replace low scores (Section 08).</td><td>30%</td></tr>
+<tr><td><b>Team-Based Learning</b></td><td>14 TBLs. Your iRAT, plus your team's tRAT boost when your iRAT is 70 percent or higher. On-time rule applies. Bonus TBLs can replace low scores (Section 08).</td><td>25%</td></tr>
 <tr><td><b>Lecture exams</b></td><td>Four midterms and a Final Lecture Exam. Mostly apply-and-reason questions, not pure recall.</td><td>30%</td></tr>
-<tr><td><b>Lab practicals</b></td><td>Five practicals. Timed stations with slides, models, charts and prosected material. Spelling counts. Pen required, no pencils.</td><td>25%</td></tr>
+<tr><td><b>Lab practicals</b></td><td>Five practicals. Timed stations with slides, models, charts and prosected material. Spelling counts. Pen required, no pencils.</td><td>30%</td></tr>
+<tr><td><b>Walkthrough check-offs</b></td><td>On walkthrough days, show your walkthrough packet, filled in at home before class. Each check-off is worth 2 points. Every page complete: 2 points. Partly done, even one page missing: 1 point. Not done or not brought: 0 points.</td><td>5%</td></tr>
 <tr><td><b>Lab quizzes</b></td><td>11 end-of-lab team questions.</td><td>5%</td></tr>
-<tr><td><b>Brain dumps and clicker questions</b></td><td>Brain dumps come at the end of lecture (or lab) and are graded on honest effort. Clicker questions are answered during lecture.</td><td>10%</td></tr>
+<tr><td><b>Brain dumps</b></td><td>At the end of lecture (or lab), you write what you learned from memory. Graded on honest effort.</td><td>5%</td></tr>
 </tbody></table>
 <h3>Phones up front on exam days <span class="newtag">NEW</span></h3>
 <p>For every lecture exam and every lab practical, leave your backpack at the front of the room with your phone, silenced, on top of it where it can be seen. It stays there until you turn in your exam. Smart watches and earbuds go in your backpack. This applies in the lab too, so on practical days your backpack and phone stay at the front of the lab.</p>
@@ -376,9 +383,9 @@ section{scroll-margin-top:16px}
 </section><section id="s12" aria-labelledby="s12h">
 <div class="sec "><span class="num" aria-hidden="true">12</span><div><span class="eb">Grades</span><h2 id="s12h">Scholar Points, up to plus 2.5 percent</h2></div></div>
 
-<p>Scholar Points reward the study habits that actually lead to success. They are added to your final grade at the end of the term. They are not a way to make up missed work. The two pieces together can add no more than 2.5 percent. <span class="tbc">How the 2.5 percent splits between the two pieces</span></p>
+<p>Scholar Points reward the study habits that actually lead to success. They are added to your final grade at the end of the term. They are not a way to make up missed work. The two pieces together can add no more than 2.5 percent. Engagement is worth up to 1.5 percent and performance up to 1 percent.</p>
 <table><thead><tr><th scope="col">Piece</th><th scope="col">Worth</th><th scope="col">What it takes</th></tr></thead><tbody>
-<tr><td><b>Engagement</b></td><td>plus 2.0%</td><td>Log 36 verified hours across the term from three kinds of work: Study With Me sessions, tutoring (giving it counts the same as getting it), and open lab. No more than 20 of the 36 hours from any one kind, and no more than 3 hours a week of any one kind.</td></tr>
+<tr><td><b>Engagement</b></td><td>plus 1.5%</td><td>Log 36 verified hours across the term from three kinds of work: Study With Me sessions, tutoring (giving it counts the same as getting it), and open lab. No more than 20 of the 36 hours from any one kind, and no more than 3 hours a week of any one kind.</td></tr>
 <tr><td><b>Performance</b></td><td>plus 1.0%</td><td>Average above 80 percent across all ten exams (the five lecture exams and the five practicals together), and finish at least 25 of the 36 hours. Both conditions.</td></tr>
 </tbody></table>
 <p>You do not need money or a car to earn these. Online counts the same as in person, and the weekly caps mean a student who works or cares for family can get there a few hours at a time.</p>
@@ -392,7 +399,7 @@ section{scroll-margin-top:16px}
 <tr><td>Practical Exam I</td><td>Mon Feb 8</td><td>Lab, Jan 20 to Feb 3</td></tr>
 <tr><td>Midterm Exam I</td><td>Wed Feb 10</td><td>Ch 1, 2, 4, 5: foundations, cell, tissues (including the basics of bone and cartilage), skin</td></tr>
 <tr><td>Practical Exam II</td><td>Wed Mar 3</td><td>Lab, Feb 10 to Mar 1, including the skeleton</td></tr>
-<tr><td>Midterm Exam II</td><td>Wed Mar 10</td><td>Ch 6, 9, 18, 19: bone in detail, joints, blood, heart</td></tr>
+<tr><td>Midterm Exam II</td><td>Wed Mar 10</td><td>Ch 6, 7, 8, 9, 18, 19: bone in detail, the skeleton, joints, blood, heart</td></tr>
 <tr><td>Practical Exam III</td><td>Mon Mar 29</td><td>Lab, Mar 8 to Mar 22</td></tr>
 <tr><td>Midterm Exam III</td><td>Mon Apr 12</td><td>Ch 10, 11, 20, 21, 22, 23: muscle, vessels, lymphatic, respiratory, digestive</td></tr>
 <tr><td>Practical Exam IV</td><td>Wed Apr 28</td><td>Lab, Mar 31 to Apr 21</td></tr>
@@ -450,12 +457,13 @@ section{scroll-margin-top:16px}
 <div class="rule new"><span class="k">The attendance limit <span class="newtag">NEW</span></span>
 <p>If you miss <b>more than three full class days</b>, or <b>more than six half days</b>, or any combination that adds up to more than three full days, <b>you will be dropped from the course</b>. There are no exceptions. Students who are not here are holding seats that students who want and need this course could be using.</p></div>
 <div class="rule new"><span class="k">Skipping an exam <span class="newtag">NEW</span></span>
-<p>If you miss a lecture exam or a lab practical before the drop deadline (<span class="tbc">date at 75 percent of the term</span>), <b>you will be dropped from the course</b>. No exceptions. Missing an exam after that date earns a zero for that exam.</p></div>
+<p>If you miss a lecture exam or a lab practical before the drop deadline (<b>Friday, April 30, 2027</b>, the 75 percent point of the term), <b>you will be dropped from the course</b>. No exceptions. Missing an exam after that date earns a zero for that exam.</p></div>
 <h3>How absences are counted</h3>
 <p>Count in half days. Each class day has two halves: lecture and lab.</p>
 <ul><li>Miss lecture only, or lab only: <b>1 half day</b>.</li>
 <li>Miss the whole day: <b>2 half days</b>.</li>
-<li>Arrive more than 20 minutes late, or leave more than 20 minutes early, from lecture or lab: that half counts as missed. <span class="tbc">Keep the Fall 20-minute rule as a half-day absence?</span></li></ul>
+<li>Arrive more than 20 minutes late, or leave more than 20 minutes early, from lecture or lab: that half counts as missed.</li>
+<li>Breaks count too. The tables in the hallway are for a 5-minute break only. If you sit in the hallway or take long or repeated breaks, and I have to ask you more than once to come back and work in the classroom, you may not receive attendance credit for that day.</li></ul>
 <p>You can reach six half days. The seventh is the drop.</p>
 <div class="count"><div><span class="p">1 to 2</span>half days</div><div><span class="p">3 to 4</span>half days</div><div><span class="p">5 to 6</span>half days. The limit.</div><div class="drop"><span class="p">7</span>Dropped</div></div>
 <p style="font-size:8.5pt;color:#4A4A4F">Examples. Three whole days missed is 6 half days: still enrolled, with no room left. Two whole days plus three missed labs is 7: dropped.</p>
@@ -465,8 +473,8 @@ section{scroll-margin-top:16px}
 <li><b>Every absence is treated the same way</b>, whether you would call it excused or not. You never owe me an explanation or a doctor's note.</li>
 <li><b>Check Canvas at least three times a week</b> and turn on announcement notifications.</li></ul>
 <h3>College attendance policy</h3>
-<p>Solano Board Policy 5020 and the college catalog sit behind this rule. The catalog says regular attendance is an obligation every student takes on at registration, that absences should not exceed the number of hours a class meets per week, and that students over that limit may be dropped. Instructors may drop students for attendance up to the end of 75 percent of the term, which is <span class="tbc">date at 75 percent of the Spring 2027 term</span>. A student dropped for attendance may petition the instructor for reinstatement.</p>
-<p>The only exceptions to the attendance limit are the ones federal or state law requires, such as approved disability accommodations and pregnancy-related absences protected by Title IX. If one of these applies to you, talk to me and the right office (Sections 20 and 22) early, before absences add up.</p>
+<p>Solano Board Policy 5020 and the college catalog sit behind this rule. The catalog says regular attendance is an obligation every student takes on at registration, that absences should not exceed the number of hours a class meets per week, and that students over that limit may be dropped. Instructors may drop students for attendance up to the end of 75 percent of the term, which is Friday, April 30, 2027. A student dropped for attendance may petition the instructor for reinstatement.</p>
+<p>The only exceptions to the attendance limit are the ones federal or state law requires, such as approved disability accommodations and pregnancy-related absences protected by Title IX. If one of these applies to you, talk to me and the right office (Sections 19 and 20) early, before absences add up.</p>
 <p class="note m">Dropping is yours to do. If you decide to leave the course, drop it yourself in your student portal. Do not assume I have done it for you. A course you stopped attending but never dropped can become an F.</p>
 </section><section id="s15" aria-labelledby="s15h">
 <div class="sec "><span class="num" aria-hidden="true">15</span><div><span class="eb">Policy</span><h2 id="s15h">Academic integrity and the use of AI</h2></div></div>
@@ -502,7 +510,9 @@ section{scroll-margin-top:16px}
 <div class="sec "><span class="num" aria-hidden="true">18</span><div><span class="eb">Policy</span><h2 id="s18h">Devices in the lab and the human donor program</h2></div></div>
 
 <p>This is the one rule in the course with no flexibility at all. (On TBL days, devices are not allowed out in lecture either, and during TBLs and exams phones sit on top of backpacks at the front of the room. That includes lab practicals: the phone stays face down and untouched on your backpack at the front of the lab. See Sections 08 and 10.)</p>
-<p><span class="tbc">Device rules for lecture on non-TBL days are still being decided</span></p>
+<div class="rule new"><span class="k">Devices in lecture on other days <span class="newtag">NEW</span></span>
+<p>On lecture days without a TBL, the only device allowed is an iPad or other tablet, and only for taking notes. No other devices. Your notes must be handwritten, on paper or by hand on the tablet.</p>
+<p>You may not take pictures of my drawings, my notes on the board or anything on the projector. You do not have my permission to photograph them. You write and draw everything yourself, because drawing it is how you learn it. If you take pictures, you will be asked to leave for the day, the same as in the cadaver lab. If you have an approved accommodation for note-taking or recording, it applies (Section 19). Medical devices, such as a glucose monitor or hearing aids, are always allowed.</p></div>
 <p>We work with human donors through the UCSF body donation program. The people who gave their bodies for your education cannot consent to being photographed or recorded. We protect their privacy and dignity, and that is not ours to waive.</p>
 <ul><li>No phones, smart watches, AI glasses, tablets, laptops or recording devices in the lab, ever.</li>
 <li>Devices silenced and fully out of sight. Not in a pocket, not in your lap, not on the table.</li>
@@ -651,6 +661,26 @@ section{scroll-margin-top:16px}
 <tr><td>23</td><td><b>Epidermal strata and cells.</b> List the five epidermal strata in order deep to superficial and identify the keratinocytes, melanocytes, tactile cells, and dendritic cells.</td><td>Lecture<br>Practical I</td></tr>
 <tr><td>24</td><td><b>Dermis layers.</b> Distinguish the papillary and reticular layers of the dermis by tissue and identify the structures and sensory corpuscles each contains.</td><td>Lecture<br>Practical I</td></tr>
 <tr><td>25</td><td><b>Accessory structures of the skin.</b> Identify the accessory structures of the skin including the parts of a hair and follicle, the parts of a nail, and the five gland types and their secretion modes.</td><td>Lecture<br>Practical I</td></tr>
+</tbody></table>
+<h3 class="apph">Chapters 7 and 8: the skeleton (Midterm II and Practical II) <span>17 competencies</span></h3>
+<table class="comp"><thead><tr><th scope="col">No.</th><th scope="col">Competency: you should be able to</th><th scope="col">Where</th></tr></thead><tbody>
+<tr><td>33</td><td><b>Cranial and facial bones.</b> Distinguish the eight cranial bones from the fourteen facial bones and name the region each bone forms.</td><td>Midterm II<br>Practical II</td></tr>
+<tr><td>34</td><td><b>Significant skull bone markings.</b> Identify the key markings on each cranial and facial bone, including features of the sphenoid, ethmoid, temporal, occipital, maxillae, and mandible.</td><td>Midterm II<br>Practical II</td></tr>
+<tr><td>35</td><td><b>Sutures and fontanelles.</b> Locate the four major sutures and the pterion by the bones they join and name the four fontanelles and where each lies.</td><td>Midterm II<br>Practical II</td></tr>
+<tr><td>36</td><td><b>Orbit, nasal cavity, palate, and sinuses.</b> Identify the bones forming the orbit, nasal septum, and hard palate and locate the four paranasal sinuses by the bone each occupies.</td><td>Midterm II<br>Practical II</td></tr>
+<tr><td>37</td><td><b>Major skull foramina and contents.</b> Name the major skull foramina by the bone each pierces and state the nerve or vessel that passes through each.</td><td>Midterm II<br>Practical II</td></tr>
+<tr><td>38</td><td><b>Vertebral column regions and curvatures.</b> Name the five regions of the vertebral column with the vertebra count of each and identify the four curvatures as primary or secondary.</td><td>Midterm II<br>Practical II</td></tr>
+<tr><td>39</td><td><b>Typical vertebra and intervertebral disc.</b> Label the parts of a typical vertebra and the anulus fibrosus and nucleus pulposus of an intervertebral disc.</td><td>Midterm II<br>Practical II</td></tr>
+<tr><td>40</td><td><b>Regional and specialized vertebrae.</b> Distinguish cervical, thoracic, and lumbar vertebrae by an identifying feature and describe the atlas, axis, dens, sacrum, and coccyx.</td><td>Midterm II<br>Practical II</td></tr>
+<tr><td>41</td><td><b>Sternum and ribs.</b> Identify the parts of the sternum and rib markings and classify the twelve rib pairs as true, false, or floating by anterior attachment.</td><td>Midterm II<br>Practical II</td></tr>
+<tr><td>42</td><td><b>Pectoral girdle and its markings.</b> Identify the markings of the clavicle and scapula and explain how the clavicle links the upper limb to the axial skeleton.</td><td>Midterm II<br>Practical II</td></tr>
+<tr><td>43</td><td><b>Humerus, radius, and ulna markings.</b> Identify the key markings of the humerus, radius, and ulna and state which forearm bone is lateral and which forms the elbow hinge.</td><td>Midterm II<br>Practical II</td></tr>
+<tr><td>44</td><td><b>Bones of the hand.</b> Name the eight carpals in their two rows and the metacarpals and phalanges and locate the carpal tunnel and its contents.</td><td>Midterm II<br>Practical II</td></tr>
+<tr><td>45</td><td><b>Bone markings vocabulary.</b> Classify a named bone marking as a projection, depression, or opening and match each term such as process, tuberosity, fossa, or sulcus to its description.</td><td>Midterm II<br>Practical II</td></tr>
+<tr><td>46</td><td><b>Hip bone and pelvis.</b> Name the three bones that fuse at the acetabulum, identify the markings of the ilium, ischium, and pubis, and describe the pelvis and its sex differences.</td><td>Midterm II<br>Practical II</td></tr>
+<tr><td>47</td><td><b>Femur and patella markings.</b> Identify the key markings of the femur and the base and apex of the patella.</td><td>Midterm II<br>Practical II</td></tr>
+<tr><td>48</td><td><b>Tibia and fibula markings.</b> Identify the markings of the tibia and fibula and state which bone bears weight and how to tell them apart.</td><td>Midterm II<br>Practical II</td></tr>
+<tr><td>49</td><td><b>Bones and arches of the foot.</b> Name the seven tarsals, the metatarsals, and the phalanges and identify the three arches of the foot.</td><td>Midterm II<br>Practical II</td></tr>
 </tbody></table>
 <h3 class="apph">Midterm Exam II <span>27 competencies</span></h3>
 <table class="comp"><thead><tr><th scope="col">No.</th><th scope="col">Competency: you should be able to</th><th scope="col">Where</th></tr></thead><tbody>
@@ -802,25 +832,8 @@ section{scroll-margin-top:16px}
 <tr><td>192</td><td><b>Autonomic two-neuron pathway.</b> Contrast the somatic and autonomic motor systems and trace the two-neuron pathway through a preganglionic neuron, autonomic ganglion, and postganglionic neuron to an effector.</td><td>Lecture</td></tr>
 <tr><td>193</td><td><b>Autonomic ganglia and divisions.</b> Compare the sympathetic and parasympathetic divisions by CNS origin and ganglion location and identify the sympathetic trunk, prevertebral ganglia, terminal ganglia, and autonomic and enteric plexuses.</td><td>Lecture</td></tr>
 </tbody></table>
-<h3 class="apph">Lab only (tested on a lab practical, not a lecture exam) <span>30 competencies</span></h3>
+<h3 class="apph">Lab only (tested on a lab practical, not a lecture exam) <span>13 competencies</span></h3>
 <table class="comp"><thead><tr><th scope="col">No.</th><th scope="col">Competency: you should be able to</th><th scope="col">Where</th></tr></thead><tbody>
-<tr><td>33</td><td><b>Cranial and facial bones.</b> Distinguish the eight cranial bones from the fourteen facial bones and name the region each bone forms.</td><td>Practical II</td></tr>
-<tr><td>34</td><td><b>Significant skull bone markings.</b> Identify the key markings on each cranial and facial bone, including features of the sphenoid, ethmoid, temporal, occipital, maxillae, and mandible.</td><td>Practical II</td></tr>
-<tr><td>35</td><td><b>Sutures and fontanelles.</b> Locate the four major sutures and the pterion by the bones they join and name the four fontanelles and where each lies.</td><td>Practical II</td></tr>
-<tr><td>36</td><td><b>Orbit, nasal cavity, palate, and sinuses.</b> Identify the bones forming the orbit, nasal septum, and hard palate and locate the four paranasal sinuses by the bone each occupies.</td><td>Practical II</td></tr>
-<tr><td>37</td><td><b>Major skull foramina and contents.</b> Name the major skull foramina by the bone each pierces and state the nerve or vessel that passes through each.</td><td>Practical II</td></tr>
-<tr><td>38</td><td><b>Vertebral column regions and curvatures.</b> Name the five regions of the vertebral column with the vertebra count of each and identify the four curvatures as primary or secondary.</td><td>Practical II</td></tr>
-<tr><td>39</td><td><b>Typical vertebra and intervertebral disc.</b> Label the parts of a typical vertebra and the anulus fibrosus and nucleus pulposus of an intervertebral disc.</td><td>Practical II</td></tr>
-<tr><td>40</td><td><b>Regional and specialized vertebrae.</b> Distinguish cervical, thoracic, and lumbar vertebrae by an identifying feature and describe the atlas, axis, dens, sacrum, and coccyx.</td><td>Practical II</td></tr>
-<tr><td>41</td><td><b>Sternum and ribs.</b> Identify the parts of the sternum and rib markings and classify the twelve rib pairs as true, false, or floating by anterior attachment.</td><td>Practical II</td></tr>
-<tr><td>42</td><td><b>Pectoral girdle and its markings.</b> Identify the markings of the clavicle and scapula and explain how the clavicle links the upper limb to the axial skeleton.</td><td>Practical II</td></tr>
-<tr><td>43</td><td><b>Humerus, radius, and ulna markings.</b> Identify the key markings of the humerus, radius, and ulna and state which forearm bone is lateral and which forms the elbow hinge.</td><td>Practical II</td></tr>
-<tr><td>44</td><td><b>Bones of the hand.</b> Name the eight carpals in their two rows and the metacarpals and phalanges and locate the carpal tunnel and its contents.</td><td>Practical II</td></tr>
-<tr><td>45</td><td><b>Bone markings vocabulary.</b> Classify a named bone marking as a projection, depression, or opening and match each term such as process, tuberosity, fossa, or sulcus to its description.</td><td>Practical II</td></tr>
-<tr><td>46</td><td><b>Hip bone and pelvis.</b> Name the three bones that fuse at the acetabulum, identify the markings of the ilium, ischium, and pubis, and describe the pelvis and its sex differences.</td><td>Practical II</td></tr>
-<tr><td>47</td><td><b>Femur and patella markings.</b> Identify the key markings of the femur and the base and apex of the patella.</td><td>Practical II</td></tr>
-<tr><td>48</td><td><b>Tibia and fibula markings.</b> Identify the markings of the tibia and fibula and state which bone bears weight and how to tell them apart.</td><td>Practical II</td></tr>
-<tr><td>49</td><td><b>Bones and arches of the foot.</b> Name the seven tarsals, the metatarsals, and the phalanges and identify the three arches of the foot.</td><td>Practical II</td></tr>
 <tr><td>85</td><td><b>Chest and anterior arm muscles.</b> Identify on the cadaver or model the pectoralis major, pectoralis minor, serratus anterior, deltoid, biceps brachii, brachialis, and coracobrachialis with their actions.</td><td>Practical III</td></tr>
 <tr><td>86</td><td><b>Forearm compartments.</b> Identify the anterior flexor and posterior extensor forearm muscles including flexor carpi radialis, palmaris longus, pronator teres, and extensor digitorum and state each compartment action.</td><td>Practical III</td></tr>
 <tr><td>87</td><td><b>Posterior shoulder and rotator cuff.</b> Identify the trapezius, latissimus dorsi, rhomboids, levator scapulae, and the four rotator cuff muscles supraspinatus, infraspinatus, teres minor, and subscapularis with their actions.</td><td>Practical III</td></tr>
