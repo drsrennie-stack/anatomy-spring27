@@ -25,11 +25,11 @@ def photo(key, alt):
 
 IMAGES = {
     # drawings
-    "four": ("four.jpg", 1240, 480, "Hand-drawn mind map with empty boxes: one box at the top and four below it, each over a small sketch of a tissue"),
-    "germ": ("germ.jpg", 1240, 620, "Hand drawing of three stacked layers of an embryo. Arrows lead from the top layer to a brain and skin with hair, from the middle layer to bone, muscle, blood cells and a kidney, and from the bottom layer to a gut tube, lungs and a liver"),
+    "four": ("four.jpg", 1240, 470, "Hand-drawn mind map with empty boxes: one box at the top and four below it, each over a small sketch of a tissue"),
+    "germ": ("germ.jpg", 1240, 674, "Hand drawing of three stacked layers of an embryo. Arrows lead from the top layer to a brain and skin with hair, from the middle layer to bone, muscle, blood cells and a kidney, and from the bottom layer to a stomach, lungs and a liver"),
     "biopsy": ("biopsy.jpg", 1240, 330, "Hand-drawn sequence: a needle taking a sample, the sample in a jar of fluid, a block cut into thin slices, and a stained slice under a microscope lens"),
-    "borders": ("borders.jpg", 1260, 710, "Hand drawing of four tall cells side by side on a tan band, with tissue, a blood vessel and a nerve fiber below them"),
-    "bm": ("bm.jpg", 1200, 610, "Hand drawing of the bottom edge of an epithelial cell, very close up: anchors reach down to a tan sheet, a purple mesh lies under it, and thick fibers lie below that"),
+    "borders": ("borders.jpg", 1260, 720, "Hand drawing of four tall cells side by side on a thick band, with tissue, a blood vessel and a nerve fiber below them"),
+    "bm": ("bm.jpg", 1200, 620, "Hand drawing of the bottom edge of an epithelial cell, very close up: anchors reach down to a thick sheet, a thin mesh lies under it, and thick fibers lie below that"),
     "surface": ("surface.jpg", 1260, 520, "Hand drawing of four cells. Three have projections on top: short and even, longer and bent, or very long and branching. The fourth has deep folds along its bottom edge"),
     "jtight": ("jtight.jpg", 940, 600, "Hand drawing. A small picture of two cells with a circle near the top of their shared border, and a close view: the two membranes touch at three points and dots cannot pass"),
     "jadherens": ("jadherens.jpg", 940, 600, "Hand drawing. A circle just below the first junction, and a close view: thin parallel filaments on both sides, joined by paired proteins across the gap"),
@@ -42,10 +42,10 @@ IMAGES = {
     "simpleglands": ("simpleglands.jpg", 940, 470, "Hand drawing of three glands, each with one unbranched duct: a straight tube, a coiled tube, and three round sacs"),
     "compoundglands": ("compoundglands.jpg", 940, 430, "Hand drawing of three glands, each with a branched duct: ending in tubes, in round sacs, and in both"),
     "release": ("release.jpg", 1240, 440, "Hand drawing of three rows of gland cells: small bubbles opening at the top, tops of cells pinching off, and whole cells bursting"),
-    "ctcells": ("ctcells.jpg", 1240, 660, "Hand drawing of loose connective tissue with fibers, a blood vessel, and several kinds of cells"),
-    "matrix": ("matrix.jpg", 1240, 620, "Hand-drawn mind map with empty boxes: one box splits into two, and the right one splits into two more, over sketches of cells, a feathery gel, and three kinds of fibers"),
-    "family": ("family.jpg", 1240, 640, "Hand-drawn progression map: one star-shaped cell on the left, arrows to five rows of two empty boxes, and a tissue sketch at the end of each row"),
-    "membranes": ("membranes.jpg", 1260, 420, "Hand drawing of four membranes in section, side by side"),
+    "ctcells": ("ctcells.jpg", 1240, 730, "Hand drawing of loose connective tissue with fibers, a blood vessel, and several kinds of cells"),
+    "matrix": ("matrix.jpg", 1240, 710, "Hand-drawn mind map with empty boxes: one box splits into two, and the right one splits into two more, over sketches of cells, a feathery gel, and three kinds of fibers"),
+    "family": ("family.jpg", 1240, 650, "Hand-drawn progression map: one star-shaped cell on the left, arrows to five rows of two empty boxes, and a tissue sketch at the end of each row"),
+    "membranes": ("membranes.jpg", 1260, 450, "Hand drawing of four membranes in section, side by side"),
     "repair": ("repair.jpg", 1240, 500, "Hand-drawn progression map: a fresh cut, a cut filling with new vessels under a scab, then two possible endings, each with an empty box"),
     # photos
     "squamous": ("squamous.jpg", 1500, 844, "Two tissue photos: thin walls between air spaces in the lung, and a thin-walled capsule around a ball of capillaries in the kidney"),
@@ -81,7 +81,7 @@ IMAGES = {
 
 STOPS = [
     {"id": "start", "name": "Start"},
-    {"id": "germ", "name": "Four tissues, three germ layers", "cols": 3, "fig_h": 200, "dump": "brain dump sheet **15** (Embryonic germ layers)."},
+    {"id": "germ", "name": "Four tissues, three germ layers", "cols": 3, "fig_h": 270, "dump": "brain dump sheet **15** (Embryonic germ layers)."},
     {"id": "borders", "name": "The borders of an epithelial cell", "fig_h": 185},
     {"id": "junc", "name": "The five cell junctions", "fig_h": 158, "dump": "brain dump sheet **17** (Cell junctions)."},
     {"id": "simple", "name": "Simple epithelia", "cols": 3, "closeups": True},
@@ -91,7 +91,7 @@ STOPS = [
     {"id": "proper", "name": "Connective tissue proper", "cols": 3, "closeups": True, "fig_h": 112},
     {"id": "support", "name": "Cartilage and bone", "cols": 3, "fig_h": 118, "closeups": True},
     {"id": "blood", "name": "Blood", "cols": 3, "closeups": True, "fig_h": 115, "dump": "brain dump sheet **18** (Connective tissue identification)."},
-    {"id": "memb", "name": "Body membranes", "fig_h": 230, "dump": "brain dump sheet **21** (Body membranes)."},
+    {"id": "memb", "name": "Body membranes", "fig_h": 262, "dump": "brain dump sheet **21** (Body membranes)."},
     {"id": "heal", "name": "How tissues repair"},
     {"id": "end", "name": "Check it"},
 ]
@@ -141,15 +141,15 @@ notes("germ", "four", "Mind map: the four tissues", [
 box("germ", "germ", "Ectoderm", [
     ("Position:", "**Outer** layer"),
     ("Becomes:", "**Epidermis**, hair, nails, skin glands, and all **nervous tissue**"),
-], **m(37, 6, 30.5, 14))
+], **m(37, 6, 30.3, 12))
 box("germ", "germ", "Mesoderm", [
     ("Position:", "**Middle** layer"),
     ("Becomes:", "All **connective tissue** (with bone, cartilage, blood), all **muscle**, dermis, kidneys, lining of vessels and serous membranes"),
-], **m(37, 38, 30.5, 46))
+], **m(37, 37, 30.3, 43))
 box("germ", "germ", "Endoderm", [
     ("Position:", "**Inner** layer"),
     ("Becomes:", "The **lining** of the digestive and respiratory tracts and bladder, and glands such as the **liver** and **pancreas**"),
-], note="Muscle in the gut wall is mesoderm. Only the lining is endoderm.", **m(37, 70, 30.5, 78.5))
+], note="Muscle in the gut wall is mesoderm. Only the lining is endoderm.", **m(37, 71, 30.3, 77))
 notes("germ", "germ", "The one tissue from all three layers", [
     ("Which tissue:", "**Epithelium**"),
     ("An example from each layer:", "Epidermis (ectoderm), lining of the vessels (mesoderm), lining of the gut (endoderm)"),
@@ -444,20 +444,20 @@ box("parts", "ctcells", "Macrophage", [
     ("Comes from:", "A **monocyte** that left the blood"),
     ("Job:", "**Eats** bacteria and debris (phagocytosis)"),
     ("Two kinds:", "**Fixed** (stay in one tissue) and **wandering** (travel to infection)"),
-], **m(4.5, 24, 17.3, 30))
+], fig_h=300, **m(3.5, 43, 10.5, 36.5))
 box("parts", "ctcells", "Plasma cell", [
     ("Comes from:", "A **B lymphocyte**"),
     ("Job:", "Makes **antibodies** (the small Y shapes)"),
     ("Where:", "Wall of the digestive and respiratory tracts, lymphatic tissue"),
-], **m(51, 4.5, 46, 23.5))
+], **m(46.5, 5, 46.5, 17))
 box("parts", "ctcells", "Adipocyte", [
     ("Look:", "One big fat droplet with the nucleus pushed to the **edge**"),
     ("Job:", "**Stores fat** (triglycerides)"),
-], **m(95.5, 20, 78.3, 29))
+], **m(97, 5, 93.3, 13.5))
 box("parts", "ctcells", "White blood cell leaving a vessel", [
     ("Why it leaves:", "To reach an injury or infection in the tissue"),
     ("Kinds:", "Mostly neutrophils, eosinophils and lymphocytes"),
-], **at(B, 50.5, 80.5))
+], **m(24, 64, 31.6, 67))
 box("parts", "mast", "Mast cell", [
     ("Look:", "Large, packed with dark **granules**"),
     ("Releases:", "**Histamine** (opens and leaks vessels in inflammation) and **heparin** (slows clotting)"),
@@ -469,14 +469,14 @@ notes("parts", "matrix", "Mind map: cells plus matrix", [
     ("Three fibers:", "**Collagen**, **elastic**, **reticular**"),
     ("Reticular fibers:", "Very fine, branching **collagen** (type III) with a sugar coat. They form the **stroma**, the soft frame of the spleen and lymph nodes."),
     ("The matrix sets the texture:", "Liquid in blood, firm in cartilage, hard in bone"),
-], fig_h=265, write="Fill in the empty boxes on the mind map from the top down.")
+], fig_h=330, write="Fill in the empty boxes on the mind map from the top down.")
 notes("parts", "family", "Progression map: one parent cell", [
     ("Parent of all connective tissue:", "**Mesenchyme**, from mesoderm"),
     ("-blast:", "Immature. **Builds** matrix and divides."),
     ("-cyte:", "Mature. **Maintains** the matrix."),
     ("Rows 1 to 3 (dense tissue, cartilage, bone):", "**Fibroblast** to **fibrocyte**, **chondroblast** to **chondrocyte**, **osteoblast** to **osteocyte**"),
     ("Rows 4 and 5 (fat, blood):", "**Preadipocyte** to **adipocyte**; **hematopoietic stem cell** to **blood cells**"),
-], fig_h=265)
+], fig_h=300)
 notes("parts", "ctcells", "Epithelium or connective tissue?", [
     ("Cells and matrix:", "Epithelium: many cells, little matrix. Connective: **few cells, lots of matrix**."),
     ("Blood vessels:", "Epithelium: none. Connective: usually **many**."),
@@ -597,25 +597,25 @@ box("memb", "membranes", "Cutaneous membrane", [
     ("Connective tissue:", "The **dermis** (areolar and dense irregular)"),
     ("Where:", "The **skin**. The only **dry** membrane."),
     ("Job:", "Protects, limits water loss"),
-], **m(11, 5, 11, 29))
+], **m(12.8, 5, 12.8, 20))
 box("memb", "membranes", "Mucous membrane (mucosa)", [
     ("Epithelium:", "Depends on the place; often simple columnar or stratified squamous"),
     ("Connective tissue:", "Areolar, called the **lamina propria**"),
     ("Where:", "Passages **open to the outside**: digestive, respiratory, urinary, reproductive"),
     ("Job:", "Barrier. Most secrete **mucus**."),
-], **m(37.2, 5, 37.2, 42))
+], **m(38, 4.5, 38, 35))
 box("memb", "membranes", "Serous membrane (serosa)", [
     ("Epithelium:", "**Simple squamous** (mesothelium)"),
     ("Connective tissue:", "Thin areolar layer"),
     ("Where:", "**Closed** cavities: pleura, pericardium, peritoneum"),
     ("Job:", "**Serous fluid** lets organs slide without friction"),
-], **m(61, 4, 62, 28))
+], **m(63.3, 5, 63.3, 23))
 box("memb", "membranes", "Synovial membrane", [
     ("Epithelium:", "**None**. It is the only one made of connective tissue alone."),
     ("Connective tissue:", "Areolar, with a surface layer of synovial cells"),
     ("Where:", "Lines the cavity of **movable joints**, but not the cartilage"),
     ("Job:", "**Synovial fluid** lubricates the joint"),
-], note="In the drawing, look for the tan band under the cells. The synovial membrane does not have one.", **m(85, 5, 80.6, 53))
+], note="In the drawing, look for the tan band under the cells. The synovial membrane does not have one.", **m(87.5, 5, 87.5, 46.5))
 
 # ------------------------------------------------------------------ repair
 notes("heal", "repair", "Progression map: how a tissue repairs itself", [
@@ -626,7 +626,7 @@ notes("heal", "repair", "Progression map: how a tissue repairs itself", [
     ("3b. Fibrosis:", "Replaced with **scar** (dense collagen). It holds, but it does not do the old job."),
     ("Regenerate well:", "Epithelium, bone, areolar tissue, blood-forming tissue"),
     ("Regenerate poorly:", "Cartilage and skeletal muscle. **Cardiac muscle** and **neurons in the brain and spinal cord** hardly at all."),
-], fig_h=240, write="Write the two endings in the empty boxes on the map.", note="Skin wound healing gets its own detail in the Skin walkthrough.")
+], fig_h=290, write="Write the two endings in the empty boxes on the map.", note="Skin wound healing gets its own detail in the Skin walkthrough.")
 
 _LAST = _n[0]
 

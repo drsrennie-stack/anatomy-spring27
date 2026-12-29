@@ -35,6 +35,12 @@ def md(s):
     return re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", s)
 
 
+def ink(folder, fn):
+    """The packet uses the true black and white version of a drawing (name-bw.jpg) when there is one."""
+    bw = fn.rsplit(".", 1)[0] + "-bw.jpg"
+    return bw if os.path.exists(os.path.join(ROOT, folder, bw)) else fn
+
+
 def notes_line(L):
     return L.get("notes_line", "Know this for lecture. You do not need to identify it in lab.")
 
@@ -545,7 +551,7 @@ def lecture_notes(sp, stop, used):
             used.add(s["img"])
             fn, w, h, alt = sp.IMAGES[s["img"]]
             size = f' style="max-height:{s["fig_h"]}px"' if s.get("fig_h") else ""  # a map to write on prints bigger
-            fig = f'<figure><div class="fr"><img src="../{sp.LESSON["img_dir"]}/{fn}" alt="{html.escape(alt)}"{size}></div></figure>'
+            fig = f'<figure><div class="fr"><img src="../{sp.LESSON["img_dir"]}/{ink(sp.LESSON["img_dir"], fn)}" alt="{html.escape(alt)}"{size}></div></figure>'
         # long answers get the full width of the box
         lines = "".join(f'<div class="line{" full" if len(r[0] + r[1]) > 62 else ""}"><b>{html.escape(r[0])}</b><span></span></div>' for r in s.get("rows", []))
         out += f'<div class="keep lec">{head if not out else ""}{fig}<div class="box wide"><div class="bh"><span>{html.escape(s["name"])}</span></div><div class="ls">{lines}</div></div></div>'
@@ -583,11 +589,12 @@ def build_packet(sp):
             fn, w, h, alt = images[img_key]
             ps = [p for s in steps if s["img"] == img_key for p in pins(s)]
             big = sum(s["img"] == img_key for s in steps) > 10
+            ph = next((s["fig_h"] for s in steps if s["img"] == img_key and s.get("fig_h")), fh)  # or one picture at its own height
             if any(p["tips"] for p in ps):
-                pic = arrow_figure(f'../{L["img_dir"]}/{fn}', w, h, alt, ps, big, fh)
+                pic = arrow_figure(f'../{L["img_dir"]}/{ink(L["img_dir"], fn)}', w, h, alt, ps, big, ph)
             else:
                 marks = "".join(f'<span class="m" style="left:{min(97, max(3, p["x"]))}%;top:{min(96, max(4, p["y"]))}%">{p["n"]}</span>' for p in ps)
-                pic = f'<img src="../{L["img_dir"]}/{fn}" alt="{html.escape(alt)}"{fst}>{marks}'
+                pic = f'<img src="../{L["img_dir"]}/{ink(L["img_dir"], fn)}" alt="{html.escape(alt)}"{fst}>{marks}'
             figs.append(f'<figure{" class=\"big\"" if big else ""}><div class="fr">{pic}</div></figure>')
         boxes = {}
         for s in steps:
