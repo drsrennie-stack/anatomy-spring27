@@ -43,3 +43,15 @@ Reviewer: Claude, for Dr. Sharilyn Rennie.
 - Not tested: a live screen reader.
 
 Addendum, Dec 28: course-sequence.html, instructor-sequence.html, course-map.html, learning-guide.html and the L01, L03 and L05 class day pages now describe packets as pre-work done at home and link the packets and walkthroughs. axe-core (WCAG 2.0 to 2.2 A and AA rules): 0 violations on all seven at 1200 px. Checked with the date set to Jan 28, 2027.
+
+## Addendum, December 29, 2026: L05 Skin expansion
+
+- Files: walkthroughs/walk-l05-integumentary.html, walk-l05-integumentary-packet.html and .pdf, img/walk/l05/ (8 new hand drawings: cells, melanin, release, glandmap, nail, burns, healing, biopsy), tools/walkthroughs/spec_l05.py, tools/walkthroughs/l05-figures/draw.py.
+- 51 numbered boxes (was 24) and 17 lecture-notes boxes. Every picture step and every "On this image" overview was screenshotted at 1280 x 800 and checked by eye: numbers in white space, arrows ending on the structure.
+- Every new picture has alt text that describes it without giving the answers. No answers are printed inside the pictures.
+- Colors: number circles white on oxblood #8B3A2E (about 7.7:1). Drawings use the existing skin palette; no meaning is carried by color alone (each healing and burn panel is also numbered and named in text).
+- Packet PDF: printed with tools/print_pdf.py (tagged, PDF/UA-1 structure), 21 pages; every page looked at, no title separated from its picture or table.
+- No page errors on load (Playwright). Iframe height-sender and target="_top" links come from the shared builder, unchanged.
+- Not tested: a live screen reader; veraPDF was not re-run for this PDF.
+
+Reviewer: Claude, for Dr. Sharilyn Rennie.
