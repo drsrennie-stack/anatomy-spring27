@@ -38,7 +38,7 @@ TOPIC = {1: "Introduction, cells, tissues and skin", 2: "Bones, joints, blood an
 rows = {r["Date"]: r for r in csv.DictReader(open(ROOT / "bio004-solano-spring2027-schedule.csv"))}
 nice = lambda d: date.fromisoformat(d).strftime("%a %b ") + str(date.fromisoformat(d).day)
 join = lambda x: x[0] if len(x) == 1 else ", ".join(x[:-1]) + " and " + x[-1]
-exam_day = {r["Test"].split("; ")[-1] if False else e: d for d, r in rows.items() for e in EXAM.values()
+exam_day = {e: d for d, r in rows.items() for e in EXAM.values()
             if re.search(re.escape(e) + r"(?![IV])", " ".join(str(v) for k, v in r.items() if k != "Lecture exam block"), re.I)}
 
 for m in VIDEOS.values():
@@ -101,7 +101,7 @@ page = f"""{head}<style>
 <header class="hero">
   <div class="mark" aria-hidden="true"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="12" height="12" rx="2"/><path d="M15 10.5l6-3.5v10l-6-3.5z"/></svg></div>
   <h1>Lecture <span class="ls-acc">Videos</span></h1>
-  <p class="tagline">Every video for the semester. Pick one and it opens.</p>
+  <p class="tagline">The full traditional concept lecture videos for the whole semester. Pick one and it opens.</p>
   <p class="meta">BIO 004 Human Anatomy · Spring 2027 · Dr. Sharilyn Rennie</p>
   <hr>
 </header>

@@ -319,8 +319,8 @@ html.ls-calm .todo .hint{font-size:15px}
   function VP(p, d, nm){
     var v = (d.pk||[]).length > 1 && VOF[p[0]] ? VOF[p[0]] : (d.v||[]), w = WVID[p[0]];
     return [{h:'SP:'+(w || p[0].replace('-packet.html','.html')), n:nm+(w?' walkthrough video':' walkthrough'), hint:'Fill in your printed packet as you go. The numbers match.', t:'cls', i:w?'cam':'screen'},
-            {h:'SP:'+p[0], n:nm+' packet', hint:'Lost yours? Open it here', t:'cls', i:'clip'}]
-      .concat(v.map(function(x){ return {h:'SP:'+x[0], n:x[1]+' lecture video', hint:'Optional: the full lecture. It does not follow the packet numbers.', t:'vid', i:'cam'}; }));
+            {h:'SP:'+p[0].replace('.html','.pdf'), n:nm+' packet, blank PDF', hint:'Lost it? Open and print.', t:'cls', i:'clip'}]
+      .concat(v.map(function(x){ return {h:'SP:'+x[0], n:'Full concept lecture video: '+x[1], hint:'Optional. This is the traditional lecture. It does not follow the packet numbers.', t:'vid', i:'cam'}; }));
   }
   var VOF = {'walkthroughs/walk-l01-introduction-packet.html':[['week1-concept-videos.html','Introduction to anatomy']], 'walkthroughs/walk-l02-cell-packet.html':[['cell-concept-videos.html','The cell']]};
   function DO(n, list, emptyMsg){
@@ -391,7 +391,7 @@ html.ls-calm .todo .hint{font-size:15px}
           return '<p class="none"><b>Optional head start.</b> These are due '+nice(due.date)+', not before the first class. Start early if you want to.</p>'+DO(1, early, '');
         })() : DO(1, pre, preNote), 'At home')
       + '<p class="afterline">Reference, if you need it: <a href="'+url('SP:notes/module-'+MODN+'.html')+'" target="_top">Module '+MODN+' lecture notes</a>. Not required. You do not need to print them. Dr. Rennie gives you a printed copy '+(String(MODN)==='1'?'on the first day of class':'at the start of the module')+'.</p>'
-      + '<p class="afterline">Looking for a different video? <a href="'+url('SP:bio004-videos.html')+'" target="_top">All lecture videos for the semester</a></p>'
+      + '<p class="afterline">Want the full traditional concept lecture videos? <a href="'+url('SP:bio004-videos.html')+'" target="_top">All lecture videos for the semester</a></p>'
       + BLOCK(2, 'In class', 'Lecture, 5:30 pm.', DO(2, cls, 'Come to class.'), nice(nextC.date))
       + BLOCK(3, 'In lab', 'Your section\'s lab time is in the syllabus.', DO(3, lab, 'No lab this day.'), nice(nextC.date))
       + (afterC ? '<p class="afterline">'+days.filter(function(d){ return d.date > nextC.date && d.date < afterC.date && d.kind !== 'class'; }).map(function(h){ return 'No class '+nice(h.date)+'. '; }).join('')+'Then: <b>'+nice(afterC.date)+'</b>. <a href="course-map.html" target="_top">See the whole week</a></p>' : '');
