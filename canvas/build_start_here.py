@@ -95,18 +95,28 @@ def pages(shell):
              ("How each week works", "What a normal week looks like", "PAGE:How each week works"),
              ("Exam dates", "Every exam and practical, with what it covers", "PAGE:Exam dates"),
              ("Office hours and contact", "When and how to reach me", "PAGE:Office hours and contact")]
-    w = head(eb, "Welcome to", "Human Anatomy", "Read these pages before the first class. They tell you how this course runs and what I expect from you.")
+    w = head(eb, "Welcome to", "Human Anatomy", "I'm Dr. Sharilyn Rennie, and I'm your instructor this semester.")
+    w += block(1, "Welcome", "A note from me before we start.",
+               para("This course is the structure of the human body: cells and tissues first, then each organ system. "
+                    "You will learn what each structure is called, where it is and what it is next to. "
+                    "Where it helps, I connect it to what you will see in a clinic or a hospital, because that is where you will use it.")
+               + para("I give you everything you need to learn this. You do not have to hunt for it online. "
+                      "My walkthroughs, packets, notes and study guides match what is on the exams. "
+                      "If you use a different textbook or other sources, it is your job to study at the level of my materials.")
+               + para("You will draw a lot in here. Drawing a structure from memory shows you, and me, whether you really know it.")
+               + para("This course moves fast. Do the work at home so class time can be practice. "
+                      "If you start to fall behind, come see me early. That is what office hours are for."))
     w += strip
-    w += block(1, "Before the first class", "Nothing is due before Wednesday, January 20.",
+    w += block(2, "Your first class", "Wednesday, January 20. Nothing is due before then.",
                bullets(["Come to the first class. If you miss it, you will be dropped.",
                         "I hand out your printed lab packet and your Module 1 lecture notes that day. Bring the lab packet to every class after that.",
                         "You do not have to watch anything before the first class. If you want a head start, the Intro and Cell walkthroughs are already up."]))
-    w += block(2, "Read these next", "In this order.", todo_list([(esc(a), esc(b), c) for a, b, c in order], ""))
-    w += block(3, "Every week after that", "Open the module for that week.",
+    w += block(3, "Read these next", "In this order.", todo_list([(esc(a), esc(b), c) for a, b, c in order], ""))
+    w += block(4, "Every week after that", "Open the module for that week.",
                para("Each week has one page. Start at 1 and work down. It tells you what to do at home, what we do in class and what we do in lab.")
                + button("Open the Learning Guide", SP + "learning-guide.html", "Open the Learning Guide, opens in a new tab")
                + button2("Open the course map", SP + "course-map.html", "Open the course map, opens in a new tab"))
-    w += block(4, "Need help?", "Come see me before you fall behind, not after.", todo_list([(esc(a), esc(b), c) for a, b, c in HELP], "") + NEWTAB)
+    w += block(5, "Need help?", "Here is where to go.", todo_list([(esc(a), esc(b), c) for a, b, c in HELP], "") + NEWTAB)
     out.append(("Start here: Welcome to BIO 004", wrap(w)))
 
     # 2 Course map
