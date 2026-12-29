@@ -15,6 +15,7 @@ from bs4 import BeautifulSoup
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import semester_additions as ADD
+import semester_additions2 as ADD2  # Dec 29 audit against the 2025-2026 list and every lab competency
 
 HERE = pathlib.Path(__file__).resolve().parent
 ROOT = HERE.parent
@@ -48,6 +49,8 @@ FIX = [
     ("The sarcomere and the connective tissue wrappings come back in Module 3.", "The sarcomere and the connective tissue wrappings come back on Practical III."),
     ("The detail comes back in Module 5.", "The detail comes back on Practical V."),
     ("The detail comes back in Module 3.", "The detail comes back on Practical III."),
+    ("Two questions on this sheet are hers outright:", "Two questions to be ready for:"),
+    ("The trace at the end is hers, and it runs", "The trace at the end runs"),
     ("The phrenic nerve is the nerve on the Module 5 list; the other nerves here are from your earlier lab lists.", "The phrenic nerve is new here; the other nerves are from your earlier labs."),
 ]
 
@@ -79,6 +82,38 @@ def add(r, d):
         _, title, note, rows = ADD.CHART
         head = "".join(f'<th scope="col">{h}</th>' for h in ("Muscle", "Origin", "Insertion", "Action", "Nerve"))
         d.select_one(".chartcard").insert_before(frag(f'<div class="chartcard"><h3>{title}{NEW}</h3><p class="bnote">{note}</p><table><thead><tr>{head}</tr></thead><tbody>{"".join(row(x, "") for x in rows)}</tbody></table></div>'))
+    return add2(r, d)
+
+
+def add2(r, d):
+    """The second round: semester_additions2.py. Each chart gets its own group, so its rows carry the check boxes."""
+    frag = lambda h: BeautifulSoup(h, "html.parser")
+    group = lambda n: next(t for t in d.select(".day .tblock") if t.select_one(".tname") and txt(t.select_one(".tname")) == n)
+    block = lambda name, note, xs, more="": f'<div class="tblock"><p class="tname">{name}</p>' + (f'<p class="bnote">{note}</p>' if note else "") + (f'<ul class="idlist">{"".join(f"<li>{x}</li>" for x in xs)}</ul>' if xs else "") + more + "</div>"
+    if r == "IV": group("Ventral cavity, serous membranes, and omenta").decompose()  # its boxes are all in the alimentary canal's peritoneum chart
+    for after, name, note, xs in reversed(ADD2.GROUPS.get(r, [])):
+        group(after).insert_after(frag(block(name, note, xs)))
+    for after, name, note, xs in ADD2.FILLS.get(r, []):
+        group(after).insert_after(frag(block(name, note, [], "".join(f'<div class="fi"><span class="fl">{x}</span></div>' for x in xs))))
+    for name, xs in ADD2.ITEMS.get(r, {}).items():
+        g = group(name)
+        if not g.select_one(".idlist"): g.append(frag('<ul class="idlist"></ul>'))
+        have = {txt(l).lower() for l in g.select(".idlist li")}
+        g.select(".idlist")[-1].append(frag("".join(f"<li>{x}</li>" for x in xs if x.lower() not in have)))
+    for title, after, c in ADD2.ROWS.get(r, []):
+        chart = next(x for x in d.select(".chartcard") if txt(x.h3) == title)
+        if chart.dl:
+            next(t for t in chart.select("dt") if txt(t) == after).find_next_sibling("dd").insert_after(frag(f"<dt>{c[0]}</dt><dd>{c[1]}</dd>")); continue
+        next(t for t in chart.select("tbody th") if txt(t) == after).parent.insert_after(frag(f'<tr><th scope="row">{c[0]}</th>' + "".join(f"<td>{x}</td>" for x in c[1:]) + "</tr>"))
+    cards = []
+    for after, title, note, heads, rows, tick in reversed(ADD2.CHARTS.get(r, [])):
+        if after[0] == "=": PLACE[title] = after[1:]
+        else:
+            PLACE[title] = title
+            group(after).insert_after(frag(block(title, note, [x[0] for x in rows] if tick else [])))
+        cards.insert(0, f'<div class="chartcard"><h3>{title}</h3><table><thead><tr>{"".join(f"<th scope=col>{h}</th>" for h in heads)}</tr></thead><tbody>'
+                     + "".join(f'<tr><th scope="row">{x[0]}</th>' + "".join(f"<td>{c}</td>" for c in x[1:]) + "</tr>" for x in rows) + "</tbody></table></div>")
+    d.body.append(frag(f'<div>{"".join(cards)}</div>'))
     return d
 
 
@@ -297,6 +332,8 @@ def build():
     log = collections.defaultdict(int); log["same"] = []; log["left out"] = []; log["text not carried over"] = []
     parts = [(r, *practical(r, log)) for r in ROMAN]
     toc = "".join(f'<div class="tr"><h2>Practical Exam {r}<span>{PDATE[r]}</span><span data-p="p{r}"></span></h2><ul>{"".join(f"<li><b>{a}</b> {esc(b)}</li>" for a, b in labs)}</ul></div>' for r, _, labs in parts)
+    rounds = (f'<section class="rounds"><h3>{esc(ADD2.ROUNDS[0])}</h3><p class="n">{esc(ADD2.ROUNDS[1])}</p><ol>'
+              + "".join(f"<li><b>{a}</b> {b}</li>" for a, b in ADD2.ROUNDS[2]) + f'</ol><p class="n">{esc(ADD2.ROUNDS[3])}</p></section>')
     page = f"""<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Lab Packet, All Semester · BIO 004 Human Anatomy · Spring 2027</title><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&amp;family=Plus+Jakarta+Sans:wght@300..800&amp;display=swap"><style>{CSS}</style></head><body><main>
 <section class="cover"><p class="k">BIO 004 Human Anatomy · Spring 2027 · Dr. Sharilyn Rennie</p><h1>Lab packet</h1>
@@ -307,7 +344,7 @@ def build():
 <p><b>Questions.</b> Each practical ends with questions you could be asked at a station. Answer them out loud with a partner.</p></div>
 <p class="rule"><b>Bring a pen to every lab practical.</b> A pen is required. Pencils are not allowed.</p>
 <div class="toc">{toc}</div></section>
-{"".join(b for _, b, _ in parts)}</main></body></html>"""
+{"".join(b for _, b, _ in parts)}{rounds}</main></body></html>"""
     f = OUT / ("semester-packet-lists.html" if NOREF else "semester-packet.html")
     f.write_text(page)
     if WEB:

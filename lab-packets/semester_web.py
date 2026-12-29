@@ -77,6 +77,7 @@ def build(page):
         for x in [*days, qs]: box.append(x)
         prac.replace_with(box)
     body = "".join(str(x) for x in d.select("details.prac"))
+    rounds = d.select_one(".rounds"); rounds.h3.name = "h2"
     n = len(d.select("details.prac input[type=checkbox]"))
     calm = re.search(r'<script id="ls-calm-js">.*?</script>', (HERE / "practical-ii.html").read_text(), re.S).group(0)
     font = re.search(r'(@font-face\{font-family:"Plain Digits".*?\}\s*)+', (HERE / "practical-ii.html").read_text(), re.S).group(0)
@@ -98,6 +99,7 @@ def build(page):
 <p><a class="btn" href="{PDF}" target="_top">Print the packet (PDF, PAGES pages)</a></p>
 <p class="small">You get a printed copy in class on Wednesday, January 20. Bring it to every class. Use this page if you lose your copy or want to study on a screen. Your checks and typed answers are saved only in this browser, on this device.</p>
 {body}
+{rounds}
 <p class="clear"><button type="button" id="clr">Clear my checks and answers</button> <span id="msg" role="status"></span></p>
 <p><a href="../learning-guide.html" target="_top">Back to the Learning Guide</a></p>
 </main>

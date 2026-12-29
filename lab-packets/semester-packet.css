@@ -1,3 +1,5 @@
+@font-face{font-family:'Plain Digits';src:url(../fonts/plain-digits-400.ttf) format('truetype');font-weight:100 599;unicode-range:U+30-39;size-adjust:94%}
+@font-face{font-family:'Plain Digits';src:url(../fonts/plain-digits-700.ttf) format('truetype');font-weight:600 900;unicode-range:U+30-39;size-adjust:94%}
 @page{size:letter;margin:.45in .45in .55in;@bottom-left{content:"BIO 004 · Spring 2027 · Lab packet";font:400 7.5pt 'Plus Jakarta Sans',Verdana,sans-serif;color:#444}@bottom-right{content:counter(page);font:700 8.5pt 'Plus Jakarta Sans',Verdana,sans-serif;color:#111}}
 *{box-sizing:border-box}
 body{font-family:'Plain Digits','Atkinson Hyperlegible',Verdana,sans-serif;font-size:8.8pt;line-height:1.26;color:#111;margin:0;font-style:normal}
@@ -50,3 +52,6 @@ ol.fl{columns:2;column-gap:16pt;font-size:8pt;line-height:1.24;padding-left:13pt
 .new{font-size:6.2pt;font-weight:700;border:.6pt solid #111;padding:0 2pt;white-space:nowrap}
 caption{text-align:left;font-weight:700;font-size:8.4pt;padding-bottom:2pt}
 .rule{border:1pt solid #111;padding:6pt 8pt;font-size:11pt;margin:0 0 .2in}
+
+.lvrow{white-space:nowrap;margin-right:12pt}.lvrow .blank{min-width:1.8in;margin-left:4pt}.lvrow:first-of-type::before{content:'\A';white-space:pre}
+.rounds{margin-top:16pt;border-top:1.2pt solid #111;padding-top:7pt;break-inside:avoid}.rounds ol{margin:5pt 0 6pt;padding-left:16pt}.rounds li{margin:3pt 0}
