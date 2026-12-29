@@ -124,7 +124,7 @@ def kind_for(title, href=None):
              ("intro concepts", "lab-task"), ("lab quiz", "lab-check"),
              ("email", "hlp-mail"), ("study with me", "hlp-people"), ("tutoring", "hlp-help"),
              ("recall cards", "rec-cards"), ("brain dumps", "rec-pen"), ("games", "rec-game"),
-             ("walkthrough, practice", "rd-screen"), ("study guide", "rd-book"),
+             ("walkthrough, practice", "rd-screen"), ("study guide", "rd-book"), ("study questions", "rec-pen"),
              ("structure list", "lab-list"), ("atlas", "lab-map"), ("loops", "lab-loop"), ("histology", "lab-lens"),
              ("muscle charts", "lab-table"), ("competency", "exm-list"), ("mastery check", "exm-clip"),
              ("how to study", "exm-steps")]
@@ -146,6 +146,8 @@ def print_pdf(href):
     m = re.fullmatch(r"note-sheets-module-(\d)\.html", path)
     if m: return SP + f"packets/BIO004-Unit{m.group(1)}-Note-Sheet-Packet.pdf"
     if re.fullmatch(r"walkthroughs/walk-l0[1-5]-[a-z-]+-packet\.html", path): return SP + path[:-5] + ".pdf"
+    if path == "competency-list.html": return SP + "BIO004-Competency-List.pdf"
+    if path == "study-questions.html": return SP + "BIO004-Study-Questions.pdf"
     if path == SEM: return SP + "lab-packets/BIO004-Lab-Packet-All-Semester.pdf"
     if path == "BIO004-Structure-List.html": return SP + "lab-packets/BIO004-Lab-Structure-List-All-Practicals.pdf"
     m = re.fullmatch(r"lab-packets/practical-([iv]+)\.html", path)
@@ -313,7 +315,8 @@ def class_day(d, n0, shell, first, carry, show_todo=True):
             pre.append((f"Study for Practical Exam {ROM[pi]}", "Name every structure on the list for this practical", lab_page(ROM[pi])))
         if lec_exam or final_in_lab:
             name = "the Final Lecture Exam" if final_in_lab else [t for t in tests if t.startswith("Midterm")][0]
-            pre.append((f"Study for {name}", "The competency list shows everything it covers", SP + "bio004-competency-packet.html"))
+            pre.append((f"Study for {name}", "The competency list shows everything it covers", SP + "competency-list.html"))
+            pre.append(("Answer the study questions for this exam", "Use your own paper, then try again without looking", SP + "study-questions.html"))
         pre_html = block(n0, "Pre-work", f"Do these at home, in order, before {mid(date)}.", todo_list(pre, "Nothing to turn in before this class."))
     pre_html += ref_line(unit, show_todo, (CARRY.get(date, []) + [lesson]) if lesson else ())
 
@@ -343,7 +346,7 @@ def class_day(d, n0, shell, first, carry, show_todo=True):
     pi = practical_for(date)
     lp = lab_page(ROM[pi])
     if final_in_lab:
-        labs.append(("Final Lecture Exam", "Held in the lab period. Covers the whole course. Phones go on top of your backpack at the front of the room.", SP + "bio004-competency-packet.html"))
+        labs.append(("Final Lecture Exam", "Held in the lab period. Covers the whole course. Phones go on top of your backpack at the front of the room.", SP + "competency-list.html"))
     elif prac:
         labs.append((f"Practical Exam {ROM[pi]}", "Study from the structure list. Bring a pen: pencils are not allowed. Phones go on top of your backpack at the front of the room.",
                      lab_page(ROM[pi])))
@@ -443,7 +446,8 @@ MORE = [
     ("Loops", "Repeat ID practice until it sticks", SP + "mastery-os.html#s-loops"),
     ("Histology help", "Tissues under the microscope, with chart practice", SP + "histology-help.html"),
     ("Muscle charts: I, O, A", "Insertion, origin and action", "https://www.medmasterscollaborative.com/muscle-charts-i-o-a-inn"),
-    ("Competency list", "Everything the exam can ask", SP + "bio004-competency-packet.html"),
+    ("Competency list", "Everything the exam can ask", SP + "competency-list.html"),
+    ("Study questions", "Every competency as a question. Answer on your own paper, then try again without looking.", SP + "study-questions.html"),
     ("Mastery Check", "Practice exams built like the real one. Score yourself.", SP + "bio004-mastery-check.html"),
     ("How to study", "A step-by-step study plan", SP + "bio004-study-process.html"),
 ]
