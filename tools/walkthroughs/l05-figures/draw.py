@@ -16,10 +16,37 @@ SKIN, PINK, DERM, FAT, RED, BLOOD, BROWN, NUC, LANG, NERVE, BONE, YEL = (
     "#F3D9CF", "#F7E3EA", "#F4C9C2", "#F6E7A8", "#B5382B", "#D9574A", "#6B3E26", "#8E7BB0", "#E8D07A", "#E0A23B", "#F6F0E4", "#F0C75E")
 
 
+# Black-and-white print style (packet only; the screen keeps color), matching the Tissues (L03) inkkit.py style: black outlines, at most four fills per picture
+# (white, light gray, hatch, dots, crosshatch, solid black), no two touching parts with the same fill.
+BW_DEFS = ('<pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse"><rect width="12" height="12" fill="#fff"/><circle cx="6" cy="6" r="1.8" fill="#1B1B1D"/></pattern>'
+           '<pattern id="hatch" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="9" height="9" fill="#fff"/><line x1="0" y1="0" x2="0" y2="9" stroke="#1B1B1D" stroke-width="2.2"/></pattern>'
+           '<pattern id="cross" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="9" height="9" fill="#fff"/><line x1="0" y1="0" x2="0" y2="9" stroke="#1B1B1D" stroke-width="2"/><line x1="0" y1="0" x2="9" y2="0" stroke="#1B1B1D" stroke-width="2"/></pattern>')
+FILL_BW = {SKIN: "#fff", PINK: "#fff", DERM: "url(#dots)", FAT: "#E6E6E6", BLOOD: "url(#cross)", BROWN: "#1B1B1D", NUC: "#3A3A3C",
+           LANG: "#fff", BONE: "url(#dots)", "#9A6440": "url(#hatch)", "#3A2E4A": "#1B1B1D", "#F7EBDD": "#E6E6E6",
+           "#C9D7E8": "#fff", "#E8D9F4": "#E6E6E6", "#B9A8E0": "#8A8A8F", "#C9B4EA": "#fff", "#E7C760": "#4A4A4F",
+           "#F2C8C8": "url(#hatch)", "#FBF4EE": "#fff", "#E9C9BE": "#4A4A4F", "#E9C2C8": "#E6E6E6", "#C46A5E": "url(#hatch)",
+           "#FBF0C6": "#fff", "#E07B6C": "url(#hatch)", "#F2A3B4": "#fff", "#F2B9B2": "#fff", "#F7EAE6": "#fff", "#7A2E24": "#1B1B1D",
+           "#8E2A20": "#1B1B1D"}
+STROKE_BW = {RED: "#1B1B1D", NERVE: "#1B1B1D", YEL: "#1B1B1D", BROWN: "#1B1B1D", BLOOD: "#1B1B1D", "#B89A2E": "#1B1B1D",
+             "#C98C78": "#1B1B1D", "#7A68A8": "#4A4A4F", "#C9A14A": "#1B1B1D", "#8E2A20": "#1B1B1D", "#C77": "#6A6A6F",
+             "#B9A39C": "#6A6A6F", "#3A2E4A": "#1B1B1D", "#F2A89E": "#fff", "#E7C760": "#4A4A4F"}
+
+
+def bw(body):
+    import re
+    body = re.sub(r'fill="([^"]+)"', lambda m: f'fill="{FILL_BW.get(m.group(1), m.group(1))}"', body)
+    body = re.sub(r'stroke="([^"]+)"', lambda m: f'stroke="{STROKE_BW.get(m.group(1), m.group(1))}"', body)
+    left = set(re.findall(r'(?:fill|stroke)="(#[0-9A-Fa-f]{3,6})"', body)) - {"#fff", "#1B1B1D", "#E6E6E6", "#3A3A3C", "#4A4A4F", "#8A8A8F", "#6A6A6F"}
+    if left:
+        print("colors not mapped to black and white:", left)
+    return body
+
+
 def hand(name, w, h, body):
     f = ('<filter id="hand" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.014" numOctaves="2" seed="4"/>'
          '<feDisplacementMap in="SourceGraphic" scale="6" xChannelSelector="R" yChannelSelector="G"/></filter>')
-    svg(name, w, h, f'<defs>{f}</defs><g filter="url(#hand)">{body}</g>')
+    svg(name, w, h, f'<defs>{f}</defs><g filter="url(#hand)">{body}</g>')                         # color, for the screen
+    svg(name + "-bw", w, h, f'<defs>{f}{BW_DEFS}</defs><g filter="url(#hand)">{bw(body)}</g>')   # black and white, for the packet
 
 
 def AR(x1, y1, x2, y2, w=4, st=K):
