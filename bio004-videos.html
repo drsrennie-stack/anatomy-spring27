@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>All lecture videos · BIO 004 Human Anatomy · Spring 2027</title>
+<meta name="description" content="Every BIO 004 lecture video for the semester, by module. Each link opens that video.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Outfit:wght@200;300&family=Plus+Jakarta+Sans:wght@200;300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#1B1B1D; --gold:#C9A14A; --maroon:#8B3A2E; --maroon-hover:#6F2D23; --terra-dark:#8B3A2E;
+  --white:#FFFFFF; --offwhite:#FFFFFF; --gray:#3F4D56; --rule:#D4D4D8;
+  --jak:'Plus Jakarta Sans',system-ui,-apple-system,'Segoe UI',sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--offwhite);color:var(--navy);font-family:'Plus Jakarta Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased}
+.skip{position:absolute;left:-9999px;top:8px;background:var(--navy);color:var(--white);padding:10px 16px;border-radius:4px;font-weight:700;z-index:50}
+.skip:focus{left:16px}
+:focus-visible{outline:3px solid var(--terra-dark);outline-offset:3px;border-radius:4px}
+a{color:var(--navy);text-decoration-color:var(--terra-dark);text-underline-offset:3px}
+a:hover{color:var(--maroon)}
+b,strong{font-weight:700}
+.wrap{max-width:1080px;margin:0 auto;padding:48px 16px 64px}
+.sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
+/* hero */
+.hero{text-align:center;margin:0 auto 44px;max-width:760px}
+.mark{width:84px;height:84px;margin:0 auto 28px;background:var(--navy);border-radius:6px;display:grid;place-items:center}
+.hero h1{font-family:var(--jak);font-weight:300;font-size:clamp(44px,8vw,84px);line-height:1;letter-spacing:-.02em;margin:0 0 14px}
+.hero .tagline{font-size:clamp(18px,2.4vw,23px);margin:0 0 8px}
+.hero .meta{font-size:14.5px;color:var(--gray);margin:0}
+.cta{display:inline-flex;align-items:center;gap:12px;margin-top:30px;font-family:var(--jak);font-size:18px;font-weight:500;color:var(--white);background:var(--maroon);border-radius:4px;padding:13px 28px;text-decoration:none;box-shadow:0 2px 6px rgba(0,0,0,.12)}
+.cta:hover{background:var(--maroon-hover);color:var(--white)}
+.hero hr{width:min(400px,60%);border:0;border-top:3px solid var(--navy);margin:34px auto 0}
+
+/* at a glance */
+.glance{display:grid;grid-template-columns:repeat(4,1fr);gap:28px;list-style:none;margin:0 0 56px;padding:0}
+@media (max-width:780px){.glance{grid-template-columns:1fr 1fr;gap:22px}}
+.glance li{border-top:1px solid var(--rule);padding-top:12px}
+.glance .k{display:block;font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--terra-dark);margin:0 0 4px}
+.glance .v{display:block;font-family:var(--jak);font-weight:300;font-size:clamp(24px,3vw,30px);line-height:1.15}
+.glance .s{display:block;font-size:14px;color:var(--gray);margin-top:4px}
+
+/* the path: 1 then 2 then 3 then 4 */
+.path{margin:0 0 20px}
+.path h2{font-family:var(--jak);font-weight:500;font-size:24px;margin:0 0 4px;text-align:center}
+.path .how{text-align:center;color:var(--gray);margin:0 0 22px;font-size:15px}
+.path ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:0;counter-reset:p}
+.path li{position:relative;text-align:center}
+.path li:not(:last-child)::after{content:"";position:absolute;top:22px;left:calc(50% + 30px);right:calc(-50% + 30px);border-top:2px solid var(--rule)}
+.path a{display:flex;flex-direction:column;align-items:center;gap:8px;text-decoration:none;padding:0 6px 6px;min-height:44px}
+.path .pn{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;border:2px solid var(--navy);font-family:var(--jak);font-weight:600;font-size:18px;background:var(--white);transition:background 200ms ease,color 200ms ease}
+.path a:hover .pn,.path a:focus-visible .pn{background:var(--navy);color:var(--white)}
+.path .pl{font-size:14.5px;font-weight:500;line-height:1.3}
+.path .pw{display:block;font-size:12.5px;font-weight:400;color:var(--gray)}
+@media (max-width:640px){.path ol{grid-template-columns:1fr 1fr;row-gap:18px}.path li:nth-child(2)::after{display:none}}
+
+/* key */
+.key{list-style:none;margin:34px 0 8px;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:8px 20px;font-size:13px;color:var(--gray)}
+.key li{display:flex;align-items:center;gap:7px}
+.key li::before{content:"";width:14px;height:14px;border-radius:50%;background:var(--k)}
+.key li.k-hlp::before{background:#fff;box-shadow:inset 0 0 0 2px #3A3A3E}
+
+/* circle colors by type of resource */
+.k-vid{--k:#1B1B1D;--i:#fff}.k-rd{--k:#8B3A2E;--i:#fff}.k-cls{--k:#C9A14A;--i:#1B1B1D}.k-rec{--k:#7A5B22;--i:#fff}
+.k-lab{--k:#3A5F8F;--i:#fff}.k-exm{--k:#5B3557;--i:#fff}.k-hlp{--k:#3A3A3E;--i:#3A3A3E}
+
+/* steps */
+.steps{display:grid;gap:0}
+.step{display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,1.9fr);gap:10px 36px;border-top:1px solid var(--rule);padding:30px 0 34px;scroll-margin-top:16px}
+@media (max-width:760px){.step{grid-template-columns:1fr}}
+.shd{display:flex;gap:14px;align-items:flex-start}
+.sn{font-family:var(--jak);font-weight:300;font-size:52px;line-height:.85;color:var(--maroon);min-width:34px}
+.eb{display:block;font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--terra-dark);margin:2px 0 2px}
+.step h2{font-family:var(--jak);font-weight:500;font-size:23px;line-height:1.2;margin:0}
+.why{margin:12px 0 0;font-size:15px;color:var(--navy)}
+.when{display:inline-block;margin-top:12px;font-size:12.5px;font-weight:700;letter-spacing:.06em;color:var(--maroon)}
+.rowl{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--gray);margin:0 0 12px}
+.rowl.then{margin-top:26px}
+
+/* do these first: bigger circles, numbered */
+ul.do{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:18px 20px}
+ul.do a{display:flex;gap:12px;align-items:flex-start;text-decoration:none;min-height:44px}
+ul.do .c{width:58px;height:58px;flex:none}
+ul.do .c svg{width:26px;height:26px}
+ul.do .tx{font-size:14.5px;font-weight:700;line-height:1.3;padding-top:3px}
+ul.do .ord{display:block;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--gray);margin-bottom:2px}
+ul.do .hint{display:block;font-size:13px;font-weight:400;color:var(--gray);margin-top:3px}
+
+/* then choose: smaller circles */
+ul.pick{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:16px 4px}
+ul.pick li{width:92px}
+ul.pick a{display:flex;flex-direction:column;align-items:center;gap:7px;text-align:center;text-decoration:none;min-height:44px}
+ul.pick .c{width:46px;height:46px}
+ul.pick .c svg{width:21px;height:21px}
+ul.pick .tx{font-size:12.5px;line-height:1.3}
+ul.pick .hint{display:block;font-size:11.5px;color:var(--gray);margin-top:2px}
+
+.c{display:grid;place-items:center;border-radius:50%;background:var(--k);box-shadow:0 0 0 3px var(--offwhite),0 0 0 4px var(--k);color:var(--i);transition:transform 200ms ease,filter 200ms ease}
+.k-hlp .c{background:#fff;box-shadow:0 0 0 2px #3A3A3E}
+.c svg{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+a:hover .c,a:focus-visible .c{transform:translateY(-2px);filter:brightness(.85)}
+a:hover .tx{text-decoration:underline;text-decoration-color:var(--terra-dark)}
+.new{display:inline-block;margin-left:6px;font-size:10.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--maroon)}
+ul.pick .new{display:block;margin:2px 0 0}
+
+/* module, unit and practical pickers */
+.mods{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:18px 0 0}
+.mods .ml{width:100%;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--gray)}
+.mods a{display:inline-grid;place-items:center;width:40px;height:40px;border-radius:50%;border:1.5px solid var(--k);text-decoration:none;font-size:12.5px;font-weight:600;color:var(--k)}
+.mods a[aria-current]{background:var(--k);color:#fff}
+.mods a:hover{background:var(--k);color:#fff}
+
+/* anytime: three columns under thin colored top rules */
+.any{margin:18px 0 0}
+.any > h2{font-family:var(--jak);font-weight:500;font-size:24px;text-align:center;margin:0 0 4px}
+.any > p{text-align:center;color:var(--gray);margin:0 0 28px;font-size:15px}
+.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:36px}
+@media (max-width:860px){.cols{grid-template-columns:1fr}}
+.col{border-top:2px solid var(--navy);padding-top:14px}
+.col.t{border-top-color:var(--maroon)}.col.g{border-top-color:var(--gold)}
+.col h3{font-family:var(--jak);font-weight:500;font-size:19px;margin:0 0 4px}
+.col .why{margin:0 0 14px;font-size:14.5px}
+ul.ls{list-style:none;margin:0;padding:0}
+ul.ls li{border-bottom:1px solid var(--rule)}
+ul.ls a{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:9px 0;min-height:44px;text-decoration:none;font-size:15px}
+ul.ls .ar{color:var(--terra-dark)}
+ul.ls a:hover .tx{text-decoration:underline;text-decoration-color:var(--terra-dark)}
+.now{font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--maroon);margin-left:6px}
+
+footer{margin-top:56px;border-top:1px solid var(--rule);padding-top:16px;font-size:14px;color:var(--gray);text-align:center}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}a:hover .c,a:focus-visible .c{transform:none}html{scroll-behavior:auto}}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+/* one short list per step: icon, name, what it is */
+ul.rows{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:0 28px}
+@media (max-width:640px){ul.rows{grid-template-columns:1fr}}
+ul.rows li{border-bottom:1px solid var(--rule)}
+ul.rows a{display:flex;align-items:center;gap:14px;padding:10px 0;min-height:56px;text-decoration:none}
+ul.rows .c{width:38px;height:38px;flex:none}
+ul.rows .c svg{width:19px;height:19px}
+ul.rows .tx{flex:1;font-size:15px;font-weight:700;line-height:1.25}
+ul.rows .hint{display:block;font-size:13px;font-weight:400;color:var(--gray);margin-top:2px}
+ul.rows .ar{color:var(--terra-dark)}
+.cols2{grid-template-columns:repeat(2,1fr)}
+@media (max-width:860px){.cols2{grid-template-columns:1fr}}
+.grps{display:grid;gap:22px}
+.gh{display:flex;align-items:center;gap:10px;font-family:var(--jak);font-weight:600;font-size:17px;margin:0}
+.gl{display:grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--navy);color:#fff;font-size:12px;font-weight:700}
+.gw{margin:4px 0 6px;font-size:14px;color:var(--gray)}
+.more-wrap{text-align:center;margin:28px 0 8px}.more-btn{min-height:48px;padding:12px 26px;background:#FFFFFF;color:#8B3A2E;border:1px solid #8B3A2E;border-radius:0;font-weight:700;font-size:15px;cursor:pointer}.more-btn:hover{background:#8B3A2E;color:#FFFFFF}.more-btn:focus-visible{outline:3px solid #8B3A2E;outline-offset:3px}.more-note{color:#4A4A4F;font-size:14px;margin:8px 0 0}
+
+/* group label column, items stacked */
+.grp{display:grid;grid-template-columns:minmax(150px,200px) 1fr;gap:0 28px;align-items:start;padding-top:16px;border-top:1px solid var(--rule)}
+.grp:first-child{border-top:0;padding-top:0}
+.grp ul.rows{grid-template-columns:1fr}
+.gwhen{margin:0 0 6px;font-family:var(--jak);font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:#4A4A4F;display:flex;align-items:center;gap:8px}
+.gwhen::before{content:"";width:10px;height:10px;flex:none}
+.gwhen.wp::before{background:#C9A14A}.gwhen.wc::before{background:#8B3A2E}.gwhen.wl::before{background:#1B1B1D}
+@media (max-width:640px){.grp{grid-template-columns:1fr}}
+</style>
+
+
+
+<style id="ls-brand">@font-face{font-family:"Plain Digits";font-weight:100 499;size-adjust:94%;unicode-range:U+30-39;src:url(fonts/plain-digits-400.ttf) format("truetype")}@font-face{font-family:"Plain Digits";font-weight:500 599;size-adjust:94%;unicode-range:U+30-39;src:url(fonts/plain-digits-700.ttf) format("truetype")}@font-face{font-family:"Plain Digits";font-weight:600 900;size-adjust:94%;unicode-range:U+30-39;src:url(fonts/plain-digits-800.ttf) format("truetype")}/* Launch Studio brand, Dec 21 picks: Outfit thin accent, Atkinson Hyperlegible body, white pages, Calm mode. No italics anywhere. */html,body{background:#FFFFFF!important}em,cite,dfn,address,var{font-style:normal}em{font-weight:700}h1{font-weight:800!important;letter-spacing:-.03em!important}h2{font-weight:700!important;letter-spacing:-.02em}body,body *:not(h1,h2,h3,h4,h5,h6,:is(h1,h2,h3,h4,h5,h6) *,code,pre,kbd,.ls-acc){font-family:"Plain Digits","Atkinson Hyperlegible",Verdana,system-ui,sans-serif!important}.ls-acc{font-family:"Outfit",system-ui,sans-serif!important;font-weight:200!important;letter-spacing:-.01em!important;color:#8B3A2E}#ls-calm-bar{display:flex;justify-content:flex-end;padding:6px 14px 0;background:#FFFFFF}#ls-calm{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:6px 12px;background:#FFFFFF;color:#1B1B1D;border:1px solid #1B1B1D;border-radius:0;font:700 14px/1.2 "Atkinson Hyperlegible",Verdana,sans-serif;cursor:pointer}#ls-calm:hover{background:#1B1B1D;color:#FFFFFF}#ls-calm:focus-visible{outline:3px solid #8B3A2E;outline-offset:3px}#ls-calm[aria-pressed="true"]{background:#8B3A2E;border-color:#8B3A2E;color:#FFFFFF}html.ls-calm *,html.ls-calm *::before,html.ls-calm *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}html.ls-calm body p,html.ls-calm body li,html.ls-calm body td,html.ls-calm body dd,html.ls-calm body label,html.ls-calm body blockquote{line-height:1.9!important;letter-spacing:.012em!important;word-spacing:.08em!important}html.ls-calm .ls-optional{display:none!important}@media print{#ls-calm-bar{display:none!important}}</style><script id="ls-calm-init">try{if(localStorage.getItem("ls-calm")==="1")document.documentElement.classList.add("ls-calm")}catch(e){}</script>
+<style id="lg-todo">
+.rows .nolink{display:flex;align-items:center;gap:14px;padding:10px 0;min-height:56px;color:#1B1B1D}
+.rows .nolink .tx,.rows a .tx{font-weight:700}
+.rows .hint{font-weight:400}
+
+.nextline{font-size:20px;margin:8px 0 18px;color:#1B1B1D}
+.skipline{font-size:15px;color:#4A4A4F;margin:20px 0 0}
+.afterline{font-size:15px;color:#4A4A4F;border-top:1px solid #E5E5E7;padding-top:16px;margin:0 0 8px}
+.todo{list-style:none;margin:0;padding:0}
+.todo li{border-bottom:1px solid #E5E5E7}
+.todo a,.todo .nolink{display:flex;align-items:center;gap:14px;padding:12px 0;min-height:56px;text-decoration:none;color:#1B1B1D}
+.todo a:hover .tx b{text-decoration:underline}
+.todo a:focus-visible{outline:3px solid #8B3A2E;outline-offset:2px}
+.todo .tn{flex:none;width:30px;height:30px;border:1px solid #1B1B1D;display:grid;place-items:center;font-weight:700;font-size:14px}
+.todo .tx{flex:1;font-size:16px;line-height:1.3}
+.todo .tx b{font-weight:700}
+.todo .hint{display:block;font-size:14px;color:#4A4A4F;margin-top:2px}
+.todo .ar{color:#8B3A2E}
+.none{font-size:16px;margin:4px 0;color:#1B1B1D}
+html.ls-calm .todo .hint{font-size:15px}
+.todo .pair .pl{display:flex;gap:8px;flex-wrap:wrap;flex:none}
+.todo .pair .pl a{border:1px solid #8B3A2E;color:#8B3A2E;padding:7px 12px;font-weight:700;font-size:14px;text-decoration:none;min-height:36px;display:inline-flex;align-items:center}
+.todo .pair .pl a:hover{background:#8B3A2E;color:#fff}
+.todo .pair .pl a:focus-visible{outline:3px solid #8B3A2E;outline-offset:2px}
+@media(max-width:640px){.todo .pair{flex-wrap:wrap}.todo .pair .pl{width:100%;padding-left:44px}}
+</style>
+<style>
+.path ol{grid-template-columns:repeat(5,1fr)}.path li:not(:last-child)::after{content:none}
+@media (max-width:640px){.path ol{grid-template-columns:repeat(5,1fr)}.path a{padding:0 2px 6px}.path .pl{font-size:12.5px}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the videos</a>
+<div id="ls-calm-bar"><button type="button" id="ls-calm" aria-pressed="false">Calm mode: Off</button></div><script id="ls-calm-js">(function(){var b=document.getElementById("ls-calm"),h=document.documentElement;function set(on){h.classList.toggle("ls-calm",on);b.setAttribute("aria-pressed",on?"true":"false");b.textContent="Calm mode: "+(on?"On":"Off");try{localStorage.setItem("ls-calm",on?"1":"0")}catch(e){}document.querySelectorAll("video[autoplay]").forEach(function(v){if(on)v.pause()});}set(h.classList.contains("ls-calm"));b.addEventListener("click",function(){set(!h.classList.contains("ls-calm"))});})();</script>
+<div class="wrap">
+<header class="hero">
+  <div class="mark" aria-hidden="true"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="12" height="12" rx="2"/><path d="M15 10.5l6-3.5v10l-6-3.5z"/></svg></div>
+  <h1>Lecture <span class="ls-acc">Videos</span></h1>
+  <p class="tagline">Every video for the semester. Pick one and it opens.</p>
+  <p class="meta">BIO 004 Human Anatomy · Spring 2027 · Dr. Sharilyn Rennie</p>
+  <hr>
+</header>
+<nav class="path" aria-label="Jump to a module"><ol><li><a href="#m1"><span class="pn" aria-hidden="true">1</span><span class="pl">Module 1</span></a></li><li><a href="#m2"><span class="pn" aria-hidden="true">2</span><span class="pl">Module 2</span></a></li><li><a href="#m3"><span class="pn" aria-hidden="true">3</span><span class="pl">Module 3</span></a></li><li><a href="#m4"><span class="pn" aria-hidden="true">4</span><span class="pl">Module 4</span></a></li><li><a href="#m5"><span class="pn" aria-hidden="true">5</span><span class="pl">Module 5</span></a></li></ol></nav>
+<main id="main">
+<div class="steps"><section class="step" id="m1" aria-labelledby="h1"><div><div class="shd"><span class="sn" aria-hidden="true">1</span><div><span class="eb">Midterm Exam I, Wed Feb 10</span><h2 id="h1">Module 1</h2></div></div><p class="why">Introduction, cells, tissues and skin</p></div><div><ul class="rows"><li class="k-vid"><a href="week1-concept-videos.html" target="_top"><span class="c"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="12" height="12" rx="2"/><path d="M15 10.5l6-3.5v10l-6-3.5z"/></svg></span><span class="tx">Introduction to anatomy<span class="hint">Dr. Rennie&#x27;s lecture. Class Wed Jan 20</span></span><span class="ar" aria-hidden="true">&#8594;</span></a></li><li class="k-vid"><a href="cell-concept-videos.html" target="_top"><span class="c"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="12" height="12" rx="2"/><path d="M15 10.5l6-3.5v10l-6-3.5z"/></svg></span><span class="tx">The cell<span class="hint">Dr. Rennie&#x27;s lecture. Class Mon Jan 25</span></span><span class="ar" aria-hidden="true">&#8594;</span></a></li><li class="k-vid"><a href="tissues-concept-videos.html" target="_top"><span class="c"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="12" height="12" rx="2"/><path d="M15 10.5l6-3.5v10l-6-3.5z"/></svg></span><span class="tx">Tissues<span class="hint">Dr. Rennie&#x27;s lecture. Class Wed Jan 27</span></span><span class="ar" aria-hidden="true">&#8594;</span></a></li><li class="k-vid"><a href="muscle-tissue-concept-videos.html" target="_top"><span class="c"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="12" height="12" rx="2"/><path d="M15 10.5l6-3.5v10l-6-3.5z"/></svg></span><span class="tx">Muscle tissue<span class="hint">Dr. Rennie&#x27;s lecture. Class Mon Feb 1</span></span><span class="ar" aria-hidden="true">&#8594;</span></a></li><li class="k-vid"><a href="nervous-tissue-concept-videos.html" target="_top"><span class="c"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="12" height="12" rx="2"/><path d="M15 10.5l6-3.5v10l-6-3.5z"/></svg></span><span class="tx">Nervous tissue<span class="hint">Dr. Rennie&#x27;s lecture. Class Mon Feb 1</span></span><span class="ar" aria-hidden="true">&#8594;</span></a></li><li class="k-vid"><a href="integumentary-concept-videos.html" target="_top"><span class="c"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="12" height="12" rx="2"/><path d="M15 10.5l6-3.5v10l-6-3.5z"/></svg></span><span class="tx">Skin<span class="hint">Dr. Rennie&#x27;s lecture. Class Wed Feb 3</span></span><span class="ar" aria-hidden="true">&#8594;</span></a></li></ul></div></section><section class="step" id="m2" aria-labelledby="h2"><div><div class="shd"><span class="sn" aria-hidden="true">2</span><div><span class="eb">Midterm Exam II, Wed Mar 10</span><h2 id="h2">Module 2</h2></div></div><p class="why">Bones, joints, blood and the heart</p></div><div><ul class="rows"><li class="k-vid"><a href="bone-concept-videos.html" target="_top"><span class="c"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="12" height="12" rx="2"/><path d="M15 10.5l6-3.5v10l-6-3.5z"/></svg></span><span class="tx">Bone tissue<span class="hint">39 short videos. Class Mon Feb 8</span></span><span class="ar" aria-hidden="true">&#8594;</span></a></li><li class="k-vid"><a href="joints-concept-videos.html" target="_top"><span class="c"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="12" height="12" rx="2"/><path d="M15 10.5l6-3.5v10l-6-3.5z"/></svg></span><span class="tx">Joints<span class="hint">36 short videos. Class Wed Feb 17</span></span><span class="ar" aria-hidden="true">&#8594;</span></a></li><li class="k-vid"><a href="appendicular-concept-videos.html" target="_top"><span class="c"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="12" height="12" rx="2"/><path d="M15 10.5l6-3.5v10l-6-3.5z"/></svg></span><span class="tx">Limb bones and girdles<span class="hint">18 short videos. Lab Wed Feb 10 and Wed Feb 17</span></span><span class="ar" aria-hidden="true">&#8594;</span></a></li><li class="k-vid"><a href="axial-concept-videos.html" target="_top"><span class="c"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="12" height="12" rx="2"/><path d="M15 10.5l6-3.5v10l-6-3.5z"/></svg></span><span class="tx">Skull, spine and ribs<span class="hint">35 short videos. Lab Mon Feb 22 and Wed Feb 24</span></span><span class="ar" aria-hidden="true">&#8594;</span></a></li><li class="k-vid"><a href="blood-concept-videos.html" target="_top"><span class="c"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="12" height="12" rx="2"/><path d="M15 10.5l6-3.5v10l-6-3.5z"/></svg></span><span class="tx">Blood<span class="hint">Dr. Rennie&#x27;s lecture. Class Mon Mar 1</span></span><span class="ar" aria-hidden="true">&#8594;</span></a></li><li class="k-vid"><a href="heart-concept-videos.html" target="_top"><span class="c"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="12" height="12" rx="2"/><path d="M15 10.5l6-3.5v10l-6-3.5z"/></svg></span><span class="tx">The heart<span class="hint">Dr. Rennie&#x27;s lecture. Class Wed Mar 3 and Mon Mar 8</span></span><span class="ar" aria-hidden="true">&#8594;</span></a></li><li class="k-vid"><a href="cardiac-conduction-concept-videos.html" target="_top"><span class="c"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="12" height="12" rx="2"/><path d="M15 10.5l6-3.5v10l-6-3.5z"/></svg></span><span class="tx">Heart conduction system<span class="hint">Dr. Rennie&#x27;s lecture. Class Wed Mar 3 and Mon Mar 8</span></span><span class="ar" aria-hidden="true">&#8594;</span></a></li></ul></div></section><section class="step" id="m3" aria-labelledby="h3"><div><div class="shd"><span class="sn" aria-hidden="true">3</span><div><span class="eb">Midterm Exam III, Mon Apr 12</span><h2 id="h3">Module 3</h2></div></div><p class="why">Muscles, vessels, lymphatics, respiratory and digestive systems</p></div><div><ul class="rows"><li class="k-vid"><a href="muscular-system-concept-videos.html" target="_top"><span class="c"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="12" height="12" rx="2"/><path d="M15 10.5l6-3.5v10l-6-3.5z"/></svg></span><span class="tx">Muscle structure and the muscular system<span class="hint">Dr. Rennie&#x27;s lecture, same recording as Muscle tissue. Class Mon Feb 22 and Wed Feb 24</span></span><span class="ar" aria-hidden="true">&#8594;</span></a></li><li class="k-vid"><a href="blood-vessels-concept-videos.html" target="_top"><span class="c"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="12" height="12" rx="2"/><path d="M15 10.5l6-3.5v10l-6-3.5z"/></svg></span><span class="tx">Blood vessels<span class="hint">Dr. Rennie&#x27;s lecture. Class Mon Mar 15</span></span><span class="ar" aria-hidden="true">&#8594;</span></a></li><li class="k-vid"><a href="lymphatic-concept-videos.html" target="_top"><span class="c"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="12" height="12" rx="2"/><path d="M15 10.5l6-3.5v10l-6-3.5z"/></svg></span><span class="tx">Lymphatic system<span class="hint">Dr. Rennie&#x27;s lecture. Class Wed Mar 17</span></span><span class="ar" aria-hidden="true">&#8594;</span></a></li><li class="k-vid"><a href="respiratory-concept-videos.html" target="_top"><span class="c"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="12" height="12" rx="2"/><path d="M15 10.5l6-3.5v10l-6-3.5z"/></svg></span><span class="tx">Respiratory system<span class="hint">Dr. Rennie&#x27;s lecture. Class Mon Mar 22 and Wed Mar 24</span></span><span class="ar" aria-hidden="true">&#8594;</span></a></li><li class="k-vid"><a href="gi-concept-videos.html" target="_top"><span class="c"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="12" height="12" rx="2"/><path d="M15 10.5l6-3.5v10l-6-3.5z"/></svg></span><span class="tx">Digestive system<span class="hint">Dr. Rennie&#x27;s lecture. Class Mon Mar 29 and Wed Mar 31</span></span><span class="ar" aria-hidden="true">&#8594;</span></a></li></ul></div></section><section class="step" id="m4" aria-labelledby="h4"><div><div class="shd"><span class="sn" aria-hidden="true">4</span><div><span class="eb">Midterm Exam IV, Mon May 3</span><h2 id="h4">Module 4</h2></div></div><p class="why">Endocrine, urinary and reproductive systems</p></div><div><ul class="rows"><li class="k-vid"><a href="endocrine-concept-videos.html" target="_top"><span class="c"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="12" height="12" rx="2"/><path d="M15 10.5l6-3.5v10l-6-3.5z"/></svg></span><span class="tx">Endocrine system<span class="hint">Dr. Rennie&#x27;s lecture. Class Wed Apr 14 and Mon Apr 19</span></span><span class="ar" aria-hidden="true">&#8594;</span></a></li><li class="k-vid"><a href="urinary-concept-videos.html" target="_top"><span class="c"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="12" height="12" rx="2"/><path d="M15 10.5l6-3.5v10l-6-3.5z"/></svg></span><span class="tx">Urinary system<span class="hint">19 short videos. Class Wed Apr 21</span></span><span class="ar" aria-hidden="true">&#8594;</span></a></li><li class="k-vid"><a href="reproductive-male-concept-videos.html" target="_top"><span class="c"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="12" height="12" rx="2"/><path d="M15 10.5l6-3.5v10l-6-3.5z"/></svg></span><span class="tx">Male reproductive system<span class="hint">Dr. Rennie&#x27;s lecture. Class Mon Apr 26</span></span><span class="ar" aria-hidden="true">&#8594;</span></a></li><li class="k-vid"><a href="reproductive-female-concept-videos.html" target="_top"><span class="c"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="12" height="12" rx="2"/><path d="M15 10.5l6-3.5v10l-6-3.5z"/></svg></span><span class="tx">Female reproductive system<span class="hint">Dr. Rennie&#x27;s lecture. Class Wed Apr 28</span></span><span class="ar" aria-hidden="true">&#8594;</span></a></li></ul></div></section><section class="step" id="m5" aria-labelledby="h5"><div><div class="shd"><span class="sn" aria-hidden="true">5</span><div><span class="eb">Final Lecture Exam, Wed May 26</span><h2 id="h5">Module 5</h2></div></div><p class="why">The nervous system</p></div><div><ul class="rows"><li class="k-vid"><a href="nervous-tissue-concept-videos.html" target="_top"><span class="c"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="12" height="12" rx="2"/><path d="M15 10.5l6-3.5v10l-6-3.5z"/></svg></span><span class="tx">Nervous tissue<span class="hint">Dr. Rennie&#x27;s lecture, also in Module 1. Class Wed May 5 and Mon May 10</span></span><span class="ar" aria-hidden="true">&#8594;</span></a></li><li class="k-vid"><a href="brain-meninges-concept-videos.html" target="_top"><span class="c"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="12" height="12" rx="2"/><path d="M15 10.5l6-3.5v10l-6-3.5z"/></svg></span><span class="tx">Brain, meninges and CSF<span class="hint">Dr. Rennie&#x27;s lecture. Class Wed May 5, Mon May 10 and Wed May 12</span></span><span class="ar" aria-hidden="true">&#8594;</span></a></li><li class="k-vid"><a href="spinal-pns-concept-videos.html" target="_top"><span class="c"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="12" height="12" rx="2"/><path d="M15 10.5l6-3.5v10l-6-3.5z"/></svg></span><span class="tx">Spinal cord and peripheral nerves<span class="hint">Dr. Rennie&#x27;s lecture. Class Mon May 17 and Wed May 19</span></span><span class="ar" aria-hidden="true">&#8594;</span></a></li><li class="k-vid"><a href="cranial-nerves-concept-videos.html" target="_top"><span class="c"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="12" height="12" rx="2"/><path d="M15 10.5l6-3.5v10l-6-3.5z"/></svg></span><span class="tx">Cranial nerves<span class="hint">Dr. Rennie&#x27;s lecture. Class Wed May 19</span></span><span class="ar" aria-hidden="true">&#8594;</span></a></li><li class="k-vid"><a href="ans-concept-videos.html" target="_top"><span class="c"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="12" height="12" rx="2"/><path d="M15 10.5l6-3.5v10l-6-3.5z"/></svg></span><span class="tx">Autonomic nervous system<span class="hint">Dr. Rennie&#x27;s lecture. Class Mon May 24</span></span><span class="ar" aria-hidden="true">&#8594;</span></a></li></ul></div></section></div>
+<p class="afterline">Not sure what to watch next? <a href="learning-guide.html" target="_top">Open the Learning Guide</a>. It shows what is due for your next class.</p>
+</main>
+<footer>
+  <p>Dr. Sharilyn Rennie · BIO 004 Human Anatomy · Solano Community College · Spring 2027</p>
+</footer>
+</div>
+<script>
+/* iframe height sender for Canvas and Kajabi embeds */
+(function(){
+  var FRAME_ID = 'bio004-videos-sp27';
+  function send(){
+    var h = Math.max(document.body.scrollHeight, document.documentElement.scrollHeight);
+    try { window.parent.postMessage({ id: FRAME_ID, type: 'resize', height: h }, '*'); } catch(e) {}
+  }
+  window.addEventListener('load', send);
+  window.addEventListener('resize', send);
+  if ('ResizeObserver' in window) { new ResizeObserver(send).observe(document.body); }
+  send();
+})();
+</script>
+</body>
+</html>
