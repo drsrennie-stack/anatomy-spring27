@@ -3,7 +3,7 @@ the lab structure list and the five lab packets. Run: python3 canvas/build_keep_
 import json, os, html
 HERE = os.path.dirname(os.path.abspath(__file__))
 # competency-list.html and study-questions.html are on PR 12: flip once it merges.
-PR12_LIVE = False
+PR12_LIVE = True
 SP = "https://drsrennie-stack.github.io/anatomy-spring27/"
 INK, OX, GRAY, LINE, GOLD = "#1b1b1d", "#8b3a2e", "#4a4a4f", "#D4D4D8", "#C9A14A"
 esc = html.escape

@@ -29,7 +29,7 @@ LEC_TIME = "5:30 pm"
 # One printed lab packet for all five practicals (PR 11). Flip to True once PR 11 is merged.
 SEMESTER_PACKET = True
 # competency-list.html and study-questions.html are on PR 12. Until it merges, link the old competency packet and leave out study questions.
-PR12_LIVE = False
+PR12_LIVE = True
 COMP = "competency-list.html" if PR12_LIVE else "bio004-competency-packet.html"
 SEM = "lab-packets/semester-lab-packet.html"
 # Packet days (her plan, Dec 29): walkthrough first (fill in the printed packet as you go), then the packet
