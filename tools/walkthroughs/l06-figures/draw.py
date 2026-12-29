@@ -15,10 +15,34 @@ BONE, CART, MEM, RED, YEL, GR = "#F6F0E4", "#CFE0EA", "#E9C9BE", "#B5382B", "#F0
 random.seed(6)
 
 
+# Black-and-white packet versions (name-bw.jpg), matching the Tissues (L03) inkkit.py style; the screen keeps color.
+BW_DEFS = ('<pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse"><rect width="12" height="12" fill="#fff"/><circle cx="6" cy="6" r="1.8" fill="#1B1B1D"/></pattern>'
+           '<pattern id="hatch" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="9" height="9" fill="#fff"/><line x1="0" y1="0" x2="0" y2="9" stroke="#1B1B1D" stroke-width="2.2"/></pattern>'
+           '<pattern id="cross" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="9" height="9" fill="#fff"/><line x1="0" y1="0" x2="0" y2="9" stroke="#1B1B1D" stroke-width="2"/><line x1="0" y1="0" x2="9" y2="0" stroke="#1B1B1D" stroke-width="2"/></pattern>')
+FILL_BW = {BONE: "#fff", CART: "url(#dots)", MEM: "#E6E6E6", "#9FC1D4": "url(#hatch)", YEL: "url(#hatch)", "#F2C9C0": "url(#hatch)",
+           "#B8B3A6": "url(#cross)", "#DDD8CC": "#fff", "#C9584B": "url(#cross)", "#D9A89C": "url(#cross)", "#E3D2AF": "url(#hatch)",
+           "#EBC7A5": "url(#hatch)", "#F3DDD6": "#E6E6E6", "#EBB9AE": "url(#dots)", "#A894BC": "#3A3A3C", "#8E7AA6": "#3A3A3C",
+           "#B9A8C9": "#E6E6E6", "#5B7F2B": "#1B1B1D", "#F9EDE8": "#E6E6E6", "#EFD9D3": "#E6E6E6", "#7FA9C0": "url(#dots)",
+           "#E58A7E": "#fff", RED: "#1B1B1D", O: "#1B1B1D"}
+STROKE_BW = {BONE: "#fff", RED: "#1B1B1D", O: "#1B1B1D", G: "#1B1B1D", "#E58A7E": "#fff", "#D9CDB6": "#6A6A6F", "#C9A46A": "#1B1B1D", "#D9C193": "#1B1B1D",
+             "#A3264F": "#1B1B1D", "#7FA9C0": "#4A4A4F", "#5B7F2B": "#1B1B1D", YEL: "#1B1B1D", "#C9584B": "#1B1B1D"}
+OK = {"#fff", "#FFF", "#000", "#1B1B1D", "#E6E6E6", "#3A3A3C", "#4A4A4F", "#6A6A6F", GR}
+
+
+def bw(body):
+    body = re.sub(r'fill="([^"]+)"', lambda m: f'fill="{FILL_BW.get(m.group(1), m.group(1))}"', body)
+    body = re.sub(r'stroke="([^"]+)"', lambda m: f'stroke="{STROKE_BW.get(m.group(1), m.group(1))}"', body)
+    left = set(re.findall(r'(?:fill|stroke)="(#[0-9A-Fa-f]{3,6})"', body)) - OK
+    if left:
+        print("colors not mapped to black and white:", left)
+    return body
+
+
 def hand(name, w, h, body, text=""):
     f = ('<filter id="hand" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.014" numOctaves="2" seed="4"/>'
          '<feDisplacementMap in="SourceGraphic" scale="7" xChannelSelector="R" yChannelSelector="G"/></filter>')
-    svg(name, w, h, f'<defs>{f}</defs><g filter="url(#hand)">{body}</g>{text}')
+    svg(name, w, h, f'<defs>{f}</defs><g filter="url(#hand)">{body}</g>{text}')                              # color, for the screen
+    svg(name + "-bw", w, h, f'<defs>{f}{BW_DEFS}</defs><g filter="url(#hand)">{bw(body)}</g>{text}')      # black and white, for the packet
 
 
 def AR(x1, y1, x2, y2, w=4, st=K):
