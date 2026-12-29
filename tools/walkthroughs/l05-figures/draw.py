@@ -252,5 +252,6 @@ def biopsy():
     hand("biopsy", 1240, 600, b)
 
 
-for f in (cells, melanin, release, glandmap, nail, burns, healing, biopsy):
+# cells, release, glandmap, nail, burns and healing are now her ink drawings (img/walk/l05/); do not redraw them here.
+for f in (melanin, biopsy):
     f()
