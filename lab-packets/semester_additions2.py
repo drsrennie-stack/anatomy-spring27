@@ -92,7 +92,7 @@ GROUPS = {
 # Heart rates are left for students to write in: published numbers for each site differ, and the 2025-2026 list only says to know them.
 FILLS = {"III": [("Conduction system, on the model", "Pacemakers of the heart",
                   "Name the primary pacemaker and the ones that can take over, write the range of intrinsic rates for each, and trace the signal from the first to the last.",
-                  ["SA node", "AV node", "Bundle and Purkinje fibers"])]}
+                  ["SA (sinoatrial) node", "AV (atrioventricular) node", "Bundle and Purkinje fibers"])]}
 
 # practical: [(chart title, row to put it after, cells)]
 ROWS = {

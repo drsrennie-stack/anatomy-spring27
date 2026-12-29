@@ -51,6 +51,8 @@ FIX = [
     ("The detail comes back in Module 3.", "The detail comes back on Practical III."),
     ("Two questions on this sheet are hers outright:", "Two questions to be ready for:"),
     ("The trace at the end is hers, and it runs", "The trace at the end runs"),
+    # from her 2025-2026 list, Posterior Antebrachium
+    ("Every muscle here is supplied by the radial nerve or its deep branch.", "Every muscle here is supplied by the radial nerve or its deep branch. The radial nerve also supplies the skin on the back of the hand and parts of digits 1 to 4."),
     ("The phrenic nerve is the nerve on the Module 5 list; the other nerves here are from your earlier lab lists.", "The phrenic nerve is new here; the other nerves are from your earlier labs."),
 ]
 
