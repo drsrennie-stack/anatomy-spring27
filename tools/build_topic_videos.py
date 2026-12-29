@@ -23,6 +23,13 @@ SHARED = {"walk-l04-muscle-nervous": "Muscle and nervous tissue"}  # one walkthr
 REC = {  # walkthrough file: embed address of the recording
     "walk-l04-muscle-nervous": "walkthroughs/video/walk-l04-muscle-nervous.mp4",
 }
+NOTES = {  # walkthrough file: corrections shown under its recording
+    "walk-l04-muscle-nervous": """<div class="tv-n"><h3>Two corrections to this video</h3>
+<p><b>Box 11 is the axon, not a dendrite.</b> In your packet, write:</p>
+<ul><li><b>Name:</b> Axon</li><li><b>Look:</b> One long extension that leaves the cell body at the axon hillock</li><li><b>Direction:</b> Carries signals away from the cell body</li><li><b>How many:</b> One per neuron</li></ul>
+<p>The other branches coming off the cell body are dendrites. They carry signals toward the cell body.</p>
+<p><b>&ldquo;Myofibril&rdquo; should be &ldquo;muscle fiber&rdquo; or &ldquo;muscle cell.&rdquo;</b> This is at about 2:45, 4:45, 5:30 and 6:10. A muscle fiber is the whole cell. Myofibrils are the thin strands inside it, made of actin and myosin.</p></div>""",
+}
 CSS = """<style id="tv-css">
 html body,html body .videoblock{background:#fff!important}
 .tv{margin:0 0 34px;border-top:1px solid #1B1B1D;padding-top:20px}
@@ -42,6 +49,9 @@ html body,html body .videoblock{background:#fff!important}
 .tv ol li::before{content:counter(tv);flex:none;font:700 15px/1.55 'Plus Jakarta Sans',sans-serif;color:#8B3A2E}
 .tv-a{display:block;padding:11px 0;color:#8B3A2E;font-weight:700}
 .tv-a small{display:block;font-weight:400;font-size:14px;color:#4A4A4F}
+.tv-n{margin:18px 0 0;border-top:1px solid #8B3A2E;padding-top:14px;font-size:16px;line-height:1.5}
+.tv-n h3{font:700 17px/1.3 'Plus Jakarta Sans',sans-serif;color:#8B3A2E;margin:0 0 8px;letter-spacing:0;text-transform:none}
+.tv-n p{margin:0 0 8px}.tv-n ul{margin:0 0 10px;padding-left:20px}.tv-n li{margin:2px 0}
 body.present .tv{display:none}
 @media (max-width:860px){.tv-g{grid-template-columns:1fr;gap:18px}}
 @media print{.tv{display:none}}
@@ -59,7 +69,7 @@ def block(name, walk, pic, alt):
     extra = f'<a class="tv-a" href="{w}" target="_top">Online walkthrough<small>The same structures, at your own pace</small></a>' if rec else ''
     return f"""<!-- tv:start --><section class="tv" aria-labelledby="tv-h">
 <p class="tv-k">Do this before class</p><h2 id="tv-h">Walkthrough{": " + SHARED[walk] if walk in SHARED else ""}</h2>
-<div class="tv-g"><div>{left}</div><div>
+<div class="tv-g"><div>{left}{NOTES.get(walk, '') if rec else ''}</div><div>
 <ol><li>Get out your printed packet.</li><li>Find each number in your packet and fill in the box. The numbers match.</li><li>Bring your finished packet to class.</li></ol>
 {extra}<a class="tv-a" href="walkthroughs/{walk}-packet.pdf" target="_blank" rel="noopener">Lost your packet? Open and print<small>Blank PDF, opens in a new tab</small></a>
 </div></div></section><!-- tv:end -->
