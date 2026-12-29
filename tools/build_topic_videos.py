@@ -3,7 +3,7 @@
 
 Edits <topic>-concept-videos.html in place and is safe to run again. The page address never changes.
 When a walkthrough recording exists, put its embed address in REC and run this again:
-the picture turns into the video. Loom: https://www.loom.com/embed/<id>  YouTube: https://www.youtube.com/embed/<id>
+the picture turns into the video. A file in walkthroughs/video/ works too (name.mp4, with name.vtt captions and name.jpg poster). Loom: https://www.loom.com/embed/<id>  YouTube: https://www.youtube.com/embed/<id>
 
 Usage: python3 tools/build_topic_videos.py [page ...]    (no names = every page in TOPICS)
 """
@@ -13,7 +13,10 @@ ROOT = Path(__file__).resolve().parent.parent
 # page: (topic name, walkthrough file without .html, picture, alt text)
 TOPICS = {
     "cell": ("The cell", "walk-l02-cell", "img/walk/l02/regions.jpg", "Drawing of a cell with lines pointing to its three regions"),
+    "muscle-tissue": ("Muscle tissue", "walk-l04-muscle-nervous", "img/walk/l04/mn.jpg", "Micrographs of skeletal, cardiac and smooth muscle and nervous tissue"),
+    "nervous-tissue": ("Nervous tissue", "walk-l04-muscle-nervous", "img/walk/l04/mn.jpg", "Micrographs of skeletal, cardiac and smooth muscle and nervous tissue"),
 }
+SHARED = {"walk-l04-muscle-nervous": "Muscle and nervous tissue"}  # one walkthrough and packet for two topics
 REC = {  # walkthrough file: embed address of the recording
 }
 CSS = """<style id="tv-css">
@@ -28,6 +31,7 @@ html body,html body .videoblock{background:#fff!important}
 .tv-pic:hover span{background:#8B3A2E;color:#fff}
 .tv-pic:focus-visible{outline:3px solid #8B3A2E;outline-offset:3px}
 .tv-vid{position:relative;padding-bottom:56.25%;height:0;background:#1B1B1D}
+.tv-vid video{position:absolute;inset:0;width:100%;height:100%}
 .tv-vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .tv ol{margin:0 0 20px;padding:0;list-style:none;counter-reset:tv}
 .tv ol li{counter-increment:tv;display:flex;gap:12px;padding:11px 0;border-bottom:1px solid rgba(27,27,29,.14);font-size:16px;line-height:1.45}
@@ -40,11 +44,17 @@ body.present .tv{display:none}
 </style>"""
 def block(name, walk, pic, alt):
     e = html.escape; w = f"walkthroughs/{walk}.html"; rec = REC.get(walk)
-    left = (f'<div class="tv-vid"><iframe src="{e(rec)}" title="{e(name)}: walkthrough video by Dr. Sharilyn Rennie" allow="fullscreen; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>' if rec else
+    if rec and rec.endswith(".mp4"):
+        for x in (".mp4", ".vtt", ".jpg"): assert (ROOT/(rec[:-4]+x)).exists(), rec[:-4]+x
+        media = (f'<video controls preload="metadata" playsinline poster="{rec[:-4]}.jpg" aria-label="{e(name)}: walkthrough video by Dr. Sharilyn Rennie">'
+                 f'<source src="{rec}" type="video/mp4"><track kind="captions" src="{rec[:-4]}.vtt" srclang="en" label="English"></video>')
+    elif rec:
+        media = f'<iframe src="{e(rec)}" title="{e(name)}: walkthrough video by Dr. Sharilyn Rennie" allow="fullscreen; picture-in-picture" allowfullscreen loading="lazy"></iframe>'
+    left = (f'<div class="tv-vid">{media}</div>' if rec else
             f'<a class="tv-pic" href="{w}" target="_top"><img src="{pic}" alt="{e(alt)}"><span>Open the walkthrough &#8594;</span></a>')
     extra = f'<a class="tv-a" href="{w}" target="_top">Online walkthrough<small>The same structures, at your own pace</small></a>' if rec else ''
     return f"""<!-- tv:start --><section class="tv" aria-labelledby="tv-h">
-<p class="tv-k">Do this before class</p><h2 id="tv-h">Walkthrough</h2>
+<p class="tv-k">Do this before class</p><h2 id="tv-h">Walkthrough{": " + SHARED[walk] if walk in SHARED else ""}</h2>
 <div class="tv-g"><div>{left}</div><div>
 <ol><li>Get out your printed packet.</li><li>Find each number in your packet and fill in the box. The numbers match.</li><li>Bring your finished packet to class.</li></ol>
 {extra}<a class="tv-a" href="walkthroughs/{walk}-packet.pdf" target="_blank" rel="noopener">Lost your packet? Open and print<small>Blank PDF, opens in a new tab</small></a>
@@ -57,8 +67,14 @@ def run(page):
     s = re.sub(r"<!-- tv:start -->.*?<!-- tv:end -->\n", "", s, flags=re.S)
     s = re.sub(r'<style id="tv-css">.*?</style>', "", s, flags=re.S)
     s = s.replace("</head>", CSS + "</head>", 1)
-    a = '<section aria-labelledby="lecvid-h" class="videoblock">'; assert s.count(a) == 1, page
-    s = s.replace(a, block(name, walk, pic, alt) + a)
-    s, n = re.subn(r'(<section aria-labelledby="lecvid-h".*?<p class="slide-eyebrow">)[^<]*(</p><h2 class="slide-title" id="lecvid-h">)[^<]*', r"\1Optional\2Full concept lecture", s, count=1, flags=re.S); assert n == 1
+    s = re.sub(r"<!-- tl:start -->.*?<!-- tl:end -->\n", "", s, flags=re.S)
+    a = '<section aria-labelledby="lecvid-h" class="videoblock">'
+    if a in s:   # deck pages
+        assert s.count(a) == 1, page
+        s = s.replace(a, block(name, walk, pic, alt) + a)
+        s, n = re.subn(r'(<section aria-labelledby="lecvid-h".*?<p class="slide-eyebrow">)[^<]*(</p><h2 class="slide-title" id="lecvid-h">)[^<]*', r"\1Optional\2Full concept lecture", s, count=1, flags=re.S); assert n == 1
+    else:        # single video pages
+        a = '<div class="vid" id="video">'; assert s.count(a) == 1, page
+        s = s.replace(a, block(name, walk, pic, alt) + '<!-- tl:start --><div class="tv" style="margin-bottom:0"><p class="tv-k" style="color:#4A4A4F">Optional</p><h2>Full concept lecture</h2></div><!-- tl:end -->\n' + a)
     p.write_text(s); print("built", p.name, "recording" if walk in REC else "link to walkthrough")
 for pg in sys.argv[1:] or TOPICS: run(pg)

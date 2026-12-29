@@ -136,14 +136,42 @@ html,body{background:#fff!important}
 .btn:focus-visible{outline:3px solid #8B3A2E;outline-offset:2px}
 .videoblock,.player,.vid,.videoframe{box-shadow:none!important}
 .videoblock{border:0!important;border-top:1px solid #1B1B1D!important;border-radius:0!important;background:#fff!important}
+</style><style id="tv-css">
+html body,html body .videoblock{background:#fff!important}
+.tv{margin:0 0 34px;border-top:1px solid #1B1B1D;padding-top:20px}
+.tv-k{font:700 12px/1.3 'Plus Jakarta Sans',sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#8B3A2E;margin:0 0 4px}
+.tv h2{font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:clamp(22px,2.6vw,30px);letter-spacing:-.02em;margin:0 0 18px;color:#1B1B1D}
+.tv-g{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(240px,1fr);gap:28px;align-items:start}
+.tv-pic{display:block;border:1px solid rgba(27,27,29,.18);text-decoration:none;color:#1B1B1D;background:#fff}
+.tv-pic img{display:block;width:100%;height:auto;max-height:420px;object-fit:contain;background:#fff}
+.tv-pic span{display:block;padding:13px 16px;border-top:1px solid rgba(27,27,29,.18);font-weight:700;color:#8B3A2E}
+.tv-pic:hover span{background:#8B3A2E;color:#fff}
+.tv-pic:focus-visible{outline:3px solid #8B3A2E;outline-offset:3px}
+.tv-vid{position:relative;padding-bottom:56.25%;height:0;background:#1B1B1D}
+.tv-vid video{position:absolute;inset:0;width:100%;height:100%}
+.tv-vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.tv ol{margin:0 0 20px;padding:0;list-style:none;counter-reset:tv}
+.tv ol li{counter-increment:tv;display:flex;gap:12px;padding:11px 0;border-bottom:1px solid rgba(27,27,29,.14);font-size:16px;line-height:1.45}
+.tv ol li::before{content:counter(tv);flex:none;font:700 15px/1.55 'Plus Jakarta Sans',sans-serif;color:#8B3A2E}
+.tv-a{display:block;padding:11px 0;color:#8B3A2E;font-weight:700}
+.tv-a small{display:block;font-weight:400;font-size:14px;color:#4A4A4F}
+body.present .tv{display:none}
+@media (max-width:860px){.tv-g{grid-template-columns:1fr;gap:18px}}
+@media print{.tv{display:none}}
 </style></head>
 <body>
 <a class="skip" href="#deck">Skip to the lecture video</a>
 <div id="ls-calm-bar"><button aria-pressed="false" id="ls-calm" type="button">Calm mode: Off</button></div><script id="ls-calm-js">(function(){var b=document.getElementById("ls-calm"),h=document.documentElement;function set(on){h.classList.toggle("ls-calm",on);b.setAttribute("aria-pressed",on?"true":"false");b.textContent="Calm mode: "+(on?"On":"Off");try{localStorage.setItem("ls-calm",on?"1":"0")}catch(e){}document.querySelectorAll("video[autoplay]").forEach(function(v){if(on)v.pause()});}set(h.classList.contains("ls-calm"));b.addEventListener("click",function(){set(!h.classList.contains("ls-calm"))});})();</script>
 <header class="site-header"><div class="id"><div><a class="vp-home" href="learning-guide.html" target="_top">BIO 004 Human Anatomy · Learning Guide</a><h1>Nervous Tissue <span class="ls-acc">Videos</span></h1></div></div><div class="hero-actions"><button class="btn" id="printBtn" type="button">Print / Save PDF</button></div></header>
 <main class="deck" id="deck">
+<!-- tv:start --><section class="tv" aria-labelledby="tv-h">
+<p class="tv-k">Do this before class</p><h2 id="tv-h">Walkthrough: Muscle and nervous tissue</h2>
+<div class="tv-g"><div><a class="tv-pic" href="walkthroughs/walk-l04-muscle-nervous.html" target="_top"><img src="img/walk/l04/mn.jpg" alt="Micrographs of skeletal, cardiac and smooth muscle and nervous tissue"><span>Open the walkthrough &#8594;</span></a></div><div>
+<ol><li>Get out your printed packet.</li><li>Find each number in your packet and fill in the box. The numbers match.</li><li>Bring your finished packet to class.</li></ol>
+<a class="tv-a" href="walkthroughs/walk-l04-muscle-nervous-packet.pdf" target="_blank" rel="noopener">Lost your packet? Open and print<small>Blank PDF, opens in a new tab</small></a>
+</div></div></section><!-- tv:end -->
 <section aria-labelledby="lecvid-h" class="videoblock">
-<div class="slide-header"><div><p class="slide-eyebrow">Lecture video</p><h2 class="slide-title" id="lecvid-h">Nervous Tissue and the Nervous System: full lecture</h2></div></div>
+<div class="slide-header"><div><p class="slide-eyebrow">Optional</p><h2 class="slide-title" id="lecvid-h">Full concept lecture</h2></div></div>
 <div class="videowrap">
 <div><div class="videoframe"><iframe allow="autoplay; fullscreen; picture-in-picture" allowfullscreen="" frameborder="0" id="lecvid" src="https://www.loom.com/embed/c19eeb650b3a4b28b5fb51d05d89dcb6" title="Nervous Tissue and the Nervous System: full lecture by Dr. Sharilyn Rennie"></iframe></div></div>
 <nav aria-label="Video chapters" class="chapters">
