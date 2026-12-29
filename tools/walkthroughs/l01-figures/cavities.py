@@ -10,8 +10,6 @@ from figkit import *
 from figkit import G_
 from sketch import LIMB, INNER, SIDE, LEGIN, SUP, curve, ink, mir, both, GRAY
 
-DORSAL, VENTRAL, LUNG, HEART, ABD, PELV = "#F0D48A", "#EBC3B8", "#F3DAD2", "#D99A8A", "#E6B3A6", "#D08C7C"
-
 
 def shape(pts, fill, w=3, st=K):
     return f'<path d="{curve(pts, True)}" fill="{fill}" stroke="{st}" stroke-width="{w}" stroke-linejoin="round"/>'
@@ -28,89 +26,28 @@ def bracket(x, y1, y2, out):
     return P(f"M{x-16*out} {y1} L{x} {y1} L{x} {y2} L{x-16*out} {y2} M{x} {(y1+y2)/2} L{x+18*out} {(y1+y2)/2}", w=2.8)
 
 
-# side view, facing left. Points are (depth from the back, height above the table) turned upright -------
-S = 1.78
-sx, sy = lambda h: 1.12 * (112 - h) * S, lambda x: (846 - x) * S
-q = lambda pts: [(sx(h), sy(x)) for h, x in pts]
-
-
-def side_torso():
-    body = [(h, x) for x, h, *_ in SUP if x >= 334 and h > 55 or x >= 344 and h <= 55]
-    i = next(k for k, p in enumerate(body) if p[1] < 360 and p[0] < 30)
-    body = q(body[:i + 1])
-    b = f'<path d="{curve(body)} Z" fill="#fff"/>' + ink(body)
-    b += ink(q([(84, 334), (60, 330), (36, 338), (12, 344)]), w=1.8, st=GRAY, rough=False)
-    # skull, eye, mouth and ear hints
-    b += ink(q([(88, 777), (85, 784), (80, 781)]), w=2.4, rough=False) + ink(q([(97, 745), (88, 747), (84, 746)]), w=2.4, rough=False)
-    canal = [(37, 762), (36, 745), (35, 722), (28, 694), (19, 650), (18, 598), (26, 540), (26, 492), (19, 450), (21, 428)]
-    d = curve(q(canal))
-    # vertebrae sit in front of the canal
-    at = lambda x: next(a[0] + (b_[0] - a[0]) * (a[1] - x) / (a[1] - b_[1]) for a, b_ in zip(canal, canal[1:]) if a[1] >= x >= b_[1])
-    for i in range(21):
-        x = 738 - i * 14.3
-        w, h = (11, 9.6) if i < 6 else (15, 11)
-        X, Y = sx(at(x) + 5), sy(x)
-        b += f'<rect x="{X-w*S:.1f}" y="{Y-h*S/2:.1f}" width="{w*S:.1f}" height="{h*S:.1f}" rx="4" fill="#F5EFE2" stroke="{GRAY}" stroke-width="1.8"/>'
-    cran = shape(q([(24, 750), (12, 768), (14, 798), (32, 820), (56, 823), (76, 808), (82, 788), (68, 774), (52, 764), (44, 750)]), DORSAL)
-    b += f'<path d="{d}" fill="none" stroke="{K}" stroke-width="19" stroke-linecap="round"/>' + cran + f'<path d="{d}" fill="none" stroke="{DORSAL}" stroke-width="13" stroke-linecap="round"/>'
-    b += shape(q([(66, 690), (82, 664), (98, 634), (102, 606), (98, 584), (82, 592), (62, 586), (46, 562), (42, 590), (42, 630), (50, 668)]), LUNG)
-    b += shape(q([(96, 572), (92, 540), (84, 510), (84, 474), (86, 440), (62, 430), (46, 446), (50, 490), (50, 530), (50, 552), (64, 574), (82, 580)]), ABD)
-    b += shape(q([(86, 440), (80, 412), (60, 398), (38, 406), (36, 430), (46, 446), (66, 444)]), PELV)
-    seam = curve(q([(86, 440), (66, 444), (46, 446)]))
-    b += P(seam, w=6, st=PELV) + P(seam, w=2.6, x='stroke-dasharray="9 8"')
-    b += ink(q([(102, 577), (82, 586), (62, 580), (44, 554)]), w=8, st=O, rough=False)
-    return b
-
-
-# front view, no head: origin at the midline ------------------------------
-F_ = 2.05
-fx, fy = lambda x: x * F_, lambda y: (y - 112) * F_
-g = lambda pts: [(fx(p[0]), fy(p[1])) + tuple(p[2:]) for p in pts]
-
-
-def front_torso():
-    arm, inner, hip, leg = LIMB[:10], [(107, 320), (100, 286), (91, 252), (88, 236)], SIDE[:9], [(9, 534), (6, 510), (0, 486)]
-    b = ""
-    for m in (lambda p: p, mir):
-        b += f'<path d="{curve(g(m(arm + inner + hip[1:] + leg)))} L0 {fy(114)} Z" fill="#fff"/>'
-    for part in (arm, inner, hip, leg):
-        b += ink(g(part)) + ink(g(mir(part)))
-    cut = dict(w=1.8, st=GRAY, rough=False)
-    for c in ([(139, 320), (128, 326), (118, 316), (107, 320)], [(98, 540), (70, 548), (38, 530), (9, 534)]):
-        b += ink(g(c), **cut) + ink(g(mir(c)), **cut)
-    b += ink(g([(-22, 114), (-8, 118), (8, 110), (22, 114)]), **cut)
-    b += both(g([(24, 160), (56, 166), (90, 174)]), **cut)
-    rl = [(-32, 172), (-50, 190), (-66, 226), (-71, 262), (-71, 292), (-54, 280), (-34, 277), (-17, 284), (-15, 250), (-15, 212), (-20, 184)]
-    ll = [(32, 172), (50, 190), (66, 226), (71, 262), (71, 292), (56, 281), (46, 276), (42, 256), (32, 232), (16, 214), (15, 200), (20, 184)]
-    b += shape(g(rl), LUNG) + shape(g(ll), LUNG)
-    b += shape(g([(-18, 164), (18, 164), (12, 188), (11, 208), (0, 212), (-11, 208), (-12, 188)]), VENTRAL)
-    b += shape(g([(-2, 217), (14, 222), (30, 242), (39, 264), (36, 278), (14, 282), (-6, 280), (-12, 262), (-11, 236)]), HEART)
-    b += shape(g([(-72, 304), (-56, 293), (-34, 289), (0, 292), (34, 289), (56, 292), (72, 304), (69, 336), (66, 362), (72, 392), (76, 412), (38, 420), (0, 423), (-38, 420), (-76, 412), (-72, 392), (-66, 362), (-69, 336)]), ABD)
-    b += shape(g([(-76, 412), (-38, 420), (0, 423), (38, 420), (76, 412), (66, 440), (44, 462), (20, 480), (0, 484), (-20, 480), (-44, 462), (-66, 440)]), PELV, w=2)
-    b += P(f"M{fx(-76)} {fy(412)} Q0 {fy(434)} {fx(76)} {fy(412)}", w=5, st="#fff") + P(f"M{fx(-76)} {fy(412)} Q0 {fy(434)} {fx(76)} {fy(412)}", w=2.6, x='stroke-dasharray="10 9"')
-    b += ink(g([(-76, 304), (-56, 287), (-34, 283), (0, 287), (34, 283), (56, 287), (76, 304)]), w=9, st=O, rough=False)
-    return b
-
-
-SO, FO = (330, 26), (1110, 34)  # where the two figures sit in the packet picture
-s_ = lambda h, x: (round(SO[0] + sx(h)), round(SO[1] + sy(x)))
-f_ = lambda x, y: (round(FO[0] + fx(x)), round(FO[1] + fy(y)))
-RX, LX, FL, FR = 590, 268, 780, 1440
+# Dr. Rennie's drawings (cavity_art.py cuts them out of the sheet): pixel positions on the sheet -> positions in the picture
+Z = .86
+s_ = lambda x, y: (round(262 + (x - 200) * Z), round(10 + (y - 24) * Z))
+f_ = lambda x, y: (round(835 + (x - 796) * Z), round(10 + (y - 24) * Z))
+side_art = lambda: f'<image href="src-cav-side.png" x="262" y="10" width="{356*Z}" height="{978*Z}"/>'
+front_art = lambda: f'<image href="src-cav-front.png" x="835" y="10" width="{684*Z}" height="{978*Z}"/>'
+RX, LX, FL, FR = 620, 246, 780, 1440
 LEADS = {
-    77: ((RX, 78), s_(44, 798)), 78: ((RX, 372), s_(18, 640)),
-    81: ((FL, 300), f_(-46, 246)), 82: ((FL, 184), f_(0, 190)), 83: ((FL, 420), (900, 420), f_(12, 254)),
-    84: ((FL, 520), (930, 520), f_(-50, 285)), 86: ((FL, 620), f_(-20, 366)), 87: ((FL, 740), f_(-10, 452)),
+    77: ((RX, 78), s_(410, 120)), 78: ((RX, 372), s_(486, 430)),
+    81: ((FL, 300), f_(1000, 300)), 82: ((FL, 184), f_(1140, 215)), 83: ((FL, 420), (900, 420), f_(1150, 350)),
+    84: ((FL, 520), (930, 520), f_(1010, 477)), 86: ((FL, 620), f_(1090, 640)), 87: ((FL, 740), f_(1110, 850)),
 }
-BR = {76: (RX + 56, 40, s_(0, 428)[1], 1), 79: (LX, s_(0, 690)[1], s_(0, 398)[1], -1), 80: (FR, f_(0, 164)[1], f_(0, 283)[1], 1), 85: (FR, f_(0, 292)[1], f_(0, 484)[1], 1)}
+BR = {76: (RX + 50, s_(0, 50)[1], s_(0, 842)[1], 1), 79: (LX, s_(0, 330)[1], s_(0, 960)[1], -1), 80: (FR, f_(0, 162)[1], f_(0, 440)[1], 1), 85: (FR, f_(0, 500)[1], f_(0, 922)[1], 1)}
 
 
 def cavities(nums, side=True, front=True, shift=0, w=1500):
     """Returns (svg body, {number: (x, y)})."""
     b, at = "", {}
     if side:
-        b += G_(*SO, 1, side_torso())
+        b += side_art()
     if front:
-        b += G_(*FO, 1, front_torso())
+        b += front_art()
     for n in nums:
         if n in LEADS:
             b += lead(*LEADS[n])
