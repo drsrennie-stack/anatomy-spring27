@@ -12,12 +12,16 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 # page: (topic name, walkthrough file without .html, picture, alt text)
 TOPICS = {
+    "week1": ("Introduction to anatomy", "walk-l01-introduction", "img/walk/l01/regions-front.jpg", "Front view of a person in anatomical position"),
+    "tissues": ("Epithelial and connective tissues", "walk-l03-tissues", "img/topic/tissues.jpg", "Micrograph of simple columnar epithelium"),
+    "integumentary": ("Skin", "walk-l05-integumentary", "img/walk/l05/layers.jpg", "Skin model in section, showing hairs, glands and fat"),
     "cell": ("The cell", "walk-l02-cell", "img/walk/l02/regions.jpg", "Drawing of a cell with lines pointing to its three regions"),
     "muscle-tissue": ("Muscle tissue", "walk-l04-muscle-nervous", "img/walk/l04/mn.jpg", "Micrographs of skeletal, cardiac and smooth muscle and nervous tissue"),
     "nervous-tissue": ("Nervous tissue", "walk-l04-muscle-nervous", "img/walk/l04/mn.jpg", "Micrographs of skeletal, cardiac and smooth muscle and nervous tissue"),
 }
 SHARED = {"walk-l04-muscle-nervous": "Muscle and nervous tissue"}  # one walkthrough and packet for two topics
 REC = {  # walkthrough file: embed address of the recording
+    "walk-l04-muscle-nervous": "walkthroughs/video/walk-l04-muscle-nervous.mp4",
 }
 CSS = """<style id="tv-css">
 html body,html body .videoblock{background:#fff!important}

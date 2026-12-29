@@ -16,3 +16,10 @@
 5. Screen reader: checked by DOM and accessibility tree in Chromium (not by a live reader). Landmarks: main, nav (study path), footer. Headings: h1, h2 per step and section, h3 per Anytime column. Icons are aria-hidden; each link's name is its text. External links say "opens in a new tab". Glance row is aria-live. A live NVDA or VoiceOver pass is still to do.
 6. Known limits: the gold class-page circle is 2.8:1 against the page; it is decorative because the link is identified by its text and the navy icon (6.2:1). Eyebrow labels are AA, not AAA. Fonts load from Google Fonts; system fonts are the fallback.
 7. Reviewer: Claude (automated checks), for review by Dr. Sharilyn Rennie.
+
+## Module 1 topic pages (December 29, 2026)
+
+- Files: week1-, cell-, tissues-, muscle-tissue-, nervous-tissue-, integumentary-concept-videos.html, built by tools/build_topic_videos.py.
+- axe-core, WCAG 2.0 to 2.2 A and AA rules, at 1280 and 360 pixels: no violations. No sideways scrolling at 360 pixels.
+- The Muscle and nervous walkthrough video has captions (walkthroughs/video/walk-l04-muscle-nervous.vtt), made by speech recognition and corrected for anatomy terms.
+- Known limits: the Loom lectures were not loaded in this check. No screen reader test has been done yet.
