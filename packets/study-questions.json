@@ -443,6 +443,281 @@
    "A child breaks a bone through the growth plate. What could happen to that bone?"
   ]
  },
+ "33": {
+  "ask": "What are the bones of the skull, and what does each one form?",
+  "questions": [
+   "How many bones are in the skull? How many are cranial, and how many are facial?",
+   "What are the eight cranial bones? Which ones are single, and which are paired?",
+   "What part of the cranium does each cranial bone form?",
+   "What are the fourteen facial bones? Which two are single?",
+   "What part of the face does each facial bone form?",
+   "What is the calvaria? What is the cranial base?",
+   "What are the three cranial fossae?",
+   "Which skull bone moves freely?",
+   "Where is the hyoid bone, and what is unusual about it?",
+   "A patient breaks a cheekbone. Which bone is it? Is it cranial or facial?"
+  ]
+ },
+ "34": {
+  "ask": "What are the important markings on each skull bone?",
+  "questions": [
+   "Frontal bone: where are the supraorbital margin, the supraorbital foramen and the glabella?",
+   "Temporal bone: where are the zygomatic process, the mandibular fossa, the external acoustic meatus, the mastoid process and the styloid process?",
+   "What is inside the petrous part of the temporal bone?",
+   "Occipital bone: where are the foramen magnum, the occipital condyles and the external occipital protuberance?",
+   "Which vertebra do the occipital condyles sit on?",
+   "Sphenoid bone: where are the body, the greater wings, the lesser wings and the pterygoid processes?",
+   "What is the sella turcica, and what sits in it?",
+   "Ethmoid bone: where are the crista galli, the cribriform plate, the perpendicular plate and the superior and middle conchae?",
+   "Maxilla: where are the alveolar process, the palatine process and the infraorbital foramen?",
+   "Mandible: where are the body, the ramus, the condylar process, the coronoid process and the mandibular notch?",
+   "Which two markings meet to form the jaw joint?",
+   "You feel a bump behind your ear. Which marking is it, and which bone is it on?"
+  ]
+ },
+ "35": {
+  "ask": "Where are the sutures and fontanelles of the skull?",
+  "questions": [
+   "What is a suture?",
+   "Which bones does the coronal suture join? The sagittal? The lambdoid? The squamous?",
+   "What is the pterion, and which four bones meet there?",
+   "Why is the pterion a weak spot? Which artery runs under it?",
+   "What is a fontanelle, and what is it made of?",
+   "What are the four fontanelles, and where is each one? Which ones are paired?",
+   "Which fontanelle is the largest? Which one is the last to close?",
+   "What do fontanelles allow during birth and in the first years of life?",
+   "A newborn has a sunken anterior fontanelle. What could that mean? What could a bulging one mean?"
+  ]
+ },
+ "36": {
+  "ask": "Which bones form the orbit, the nasal cavity and the hard palate, and where are the sinuses?",
+  "questions": [
+   "What are the seven bones of the orbit?",
+   "Which bones and cartilage form the nasal septum?",
+   "What are the nasal conchae? Which ones belong to the ethmoid, and which one is its own bone?",
+   "Which bones form the front of the hard palate? Which bones form the back?",
+   "What are the four paranasal sinuses, and which bone is each one in?",
+   "Which sinus is the largest?",
+   "Where do the sinuses drain?",
+   "A baby is born with a cleft palate. Which bones did not join in the midline?",
+   "Why can a cold turn into sinusitis? Why can an upper tooth infection reach a sinus?"
+  ]
+ },
+ "37": {
+  "ask": "What are the major foramina of the skull, and what passes through each one?",
+  "questions": [
+   "What is a foramen?",
+   "Which bone has the foramen magnum? What passes through it?",
+   "Which bone has the optic canal? Which nerve passes through it?",
+   "Which bone has the superior orbital fissure? What do the nerves in it do?",
+   "Which bone has the foramen ovale? Which nerve sends a branch through it?",
+   "What passes through the cribriform foramina, and which bone are they in?",
+   "What passes through the internal acoustic meatus?",
+   "What passes through the carotid canal? The jugular foramen?",
+   "Which two bones form the jugular foramen?",
+   "Where are the stylomastoid foramen and the hypoglossal canal, and which nerve uses each one?",
+   "Where are the mandibular foramen and the mental foramen?",
+   "A dentist numbs the lower teeth on one side. Which foramen is the target?",
+   "A fracture through the cribriform plate can take away which sense?"
+  ]
+ },
+ "38": {
+  "ask": "What are the regions and curvatures of the vertebral column?",
+  "questions": [
+   "What are the five regions, from top to bottom?",
+   "How many vertebrae are in each region?",
+   "Which regions are fused in an adult?",
+   "How many vertebrae are there early in development? How many separate bones are in the adult column?",
+   "What are the four curvatures?",
+   "Which curvatures are primary, and which are secondary?",
+   "When does each secondary curvature develop?",
+   "What do the curvatures do for the spine?",
+   "What are scoliosis, kyphosis and lordosis?",
+   "A baby has just learned to hold up its head. Which curvature is forming?"
+  ]
+ },
+ "39": {
+  "ask": "What are the parts of a typical vertebra and an intervertebral disc?",
+  "questions": [
+   "Which part of a vertebra carries weight?",
+   "What are the pedicles and the laminae, and what do they form together?",
+   "What is the vertebral foramen? What do the stacked vertebral foramina form?",
+   "Which way does the spinous process point? Which way do the transverse processes point?",
+   "What do the superior and inferior articular processes join?",
+   "What is an intervertebral foramen, and what leaves through it?",
+   "What is the difference between a vertebral foramen and an intervertebral foramen?",
+   "What are the two parts of an intervertebral disc, and where is each one?",
+   "Which type of cartilage is in a disc?",
+   "In a herniated disc, which part pushes out, and which part tears?",
+   "Why can a herniated disc in the lower back cause pain down the leg?"
+  ]
+ },
+ "40": {
+  "ask": "How do you tell the vertebrae of each region apart?",
+  "questions": [
+   "What do only cervical vertebrae have in their transverse processes? What passes through?",
+   "What do only thoracic vertebrae have, and what attaches there?",
+   "What makes a lumbar vertebra easy to pick out?",
+   "Compare the body and the spinous process in each of the three regions.",
+   "What is missing from the atlas (C1)?",
+   "What is the dens, and which vertebra has it?",
+   "Which joint lets you nod yes? Which joint lets you turn your head no?",
+   "What is the vertebra prominens?",
+   "Where are the sacral promontory, the median sacral crest, the sacral foramina, the sacral canal and the sacral hiatus?",
+   "What does the auricular surface of the sacrum join?",
+   "What is the coccyx, and what attaches to it?",
+   "You pick up a vertebra with a heart-shaped body and a long spinous process that points down. Which region is it from?",
+   "Why is a broken dens so dangerous?"
+  ]
+ },
+ "41": {
+  "ask": "What are the parts of the sternum and the ribs?",
+  "questions": [
+   "What are the three parts of the sternum, from top to bottom?",
+   "Where are the jugular notch and the sternal angle?",
+   "Which rib is level with the sternal angle, and why is that useful?",
+   "Which bones meet the manubrium?",
+   "Where are the head and the tubercle of a rib, and what does each one meet?",
+   "What is costal cartilage, and which type of cartilage is it?",
+   "Which ribs are true? Which are false? Which are floating?",
+   "What decides which group a rib belongs to?",
+   "How do ribs 8 to 10 connect to the sternum?",
+   "Why are the floating ribs also called false ribs?",
+   "In CPR, why do you keep your hands off the xiphoid process?"
+  ]
+ },
+ "42": {
+  "ask": "What are the bones and markings of the pectoral girdle?",
+  "questions": [
+   "Which two bones form the pectoral girdle?",
+   "Which end of the clavicle is medial, and what does it meet?",
+   "Which end of the clavicle is lateral, and what does it meet?",
+   "Why is the clavicle called the only bony link between the upper limb and the axial skeleton?",
+   "Where are the three borders of the scapula?",
+   "Where are the spine, the acromion and the coracoid process?",
+   "Which one is on the anterior side, the acromion or the coracoid process? Which one is the point of the shoulder?",
+   "Which fossa is above the spine? Which is below it? Which is on the anterior surface?",
+   "What is the glenoid cavity, and what fits into it?",
+   "You are holding a scapula. How do you tell if it is a right or a left?",
+   "A person falls on an outstretched arm. Why does the clavicle often break?"
+  ]
+ },
+ "43": {
+  "ask": "What are the markings of the humerus, the radius and the ulna?",
+  "questions": [
+   "Where are the head, the anatomical neck and the surgical neck of the humerus?",
+   "Where are the greater tubercle, the lesser tubercle and the intertubercular sulcus? What runs in the sulcus?",
+   "What attaches to the deltoid tuberosity?",
+   "Which bone meets the capitulum? Which bone meets the trochlea?",
+   "Where are the medial and lateral epicondyles?",
+   "What fits into the olecranon fossa when the elbow is straight?",
+   "In anatomical position, which forearm bone is lateral, and which is medial?",
+   "Which forearm bone forms the hinge of the elbow? Which markings make the hinge?",
+   "Where are the head, the neck and the tuberosity of the radius?",
+   "Where are the olecranon, the coronoid process, the trochlear notch and the radial notch of the ulna?",
+   "Where is the styloid process of each forearm bone?",
+   "What does the interosseous membrane join?",
+   "Which nerve runs in the radial groove? Which nerve runs behind the medial epicondyle?",
+   "The surgical neck of the humerus breaks. Which nerve do you check?"
+  ]
+ },
+ "44": {
+  "ask": "What are the bones of the hand?",
+  "questions": [
+   "What are the three groups of hand bones, and how many are in each group?",
+   "What are the four carpals in the proximal row, from lateral to medial?",
+   "What are the four carpals in the distal row, from lateral to medial?",
+   "How are the metacarpals numbered?",
+   "How many phalanges does the thumb have? How many does each finger have?",
+   "What forms the floor of the carpal tunnel, and what forms the roof?",
+   "What passes through the carpal tunnel?",
+   "Which carpal is the largest?",
+   "Which nerve is pressed in carpal tunnel syndrome?",
+   "Which carpal breaks most often? Why can it heal poorly?",
+   "A person falls on an outstretched hand and is tender in the anatomical snuffbox. Which bone may be broken?"
+  ]
+ },
+ "45": {
+  "ask": "What do the names of bone markings tell you?",
+  "questions": [
+   "What are the three groups of bone markings?",
+   "What is a process?",
+   "What is the difference between a tubercle and a tuberosity?",
+   "What is a trochanter, and which bone has them?",
+   "What is the difference between a condyle and an epicondyle?",
+   "What is a head? What is a facet?",
+   "What is the difference between a fossa and a sulcus?",
+   "What is a foramen? What is a meatus?",
+   "Which markings are for muscles or ligaments to attach to? Which ones form joints? Which ones let nerves and vessels pass?",
+   "What is one example of each marking, with the bone it is on?",
+   "Sort these into projection, depression or opening: mastoid process, olecranon fossa, foramen magnum, deltoid tuberosity, intertubercular sulcus."
+  ]
+ },
+ "46": {
+  "ask": "What are the parts of the hip bone and the pelvis?",
+  "questions": [
+   "Which three bones fuse to form the hip bone? Where do they meet?",
+   "Which part of the hip bone is superior? Which part do you sit on? Which part is in front?",
+   "Where are the iliac crest, the anterior superior iliac spine, the posterior superior iliac spine and the iliac fossa?",
+   "What passes through the greater sciatic notch?",
+   "Where are the ischial tuberosity and the ischial spine?",
+   "Where are the pubic crest and the superior and inferior pubic rami?",
+   "What type of joint is the pubic symphysis?",
+   "What is the acetabulum, and what fits into it?",
+   "Which bones frame the obturator foramen?",
+   "Which bones form the bony pelvis?",
+   "What is the difference between the true pelvis and the false pelvis?",
+   "How is a female pelvis different from a male pelvis? Why?",
+   "You find a pelvis with a wide pubic angle and a large outlet. Is it more likely female or male?"
+  ]
+ },
+ "47": {
+  "ask": "What are the markings of the femur and the patella?",
+  "questions": [
+   "Where are the head, the fovea capitis and the neck of the femur?",
+   "What attaches at the fovea capitis?",
+   "Which trochanter is lateral, and which is medial?",
+   "Where is the linea aspera, and what attaches there?",
+   "Where are the medial and lateral condyles, and what do they meet?",
+   "What is the difference between the condyles and the epicondyles?",
+   "Where is the intercondylar fossa? Is it anterior or posterior?",
+   "What type of bone is the patella, and which tendon is it in?",
+   "Which end of the patella is the base, and which is the apex?",
+   "You are holding a femur. How do you tell if it is a right or a left?",
+   "An older adult falls and has a broken hip. Which part of the femur usually breaks? Why can the head of the femur be at risk?"
+  ]
+ },
+ "48": {
+  "ask": "What are the markings of the tibia and the fibula, and how do you tell them apart?",
+  "questions": [
+   "Which leg bone is medial, and which is lateral?",
+   "Which one carries body weight?",
+   "What do the medial and lateral condyles of the tibia meet?",
+   "Where is the tibial tuberosity, and what attaches there?",
+   "Which part of the tibia do you feel as the shin?",
+   "Which malleolus is on the tibia, and which is on the fibula?",
+   "Where is the head of the fibula?",
+   "How do you tell a tibia from a fibula by its size and by its ends?",
+   "Why can part of the fibula be taken for a bone graft?",
+   "A person rolls an ankle and breaks the bump on the outside. Which marking, on which bone?"
+  ]
+ },
+ "49": {
+  "ask": "What are the bones and the arches of the foot?",
+  "questions": [
+   "What are the three groups of foot bones, and how many are in each group?",
+   "What are the seven tarsals?",
+   "Which tarsal meets the tibia and the fibula?",
+   "Which tarsal is the heel? Which one is the largest?",
+   "Where are the navicular, the cuboid and the three cuneiforms?",
+   "How are the metatarsals numbered? Is number 1 medial or lateral?",
+   "How many phalanges does the great toe have? How many does each other toe have?",
+   "What are the three arches of the foot?",
+   "What do the arches do when you stand and walk?",
+   "How are the tarsals like the carpals, and how are they different?",
+   "In flat feet, which arch has dropped?"
+  ]
+ },
  "50": {
   "ask": "How do you classify a joint by structure and by function?",
   "questions": [

@@ -4,8 +4,8 @@
 Reads bio004-solano-competencies-master.csv and writes
   competency-list.html              accessible web page, checks save on the device
   BIO004-Competency-List.pdf        tagged PDF for printing
-Module 1 = Midterm Exam I ... Module 5 = Final Lecture Exam. Competencies with no lecture exam
-are listed at the end by practical. The Lecture and Lab tags come from the Type column. Move a competency in the CSV and rerun.
+Module 1 = Midterm Exam I ... Module 5 = Final Lecture Exam. Lecture competencies with no lecture exam
+date yet (33 to 49, Chapters 7 and 8) stay in number order inside their module. Lab-only ones are listed at the end. The Lecture and Lab tags come from the Type column. Move a competency in the CSV and rerun.
 
 Run: python3 tools/build_competency_list.py     then check the PDF with veraPDF (PDF/UA-1)
 """
@@ -84,13 +84,18 @@ def items(rows):
 
 def main():
     rows = list(csv.DictReader(open(ROOT / "bio004-solano-competencies-master.csv", encoding="utf-8-sig")))
-    body, used = [], 0
+    body, used, before = [], 0, None
+    for r in rows:  # a lecture competency without an exam date belongs to the module of the one before it
+        r["module"] = r["Lecture exam"] or (before if "LEC" in r["Type"] else "")
+        before = r["module"] or before
     for n, exam, date, _ in MODULES:
-        part = [r for r in rows if r["Lecture exam"] == exam]
+        part = [r for r in rows if r["module"] == exam]
         used += len(part)
-        body.append(f'<h2>Module {n}</h2><p class="when">{exam}, {date} · {len(part)} competencies</p>{items(part)}')
-    only = [r for r in rows if not r["Lecture exam"]]
-    body.append(f'<h2>Lab practicals</h2><p class="when">Bones, muscles, vessels and nerves you learn in lab · {len(only)} competencies</p>{items(only)}')
+        bones = [r["Number"] for r in part if not r["Lecture exam"]]
+        extra = f'. Bones ({bones[0]} to {bones[-1]}) are on Practical II, {PRACTICALS["II"]}.' if bones else ""
+        body.append(f'<h2>Module {n}</h2><p class="when">{exam}, {date} · {len(part)} competencies{extra}</p>{items(part)}')
+    only = [r for r in rows if not r["module"]]
+    body.append(f'<h2>Lab practicals</h2><p class="when">Muscles, vessels and nerves you learn in lab · {len(only)} competencies</p>{items(only)}')
     assert used + len(only) == len(rows), "a competency was left out"
     dates = ", ".join(f"Practical {k} {v}" for k, v in PRACTICALS.items())
     page = f"""<!DOCTYPE html>
