@@ -414,9 +414,14 @@ def ref_line(unit, show_todo=True, lessons=()):
         parts = [f'<a href="{SP}notes/{f}.html" target="_blank" rel="noopener" style="color: {INK};">{esc(t)}</a>' for f, t in ch]
         links = parts[0] if len(parts) == 1 else ", ".join(parts[:-1]) + " and " + parts[-1]
         return (f'<p style="margin: 0 0 4px; padding: 0 0 14px; color: {GRAY}; font-size: 14px;">Reference, if you need it: '
-                f'{links} (Module {unit} lecture notes, each with a print link). Not required. '
+                f'{links} (Module {unit} lecture notes). Not required. {print_note(unit)} '
                 f'<a href="{SP}notes/module-{unit}.html" target="_blank" rel="noopener" style="color: {INK};">All Module {unit} notes</a></p>')
     return _ref_module(unit, show_todo)
+
+
+def print_note(unit):
+    return ("You do not need to print these. Dr. Rennie gives you a printed copy on the first day of class." if unit == 1
+            else "You do not need to print these. Dr. Rennie gives you a printed copy at the start of the module.")
 
 
 def _ref_module(unit, show_todo=True):
@@ -424,7 +429,7 @@ def _ref_module(unit, show_todo=True):
     tc = (f' <span style="border: 1px dashed {GOLD}; padding: 2px 6px; font-size: 13px;"><strong>[TO CONFIRM]</strong> '
           f'Unit 1 notes still include cell physiology that moved to BIO 005. Which file should this link to?</span>') if False else ""
     return (f'<p style="margin: 0 0 4px; padding: 0 0 14px; color: {GRAY}; font-size: 14px;">Reference, if you need it: '
-            f'<a href="{SP}notes/module-{unit}.html" target="_blank" rel="noopener" style="color: {INK};">Module {unit} lecture notes</a>. Not required.{tc}</p>')
+            f'<a href="{SP}notes/module-{unit}.html" target="_blank" rel="noopener" style="color: {INK};">Module {unit} lecture notes</a>. Not required. {print_note(unit)}{tc}</p>')
 
 
 def rng(nums):
