@@ -2,6 +2,8 @@
 the lab structure list and the five lab packets. Run: python3 canvas/build_keep_page.py"""
 import json, os, html
 HERE = os.path.dirname(os.path.abspath(__file__))
+# competency-list.html and study-questions.html are on PR 12: flip once it merges.
+PR12_LIVE = False
 SP = "https://drsrennie-stack.github.io/anatomy-spring27/"
 INK, OX, GRAY, LINE, GOLD = "#1b1b1d", "#8b3a2e", "#4a4a4f", "#D4D4D8", "#C9A14A"
 esc = html.escape
@@ -37,7 +39,7 @@ body = (
     + sec("Lab packet", "You get one printed lab packet on the first day, Wed Jan 20. It covers all five practicals and lists every structure you need to name, sorted by practical. Bring it to every class. If you lose it, print it again here.", [
         row("Lab packet, all five practicals", "Printed for you on the first day, Wed Jan 20. 61 pages.", SP + "lab-packets/semester-lab-packet.html", SP + "lab-packets/BIO004-Lab-Packet-All-Semester.pdf")] +
         [row(f"Jump to Practical {r}", "The part of the lab packet for this practical", SP + f"lab-packets/semester-lab-packet.html#p{r}") for r in ["I", "II", "III", "IV", "V"]])
-    + sec("Module 1 packets", "Fill these in as you watch each lecture video. Open the web page for the pictures and write in your printed copy.", [
+    + sec("Module 1 packets", "Fill these in at home as you watch each walkthrough. The numbers match. Lost one? Open the blank PDF and print it.", [
         row("Intro to Anatomy packet", "Printed for you. 20 pages. Due Mon Jan 25.", SP + "walkthroughs/walk-l01-introduction-packet.html", SP + "walkthroughs/walk-l01-introduction-packet.pdf"),
         row("Cell packet", "Printed for you. 13 pages. Due Mon Jan 25.", SP + "walkthroughs/walk-l02-cell-packet.html", SP + "walkthroughs/walk-l02-cell-packet.pdf"),
         row("Tissues packet", "Printed for you. 24 pages.", SP + "walkthroughs/walk-l03-tissues-packet.html", SP + "walkthroughs/walk-l03-tissues-packet.pdf"),
@@ -45,8 +47,9 @@ body = (
         row("Skin packet", "Printed for you. 21 pages.", SP + "walkthroughs/walk-l05-integumentary-packet.html", SP + "walkthroughs/walk-l05-integumentary-packet.pdf"),
         row("Module 1 brain dump sheets", "Printed for you. 25 pages. Draw these from memory after each packet.", SP + "note-sheets-module-1.html", SP + "packets/BIO004-Unit1-Note-Sheet-Packet.pdf")])
     + sec("Whole course", "Use these all semester to see what each exam covers and to test yourself.", [
-        row("Competency list", "Printed for you. 13 pages. Everything the exams can ask.", SP + "competency-list.html", SP + "BIO004-Competency-List.pdf"),
-        row("Study questions", "Printed for you. 29 pages. Every competency as a question. Answer on your own paper, then try again without looking.", SP + "study-questions.html", SP + "BIO004-Study-Questions.pdf"),
+        *([row("Competency list", "Printed for you. 13 pages. Everything the exams can ask.", SP + "competency-list.html", SP + "BIO004-Competency-List.pdf"),
+           row("Study questions", "Printed for you. 29 pages. Every competency as a question. Answer on your own paper, then try again without looking.", SP + "study-questions.html", SP + "BIO004-Study-Questions.pdf")]
+          if PR12_LIVE else [row("Competency list", "Printed for you. Everything the exams can ask.", SP + "bio004-competency-packet.html")]),
         row("Syllabus", "The course rules, grades and schedule.", SP + "syllabus.html")])
     + sec("Lecture notes", "One notes page for each module. Use them as reference while you study. You do not need to print them. Dr. Rennie gives you a printed copy of Module 1 on the first day of class, and of each other module at the start of the module.", [
         row(f"Module {m} lecture notes", ("Printed for you on the first day. 23 pages. " if m == 1 else "Printed for you at the start of the module. ") + t, SP + f"notes/module-{m}.html")

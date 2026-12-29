@@ -28,6 +28,9 @@ SHELLS = {"1398057": {"crn": "10378", "lab": "2:00 to 4:50 pm", "lab_start": "2:
 LEC_TIME = "5:30 pm"
 # One printed lab packet for all five practicals (PR 11). Flip to True once PR 11 is merged.
 SEMESTER_PACKET = True
+# competency-list.html and study-questions.html are on PR 12. Until it merges, link the old competency packet and leave out study questions.
+PR12_LIVE = False
+COMP = "competency-list.html" if PR12_LIVE else "bio004-competency-packet.html"
 SEM = "lab-packets/semester-lab-packet.html"
 # Packet days (her plan, Dec 29): walkthrough first (fill in the printed packet as you go), then the packet
 # itself for anyone who lost theirs, then the full lecture as an optional extra. When a walkthrough recording
@@ -36,8 +39,8 @@ WVID = {}
 def packet_rows(pp, nm, vids):
     w = WVID.get(pp)
     rows = [(f"{nm} walkthrough" + (" video" if w else ""), "Fill in your printed packet as you go. The numbers match.", SP + (w or pp.replace("-packet.html", ".html"))),
-            (f"{nm} packet", "Lost yours? Open it here", SP + pp)]
-    rows += [(f"{vn} lecture video", "Optional: the full lecture. It does not follow the packet numbers.", SP + vh) for vn, vh in vids]
+            (f"{nm} packet, blank PDF", "Lost it? Open and print.", SP + pp[:-5] + ".pdf")]
+    rows += [(f"Full concept lecture video: {vn}", "Optional. This is the traditional lecture. It does not follow the packet numbers.", SP + vh) for vn, vh in vids]
     return rows
 
 def lab_page(roman=None):
@@ -326,8 +329,9 @@ def class_day(d, n0, shell, first, carry, show_todo=True):
             pre.append((f"Study for Practical Exam {ROM[pi]}", "Name every structure on the list for this practical", lab_page(ROM[pi])))
         if lec_exam or final_in_lab:
             name = "the Final Lecture Exam" if final_in_lab else [t for t in tests if t.startswith("Midterm")][0]
-            pre.append((f"Study for {name}", "The competency list shows everything it covers", SP + "competency-list.html"))
-            pre.append(("Answer the study questions for this exam", "Use your own paper, then try again without looking", SP + "study-questions.html"))
+            pre.append((f"Study for {name}", "The competency list shows everything it covers", SP + COMP))
+            if PR12_LIVE:
+                pre.append(("Answer the study questions for this exam", "Use your own paper, then try again without looking", SP + "study-questions.html"))
         pre_html = block(n0, "Pre-work", f"Do these at home, in order, before {mid(date)}.", todo_list(pre, "Nothing to turn in before this class."))
     pre_html += ref_line(unit, show_todo, (CARRY.get(date, []) + [lesson]) if lesson else ())
 
@@ -357,7 +361,7 @@ def class_day(d, n0, shell, first, carry, show_todo=True):
     pi = practical_for(date)
     lp = lab_page(ROM[pi])
     if final_in_lab:
-        labs.append(("Final Lecture Exam", "Held in the lab period. Covers the whole course. Phones go on top of your backpack at the front of the room.", SP + "competency-list.html"))
+        labs.append(("Final Lecture Exam", "Held in the lab period. Covers the whole course. Phones go on top of your backpack at the front of the room.", SP + COMP))
     elif prac:
         labs.append((f"Practical Exam {ROM[pi]}", "Study from the structure list. Bring a pen: pencils are not allowed. Phones go on top of your backpack at the front of the room.",
                      lab_page(ROM[pi])))
@@ -462,8 +466,8 @@ MORE = [
     ("Loops", "Repeat ID practice until it sticks", SP + "mastery-os.html#s-loops"),
     ("Histology help", "Tissues under the microscope, with chart practice", SP + "histology-help.html"),
     ("Muscle charts: I, O, A", "Insertion, origin and action", "https://www.medmasterscollaborative.com/muscle-charts-i-o-a-inn"),
-    ("Competency list", "Everything the exam can ask", SP + "competency-list.html"),
-    ("Study questions", "Every competency as a question. Answer on your own paper, then try again without looking.", SP + "study-questions.html"),
+    ("Competency list", "Everything the exam can ask", SP + COMP),
+] + ([("Study questions", "Every competency as a question. Answer on your own paper, then try again without looking.", SP + "study-questions.html")] if PR12_LIVE else []) + [
     ("Mastery Check", "Practice exams built like the real one. Score yourself.", SP + "bio004-mastery-check.html"),
     ("How to study", "A step-by-step study plan", SP + "bio004-study-process.html"),
 ]
