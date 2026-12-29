@@ -16,3 +16,11 @@
 5. Screen reader: checked by DOM and accessibility tree in Chromium (not by a live reader). Landmarks: main, nav (study path), footer. Headings: h1, h2 per step and section, h3 per Anytime column. Icons are aria-hidden; each link's name is its text. External links say "opens in a new tab". Glance row is aria-live. A live NVDA or VoiceOver pass is still to do.
 6. Known limits: the gold class-page circle is 2.8:1 against the page; it is decorative because the link is identified by its text and the navy icon (6.2:1). Eyebrow labels are AA, not AAA. Fonts load from Google Fonts; system fonts are the fallback.
 7. Reviewer: Claude (automated checks), for review by Dr. Sharilyn Rennie.
+
+## Competency list (Dec 28, 2026)
+
+- Files: competency-list.html, BIO004-Competency-List.pdf (built by tools/build_competency_list.py from the competency CSV)
+- Web page: axe-core, 0 violations at 1280 and 360 pixels wide. Every checkbox has a label. Text is #1B1B1D or #4A4A4F on white.
+- PDF: veraPDF PDF/UA-1, pass. All 13 pages checked by eye.
+- Not yet done: a check with a screen reader.
+- Reviewer: Dr. Sharilyn Rennie (pending)
