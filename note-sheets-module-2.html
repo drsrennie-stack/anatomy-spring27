@@ -1,8 +1,8 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>BIO 004 Module 2 Brain Dump Sheets · Spring 2027</title>
+<title>BIO 004 Module 2 Note Sheets: Normal and Problem Prompts</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Plus+Jakarta+Sans:wght@300;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <style>@font-face{font-family:'Plain Digits';src:url(fonts/plain-digits-400.ttf) format('truetype');font-weight:100 599;unicode-range:U+30-39;size-adjust:94%;font-display:block}
 @font-face{font-family:'Plain Digits';src:url(fonts/plain-digits-700.ttf) format('truetype');font-weight:600 900;unicode-range:U+30-39;size-adjust:94%;font-display:block}</style>
 <style>
@@ -24,325 +24,387 @@ h1{font-family:'Plus Jakarta Sans',sans-serif;font-weight:300;font-size:clamp(34
 .toc a{display:flex;gap:12px;padding:7px 0;min-height:24px;color:#1B1B1D;text-decoration:none}.toc a:hover{text-decoration:underline}
 .toc b{min-width:34px}
 .sheet{border-top:1px solid #8E8E93;margin-top:44px;padding-top:26px}
-.run{display:flex;justify-content:space-between;gap:20px;font-size:14px;color:#4A4A4F;margin:0 0 14px}
-.nd{display:none}
-.cols{display:grid;grid-template-columns:300px 1fr;gap:22px}
-.topic{font-size:14px;color:#6F2D23;font-weight:700;margin:0 0 4px}
-h2.t{font-size:23px;line-height:1.2;font-weight:600}
-.num{display:inline-block;border:1.5px solid #1B1B1D;border-radius:7px;padding:3px 10px;font-size:17px;font-weight:700;margin:0 0 10px}
-.can{margin:8px 0 14px}
-.pick{font-weight:700;margin:0 0 8px}
-.pr{border:1px solid #55555A;border-radius:8px;padding:12px 14px;margin:0 0 10px}
-.pr h3{font-size:16px;font-weight:700}.pr p{margin:6px 0 0}
-.box{border:1.5px solid #1B1B1D;border-radius:8px;min-height:380px;padding:10px 14px;display:flex;flex-direction:column;justify-content:space-between}
-.box p{margin:0;font-size:14px;color:#4A4A4F}.box p:first-child{font-weight:700;color:#1B1B1D}.box p+p{text-align:right}
-.passes{margin:12px 0 0;font-size:15px}.passes span{display:inline-block;margin-right:16px}.passes i{display:inline-block;width:52px;border-bottom:1.2px solid #1B1B1D}
-.ft{display:none}
+.up{font-weight:700;text-transform:uppercase;letter-spacing:.14em;font-size:13px;margin:0}
+.run{display:flex;justify-content:space-between;gap:20px;border-top:1px solid #1B1B1D;border-bottom:1px solid #1B1B1D;padding:5px 0 12px}
+.nd,.ft,.prt{display:none}
+.rule{border-left:1px solid #1B1B1D;padding:2px 0 2px 12px;margin:10px 0 16px;font-size:15px}
+.cols{display:grid;grid-template-columns:320px 1fr;gap:20px}
+.head{display:grid;grid-template-columns:52px 1fr;gap:16px}
+.num{border:1.5px solid #1B1B1D;border-radius:4px;height:50px;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:22px}
+.num+.up{font-size:11px;text-align:center;margin-top:5px}.topic{font-size:12px}
+h2.t{font-family:'Plain Digits','Plus Jakarta Sans',sans-serif;font-size:23px;line-height:1.25;font-weight:500;margin:4px 0 6px}
+.can{margin:0;font-size:16px}
+.pick{margin:18px 0 10px}
+.pr{border:1.5px solid #1B1B1D;border-radius:4px;padding:10px 14px 12px 50px;margin:0 0 10px;position:relative}
+.ck{width:15px;height:15px;border:1.5px solid #1B1B1D;border-radius:3px;position:absolute;left:12px;top:14px}
+.ab{position:absolute;left:33px;top:9px;font-size:16px;letter-spacing:0}
+.pr h3{font-family:'Plain Digits','Atkinson Hyperlegible',sans-serif;font-size:12.5px;line-height:1.5;letter-spacing:.11em;font-weight:700;text-transform:uppercase;padding-top:2px}
+.pr p{margin:4px 0 0;font-size:15px}.pr div p+p{margin-top:8px}
+.box{border:1.5px solid #1B1B1D;border-radius:4px;min-height:420px;display:flex;flex-direction:column;justify-content:space-between;align-items:flex-start}
+.box .up{background:#1B1B1D;color:#fff;padding:3px 14px;font-size:12px}.box .sp{margin:0;padding:0 12px 8px;font-size:14px;align-self:flex-end}
+.passes{border-top:1px dotted #1B1B1D;padding-top:10px;margin-top:14px}.passes .up{margin:0 0 10px;font-size:12.5px}.passes i{display:inline-block;width:70px;border-bottom:1px solid #1B1B1D;margin-left:10px}
+.chk{border-top:1px solid #1B1B1D;margin:12px 0 0;padding-top:8px;font-size:14px}
 @media(max-width:760px){.cols{grid-template-columns:1fr}.toc{columns:1}.box{min-height:300px}}
-@page{size:letter;margin:.5in .55in .45in}
+@page{size:letter;margin:.49in .5in .35in}
 @media print{
  body{font-size:9.6pt;line-height:1.38}main{max-width:none;padding:0}
  .skip,.pdf{display:none}
  .cover{height:9.9in;padding-top:.35in}h1{font-size:40pt}.topics{font-size:13pt}
  .eb,.topic{color:#1B1B1D}.toc{column-gap:.35in}.toc a{padding:3.1pt 0;gap:8pt;min-height:0}.toc.long a{padding:1.6pt 0}.cover h2{margin:18pt 0 5pt;font-size:12.5pt}
- .sheet{border:0;margin:0;padding:0;break-before:page;height:9.95in;display:flex;flex-direction:column}
- .run{font-size:8pt;border-bottom:1px solid #1B1B1D;padding-bottom:7pt;margin:0 0 9pt;color:#1B1B1D}
- .nd{display:block}.nd i{display:inline-block;width:1.25in;border-bottom:1px solid #1B1B1D;margin:0 10pt 0 5pt}
- .cols{flex:1;grid-template-columns:2.35in 1fr;gap:.17in;min-height:0}
- .topic{font-size:8pt}.num{font-size:12pt;margin:0 0 6pt}h2.t{font-size:14pt}
- .can{margin:5pt 0 9pt}.pick{margin:0 0 5pt}
- .pr{padding:6pt 8pt;margin:0 0 6pt}.pr h3{font-size:9.6pt}.pr p{margin:3pt 0 0}
- .box{min-height:0;padding:7pt 9pt}.box p{font-size:8pt}
- .passes{font-size:9pt;margin:8pt 0 0}
- .long .cols{grid-template-columns:2.6in 1fr}.long .cols>div:first-child{font-size:8.9pt;line-height:1.33}.long .pr h3{font-size:9pt}.long h2.t{font-size:13pt}
- .longer .cols{grid-template-columns:2.85in 1fr}.longer .cols>div:first-child{font-size:8.6pt;line-height:1.3}
- .ft{display:flex;justify-content:space-between;font-size:8pt;margin:7pt 0 0;color:#1B1B1D}
+ .cover{display:none}
+ .sheet{border:0;margin:0;padding:0;break-before:page;height:10.15in;display:flex;flex-direction:column}.cover+.sheet{break-before:auto}
+ .up{font-size:7.3pt;letter-spacing:.13em}.run .prt{display:block;font:inherit;letter-spacing:inherit}.run .prt+span{display:none}.nd{display:flex;gap:10pt}.nd i{display:inline-block;width:1.4in;border-bottom:1px solid #1B1B1D;margin-left:4pt}.nd span+span i{width:.92in}
+ .run{padding:.5pt 0 7.5pt}.rule{font-size:7.8pt;line-height:1.35;margin:4.5pt 0 7pt;padding:1.5pt 0 1.5pt 7pt}
+ .cols{flex:1;grid-template-columns:2.3in 1fr;gap:.14in;min-height:0}.side{display:flex;flex-direction:column}
+ .head{grid-template-columns:.37in 1fr;gap:.12in}.num{height:.36in;font-size:14pt;border-width:1.1px;border-radius:3px}.num+.up{font-size:6pt;margin-top:3pt}
+ .topic{font-size:6.3pt}h2.t{font-size:12.6pt;line-height:1.12;margin:3pt 0 4pt;text-wrap:wrap}.can{font-size:7.9pt;line-height:1.3}
+ .pick{font-size:6.8pt;margin:10pt 0 6pt}
+ .pr{border-width:1.1px;border-radius:3px;padding:4pt 6pt 5pt 22pt;margin:0 0 5pt}.ck{width:7.5pt;height:7.5pt;border-width:1px;border-radius:2px;left:5pt;top:6pt}.ab{left:14pt;top:4pt;font-size:8.4pt;line-height:1.35}
+ .pr h3{font-size:6.3pt;line-height:1.4;padding-top:1.4pt}.pr p{font-size:7.4pt;line-height:1.28;margin:2pt 0 0}.pr div p+p{margin-top:4pt}
+ .box{min-height:0;border-width:1.1px;border-radius:3px}.box .up{font-size:6.6pt;padding:2pt 7pt}.box .sp{font-size:6.9pt;padding:0 6pt 3pt}
+ .passes{margin-top:auto;padding-top:6pt}.passes .up{font-size:7pt;margin:0 0 7pt}.passes .up:last-child{margin-bottom:0}.passes i{width:.45in;margin-left:6pt}
+ .chk{font-size:7.4pt;margin:6pt 0 0;padding-top:4pt}
+ .ft{display:flex;justify-content:space-between;font:8pt 'Plain Digits','Plus Jakarta Sans',sans-serif;margin:15pt 0 0}
 }
 </style></head><body>
 <a class="skip" href="#c26">Skip to the first sheet</a>
 <main>
 <section class="cover" aria-labelledby="top">
 <p class="eb">BIO 004 · Human Anatomy · Spring 2027</p>
-<h1 id="top">Module 2 Brain Dump Sheets</h1>
+<h1 id="top">Module 2 Note Sheets</h1>
 <p class="topics">Bone · Joints · Blood · Heart</p>
 <p class="sub">Midterm Exam II, Wed Mar 10. One sheet per competency, 27 sheets. Dr. Sharilyn Rennie</p>
 <a class="pdf" href="BIO004-Unit2-Note-Sheet-Packet.pdf" target="_blank" rel="noopener">Print these sheets (PDF)</a>
 <h2>How to use them</h2>
-<ol class="how"><li>Draw A, the normal anatomy, in the box from your notes. Use one color.</li>
+<ol class="how"><li>Before the video, draw A, the normal anatomy, from your notes. Use one color.</li>
 <li>Draw B, the problem. Show what changed and what function is lost.</li>
-<li>After the video, add and fix things in a second color, in the same box.</li><li>Check your drawings against your notes.</li></ol>
+<li>After the video, add and fix things in a second color, in the same box.</li><li>Check your drawings on the Module 2 answers page.</li></ol>
 <p class="sub">Draw, do not write sentences. Words go inside the drawing as labels, or in little boxes joined by arrows. Your own paper or a tablet works too.</p>
 <h2>What is inside</h2><ul class="toc"><li><a href="#c26"><b>26</b> Cartilage types and structure</a></li><li><a href="#c27"><b>27</b> Cartilage growth modes</a></li><li><a href="#c28"><b>28</b> Bone classification by shape</a></li><li><a href="#c29"><b>29</b> Gross anatomy of a long bone</a></li><li><a href="#c30"><b>30</b> Compact and spongy bone microanatomy</a></li><li><a href="#c31"><b>31</b> The four bone cells</a></li><li><a href="#c32"><b>32</b> Ossification and growth plate zones</a></li><li><a href="#c50"><b>50</b> Structural and functional joint classification</a></li><li><a href="#c51"><b>51</b> Fibrous and cartilaginous joints</a></li><li><a href="#c52"><b>52</b> Synovial joint structure and accessory parts</a></li><li><a href="#c53"><b>53</b> Movements at synovial joints</a></li><li><a href="#c54"><b>54</b> Six synovial joint types</a></li><li><a href="#c55"><b>55</b> Shoulder and knee joint structure</a></li><li><a href="#c56"><b>56</b> Heart wall layers, pericardium, and internal features</a></li><li><a href="#c57"><b>57</b> Heart chambers and septa</a></li><li><a href="#c58"><b>58</b> Heart valves and what each separates</a></li><li><a href="#c59"><b>59</b> Chordae tendineae and papillary muscles</a></li><li><a href="#c60"><b>60</b> Cardiac muscle tissue and the intercalated disc</a></li><li><a href="#c61"><b>61</b> Pathway of blood through the heart</a></li><li><a href="#c62"><b>62</b> Great vessels and aortic arch</a></li><li><a href="#c63"><b>63</b> Coronary circulation</a></li><li><a href="#c64"><b>64</b> Conduction system components and pathway</a></li><li><a href="#c65"><b>65</b> Nerve supply to the heart</a></li><li><a href="#c81"><b>81</b> Blood composition and plasma</a></li><li><a href="#c82"><b>82</b> Formed elements and leukocytes</a></li><li><a href="#c83"><b>83</b> Hematopoiesis</a></li><li><a href="#c84"><b>84</b> Blood disorders</a></li></ul>
 </section>
 <section class="sheet" id="c26" aria-labelledby="h26">
-<div class="run"><span>Module 2 · Brain dump sheet 1 of 27</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Bone histology</p><h2 class="t" id="h26">Competency&nbsp;26: Cartilage types and structure</h2>
-<p class="can"><b>You should be able to:</b> Identify the three cartilage types by fiber content and location and label chondrocytes, lacunae, matrix, and perichondrium.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw hyaline cartilage, elastic cartilage and fibrocartilage as they look on a slide. Label the chondrocytes, lacunae, matrix and fibers in each. Label the perichondrium where there is one. Name one place you find each.</p></div><div class="pr"><h3>B. Problem: Worn articular cartilage</h3><p>The cartilage on the ends of the bones in a knee wears away. Name the type of cartilage. Draw the joint before and after. Mark what is lost. Name why it does not grow back. List the loss of function.</p><p>Now do the same for these. Soft cartilage rings in the trachea, blood under the perichondrium of the ear, swollen epiglottis, torn disc, torn meniscus.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><h1 class="prt">BIO 004 · Module 2 note sheet 1 of 27</h1><span>BIO 004 · Module 2 note sheet 1 of 27</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">26</div><p class="up">Comp</p></div><div><p class="topic up">Bone histology</p><h2 class="t" id="h26">Cartilage types and structure</h2>
+<p class="can"><b>You should be able to:</b> Identify the three cartilage types by fiber content and location and label chondrocytes, lacunae, matrix, and perichondrium.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw hyaline cartilage, elastic cartilage and fibrocartilage as they look on a slide. Label the chondrocytes, lacunae, matrix and fibers in each. Label the perichondrium where there is one. Name one place you find each.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Worn articular cartilage</h3><p>The cartilage on the ends of the bones in a knee wears away. Name the type of cartilage. Draw the joint before and after. Mark what is lost. Name why it does not grow back. List the loss of function.</p><p>Now do the same for these: Soft cartilage rings in the trachea, blood under the perichondrium of the ear, swollen epiglottis, torn disc, torn meniscus.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p><p class="up">Also a lab skill</p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 2 answers page.</p>
+<div class="ft"><span>BIO 004 Module 2 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 1 of 27</span></div>
 </section>
 <section class="sheet" id="c27" aria-labelledby="h27">
-<div class="run"><span>Module 2 · Brain dump sheet 2 of 27</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Bone histology</p><h2 class="t" id="h27">Competency&nbsp;27: Cartilage growth modes</h2>
-<p class="can"><b>You should be able to:</b> Distinguish appositional from interstitial cartilage growth by where each begins and the direction of expansion.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw one piece of cartilage growing two ways. On the left, appositional. On the right, interstitial. Label the cells that do the work. Mark where the new cartilage goes. Draw arrows for the direction it expands.</p></div><div class="pr"><h3>B. Problem: Achondroplasia</h3><p>In achondroplasia, chondrocytes in the growth plate do not divide enough. Name the type of growth that fails. Mark where. Draw a normal femur and an affected femur. List the loss of function.</p><p>Now do the same for these. Perichondrium lost, growth plate closes early, chondrocytes die in adult articular cartilage.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 2 note sheet 2 of 27</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">27</div><p class="up">Comp</p></div><div><p class="topic up">Bone histology</p><h2 class="t" id="h27">Cartilage growth modes</h2>
+<p class="can"><b>You should be able to:</b> Distinguish appositional from interstitial cartilage growth by where each begins and the direction of expansion.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw one piece of cartilage growing two ways. On the left, appositional. On the right, interstitial. Label the cells that do the work. Mark where the new cartilage goes. Draw arrows for the direction it expands.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Achondroplasia</h3><p>In achondroplasia, chondrocytes in the growth plate do not divide enough. Name the type of growth that fails. Mark where. Draw a normal femur and an affected femur. List the loss of function.</p><p>Now do the same for these: Perichondrium lost, growth plate closes early, chondrocytes die in adult articular cartilage.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 2 answers page.</p>
+<div class="ft"><span>BIO 004 Module 2 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 2 of 27</span></div>
 </section>
 <section class="sheet" id="c28" aria-labelledby="h28">
-<div class="run"><span>Module 2 · Brain dump sheet 3 of 27</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Bone histology</p><h2 class="t" id="h28">Competency&nbsp;28: Bone classification by shape</h2>
-<p class="can"><b>You should be able to:</b> Classify a bone as long, short, flat, irregular, or sesamoid and give an example of each.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw a rough skeleton. Draw one long, one short, one flat, one irregular and one sesamoid bone in place. Label each with its name and its shape. Name what makes it that shape.</p></div><div class="pr"><h3>B. Problem: Broken patella</h3><p>A patient falls on the knee and the patella breaks across. Name the shape class. Draw the tendon it sits in. Mark the break. Draw what the muscle does to the top half. List the loss of function.</p><p>Now do the same for these. Broken femur, broken scaphoid, broken skull bone, crushed vertebra.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 2 note sheet 3 of 27</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">28</div><p class="up">Comp</p></div><div><p class="topic up">Bone histology</p><h2 class="t" id="h28">Bone classification by shape</h2>
+<p class="can"><b>You should be able to:</b> Classify a bone as long, short, flat, irregular, or sesamoid and give an example of each.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw a rough skeleton. Draw one long, one short, one flat, one irregular and one sesamoid bone in place. Label each with its name and its shape. Name what makes it that shape.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Broken patella</h3><p>A patient falls on the knee and the patella breaks across. Name the shape class. Draw the tendon it sits in. Mark the break. Draw what the muscle does to the top half. List the loss of function.</p><p>Now do the same for these: Broken femur, broken scaphoid, broken skull bone, crushed vertebra.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p><p class="up">Also a lab skill</p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 2 answers page.</p>
+<div class="ft"><span>BIO 004 Module 2 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 3 of 27</span></div>
 </section>
 <section class="sheet" id="c29" aria-labelledby="h29">
-<div class="run"><span>Module 2 · Brain dump sheet 4 of 27</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Bone histology</p><h2 class="t" id="h29">Competency&nbsp;29: Gross anatomy of a long bone</h2>
-<p class="can"><b>You should be able to:</b> Label the diaphysis, epiphysis, metaphysis, medullary cavity, articular cartilage, periosteum, endosteum, epiphyseal line, and marrow regions on a long bone.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw a long bone cut down its length. Label the diaphysis, epiphyses, metaphyses, medullary cavity, articular cartilage, periosteum, endosteum, epiphyseal line and nutrient foramen. Shade compact and spongy bone two ways. Mark the red and yellow marrow.</p></div><div class="pr"><h3>B. Problem: Broken femoral shaft</h3><p>The femur breaks straight across the middle of the shaft. Mark the break. Name every layer it goes through, outside to inside. Name what leaks from the medullary cavity. List the loss of function.</p><p>Now do the same for these. Damage to each part: articular cartilage, periosteum, metaphysis of a child, growth plate, red marrow, nutrient artery.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 2 note sheet 4 of 27</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">29</div><p class="up">Comp</p></div><div><p class="topic up">Bone histology</p><h2 class="t" id="h29">Gross anatomy of a long bone</h2>
+<p class="can"><b>You should be able to:</b> Label the diaphysis, epiphysis, metaphysis, medullary cavity, articular cartilage, periosteum, endosteum, epiphyseal line, and marrow regions on a long bone.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw a long bone cut down its length. Label the diaphysis, epiphyses, metaphyses, medullary cavity, articular cartilage, periosteum, endosteum, epiphyseal line and nutrient foramen. Shade compact and spongy bone two ways. Mark the red and yellow marrow.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Broken femoral shaft</h3><p>The femur breaks straight across the middle of the shaft. Mark the break. Name every layer it goes through, outside to inside. Name what leaks from the medullary cavity. List the loss of function.</p><p>Now do the same for these: Damage to each part: articular cartilage, periosteum, metaphysis of a child, growth plate, red marrow, nutrient artery.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p><p class="up">Also a lab skill</p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 2 answers page.</p>
+<div class="ft"><span>BIO 004 Module 2 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 4 of 27</span></div>
 </section>
 <section class="sheet" id="c30" aria-labelledby="h30">
-<div class="run"><span>Module 2 · Brain dump sheet 5 of 27</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Bone histology</p><h2 class="t" id="h30">Competency&nbsp;30: Compact and spongy bone microanatomy</h2>
-<p class="can"><b>You should be able to:</b> Label the parts of an osteon and contrast compact bone with the trabeculae of spongy bone by structure and location.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw one osteon in cross section. Label the central canal, lamellae, lacunae, osteocytes and canaliculi. Draw a perforating canal and interstitial lamellae. Beside it, draw spongy bone and label a trabecula and the marrow. Name where you find each kind of bone.</p></div><div class="pr"><h3>B. Problem: Osteoporosis</h3><p>An older adult has osteoporosis. Draw the spongy bone in a vertebra before and after. Mark what changed. Draw what happens to the vertebral body. List the loss of function.</p><p>Now do the same for these. Vessels in the central canal blocked, canaliculi blocked, matrix not mineralized, collagen made wrong, red marrow lost.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 2 note sheet 5 of 27</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">30</div><p class="up">Comp</p></div><div><p class="topic up">Bone histology</p><h2 class="t" id="h30">Compact and spongy bone microanatomy</h2>
+<p class="can"><b>You should be able to:</b> Label the parts of an osteon and contrast compact bone with the trabeculae of spongy bone by structure and location.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw one osteon in cross section. Label the central canal, lamellae, lacunae, osteocytes and canaliculi. Draw a perforating canal and interstitial lamellae. Beside it, draw spongy bone and label a trabecula and the marrow. Name where you find each kind of bone.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Osteoporosis</h3><p>An older adult has osteoporosis. Draw the spongy bone in a vertebra before and after. Mark what changed. Draw what happens to the vertebral body. List the loss of function.</p><p>Now do the same for these: Vessels in the central canal blocked, canaliculi blocked, matrix not mineralized, collagen made wrong, red marrow lost.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p><p class="up">Also a lab skill</p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 2 answers page.</p>
+<div class="ft"><span>BIO 004 Module 2 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 5 of 27</span></div>
 </section>
 <section class="sheet" id="c31" aria-labelledby="h31">
-<div class="run"><span>Module 2 · Brain dump sheet 6 of 27</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Bone histology</p><h2 class="t" id="h31">Competency&nbsp;31: The four bone cells</h2>
-<p class="can"><b>You should be able to:</b> Identify the osteogenic cell, osteoblast, osteocyte, and osteoclast and state the role and origin of each.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw the osteogenic cell, osteoblast, osteocyte and osteoclast where each one sits in bone. Name the job of each. Draw arrows to show where each one comes from.</p></div><div class="pr"><h3>B. Problem: Osteoclasts do not work</h3><p>In osteopetrosis, the osteoclasts cannot break bone down. Mark the cell. Draw what happens to the medullary cavity. Draw what happens to the holes the nerves go through. List the loss of function.</p><p>Now do the same for these. Osteoclasts too active, osteoblasts make weak matrix, osteogenic cells lost, osteocytes die.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 2 note sheet 6 of 27</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">31</div><p class="up">Comp</p></div><div><p class="topic up">Bone histology</p><h2 class="t" id="h31">The four bone cells</h2>
+<p class="can"><b>You should be able to:</b> Identify the osteogenic cell, osteoblast, osteocyte, and osteoclast and state the role and origin of each.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw the osteogenic cell, osteoblast, osteocyte and osteoclast where each one sits in bone. Name the job of each. Draw arrows to show where each one comes from.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Osteoclasts do not work</h3><p>In osteopetrosis, the osteoclasts cannot break bone down. Mark the cell. Draw what happens to the medullary cavity. Draw what happens to the holes the nerves go through. List the loss of function.</p><p>Now do the same for these: Osteoclasts too active, osteoblasts make weak matrix, osteogenic cells lost, osteocytes die.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p><p class="up">Also a lab skill</p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 2 answers page.</p>
+<div class="ft"><span>BIO 004 Module 2 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 6 of 27</span></div>
 </section>
 <section class="sheet" id="c32" aria-labelledby="h32">
-<div class="run"><span>Module 2 · Brain dump sheet 7 of 27</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Bone histology</p><h2 class="t" id="h32">Competency&nbsp;32: Ossification and growth plate zones</h2>
-<p class="can"><b>You should be able to:</b> Contrast intramembranous and endochondral ossification and list the five growth plate zones in order from epiphysis to diaphysis.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw the two ways bone forms, side by side. Name the starting tissue and the bones each one makes. Then draw a growth plate. Label the five zones in order from epiphysis to diaphysis. Draw what the cells look like in each.</p></div><div class="pr"><h3>B. Problem: Break through the growth plate</h3><p>A child breaks the wrist. The break runs through the growth plate and out through a corner of the metaphysis (Salter-Harris type II). Mark the break. Name the zone that is weakest. Name why the plate looks like a gap on an X-ray. List the loss of function.</p><p>Now do the same for these. Proliferation zone fails, calcification zone fails, skull suture closes early, clavicles do not form, growth plate closes early, too much growth hormone before the plate closes.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 2 note sheet 7 of 27</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">32</div><p class="up">Comp</p></div><div><p class="topic up">Bone histology</p><h2 class="t" id="h32">Ossification and growth plate zones</h2>
+<p class="can"><b>You should be able to:</b> Contrast intramembranous and endochondral ossification and list the five growth plate zones in order from epiphysis to diaphysis.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw the two ways bone forms, side by side. Name the starting tissue and the bones each one makes. Then draw a growth plate. Label the five zones in order from epiphysis to diaphysis. Draw what the cells look like in each.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Break through the growth plate</h3><p>A child breaks the wrist. The break runs through the growth plate and out through a corner of the metaphysis (Salter-Harris type II). Mark the break. Name the zone that is weakest. Name why the plate looks like a gap on an X-ray. List the loss of function.</p><p>Now do the same for these: Proliferation zone fails, calcification zone fails, skull suture closes early, clavicles do not form, growth plate closes early, too much growth hormone before the plate closes.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 2 answers page.</p>
+<div class="ft"><span>BIO 004 Module 2 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 7 of 27</span></div>
 </section>
 <section class="sheet" id="c50" aria-labelledby="h50">
-<div class="run"><span>Module 2 · Brain dump sheet 8 of 27</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Articulations and joints</p><h2 class="t" id="h50">Competency&nbsp;50: Structural and functional joint classification</h2>
-<p class="can"><b>You should be able to:</b> Classify a joint by structure as fibrous, cartilaginous, or synovial and by function as synarthrosis, amphiarthrosis, or diarthrosis and state the criteria for each.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw one fibrous, one cartilaginous and one synovial joint. Label what holds the bones together in each. Then sort them by movement: synarthrosis, amphiarthrosis, diarthrosis. Name one body example of each.</p></div><div class="pr"><h3>B. Problem: Joints of the spine fuse</h3><p>In ankylosing spondylitis, bone grows across the joints of the spine and pelvis. Mark an intervertebral joint. Name its class by structure and by function before the disease. Draw what is between the bones after. Name its new functional class. List the loss of function.</p><p>Now do the same for these. Suture closes too early, tooth ligament destroyed, ankle syndesmosis torn, growth plate slips, pubic symphysis separates, shoulder dislocates.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 2 note sheet 8 of 27</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">50</div><p class="up">Comp</p></div><div><p class="topic up">Articulations and joints</p><h2 class="t" id="h50">Structural and functional joint classification</h2>
+<p class="can"><b>You should be able to:</b> Classify a joint by structure as fibrous, cartilaginous, or synovial and by function as synarthrosis, amphiarthrosis, or diarthrosis and state the criteria for each.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw one fibrous, one cartilaginous and one synovial joint. Label what holds the bones together in each. Then sort them by movement: synarthrosis, amphiarthrosis, diarthrosis. Name one body example of each.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Joints of the spine fuse</h3><p>In ankylosing spondylitis, bone grows across the joints of the spine and pelvis. Mark an intervertebral joint. Name its class by structure and by function before the disease. Draw what is between the bones after. Name its new functional class. List the loss of function.</p><p>Now do the same for these: Suture closes too early, tooth ligament destroyed, ankle syndesmosis torn, growth plate slips, pubic symphysis separates, shoulder dislocates.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p><p class="up">Also a lab skill</p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 2 answers page.</p>
+<div class="ft"><span>BIO 004 Module 2 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 8 of 27</span></div>
 </section>
 <section class="sheet" id="c51" aria-labelledby="h51">
-<div class="run"><span>Module 2 · Brain dump sheet 9 of 27</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Articulations and joints</p><h2 class="t" id="h51">Competency&nbsp;51: Fibrous and cartilaginous joints</h2>
-<p class="can"><b>You should be able to:</b> Describe the three fibrous joint types and the two cartilaginous joint types by structure, mobility, and example.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw five joints in section: suture, syndesmosis, gomphosis, synchondrosis, symphysis. Label what is between the bones. Name one body example of each. Name how much each one moves.</p></div><div class="pr"><h3>B. Problem: High ankle sprain</h3><p>A football player plants the foot and the leg twists. The ligaments between the tibia and fibula tear just above the ankle. Mark them. Name the joint type. Draw what happens to the two bones when the player stands. List the loss of function.</p><p>Now do the same for these. A problem in each of these: suture, gomphosis, synchondrosis, intervertebral disc, pubic symphysis, interosseous membrane of the forearm.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 2 note sheet 9 of 27</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">51</div><p class="up">Comp</p></div><div><p class="topic up">Articulations and joints</p><h2 class="t" id="h51">Fibrous and cartilaginous joints</h2>
+<p class="can"><b>You should be able to:</b> Describe the three fibrous joint types and the two cartilaginous joint types by structure, mobility, and example.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw five joints in section: suture, syndesmosis, gomphosis, synchondrosis, symphysis. Label what is between the bones. Name one body example of each. Name how much each one moves.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: High ankle sprain</h3><p>A football player plants the foot and the leg twists. The ligaments between the tibia and fibula tear just above the ankle. Mark them. Name the joint type. Draw what happens to the two bones when the player stands. List the loss of function.</p><p>Now do the same for these: Problem in each of these: suture, gomphosis, synchondrosis, intervertebral disc, pubic symphysis, interosseous membrane of the forearm.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p><p class="up">Also a lab skill</p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 2 answers page.</p>
+<div class="ft"><span>BIO 004 Module 2 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 9 of 27</span></div>
 </section>
 <section class="sheet" id="c52" aria-labelledby="h52">
-<div class="run"><span>Module 2 · Brain dump sheet 10 of 27</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Articulations and joints</p><h2 class="t" id="h52">Competency&nbsp;52: Synovial joint structure and accessory parts</h2>
-<p class="can"><b>You should be able to:</b> Identify the structures of a synovial joint, its accessory structures such as menisci, labra, bursae, and tendon sheaths, and its nerve and blood supply.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw a synovial joint cut through the middle. Label the articular cartilage, joint cavity, synovial fluid, synovial membrane, fibrous capsule and ligament. Add a meniscus, a bursa and a tendon sheath. Draw the nerve and blood supply. Name the job of each part.</p></div><div class="pr"><h3>B. Problem: Infected joint</h3><p>Bacteria get into the knee joint. Mark the space they are in. Draw what happens to the fluid. Draw what happens to the articular cartilage. Name why the joint hurts when the cartilage has no nerves. List the loss of function.</p><p>Now do the same for these. Damage to each part: articular cartilage, synovial membrane, capsule, ligament, meniscus, labrum, bursa, tendon sheath, nerves. Also crystals in the fluid.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 2 note sheet 10 of 27</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">52</div><p class="up">Comp</p></div><div><p class="topic up">Articulations and joints</p><h2 class="t" id="h52">Synovial joint structure and accessory parts</h2>
+<p class="can"><b>You should be able to:</b> Identify the structures of a synovial joint, its accessory structures such as menisci, labra, bursae, and tendon sheaths, and its nerve and blood supply.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw a synovial joint cut through the middle. Label the articular cartilage, joint cavity, synovial fluid, synovial membrane, fibrous capsule and ligament. Add a meniscus, a bursa and a tendon sheath. Draw the nerve and blood supply. Name the job of each part.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Infected joint</h3><p>Bacteria get into the knee joint. Mark the space they are in. Draw what happens to the fluid. Draw what happens to the articular cartilage. Name why the joint hurts when the cartilage has no nerves. List the loss of function.</p><p>Now do the same for these: Damage to each part: articular cartilage, synovial membrane, capsule, ligament, meniscus, labrum, bursa, tendon sheath, nerves. Also crystals in the fluid.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p><p class="up">Also a lab skill</p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 2 answers page.</p>
+<div class="ft"><span>BIO 004 Module 2 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 10 of 27</span></div>
 </section>
 <section class="sheet" id="c53" aria-labelledby="h53">
-<div class="run"><span>Module 2 · Brain dump sheet 11 of 27</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Articulations and joints</p><h2 class="t" id="h53">Competency&nbsp;53: Movements at synovial joints</h2>
-<p class="can"><b>You should be able to:</b> Demonstrate and name the gliding, angular, rotational, and special movements permitted at synovial joints.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw a stick figure for every movement, before and after, with an arrow. Label each one. Group them: gliding, angular, rotational, special. Name one joint for each.</p></div><div class="pr"><h3>B. Problem: Foot drop</h3><p>A patient cannot lift the front of the right foot. Name the movement that is lost. Name the joint. Draw a normal step and this patient&#x27;s step. Name one other movement of the foot this nerve injury usually affects. List the loss of function.</p><p>Now do the same for these. Loss of each movement: shoulder abduction, elbow extension, wrist extension, forearm supination, thumb opposition, scapula protraction, hip flexion, hip abduction, knee extension, plantar flexion, jaw elevation, neck rotation.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 2 note sheet 11 of 27</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">53</div><p class="up">Comp</p></div><div><p class="topic up">Articulations and joints</p><h2 class="t" id="h53">Movements at synovial joints</h2>
+<p class="can"><b>You should be able to:</b> Demonstrate and name the gliding, angular, rotational, and special movements permitted at synovial joints.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw a stick figure for every movement, before and after, with an arrow. Label each one. Group them: gliding, angular, rotational, special. Name one joint for each.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Foot drop</h3><p>A patient cannot lift the front of the right foot. Name the movement that is lost. Name the joint. Draw a normal step and this patient&#x27;s step. Name one other movement of the foot this nerve injury usually affects. List the loss of function.</p><p>Now do the same for these: Loss of each movement: shoulder abduction, elbow extension, wrist extension, forearm supination, thumb opposition, scapula protraction, hip flexion, hip abduction, knee extension, plantar flexion, jaw elevation, neck rotation.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p><p class="up">Also a lab skill</p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 2 answers page.</p>
+<div class="ft"><span>BIO 004 Module 2 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 11 of 27</span></div>
 </section>
 <section class="sheet" id="c54" aria-labelledby="h54">
-<div class="run"><span>Module 2 · Brain dump sheet 12 of 27</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Articulations and joints</p><h2 class="t" id="h54">Competency&nbsp;54: Six synovial joint types</h2>
-<p class="can"><b>You should be able to:</b> Name the six synovial joint types with their axes of movement and give a body example of each.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw the bone ends of the six synovial joint types. Label each type. Draw arrows for the ways it moves. Name the number of axes. Name one place you find each.</p></div><div class="pr"><h3>B. Problem: Worn saddle joint</h3><p>The saddle joint at the base of the thumb wears out. Mark it. Name the two bones. Draw the joint surface before and after. Name the movements that are lost. List the loss of function.</p><p>Now do the same for these. A problem in each of the others: plane, hinge, pivot at the neck, pivot at the elbow, condylar, ball-and-socket.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 2 note sheet 12 of 27</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">54</div><p class="up">Comp</p></div><div><p class="topic up">Articulations and joints</p><h2 class="t" id="h54">Six synovial joint types</h2>
+<p class="can"><b>You should be able to:</b> Name the six synovial joint types with their axes of movement and give a body example of each.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw the bone ends of the six synovial joint types. Label each type. Draw arrows for the ways it moves. Name the number of axes. Name one place you find each.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Worn saddle joint</h3><p>The saddle joint at the base of the thumb wears out. Mark it. Name the two bones. Draw the joint surface before and after. Name the movements that are lost. List the loss of function.</p><p>Now do the same for these: Problem in each of the others: plane, hinge, pivot at the neck, pivot at the elbow, condylar, ball-and-socket.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p><p class="up">Also a lab skill</p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 2 answers page.</p>
+<div class="ft"><span>BIO 004 Module 2 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 12 of 27</span></div>
 </section>
 <section class="sheet" id="c55" aria-labelledby="h55">
-<div class="run"><span>Module 2 · Brain dump sheet 13 of 27</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Articulations and joints</p><h2 class="t" id="h55">Competency&nbsp;55: Shoulder and knee joint structure</h2>
-<p class="can"><b>You should be able to:</b> Describe the articulating bones and supporting ligaments of the glenohumeral and tibiofemoral joints and identify the rotator cuff, menisci, and cruciate and collateral ligaments.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw the shoulder joint from the front and the knee joint from the front with the patella removed. Label the bones, ligaments and cartilage in each. Label the four rotator cuff muscles. Name what each structure stops or does.</p></div><div class="pr"><h3>B. Problem: Torn ACL</h3><p>A soccer player lands, twists and tears the ACL. Mark it. Draw which way the tibia slides. Name the test direction that shows it. List the other two structures that are often hurt too. List the loss of function.</p><p>Now do the same for these. Damage to each of these: PCL, medial collateral ligament, lateral collateral ligament, menisci, supraspinatus, infraspinatus and teres minor, subscapularis, glenoid labrum. Also shoulder dislocated forward.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 2 note sheet 13 of 27</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">55</div><p class="up">Comp</p></div><div><p class="topic up">Articulations and joints</p><h2 class="t" id="h55">Shoulder and knee joint structure</h2>
+<p class="can"><b>You should be able to:</b> Describe the articulating bones and supporting ligaments of the glenohumeral and tibiofemoral joints and identify the rotator cuff, menisci, and cruciate and collateral ligaments.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw the shoulder joint from the front and the knee joint from the front with the patella removed. Label the bones, ligaments and cartilage in each. Label the four rotator cuff muscles. Name what each structure stops or does.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Torn ACL</h3><p>A soccer player lands, twists and tears the ACL. Mark it. Draw which way the tibia slides. Name the test direction that shows it. List the other two structures that are often hurt too. List the loss of function.</p><p>Now do the same for these: Damage to each of these: PCL, medial collateral ligament, lateral collateral ligament, menisci, supraspinatus, infraspinatus and teres minor, subscapularis, glenoid labrum. Also shoulder dislocated forward.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p><p class="up">Also a lab skill</p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 2 answers page.</p>
+<div class="ft"><span>BIO 004 Module 2 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 13 of 27</span></div>
 </section>
 <section class="sheet" id="c56" aria-labelledby="h56">
-<div class="run"><span>Module 2 · Brain dump sheet 14 of 27</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Cardiovascular</p><h2 class="t" id="h56">Competency&nbsp;56: Heart wall layers, pericardium, and internal features</h2>
-<p class="can"><b>You should be able to:</b> Name the three heart wall layers and the pericardial membranes, and locate internal features such as auricles, pectinate muscles, fossa ovalis, and trabeculae carneae.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw a wedge of the heart wall with its coverings. Label every layer from the outside in. Mark the space that holds fluid. Then draw the inside of the right atrium and right ventricle. Label the auricle, pectinate muscles, fossa ovalis and trabeculae carneae.</p></div><div class="pr"><h3>B. Problem: Cardiac tamponade</h3><p>A stab wound bleeds into the pericardial cavity. Shade where the blood collects. Name the layer that will not stretch. Draw what happens to the chambers. List the loss of function.</p><p>Now do the same for these. Pericardium inflamed, myocardium inflamed, endocardium infected, myocardium dies, clot in the left auricle, foramen ovale stays open.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 2 note sheet 14 of 27</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">56</div><p class="up">Comp</p></div><div><p class="topic up">The heart</p><h2 class="t" id="h56">Heart wall layers, pericardium, and internal features</h2>
+<p class="can"><b>You should be able to:</b> Name the three heart wall layers and the pericardial membranes, and locate internal features such as auricles, pectinate muscles, fossa ovalis, and trabeculae carneae.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw a wedge of the heart wall with its coverings. Label every layer from the outside in. Mark the space that holds fluid. Then draw the inside of the right atrium and right ventricle. Label the auricle, pectinate muscles, fossa ovalis and trabeculae carneae.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Cardiac tamponade</h3><p>A stab wound bleeds into the pericardial cavity. Shade where the blood collects. Name the layer that will not stretch. Draw what happens to the chambers. List the loss of function.</p><p>Now do the same for these: Pericardium inflamed, myocardium inflamed, endocardium infected, myocardium dies, clot in the left auricle, foramen ovale stays open.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p><p class="up">Also a lab skill</p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 2 answers page.</p>
+<div class="ft"><span>BIO 004 Module 2 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 14 of 27</span></div>
 </section>
 <section class="sheet" id="c57" aria-labelledby="h57">
-<div class="run"><span>Module 2 · Brain dump sheet 15 of 27</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Cardiovascular</p><h2 class="t" id="h57">Competency&nbsp;57: Heart chambers and septa</h2>
-<p class="can"><b>You should be able to:</b> Identify the four heart chambers and the interatrial and interventricular septa, and state what blood each chamber receives and where it sends it.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw the heart cut from the front so all four chambers show. Label the chambers and both septa. Draw the ventricle walls at their true thickness. Name what each chamber receives and where it sends it.</p></div><div class="pr"><h3>B. Problem: Hole between the ventricles</h3><p>A baby is born with a large hole in the interventricular septum. Mark the hole. Draw an arrow for the way blood crosses. Name why it goes that way. Draw what happens to the lungs. List the loss of function.</p><p>Now do the same for these. Hole between the atria, right atrium enlarged, right ventricle fails, left atrium enlarged, left ventricle fails, left ventricle wall too thick.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 2 note sheet 15 of 27</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">57</div><p class="up">Comp</p></div><div><p class="topic up">The heart</p><h2 class="t" id="h57">Heart chambers and septa</h2>
+<p class="can"><b>You should be able to:</b> Identify the four heart chambers and the interatrial and interventricular septa, and state what blood each chamber receives and where it sends it.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw the heart cut from the front so all four chambers show. Label the chambers and both septa. Draw the ventricle walls at their true thickness. Name what each chamber receives and where it sends it.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Hole between the ventricles</h3><p>A baby is born with a large hole in the interventricular septum. Mark the hole. Draw an arrow for the way blood crosses. Name why it goes that way. Draw what happens to the lungs. List the loss of function.</p><p>Now do the same for these: Hole between the atria, right atrium enlarged, right ventricle fails, left atrium enlarged, left ventricle fails, left ventricle wall too thick.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p><p class="up">Also a lab skill</p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 2 answers page.</p>
+<div class="ft"><span>BIO 004 Module 2 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 15 of 27</span></div>
 </section>
 <section class="sheet" id="c58" aria-labelledby="h58">
-<div class="run"><span>Module 2 · Brain dump sheet 16 of 27</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Cardiovascular</p><h2 class="t" id="h58">Competency&nbsp;58: Heart valves and what each separates</h2>
-<p class="can"><b>You should be able to:</b> Identify the four heart valves by type and location, and state which two chambers or vessels each one separates and where it prevents backflow.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw the heart from above with the atria removed so all four valves show. Label each valve. Draw the right number of cusps. Beside each one, name what it separates and where it stops backflow.</p></div><div class="pr"><h3>B. Problem: Narrow aortic valve</h3><p>An older adult has a stiff aortic valve that does not open all the way. Mark the valve. Draw the opening before and after. Name the chamber that has to push harder. Draw what happens to its wall. List the loss of function.</p><p>Now do the same for these. Aortic valve leaks, mitral valve narrow, mitral valve leaks, tricuspid valve leaks, pulmonary valve narrow.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 2 note sheet 16 of 27</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">58</div><p class="up">Comp</p></div><div><p class="topic up">The heart</p><h2 class="t" id="h58">Heart valves and what each separates</h2>
+<p class="can"><b>You should be able to:</b> Identify the four heart valves by type and location, and state which two chambers or vessels each one separates and where it prevents backflow.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw the heart from above with the atria removed so all four valves show. Label each valve. Draw the right number of cusps. Beside each one, name what it separates and where it stops backflow.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Narrow aortic valve</h3><p>An older adult has a stiff aortic valve that does not open all the way. Mark the valve. Draw the opening before and after. Name the chamber that has to push harder. Draw what happens to its wall. List the loss of function.</p><p>Now do the same for these: Aortic valve leaks, mitral valve narrow, mitral valve leaks, tricuspid valve leaks, pulmonary valve narrow.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p><p class="up">Also a lab skill</p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 2 answers page.</p>
+<div class="ft"><span>BIO 004 Module 2 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 16 of 27</span></div>
 </section>
 <section class="sheet" id="c59" aria-labelledby="h59">
-<div class="run"><span>Module 2 · Brain dump sheet 17 of 27</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Cardiovascular</p><h2 class="t" id="h59">Competency&nbsp;59: Chordae tendineae and papillary muscles</h2>
-<p class="can"><b>You should be able to:</b> Identify the chordae tendineae and papillary muscles and describe how they anchor and hold the atrioventricular valves shut.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw an opened left ventricle. Draw the mitral valve, the chordae tendineae and the papillary muscles. Label the tissue of each. Name what each one does when the ventricle contracts.</p></div><div class="pr"><h3>B. Problem: Papillary muscle tears</h3><p>A few days after a heart attack, a papillary muscle in the left ventricle tears. Mark it. Draw what the cusp does when the ventricle contracts. Draw where the blood goes. List the loss of function.</p><p>Now do the same for these. One cord snaps, cords too long, cords thick and short, papillary muscle weak but not torn, same tear on the right side.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 2 note sheet 17 of 27</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">59</div><p class="up">Comp</p></div><div><p class="topic up">The heart</p><h2 class="t" id="h59">Chordae tendineae and papillary muscles</h2>
+<p class="can"><b>You should be able to:</b> Identify the chordae tendineae and papillary muscles and describe how they anchor and hold the atrioventricular valves shut.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw an opened left ventricle. Draw the mitral valve, the chordae tendineae and the papillary muscles. Label the tissue of each. Name what each one does when the ventricle contracts.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Papillary muscle tears</h3><p>A few days after a heart attack, a papillary muscle in the left ventricle tears. Mark it. Draw what the cusp does when the ventricle contracts. Draw where the blood goes. List the loss of function.</p><p>Now do the same for these: One cord snaps, cords too long, cords thick and short, papillary muscle weak but not torn, same tear on the right side.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p><p class="up">Also a lab skill</p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 2 answers page.</p>
+<div class="ft"><span>BIO 004 Module 2 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 17 of 27</span></div>
 </section>
 <section class="sheet" id="c60" aria-labelledby="h60">
-<div class="run"><span>Module 2 · Brain dump sheet 18 of 27</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Cardiovascular</p><h2 class="t" id="h60">Competency&nbsp;60: Cardiac muscle tissue and the intercalated disc</h2>
-<p class="can"><b>You should be able to:</b> Describe cardiac muscle tissue and identify the cardiomyocyte, striations, and intercalated disc with its desmosomes and gap junctions.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw cardiac muscle as it looks on a slide. Label one cardiomyocyte, a nucleus, the striations and an intercalated disc. Zoom in on the disc. Label the desmosomes and gap junctions. Name the job of each.</p></div><div class="pr"><h3>B. Problem: Weak desmosomes</h3><p>In arrhythmogenic cardiomyopathy, the desmosomes are built wrong. Mark them. Draw what happens to two cells when the heart contracts hard. Draw what fills the space. List the loss of function.</p><p>Now do the same for these. Gap junctions do not work, cells lose blood supply, contractile proteins made wrong, cells replaced by scar.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 2 note sheet 18 of 27</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">60</div><p class="up">Comp</p></div><div><p class="topic up">The heart</p><h2 class="t" id="h60">Cardiac muscle tissue and the intercalated disc</h2>
+<p class="can"><b>You should be able to:</b> Describe cardiac muscle tissue and identify the cardiomyocyte, striations, and intercalated disc with its desmosomes and gap junctions.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw cardiac muscle as it looks on a slide. Label one cardiomyocyte, a nucleus, the striations and an intercalated disc. Zoom in on the disc. Label the desmosomes and gap junctions. Name the job of each.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Weak desmosomes</h3><p>In arrhythmogenic cardiomyopathy, the desmosomes are built wrong. Mark them. Draw what happens to two cells when the heart contracts hard. Draw what fills the space. List the loss of function.</p><p>Now do the same for these: Gap junctions do not work, cells lose blood supply, contractile proteins made wrong, cells replaced by scar.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p><p class="up">Also a lab skill</p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 2 answers page.</p>
+<div class="ft"><span>BIO 004 Module 2 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 18 of 27</span></div>
 </section>
 <section class="sheet" id="c61" aria-labelledby="h61">
-<div class="run"><span>Module 2 · Brain dump sheet 19 of 27</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Cardiovascular</p><h2 class="t" id="h61">Competency&nbsp;61: Pathway of blood through the heart</h2>
-<p class="can"><b>You should be able to:</b> Trace one drop of blood through the four chambers and four valves of the heart in correct order.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw the heart with its great vessels. Number each step as one drop of blood goes from the venae cavae to the aorta. Name every chamber and valve. Color oxygen-poor and oxygen-rich blood two ways.</p></div><div class="pr"><h3>B. Problem: Left ventricle fails</h3><p>The left ventricle is too weak to empty. Mark it on your pathway. Draw arrows going backward to show where blood backs up. Name the first organ that fills with fluid. List the loss of function.</p><p>Now do the same for these. Block or failure at each of these: tricuspid valve, right ventricle, pulmonary arteries, mitral valve, aortic valve.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 2 note sheet 19 of 27</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">61</div><p class="up">Comp</p></div><div><p class="topic up">The heart</p><h2 class="t" id="h61">Pathway of blood through the heart</h2>
+<p class="can"><b>You should be able to:</b> Trace one drop of blood through the four chambers and four valves of the heart in correct order.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw the heart with its great vessels. Number each step as one drop of blood goes from the venae cavae to the aorta. Name every chamber and valve. Color oxygen-poor and oxygen-rich blood two ways.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Left ventricle fails</h3><p>The left ventricle is too weak to empty. Mark it on your pathway. Draw arrows going backward to show where blood backs up. Name the first organ that fills with fluid. List the loss of function.</p><p>Now do the same for these: Block or failure at each of these: tricuspid valve, right ventricle, pulmonary arteries, mitral valve, aortic valve.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p><p class="up">Also a lab skill</p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 2 answers page.</p>
+<div class="ft"><span>BIO 004 Module 2 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 19 of 27</span></div>
 </section>
 <section class="sheet" id="c62" aria-labelledby="h62">
-<div class="run"><span>Module 2 · Brain dump sheet 20 of 27</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Cardiovascular</p><h2 class="t" id="h62">Competency&nbsp;62: Great vessels and aortic arch</h2>
-<p class="can"><b>You should be able to:</b> Identify the great vessels attached to the base of the heart and state which circuit each one serves.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw the heart from the front with its great vessels. Label each one and the three branches of the aortic arch. Mark each vessel pulmonary or systemic. Name what each branch supplies.</p></div><div class="pr"><h3>B. Problem: Narrow aorta</h3><p>A child is born with a narrow spot in the aorta just past the left subclavian artery. Mark it. Name the vessels before it and after it. Mark high pressure and low pressure. List the loss of function.</p><p>Now do the same for these. A problem in each of these: superior vena cava, inferior vena cava, pulmonary artery, pulmonary vein, ascending aorta, brachiocephalic trunk, left common carotid, left subclavian.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 2 note sheet 20 of 27</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">62</div><p class="up">Comp</p></div><div><p class="topic up">The heart</p><h2 class="t" id="h62">Great vessels and aortic arch</h2>
+<p class="can"><b>You should be able to:</b> Identify the great vessels attached to the base of the heart and state which circuit each one serves.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw the heart from the front with its great vessels. Label each one and the three branches of the aortic arch. Mark each vessel pulmonary or systemic. Name what each branch supplies.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Narrow aorta</h3><p>A child is born with a narrow spot in the aorta just past the left subclavian artery. Mark it. Name the vessels before it and after it. Mark high pressure and low pressure. List the loss of function.</p><p>Now do the same for these: Problem in each of these: superior vena cava, inferior vena cava, pulmonary artery, pulmonary vein, ascending aorta, brachiocephalic trunk, left common carotid, left subclavian.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p><p class="up">Also a lab skill</p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 2 answers page.</p>
+<div class="ft"><span>BIO 004 Module 2 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 20 of 27</span></div>
 </section>
 <section class="sheet" id="c63" aria-labelledby="h63">
-<div class="run"><span>Module 2 · Brain dump sheet 21 of 27</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Cardiovascular</p><h2 class="t" id="h63">Competency&nbsp;63: Coronary circulation</h2>
-<p class="can"><b>You should be able to:</b> Trace coronary circulation from the aorta through the coronary arteries, myocardial capillaries, cardiac veins, and coronary sinus to the right atrium, and identify the major coronary vessels.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw the heart from the front and the back. Draw the coronary arteries in one color and the cardiac veins in another. Label each one. Name the part of the heart each artery feeds. Mark where the coronary sinus empties.</p></div><div class="pr"><h3>B. Problem: LAD blocked</h3><p>A clot blocks the anterior interventricular artery (LAD) near its start. Mark it. Shade the heart muscle it feeds. Name the chamber hurt the most. List the loss of function.</p><p>Now do the same for these. A block in each of these: right coronary, posterior interventricular, circumflex, left coronary before it splits. Also coronary sinus blocked.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 2 note sheet 21 of 27</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">63</div><p class="up">Comp</p></div><div><p class="topic up">The heart</p><h2 class="t" id="h63">Coronary circulation</h2>
+<p class="can"><b>You should be able to:</b> Trace coronary circulation from the aorta through the coronary arteries, myocardial capillaries, cardiac veins, and coronary sinus to the right atrium, and identify the major coronary vessels.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw the heart from the front and the back. Draw the coronary arteries in one color and the cardiac veins in another. Label each one. Name the part of the heart each artery feeds. Mark where the coronary sinus empties.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: LAD blocked</h3><p>A clot blocks the anterior interventricular artery (LAD) near its start. Mark it. Shade the heart muscle it feeds. Name the chamber hurt the most. List the loss of function.</p><p>Now do the same for these: Block in each of these: right coronary, posterior interventricular, circumflex, left coronary before it splits. Also coronary sinus blocked.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p><p class="up">Also a lab skill</p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 2 answers page.</p>
+<div class="ft"><span>BIO 004 Module 2 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 21 of 27</span></div>
 </section>
 <section class="sheet" id="c64" aria-labelledby="h64">
-<div class="run"><span>Module 2 · Brain dump sheet 22 of 27</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Cardiovascular</p><h2 class="t" id="h64">Competency&nbsp;64: Conduction system components and pathway</h2>
-<p class="can"><b>You should be able to:</b> Locate each component of the conduction system and trace the pathway in order from the SA node to the Purkinje fibers.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw the heart cut from the front. Place and label each part of the conduction system. Number the order of the signal. Name the job of each part.</p></div><div class="pr"><h3>B. Problem: AV node stops conducting</h3><p>No signals get through the AV node. Mark it. Draw how far the signal gets. Name what the atria do. Name what the ventricles do. List the loss of function.</p><p>Now do the same for these. SA node fails, atria fire at random, right bundle branch blocked, left bundle branch blocked, extra pathway from atria to ventricles, ventricles fire at random.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 2 note sheet 22 of 27</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">64</div><p class="up">Comp</p></div><div><p class="topic up">The heart</p><h2 class="t" id="h64">Conduction system components and pathway</h2>
+<p class="can"><b>You should be able to:</b> Locate each component of the conduction system and trace the pathway in order from the SA node to the Purkinje fibers.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw the heart cut from the front. Place and label each part of the conduction system. Number the order of the signal. Name the job of each part.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: AV node stops conducting</h3><p>No signals get through the AV node. Mark it. Draw how far the signal gets. Name what the atria do. Name what the ventricles do. List the loss of function.</p><p>Now do the same for these: SA node fails, atria fire at random, right bundle branch blocked, left bundle branch blocked, extra pathway from atria to ventricles, ventricles fire at random.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p><p class="up">Also a lab skill</p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 2 answers page.</p>
+<div class="ft"><span>BIO 004 Module 2 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 22 of 27</span></div>
 </section>
 <section class="sheet" id="c65" aria-labelledby="h65">
-<div class="run"><span>Module 2 · Brain dump sheet 23 of 27</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Cardiovascular</p><h2 class="t" id="h65">Competency&nbsp;65: Nerve supply to the heart</h2>
-<p class="can"><b>You should be able to:</b> Describe the autonomic nerve supply reaching the heart through the cardiac plexus and name the sympathetic and vagal parasympathetic sources.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw the heart with the cardiac plexus at its base. Draw the parasympathetic supply in one color and the sympathetic supply in another. Label where each one starts and what it reaches. Name what each one does to heart rate.</p></div><div class="pr"><h3>B. Problem: Heart transplant</h3><p>In a heart transplant, every nerve to the heart is cut. Mark the cuts. Draw what still makes the heart beat. Name what happens to the resting heart rate and why. List the loss of function.</p><p>Now do the same for these. Vagus nerve cut, vagus too active, sympathetic supply lost in a high spinal cord injury, sympathetic too active.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 2 note sheet 23 of 27</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">65</div><p class="up">Comp</p></div><div><p class="topic up">The heart</p><h2 class="t" id="h65">Nerve supply to the heart</h2>
+<p class="can"><b>You should be able to:</b> Describe the autonomic nerve supply reaching the heart through the cardiac plexus and name the sympathetic and vagal parasympathetic sources.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw the heart with the cardiac plexus at its base. Draw the parasympathetic supply in one color and the sympathetic supply in another. Label where each one starts and what it reaches. Name what each one does to heart rate.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Heart transplant</h3><p>In a heart transplant, every nerve to the heart is cut. Mark the cuts. Draw what still makes the heart beat. Name what happens to the resting heart rate and why. List the loss of function.</p><p>Now do the same for these: Vagus nerve cut, vagus too active, sympathetic supply lost in a high spinal cord injury, sympathetic too active.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 2 answers page.</p>
+<div class="ft"><span>BIO 004 Module 2 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 23 of 27</span></div>
 </section>
 <section class="sheet" id="c81" aria-labelledby="h81">
-<div class="run"><span>Module 2 · Brain dump sheet 24 of 27</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Blood</p><h2 class="t" id="h81">Competency&nbsp;81: Blood composition and plasma</h2>
-<p class="can"><b>You should be able to:</b> Describe blood as a fluid connective tissue and identify plasma, formed elements, hematocrit, buffy coat, and the plasma proteins albumin, globulins, and fibrinogen.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw a tube of blood after it is spun. Label the plasma, buffy coat and red blood cells with the percent of each. Label what is in plasma. Name the three plasma proteins and the job of each. Name why blood is a connective tissue.</p></div><div class="pr"><h3>B. Problem: Albumin too low</h3><p>A patient with liver disease does not make enough albumin. Mark the layer of the tube. Draw a capillary and show which way the water goes. Draw the ankles and abdomen. List the loss of function.</p><p>Now do the same for these. Globulins low, fibrinogen low, plasma lost in a burn, hematocrit low, hematocrit high, buffy coat too thick.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 2 note sheet 24 of 27</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">81</div><p class="up">Comp</p></div><div><p class="topic up">Blood</p><h2 class="t" id="h81">Blood composition and plasma</h2>
+<p class="can"><b>You should be able to:</b> Describe blood as a fluid connective tissue and identify plasma, formed elements, hematocrit, buffy coat, and the plasma proteins albumin, globulins, and fibrinogen.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw a tube of blood after it is spun. Label the plasma, buffy coat and red blood cells with the percent of each. Label what is in plasma. Name the three plasma proteins and the job of each. Name why blood is a connective tissue.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Albumin too low</h3><p>A patient with liver disease does not make enough albumin. Mark the layer of the tube. Draw a capillary and show which way the water goes. Draw the ankles and abdomen. List the loss of function.</p><p>Now do the same for these: Globulins low, fibrinogen low, plasma lost in a burn, hematocrit low, hematocrit high, buffy coat too thick.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p><p class="up">Also a lab skill</p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 2 answers page.</p>
+<div class="ft"><span>BIO 004 Module 2 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 24 of 27</span></div>
 </section>
 <section class="sheet" id="c82" aria-labelledby="h82">
-<div class="run"><span>Module 2 · Brain dump sheet 25 of 27</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Blood</p><h2 class="t" id="h82">Competency&nbsp;82: Formed elements and leukocytes</h2>
-<p class="can"><b>You should be able to:</b> Identify erythrocytes, platelets, and the five leukocytes on a smear and describe erythrocyte structure and the granulocyte and agranulocyte groups.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw a blood smear. Draw and label a red blood cell, platelets and the five white blood cells. Draw the nucleus and granules of each. Group them as granulocytes and agranulocytes. Name the job of each.</p></div><div class="pr"><h3>B. Problem: No neutrophils</h3><p>Chemotherapy wipes out a patient&#x27;s neutrophils. Mark the cell on your smear. Name its group. Draw a cut in the skin with bacteria in it. Show what does not happen. List the loss of function.</p><p>Now do the same for these. A problem with each of these: red blood cells, platelets, eosinophils, basophils, lymphocytes, monocytes.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 2 note sheet 25 of 27</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">82</div><p class="up">Comp</p></div><div><p class="topic up">Blood</p><h2 class="t" id="h82">Formed elements and leukocytes</h2>
+<p class="can"><b>You should be able to:</b> Identify erythrocytes, platelets, and the five leukocytes on a smear and describe erythrocyte structure and the granulocyte and agranulocyte groups.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw a blood smear. Draw and label a red blood cell, platelets and the five white blood cells. Draw the nucleus and granules of each. Group them as granulocytes and agranulocytes. Name the job of each.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: No neutrophils</h3><p>Chemotherapy wipes out a patient&#x27;s neutrophils. Mark the cell on your smear. Name its group. Draw a cut in the skin with bacteria in it. Show what does not happen. List the loss of function.</p><p>Now do the same for these: Problem with each of these: red blood cells, platelets, eosinophils, basophils, lymphocytes, monocytes.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p><p class="up">Also a lab skill</p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 2 answers page.</p>
+<div class="ft"><span>BIO 004 Module 2 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 25 of 27</span></div>
 </section>
 <section class="sheet" id="c83" aria-labelledby="h83">
-<div class="run"><span>Module 2 · Brain dump sheet 26 of 27</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Blood</p><h2 class="t" id="h83">Competency&nbsp;83: Hematopoiesis</h2>
-<p class="can"><b>You should be able to:</b> Explain where blood cells form and identify the hemocytoblast, megakaryocyte, and the myeloid and lymphoid lines of hematopoiesis.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw red bone marrow in a hip bone. Draw the family tree of blood cells. Start with the hemocytoblast. Label the myeloid line and the lymphoid line. Draw a megakaryocyte making platelets. Name where this happens in adults.</p></div><div class="pr"><h3>B. Problem: Bone marrow stops working</h3><p>In aplastic anemia, the stem cells in the marrow are destroyed. Mark the cell. Draw what fills the marrow instead. Cross out every cell that is not made. List the loss of function.</p><p>Now do the same for these. A problem at each of these: kidney hormone lost, vitamin B12 lost, megakaryocytes lost, myeloid line grows out of control, lymphoid line grows out of control, T cells cannot mature.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 2 note sheet 26 of 27</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">83</div><p class="up">Comp</p></div><div><p class="topic up">Blood</p><h2 class="t" id="h83">Hematopoiesis</h2>
+<p class="can"><b>You should be able to:</b> Explain where blood cells form and identify the hemocytoblast, megakaryocyte, and the myeloid and lymphoid lines of hematopoiesis.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw red bone marrow in a hip bone. Draw the family tree of blood cells. Start with the hemocytoblast. Label the myeloid line and the lymphoid line. Draw a megakaryocyte making platelets. Name where this happens in adults.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Bone marrow stops working</h3><p>In aplastic anemia, the stem cells in the marrow are destroyed. Mark the cell. Draw what fills the marrow instead. Cross out every cell that is not made. List the loss of function.</p><p>Now do the same for these: Problem at each of these: kidney hormone lost, vitamin B12 lost, megakaryocytes lost, myeloid line grows out of control, lymphoid line grows out of control, T cells cannot mature.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p><p class="up">Also a lab skill</p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 2 answers page.</p>
+<div class="ft"><span>BIO 004 Module 2 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 26 of 27</span></div>
 </section>
 <section class="sheet" id="c84" aria-labelledby="h84">
-<div class="run"><span>Module 2 · Brain dump sheet 27 of 27</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Blood</p><h2 class="t" id="h84">Competency&nbsp;84: Blood disorders</h2>
-<p class="can"><b>You should be able to:</b> Name anemia, sickle cell disease, polycythemia, leukemia, leukopenia, thrombocytopenia, and hemophilia and identify the component each one affects.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw a normal blood smear in the center. Around it, draw a smear for anemia, sickle cell disease, polycythemia, leukemia, leukopenia and thrombocytopenia. Circle the part that is wrong in each. Add hemophilia and name the part you cannot see.</p></div><div class="pr"><h3>B. Problem: Hemophilia</h3><p>A boy with hemophilia A bumps his knee. Name what is missing and where in the blood it belongs. Draw the knee joint and shade where the blood collects. Name why platelets are not enough. List the loss of function.</p><p>Now do the same for these. Iron deficiency anemia, sickle cell disease, polycythemia, leukemia, leukopenia, thrombocytopenia.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 2 note sheet 27 of 27</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">84</div><p class="up">Comp</p></div><div><p class="topic up">Blood</p><h2 class="t" id="h84">Blood disorders</h2>
+<p class="can"><b>You should be able to:</b> Name anemia, sickle cell disease, polycythemia, leukemia, leukopenia, thrombocytopenia, and hemophilia and identify the component each one affects.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw a normal blood smear in the center. Around it, draw a smear for anemia, sickle cell disease, polycythemia, leukemia, leukopenia and thrombocytopenia. Circle the part that is wrong in each. Add hemophilia and name the part you cannot see.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Hemophilia</h3><p>A boy with hemophilia A bumps his knee. Name what is missing and where in the blood it belongs. Draw the knee joint and shade where the blood collects. Name why platelets are not enough. List the loss of function.</p><p>Now do the same for these: Iron deficiency anemia, sickle cell disease, polycythemia, leukemia, leukopenia, thrombocytopenia.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 2 answers page.</p>
+<div class="ft"><span>BIO 004 Module 2 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 27 of 27</span></div>
 </section>
 </main>
 <script>

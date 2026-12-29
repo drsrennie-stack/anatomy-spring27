@@ -1,8 +1,8 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>BIO 004 Module 5 Brain Dump Sheets · Spring 2027</title>
+<title>BIO 004 Module 5 Note Sheets: Normal and Problem Prompts</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Plus+Jakarta+Sans:wght@300;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <style>@font-face{font-family:'Plain Digits';src:url(fonts/plain-digits-400.ttf) format('truetype');font-weight:100 599;unicode-range:U+30-39;size-adjust:94%;font-display:block}
 @font-face{font-family:'Plain Digits';src:url(fonts/plain-digits-700.ttf) format('truetype');font-weight:600 900;unicode-range:U+30-39;size-adjust:94%;font-display:block}</style>
 <style>
@@ -24,475 +24,567 @@ h1{font-family:'Plus Jakarta Sans',sans-serif;font-weight:300;font-size:clamp(34
 .toc a{display:flex;gap:12px;padding:7px 0;min-height:24px;color:#1B1B1D;text-decoration:none}.toc a:hover{text-decoration:underline}
 .toc b{min-width:34px}
 .sheet{border-top:1px solid #8E8E93;margin-top:44px;padding-top:26px}
-.run{display:flex;justify-content:space-between;gap:20px;font-size:14px;color:#4A4A4F;margin:0 0 14px}
-.nd{display:none}
-.cols{display:grid;grid-template-columns:300px 1fr;gap:22px}
-.topic{font-size:14px;color:#6F2D23;font-weight:700;margin:0 0 4px}
-h2.t{font-size:23px;line-height:1.2;font-weight:600}
-.num{display:inline-block;border:1.5px solid #1B1B1D;border-radius:7px;padding:3px 10px;font-size:17px;font-weight:700;margin:0 0 10px}
-.can{margin:8px 0 14px}
-.pick{font-weight:700;margin:0 0 8px}
-.pr{border:1px solid #55555A;border-radius:8px;padding:12px 14px;margin:0 0 10px}
-.pr h3{font-size:16px;font-weight:700}.pr p{margin:6px 0 0}
-.box{border:1.5px solid #1B1B1D;border-radius:8px;min-height:380px;padding:10px 14px;display:flex;flex-direction:column;justify-content:space-between}
-.box p{margin:0;font-size:14px;color:#4A4A4F}.box p:first-child{font-weight:700;color:#1B1B1D}.box p+p{text-align:right}
-.passes{margin:12px 0 0;font-size:15px}.passes span{display:inline-block;margin-right:16px}.passes i{display:inline-block;width:52px;border-bottom:1.2px solid #1B1B1D}
-.ft{display:none}
+.up{font-weight:700;text-transform:uppercase;letter-spacing:.14em;font-size:13px;margin:0}
+.run{display:flex;justify-content:space-between;gap:20px;border-top:1px solid #1B1B1D;border-bottom:1px solid #1B1B1D;padding:5px 0 12px}
+.nd,.ft,.prt{display:none}
+.rule{border-left:1px solid #1B1B1D;padding:2px 0 2px 12px;margin:10px 0 16px;font-size:15px}
+.cols{display:grid;grid-template-columns:320px 1fr;gap:20px}
+.head{display:grid;grid-template-columns:52px 1fr;gap:16px}
+.num{border:1.5px solid #1B1B1D;border-radius:4px;height:50px;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:22px}
+.num+.up{font-size:11px;text-align:center;margin-top:5px}.topic{font-size:12px}
+h2.t{font-family:'Plain Digits','Plus Jakarta Sans',sans-serif;font-size:23px;line-height:1.25;font-weight:500;margin:4px 0 6px}
+.can{margin:0;font-size:16px}
+.pick{margin:18px 0 10px}
+.pr{border:1.5px solid #1B1B1D;border-radius:4px;padding:10px 14px 12px 50px;margin:0 0 10px;position:relative}
+.ck{width:15px;height:15px;border:1.5px solid #1B1B1D;border-radius:3px;position:absolute;left:12px;top:14px}
+.ab{position:absolute;left:33px;top:9px;font-size:16px;letter-spacing:0}
+.pr h3{font-family:'Plain Digits','Atkinson Hyperlegible',sans-serif;font-size:12.5px;line-height:1.5;letter-spacing:.11em;font-weight:700;text-transform:uppercase;padding-top:2px}
+.pr p{margin:4px 0 0;font-size:15px}.pr div p+p{margin-top:8px}
+.box{border:1.5px solid #1B1B1D;border-radius:4px;min-height:420px;display:flex;flex-direction:column;justify-content:space-between;align-items:flex-start}
+.box .up{background:#1B1B1D;color:#fff;padding:3px 14px;font-size:12px}.box .sp{margin:0;padding:0 12px 8px;font-size:14px;align-self:flex-end}
+.passes{border-top:1px dotted #1B1B1D;padding-top:10px;margin-top:14px}.passes .up{margin:0 0 10px;font-size:12.5px}.passes i{display:inline-block;width:70px;border-bottom:1px solid #1B1B1D;margin-left:10px}
+.chk{border-top:1px solid #1B1B1D;margin:12px 0 0;padding-top:8px;font-size:14px}
 @media(max-width:760px){.cols{grid-template-columns:1fr}.toc{columns:1}.box{min-height:300px}}
-@page{size:letter;margin:.5in .55in .45in}
+@page{size:letter;margin:.49in .5in .35in}
 @media print{
  body{font-size:9.6pt;line-height:1.38}main{max-width:none;padding:0}
  .skip,.pdf{display:none}
  .cover{height:9.9in;padding-top:.35in}h1{font-size:40pt}.topics{font-size:13pt}
  .eb,.topic{color:#1B1B1D}.toc{column-gap:.35in}.toc a{padding:3.1pt 0;gap:8pt;min-height:0}.toc.long a{padding:1.6pt 0}.cover h2{margin:18pt 0 5pt;font-size:12.5pt}
- .sheet{border:0;margin:0;padding:0;break-before:page;height:9.95in;display:flex;flex-direction:column}
- .run{font-size:8pt;border-bottom:1px solid #1B1B1D;padding-bottom:7pt;margin:0 0 9pt;color:#1B1B1D}
- .nd{display:block}.nd i{display:inline-block;width:1.25in;border-bottom:1px solid #1B1B1D;margin:0 10pt 0 5pt}
- .cols{flex:1;grid-template-columns:2.35in 1fr;gap:.17in;min-height:0}
- .topic{font-size:8pt}.num{font-size:12pt;margin:0 0 6pt}h2.t{font-size:14pt}
- .can{margin:5pt 0 9pt}.pick{margin:0 0 5pt}
- .pr{padding:6pt 8pt;margin:0 0 6pt}.pr h3{font-size:9.6pt}.pr p{margin:3pt 0 0}
- .box{min-height:0;padding:7pt 9pt}.box p{font-size:8pt}
- .passes{font-size:9pt;margin:8pt 0 0}
- .long .cols{grid-template-columns:2.6in 1fr}.long .cols>div:first-child{font-size:8.9pt;line-height:1.33}.long .pr h3{font-size:9pt}.long h2.t{font-size:13pt}
- .longer .cols{grid-template-columns:2.85in 1fr}.longer .cols>div:first-child{font-size:8.6pt;line-height:1.3}
- .ft{display:flex;justify-content:space-between;font-size:8pt;margin:7pt 0 0;color:#1B1B1D}
+ .cover{display:none}
+ .sheet{border:0;margin:0;padding:0;break-before:page;height:10.15in;display:flex;flex-direction:column}.cover+.sheet{break-before:auto}
+ .up{font-size:7.3pt;letter-spacing:.13em}.run .prt{display:block;font:inherit;letter-spacing:inherit}.run .prt+span{display:none}.nd{display:flex;gap:10pt}.nd i{display:inline-block;width:1.4in;border-bottom:1px solid #1B1B1D;margin-left:4pt}.nd span+span i{width:.92in}
+ .run{padding:.5pt 0 7.5pt}.rule{font-size:7.8pt;line-height:1.35;margin:4.5pt 0 7pt;padding:1.5pt 0 1.5pt 7pt}
+ .cols{flex:1;grid-template-columns:2.3in 1fr;gap:.14in;min-height:0}.side{display:flex;flex-direction:column}
+ .head{grid-template-columns:.37in 1fr;gap:.12in}.num{height:.36in;font-size:14pt;border-width:1.1px;border-radius:3px}.num+.up{font-size:6pt;margin-top:3pt}
+ .topic{font-size:6.3pt}h2.t{font-size:12.6pt;line-height:1.12;margin:3pt 0 4pt;text-wrap:wrap}.can{font-size:7.9pt;line-height:1.3}
+ .pick{font-size:6.8pt;margin:10pt 0 6pt}
+ .pr{border-width:1.1px;border-radius:3px;padding:4pt 6pt 5pt 22pt;margin:0 0 5pt}.ck{width:7.5pt;height:7.5pt;border-width:1px;border-radius:2px;left:5pt;top:6pt}.ab{left:14pt;top:4pt;font-size:8.4pt;line-height:1.35}
+ .pr h3{font-size:6.3pt;line-height:1.4;padding-top:1.4pt}.pr p{font-size:7.4pt;line-height:1.28;margin:2pt 0 0}.pr div p+p{margin-top:4pt}
+ .box{min-height:0;border-width:1.1px;border-radius:3px}.box .up{font-size:6.6pt;padding:2pt 7pt}.box .sp{font-size:6.9pt;padding:0 6pt 3pt}
+ .passes{margin-top:auto;padding-top:6pt}.passes .up{font-size:7pt;margin:0 0 7pt}.passes .up:last-child{margin-bottom:0}.passes i{width:.45in;margin-left:6pt}
+ .chk{font-size:7.4pt;margin:6pt 0 0;padding-top:4pt}
+ .ft{display:flex;justify-content:space-between;font:8pt 'Plain Digits','Plus Jakarta Sans',sans-serif;margin:15pt 0 0}
 }
 </style></head><body>
 <a class="skip" href="#c151">Skip to the first sheet</a>
 <main>
 <section class="cover" aria-labelledby="top">
 <p class="eb">BIO 004 · Human Anatomy · Spring 2027</p>
-<h1 id="top">Module 5 Brain Dump Sheets</h1>
+<h1 id="top">Module 5 Note Sheets</h1>
 <p class="topics">Nervous tissue · Brain · Spinal cord · Nerves · ANS</p>
 <p class="sub">Final Lecture Exam, Wed May 26. One sheet per competency, 42 sheets. Dr. Sharilyn Rennie</p>
 <a class="pdf" href="BIO004-Unit5-Note-Sheet-Packet.pdf" target="_blank" rel="noopener">Print these sheets (PDF)</a>
 <h2>How to use them</h2>
-<ol class="how"><li>Draw A, the normal anatomy, in the box from your notes. Use one color.</li>
+<ol class="how"><li>Before the video, draw A, the normal anatomy, from your notes. Use one color.</li>
 <li>Draw B, the problem. Show what changed and what function is lost.</li>
-<li>After the video, add and fix things in a second color, in the same box.</li><li>Check your drawings against your notes.</li></ol>
+<li>After the video, add and fix things in a second color, in the same box.</li><li>Check your drawings on the Module 5 answers page.</li></ol>
 <p class="sub">Draw, do not write sentences. Words go inside the drawing as labels, or in little boxes joined by arrows. Your own paper or a tablet works too.</p>
 <h2>What is inside</h2><ul class="toc long"><li><a href="#c151"><b>151</b> Brain gross organization</a></li><li><a href="#c152"><b>152</b> Neural tube brain development</a></li><li><a href="#c153"><b>153</b> Cerebral surface and lobes</a></li><li><a href="#c154"><b>154</b> Functional cortical areas</a></li><li><a href="#c155"><b>155</b> Cerebral white matter tracts</a></li><li><a href="#c156"><b>156</b> Basal ganglia</a></li><li><a href="#c157"><b>157</b> Diencephalon</a></li><li><a href="#c158"><b>158</b> Cerebellum</a></li><li><a href="#c159"><b>159</b> Limbic system</a></li><li><a href="#c160"><b>160</b> Cerebral arterial supply</a></li><li><a href="#c161"><b>161</b> Brainstem regions</a></li><li><a href="#c162"><b>162</b> Midbrain structures</a></li><li><a href="#c163"><b>163</b> Pons structures</a></li><li><a href="#c164"><b>164</b> Medulla oblongata structures</a></li><li><a href="#c165"><b>165</b> Cranial nerve nuclei distribution</a></li><li><a href="#c166"><b>166</b> Reticular formation</a></li><li><a href="#c167"><b>167</b> Cranial meninges and dural reflections</a></li><li><a href="#c168"><b>168</b> Spinal meninges and meningeal spaces</a></li><li><a href="#c169"><b>169</b> Cord termination and lumbar puncture</a></li><li><a href="#c170"><b>170</b> Ventricular system</a></li><li><a href="#c171"><b>171</b> CSF production and circulation</a></li><li><a href="#c172"><b>172</b> Blood-brain barrier structure</a></li><li><a href="#c173"><b>173</b> Nervous system divisions</a></li><li><a href="#c174"><b>174</b> Neuron structure</a></li><li><a href="#c175"><b>175</b> Synapse structures</a></li><li><a href="#c176"><b>176</b> Neuron classification</a></li><li><a href="#c177"><b>177</b> Neuroglia identification</a></li><li><a href="#c178"><b>178</b> Myelination and regeneration</a></li><li><a href="#c179"><b>179</b> CNS and PNS tissue terms</a></li><li><a href="#c180"><b>180</b> Gray and white matter</a></li><li><a href="#c181"><b>181</b> Reflex arc components</a></li><li><a href="#c182"><b>182</b> Types of reflexes</a></li><li><a href="#c183"><b>183</b> Neuronal pools and pathways</a></li><li><a href="#c184"><b>184</b> Spinal cord external anatomy</a></li><li><a href="#c185"><b>185</b> Roots, rootlets, and root ganglion</a></li><li><a href="#c187"><b>187</b> Nerve connective tissue wrappings</a></li><li><a href="#c188"><b>188</b> Spinal nerves and rami</a></li><li><a href="#c189"><b>189</b> Sensory receptor classification</a></li><li><a href="#c190"><b>190</b> Cranial nerves</a></li><li><a href="#c191"><b>191</b> Nerve plexuses</a></li><li><a href="#c192"><b>192</b> Autonomic two-neuron pathway</a></li><li><a href="#c193"><b>193</b> Autonomic ganglia and divisions</a></li></ul>
 </section>
 <section class="sheet" id="c151" aria-labelledby="h151">
-<div class="run"><span>Module 5 · Brain dump sheet 1 of 42</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Brain</p><h2 class="t" id="h151">Competency&nbsp;151: Brain gross organization</h2>
-<p class="can"><b>You should be able to:</b> Identify the four major brain divisions cerebrum, diencephalon, brainstem, and cerebellum, and distinguish the cortical gray matter from the deep white matter on a specimen.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw the brain cut down the middle. Label the cerebrum, diencephalon, brainstem and cerebellum. Shade the gray matter of the cerebrum one way and the white matter another. Name the job of each division.</p></div><div class="pr"><h3>B. Problem: Brain pushed downward</h3><p>Bleeding inside the skull raises the pressure. The brain is pushed down through the foramen magnum. Mark the part that is squeezed. Name what it controls. Draw the pupils. List the loss of function in order.</p><p>Now do the same for these. Damage to one division: cerebrum on the left, diencephalon, midbrain, pons, cerebellum. Also cortex only, white matter only.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><h1 class="prt">BIO 004 · Module 5 note sheet 1 of 42</h1><span>BIO 004 · Module 5 note sheet 1 of 42</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">151</div><p class="up">Comp</p></div><div><p class="topic up">Brain</p><h2 class="t" id="h151">Brain gross organization</h2>
+<p class="can"><b>You should be able to:</b> Identify the four major brain divisions cerebrum, diencephalon, brainstem, and cerebellum, and distinguish the cortical gray matter from the deep white matter on a specimen.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw the brain cut down the middle. Label the cerebrum, diencephalon, brainstem and cerebellum. Shade the gray matter of the cerebrum one way and the white matter another. Name the job of each division.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Brain pushed downward</h3><p>Bleeding inside the skull raises the pressure. The brain is pushed down through the foramen magnum. Mark the part that is squeezed. Name what it controls. Draw the pupils. List the loss of function in order.</p><p>Now do the same for these: Damage to one division: cerebrum on the left, diencephalon, midbrain, pons, cerebellum. Also cortex only, white matter only.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p><p class="up">Also a lab skill</p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 5 answers page.</p>
+<div class="ft"><span>BIO 004 Module 5 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 1 of 42</span></div>
 </section>
 <section class="sheet" id="c152" aria-labelledby="h152">
-<div class="run"><span>Module 5 · Brain dump sheet 2 of 42</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Brain</p><h2 class="t" id="h152">Competency&nbsp;152: Neural tube brain development</h2>
-<p class="can"><b>You should be able to:</b> Trace brain development from the neural tube through the primary and secondary vesicles and match each secondary vesicle to its adult structures and ventricle.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw the neural tube. Draw the three primary vesicles and the five secondary vesicles that come from them. Name what each one becomes in the adult and the ventricle inside it. Name the germ layer.</p></div><div class="pr"><h3>B. Problem: Neural tube does not close</h3><p>In week 4, the lower end of the neural tube does not close. Mark it. Draw the baby&#x27;s back. Name what is above it and still works. Name the vitamin that lowers the risk. List the loss of function.</p><p>Now do the same for these. A problem at each of these: upper end does not close, prosencephalon does not split, mesencephalon channel narrow, cerebellum does not form well.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 5 note sheet 2 of 42</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">152</div><p class="up">Comp</p></div><div><p class="topic up">Brain</p><h2 class="t" id="h152">Neural tube brain development</h2>
+<p class="can"><b>You should be able to:</b> Trace brain development from the neural tube through the primary and secondary vesicles and match each secondary vesicle to its adult structures and ventricle.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw the neural tube. Draw the three primary vesicles and the five secondary vesicles that come from them. Name what each one becomes in the adult and the ventricle inside it. Name the germ layer.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Neural tube does not close</h3><p>In week 4, the lower end of the neural tube does not close. Mark it. Draw the baby&#x27;s back. Name what is above it and still works. Name the vitamin that lowers the risk. List the loss of function.</p><p>Now do the same for these: Problem at each of these: upper end does not close, prosencephalon does not split, mesencephalon channel narrow, cerebellum does not form well.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 5 answers page.</p>
+<div class="ft"><span>BIO 004 Module 5 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 2 of 42</span></div>
 </section>
 <section class="sheet" id="c153" aria-labelledby="h153">
-<div class="run"><span>Module 5 · Brain dump sheet 3 of 42</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Brain</p><h2 class="t" id="h153">Competency&nbsp;153: Cerebral surface and lobes</h2>
-<p class="can"><b>You should be able to:</b> Identify the cerebral hemispheres, five lobes, gyri, sulci, and the named central, lateral, and parieto-occipital sulci along with the longitudinal and transverse fissures on a specimen.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw the left side of the brain. Label the four lobes, insula, central sulcus, lateral sulcus, parieto-occipital sulcus, precentral gyrus and postcentral gyrus. Add a top view with the longitudinal fissure. Name the job of each lobe.</p></div><div class="pr"><h3>B. Problem: Frontal lobe injured</h3><p>A person hits the front of the head in a crash. Both frontal lobes are bruised. Mark them. Name what still works. Describe the person a month later. List the loss of function.</p><p>Now do the same for these. Damage to each of these: left temporal lobe, right parietal lobe, occipital lobe, insula, precentral gyrus, postcentral gyrus.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 5 note sheet 3 of 42</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">153</div><p class="up">Comp</p></div><div><p class="topic up">Brain</p><h2 class="t" id="h153">Cerebral surface and lobes</h2>
+<p class="can"><b>You should be able to:</b> Identify the cerebral hemispheres, five lobes, gyri, sulci, and the named central, lateral, and parieto-occipital sulci along with the longitudinal and transverse fissures on a specimen.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw the left side of the brain. Label the four lobes, insula, central sulcus, lateral sulcus, parieto-occipital sulcus, precentral gyrus and postcentral gyrus. Add a top view with the longitudinal fissure. Name the job of each lobe.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Frontal lobe injured</h3><p>A person hits the front of the head in a crash. Both frontal lobes are bruised. Mark them. Name what still works. Describe the person a month later. List the loss of function.</p><p>Now do the same for these: Damage to each of these: left temporal lobe, right parietal lobe, occipital lobe, insula, precentral gyrus, postcentral gyrus.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p><p class="up">Also a lab skill</p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 5 answers page.</p>
+<div class="ft"><span>BIO 004 Module 5 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 3 of 42</span></div>
 </section>
 <section class="sheet" id="c154" aria-labelledby="h154">
-<div class="run"><span>Module 5 · Brain dump sheet 4 of 42</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Brain</p><h2 class="t" id="h154">Competency&nbsp;154: Functional cortical areas</h2>
-<p class="can"><b>You should be able to:</b> Map the motor, sensory, and association areas of the cortex to their gyri and lobes, including primary motor, primary somatosensory, primary visual, auditory, gustatory, and olfactory cortices, Broca and Wernicke areas, and the prefrontal cortex.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw the left side of the brain. Place and label the primary motor, primary somatosensory, Broca, Wernicke, prefrontal, auditory and visual areas. Add the taste and smell areas. Mark each one motor, sensory or association.</p></div><div class="pr"><h3>B. Problem: Broca area stroke</h3><p>A stroke damages Broca&#x27;s area. Mark it. Write one sentence the way the patient would say it. Name what the patient still understands. Name the nearby area that is often hurt too. List the loss of function.</p><p>Now do the same for these. Damage to each of these: Wernicke, primary motor (leg part), primary somatosensory, prefrontal, auditory on both sides, visual on both sides.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 5 note sheet 4 of 42</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">154</div><p class="up">Comp</p></div><div><p class="topic up">Brain</p><h2 class="t" id="h154">Functional cortical areas</h2>
+<p class="can"><b>You should be able to:</b> Map the motor, sensory, and association areas of the cortex to their gyri and lobes, including primary motor, primary somatosensory, primary visual, auditory, gustatory, and olfactory cortices, Broca and Wernicke areas, and the prefrontal cortex.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw the left side of the brain. Place and label the primary motor, primary somatosensory, Broca, Wernicke, prefrontal, auditory and visual areas. Add the taste and smell areas. Mark each one motor, sensory or association.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Broca area stroke</h3><p>A stroke damages Broca&#x27;s area. Mark it. Write one sentence the way the patient would say it. Name what the patient still understands. Name the nearby area that is often hurt too. List the loss of function.</p><p>Now do the same for these: Damage to each of these: Wernicke, primary motor (leg part), primary somatosensory, prefrontal, auditory on both sides, visual on both sides.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p><p class="up">Also a lab skill</p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 5 answers page.</p>
+<div class="ft"><span>BIO 004 Module 5 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 4 of 42</span></div>
 </section>
 <section class="sheet" id="c155" aria-labelledby="h155">
-<div class="run"><span>Module 5 · Brain dump sheet 5 of 42</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Brain</p><h2 class="t" id="h155">Competency&nbsp;155: Cerebral white matter tracts</h2>
-<p class="can"><b>You should be able to:</b> Compare association, commissural, and projection fibers by what each connects and identify the corpus callosum and internal capsule on a specimen.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw a front view of the brain cut across. Draw one association fiber, the corpus callosum and the internal capsule with projection fibers. Name what each kind connects. Label the thalamus and basal ganglia next to the internal capsule.</p></div><div class="pr"><h3>B. Problem: Small stroke in the internal capsule</h3><p>A tiny vessel blocks in the left internal capsule. Mark it. Draw the fibers that go through. Name why such a small stroke does so much. Shade the body. List the loss of function.</p><p>Now do the same for these. Damage to each kind: corpus callosum cut, association fibers between Wernicke and Broca, projection fibers from the eye, white matter all over.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 5 note sheet 5 of 42</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">155</div><p class="up">Comp</p></div><div><p class="topic up">Brain</p><h2 class="t" id="h155">Cerebral white matter tracts</h2>
+<p class="can"><b>You should be able to:</b> Compare association, commissural, and projection fibers by what each connects and identify the corpus callosum and internal capsule on a specimen.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw a front view of the brain cut across. Draw one association fiber, the corpus callosum and the internal capsule with projection fibers. Name what each kind connects. Label the thalamus and basal ganglia next to the internal capsule.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Small stroke in the internal capsule</h3><p>A tiny vessel blocks in the left internal capsule. Mark it. Draw the fibers that go through. Name why such a small stroke does so much. Shade the body. List the loss of function.</p><p>Now do the same for these: Damage to each kind: corpus callosum cut, association fibers between Wernicke and Broca, projection fibers from the eye, white matter all over.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p><p class="up">Also a lab skill</p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 5 answers page.</p>
+<div class="ft"><span>BIO 004 Module 5 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 5 of 42</span></div>
 </section>
 <section class="sheet" id="c156" aria-labelledby="h156">
-<div class="run"><span>Module 5 · Brain dump sheet 6 of 42</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Brain</p><h2 class="t" id="h156">Competency&nbsp;156: Basal ganglia</h2>
-<p class="can"><b>You should be able to:</b> Identify the caudate nucleus, putamen, and globus pallidus and locate the functionally grouped substantia nigra and subthalamic nucleus.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw a front view of the brain cut across. Label the caudate, putamen, globus pallidus, thalamus and internal capsule. Below, draw the midbrain and mark the subthalamic nucleus and substantia nigra. Name the job of the basal ganglia.</p></div><div class="pr"><h3>B. Problem: Dopamine cells die</h3><p>In Parkinson disease, the substantia nigra loses its cells. Mark it. Name the chemical and where it goes. Draw how the person stands and walks. List the loss of function.</p><p>Now do the same for these. Damage to each of these: caudate, putamen, globus pallidus, subthalamic nucleus.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 5 note sheet 6 of 42</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">156</div><p class="up">Comp</p></div><div><p class="topic up">Brain</p><h2 class="t" id="h156">Basal ganglia</h2>
+<p class="can"><b>You should be able to:</b> Identify the caudate nucleus, putamen, and globus pallidus and locate the functionally grouped substantia nigra and subthalamic nucleus.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw a front view of the brain cut across. Label the caudate, putamen, globus pallidus, thalamus and internal capsule. Below, draw the midbrain and mark the subthalamic nucleus and substantia nigra. Name the job of the basal ganglia.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Dopamine cells die</h3><p>In Parkinson disease, the substantia nigra loses its cells. Mark it. Name the chemical and where it goes. Draw how the person stands and walks. List the loss of function.</p><p>Now do the same for these: Damage to each of these: caudate, putamen, globus pallidus, subthalamic nucleus.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p><p class="up">Also a lab skill</p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 5 answers page.</p>
+<div class="ft"><span>BIO 004 Module 5 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 6 of 42</span></div>
 </section>
 <section class="sheet" id="c157" aria-labelledby="h157">
-<div class="run"><span>Module 5 · Brain dump sheet 7 of 42</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Brain</p><h2 class="t" id="h157">Competency&nbsp;157: Diencephalon</h2>
-<p class="can"><b>You should be able to:</b> Identify the thalamus with the massa intermedia, the hypothalamus, the epithalamus with the pineal gland, and the third ventricle they enclose.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw the brain cut down the middle. Label the thalamus, hypothalamus, epithalamus with the pineal gland, third ventricle, infundibulum and optic chiasm. Name the job of each part.</p></div><div class="pr"><h3>B. Problem: Thalamus stroke</h3><p>A small stroke hits the right thalamus. Mark it. Draw the signal from the left hand and show where it stops. Shade the body. Name what can come weeks later. List the loss of function.</p><p>Now do the same for these. A problem with each part: hypothalamus, pineal gland, infundibulum, optic chiasm, mammillary bodies, third ventricle.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 5 note sheet 7 of 42</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">157</div><p class="up">Comp</p></div><div><p class="topic up">Brain</p><h2 class="t" id="h157">Diencephalon</h2>
+<p class="can"><b>You should be able to:</b> Identify the thalamus with the massa intermedia, the hypothalamus, the epithalamus with the pineal gland, and the third ventricle they enclose.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw the brain cut down the middle. Label the thalamus, hypothalamus, epithalamus with the pineal gland, third ventricle, infundibulum and optic chiasm. Name the job of each part.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Thalamus stroke</h3><p>A small stroke hits the right thalamus. Mark it. Draw the signal from the left hand and show where it stops. Shade the body. Name what can come weeks later. List the loss of function.</p><p>Now do the same for these: Problem with each part: hypothalamus, pineal gland, infundibulum, optic chiasm, mammillary bodies, third ventricle.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p><p class="up">Also a lab skill</p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 5 answers page.</p>
+<div class="ft"><span>BIO 004 Module 5 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 7 of 42</span></div>
 </section>
 <section class="sheet" id="c158" aria-labelledby="h158">
-<div class="run"><span>Module 5 · Brain dump sheet 8 of 42</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Brain</p><h2 class="t" id="h158">Competency&nbsp;158: Cerebellum</h2>
-<p class="can"><b>You should be able to:</b> Identify the cerebellar hemispheres, vermis, folia, arbor vitae, deep nuclei, and the three cerebellar peduncles with their brainstem connections.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw the cerebellum from behind. Label the hemispheres, vermis and folia. Draw it cut down the middle. Label the cortex, arbor vitae, a deep nucleus and the three peduncles. Name what each peduncle joins.</p></div><div class="pr"><h3>B. Problem: Right hemisphere stroke</h3><p>A stroke hits the right hemisphere of the cerebellum. Mark it. Name which side of the body is affected and why. Draw the path of the finger as the person reaches for a cup. List the loss of function.</p><p>Now do the same for these. Damage to each part: vermis, floccular part, superior peduncle, middle peduncle, inferior peduncle, whole cerebellum by alcohol.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 5 note sheet 8 of 42</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">158</div><p class="up">Comp</p></div><div><p class="topic up">Brain</p><h2 class="t" id="h158">Cerebellum</h2>
+<p class="can"><b>You should be able to:</b> Identify the cerebellar hemispheres, vermis, folia, arbor vitae, deep nuclei, and the three cerebellar peduncles with their brainstem connections.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw the cerebellum from behind. Label the hemispheres, vermis and folia. Draw it cut down the middle. Label the cortex, arbor vitae, a deep nucleus and the three peduncles. Name what each peduncle joins.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Right hemisphere stroke</h3><p>A stroke hits the right hemisphere of the cerebellum. Mark it. Name which side of the body is affected and why. Draw the path of the finger as the person reaches for a cup. List the loss of function.</p><p>Now do the same for these: Damage to each part: vermis, floccular part, superior peduncle, middle peduncle, inferior peduncle, whole cerebellum by alcohol.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p><p class="up">Also a lab skill</p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 5 answers page.</p>
+<div class="ft"><span>BIO 004 Module 5 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 8 of 42</span></div>
 </section>
 <section class="sheet" id="c159" aria-labelledby="h159">
-<div class="run"><span>Module 5 · Brain dump sheet 9 of 42</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Brain</p><h2 class="t" id="h159">Competency&nbsp;159: Limbic system</h2>
-<p class="can"><b>You should be able to:</b> Locate the cingulate gyrus, amygdala, and hippocampus as the limbic structures ringing the diencephalon.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw the brain cut down the middle. Label the corpus callosum. Draw the cingulate gyrus, hippocampus, amygdala and hypothalamus. Name the job of each one.</p></div><div class="pr"><h3>B. Problem: Both hippocampi lost</h3><p>A patient loses the hippocampus on both sides. Mark them. Draw a timeline and shade the memories that stay and the ones that never form. Name what the patient can still learn. List the loss of function.</p><p>Now do the same for these. Damage to each of these: amygdala on both sides, amygdala too active, cingulate gyrus, hippocampus early in Alzheimer disease, abnormal firing in the temporal lobe.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 5 note sheet 9 of 42</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">159</div><p class="up">Comp</p></div><div><p class="topic up">Brain</p><h2 class="t" id="h159">Limbic system</h2>
+<p class="can"><b>You should be able to:</b> Locate the cingulate gyrus, amygdala, and hippocampus as the limbic structures ringing the diencephalon.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw the brain cut down the middle. Label the corpus callosum. Draw the cingulate gyrus, hippocampus, amygdala and hypothalamus. Name the job of each one.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Both hippocampi lost</h3><p>A patient loses the hippocampus on both sides. Mark them. Draw a timeline and shade the memories that stay and the ones that never form. Name what the patient can still learn. List the loss of function.</p><p>Now do the same for these: Damage to each of these: amygdala on both sides, amygdala too active, cingulate gyrus, hippocampus early in Alzheimer disease, abnormal firing in the temporal lobe.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p><p class="up">Also a lab skill</p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 5 answers page.</p>
+<div class="ft"><span>BIO 004 Module 5 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 9 of 42</span></div>
 </section>
 <section class="sheet" id="c160" aria-labelledby="h160">
-<div class="run"><span>Module 5 · Brain dump sheet 10 of 42</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Brain</p><h2 class="t" id="h160">Competency&nbsp;160: Cerebral arterial supply</h2>
-<p class="can"><b>You should be able to:</b> Trace the anterior and posterior circulations through the Circle of Willis and identify the anterior, middle, and posterior cerebral arteries, the communicating arteries, the internal carotid, vertebral, and basilar arteries, and the cerebellar branches.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw the circle of Willis. Label every artery in it, every artery that feeds it, and every artery that branches off it. Label the optic chiasm. Name the purpose of the circle. Name where it is.</p></div><div class="pr"><h3>B. Problem: Berry aneurysm</h3><p>Mark the most common location of a berry aneurysm. Now put one on the left middle cerebral artery and rupture it. Shade the part of the brain affected. List the loss of function.</p><p>Now do the same for these. The other vessels: internal carotid, anterior cerebral, anterior communicating, posterior communicating, posterior cerebral, basilar, vertebral, superior cerebellar, AICA, PICA, anterior spinal.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 5 note sheet 10 of 42</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">160</div><p class="up">Comp</p></div><div><p class="topic up">Brain</p><h2 class="t" id="h160">Cerebral arterial supply</h2>
+<p class="can"><b>You should be able to:</b> Trace the anterior and posterior circulations through the Circle of Willis and identify the anterior, middle, and posterior cerebral arteries, the communicating arteries, the internal carotid, vertebral, and basilar arteries, and the cerebellar branches.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw the circle of Willis. Label every artery in it, every artery that feeds it, and every artery that branches off it. Label the optic chiasm. Name the purpose of the circle. Name where it is.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Berry aneurysm</h3><p>Mark the most common location of a berry aneurysm. Now put one on the left middle cerebral artery and rupture it. Shade the part of the brain affected. List the loss of function.</p><p>Now do the same for the other vessels: Internal carotid, anterior cerebral, anterior communicating, posterior communicating, posterior cerebral, basilar, vertebral, superior cerebellar, AICA, PICA, anterior spinal.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p><p class="up">Also a lab skill</p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 5 answers page.</p>
+<div class="ft"><span>BIO 004 Module 5 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 10 of 42</span></div>
 </section>
 <section class="sheet" id="c161" aria-labelledby="h161">
-<div class="run"><span>Module 5 · Brain dump sheet 11 of 42</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Brainstem</p><h2 class="t" id="h161">Competency&nbsp;161: Brainstem regions</h2>
-<p class="can"><b>You should be able to:</b> Locate the midbrain, pons, and medulla oblongata in order and describe how the brainstem connects the higher brain to the spinal cord.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw the brainstem from the side with the cerebellum behind it. Label the midbrain, pons, medulla, basilar pons, pontomedullary junction and foramen magnum. Name the job of each region. Draw one tract going up and one going down.</p></div><div class="pr"><h3>B. Problem: Stroke in the front of the pons</h3><p>The basilar artery is blocked, and the front of the pons dies on both sides. Mark it. Draw which tracts are cut. Name what still works and why. List the loss of function.</p><p>Now do the same for these. Damage to each region: midbrain, one side of the pons, side of the medulla, whole medulla.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 5 note sheet 11 of 42</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">161</div><p class="up">Comp</p></div><div><p class="topic up">Brainstem</p><h2 class="t" id="h161">Brainstem regions</h2>
+<p class="can"><b>You should be able to:</b> Locate the midbrain, pons, and medulla oblongata in order and describe how the brainstem connects the higher brain to the spinal cord.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw the brainstem from the side with the cerebellum behind it. Label the midbrain, pons, medulla, basilar pons, pontomedullary junction and foramen magnum. Name the job of each region. Draw one tract going up and one going down.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Stroke in the front of the pons</h3><p>The basilar artery is blocked, and the front of the pons dies on both sides. Mark it. Draw which tracts are cut. Name what still works and why. List the loss of function.</p><p>Now do the same for these: Damage to each region: midbrain, one side of the pons, side of the medulla, whole medulla.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p><p class="up">Also a lab skill</p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 5 answers page.</p>
+<div class="ft"><span>BIO 004 Module 5 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 11 of 42</span></div>
 </section>
 <section class="sheet" id="c162" aria-labelledby="h162">
-<div class="run"><span>Module 5 · Brain dump sheet 12 of 42</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Brainstem</p><h2 class="t" id="h162">Competency&nbsp;162: Midbrain structures</h2>
-<p class="can"><b>You should be able to:</b> Identify the tectum with superior and inferior colliculi, the cerebral peduncles, the substantia nigra, and the cerebral aqueduct on a midbrain specimen.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw the midbrain from behind. Label the four colliculi. Draw it cut across. Label the tectum, cerebral aqueduct, periaqueductal gray, red nucleus, substantia nigra and cerebral peduncles. Name the job of each.</p></div><div class="pr"><h3>B. Problem: Aqueduct blocked</h3><p>A tumor squeezes the cerebral aqueduct. Mark it. Shade the ventricles that get large. Name the one that does not. List the loss of function.</p><p>Now do the same for these. Damage to each part: superior colliculi, inferior colliculi, substantia nigra, cerebral peduncle, red nucleus.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 5 note sheet 12 of 42</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">162</div><p class="up">Comp</p></div><div><p class="topic up">Brainstem</p><h2 class="t" id="h162">Midbrain structures</h2>
+<p class="can"><b>You should be able to:</b> Identify the tectum with superior and inferior colliculi, the cerebral peduncles, the substantia nigra, and the cerebral aqueduct on a midbrain specimen.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw the midbrain from behind. Label the four colliculi. Draw it cut across. Label the tectum, cerebral aqueduct, periaqueductal gray, red nucleus, substantia nigra and cerebral peduncles. Name the job of each.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Aqueduct blocked</h3><p>A tumor squeezes the cerebral aqueduct. Mark it. Shade the ventricles that get large. Name the one that does not. List the loss of function.</p><p>Now do the same for these: Damage to each part: superior colliculi, inferior colliculi, substantia nigra, cerebral peduncle, red nucleus.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p><p class="up">Also a lab skill</p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 5 answers page.</p>
+<div class="ft"><span>BIO 004 Module 5 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 12 of 42</span></div>
 </section>
 <section class="sheet" id="c163" aria-labelledby="h163">
-<div class="run"><span>Module 5 · Brain dump sheet 13 of 42</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Brainstem</p><h2 class="t" id="h163">Competency&nbsp;163: Pons structures</h2>
-<p class="can"><b>You should be able to:</b> Identify the pons, its pontine nuclei, the middle cerebellar peduncles, and the fourth ventricle behind it.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw the brainstem from the side. Label the basilar pons, pontine nuclei, middle cerebellar peduncle and fourth ventricle. Draw the path from the cortex to the cerebellum. Name the four cranial nerves and the job of each part.</p></div><div class="pr"><h3>B. Problem: Tumor beside the pons</h3><p>A slow tumor grows on CN VIII, where the pons meets the cerebellum. Mark it. Name the nerves it presses on in order. List the loss of function in the order it comes.</p><p>Now do the same for these. Damage to each part: basilar pons on one side, middle cerebellar peduncle, CN V nucleus, CN VI nucleus, CN VII nucleus, myelin in the center of the pons.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 5 note sheet 13 of 42</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">163</div><p class="up">Comp</p></div><div><p class="topic up">Brainstem</p><h2 class="t" id="h163">Pons structures</h2>
+<p class="can"><b>You should be able to:</b> Identify the pons, its pontine nuclei, the middle cerebellar peduncles, and the fourth ventricle behind it.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw the brainstem from the side. Label the basilar pons, pontine nuclei, middle cerebellar peduncle and fourth ventricle. Draw the path from the cortex to the cerebellum. Name the four cranial nerves and the job of each part.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Tumor beside the pons</h3><p>A slow tumor grows on CN VIII, where the pons meets the cerebellum. Mark it. Name the nerves it presses on in order. List the loss of function in the order it comes.</p><p>Now do the same for these: Damage to each part: basilar pons on one side, middle cerebellar peduncle, CN V nucleus, CN VI nucleus, CN VII nucleus, myelin in the center of the pons.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p><p class="up">Also a lab skill</p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 5 answers page.</p>
+<div class="ft"><span>BIO 004 Module 5 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 13 of 42</span></div>
 </section>
 <section class="sheet" id="c164" aria-labelledby="h164">
-<div class="run"><span>Module 5 · Brain dump sheet 14 of 42</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Brainstem</p><h2 class="t" id="h164">Competency&nbsp;164: Medulla oblongata structures</h2>
-<p class="can"><b>You should be able to:</b> Identify the pyramids, olives, and the decussation of the pyramids on the medulla and locate the vital cardiac, respiratory, and vasomotor centers.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw the brainstem from the front. Label the pyramids, decussation and olives. Inside the medulla, draw the cardiac, respiratory and vasomotor centers. Draw the motor fibers crossing. Name the job of each part.</p></div><div class="pr"><h3>B. Problem: Injury above and below the crossing</h3><p>Draw two injuries: one in the left pyramid above the decussation, one in the left side of the spinal cord in the neck. Mark both. Shade the side of the body that is weak for each. Explain with arrows.</p><p>Now do the same for these. Damage to each part: cardiac center, vasomotor center, respiratory center, olive, CN XII nucleus, vomiting center.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 5 note sheet 14 of 42</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">164</div><p class="up">Comp</p></div><div><p class="topic up">Brainstem</p><h2 class="t" id="h164">Medulla oblongata structures</h2>
+<p class="can"><b>You should be able to:</b> Identify the pyramids, olives, and the decussation of the pyramids on the medulla and locate the vital cardiac, respiratory, and vasomotor centers.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw the brainstem from the front. Label the pyramids, decussation and olives. Inside the medulla, draw the cardiac, respiratory and vasomotor centers. Draw the motor fibers crossing. Name the job of each part.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Injury above and below the crossing</h3><p>Draw two injuries: one in the left pyramid above the decussation, one in the left side of the spinal cord in the neck. Mark both. Shade the side of the body that is weak for each. Explain with arrows.</p><p>Now do the same for these: Damage to each part: cardiac center, vasomotor center, respiratory center, olive, CN XII nucleus, vomiting center.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p><p class="up">Also a lab skill</p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 5 answers page.</p>
+<div class="ft"><span>BIO 004 Module 5 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 14 of 42</span></div>
 </section>
 <section class="sheet" id="c165" aria-labelledby="h165">
-<div class="run"><span>Module 5 · Brain dump sheet 15 of 42</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Brainstem</p><h2 class="t" id="h165">Competency&nbsp;165: Cranial nerve nuclei distribution</h2>
-<p class="can"><b>You should be able to:</b> Match cranial nerve nuclei III through XII to the brainstem region that houses them.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw the brainstem from the front in three parts. Write each cranial nerve beside the part that holds its nuclei. Mark the pontomedullary junction. Write the nerves that have no nuclei in the brainstem.</p></div><div class="pr"><h3>B. Problem: Side of the medulla dies</h3><p>PICA is blocked on the left, and the left side of the medulla dies. Mark it. Name the nuclei that are lost. Draw the palate and uvula when the patient says ah. List the loss of function.</p><p>Now do the same for these. Nucleus lost for each of these: III, IV, VI, VII, X, XII.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 5 note sheet 15 of 42</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">165</div><p class="up">Comp</p></div><div><p class="topic up">Brainstem</p><h2 class="t" id="h165">Cranial nerve nuclei distribution</h2>
+<p class="can"><b>You should be able to:</b> Match cranial nerve nuclei III through XII to the brainstem region that houses them.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw the brainstem from the front in three parts. Write each cranial nerve beside the part that holds its nuclei. Mark the pontomedullary junction. Write the nerves that have no nuclei in the brainstem.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Side of the medulla dies</h3><p>PICA is blocked on the left, and the left side of the medulla dies. Mark it. Name the nuclei that are lost. Draw the palate and uvula when the patient says ah. List the loss of function.</p><p>Now do the same for these: Nucleus lost for each of these: III, IV, VI, VII, X, XII.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p><p class="up">Also a lab skill</p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 5 answers page.</p>
+<div class="ft"><span>BIO 004 Module 5 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 15 of 42</span></div>
 </section>
 <section class="sheet" id="c166" aria-labelledby="h166">
-<div class="run"><span>Module 5 · Brain dump sheet 16 of 42</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Brainstem</p><h2 class="t" id="h166">Competency&nbsp;166: Reticular formation</h2>
-<p class="can"><b>You should be able to:</b> Locate the reticular formation as a net of gray matter through the brainstem core and distinguish its ascending reticular activating system from its descending component.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw the brainstem cut open from the side. Draw the reticular formation as a net through all three regions. Draw arrows up to the cortex and down to the cord. Name the jobs of each.</p></div><div class="pr"><h3>B. Problem: Upper part destroyed</h3><p>A bleed destroys the reticular formation in the upper pons and midbrain. The cortex is not touched. Mark it. Draw which arrows stop. Name what the patient does when you shout. List the loss of function.</p><p>Now do the same for these. A problem in each of these: a concussion, sleeping pills, down pathway lost, caffeine, filter does not work well.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 5 note sheet 16 of 42</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">166</div><p class="up">Comp</p></div><div><p class="topic up">Brainstem</p><h2 class="t" id="h166">Reticular formation</h2>
+<p class="can"><b>You should be able to:</b> Locate the reticular formation as a net of gray matter through the brainstem core and distinguish its ascending reticular activating system from its descending component.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw the brainstem cut open from the side. Draw the reticular formation as a net through all three regions. Draw arrows up to the cortex and down to the cord. Name the jobs of each.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Upper part destroyed</h3><p>A bleed destroys the reticular formation in the upper pons and midbrain. The cortex is not touched. Mark it. Draw which arrows stop. Name what the patient does when you shout. List the loss of function.</p><p>Now do the same for these: Problem in each of these: a concussion, sleeping pills, down pathway lost, caffeine, filter does not work well.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 5 answers page.</p>
+<div class="ft"><span>BIO 004 Module 5 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 16 of 42</span></div>
 </section>
 <section class="sheet" id="c167" aria-labelledby="h167">
-<div class="run"><span>Module 5 · Brain dump sheet 17 of 42</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Meninges and CSF</p><h2 class="t" id="h167">Competency&nbsp;167: Cranial meninges and dural reflections</h2>
-<p class="can"><b>You should be able to:</b> Identify the dura, arachnoid, and pia mater and the dural reflections falx cerebri, falx cerebelli, and tentorium cerebelli, and trace dural venous sinus drainage from the superior sagittal sinus to the internal jugular vein.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw the skull cut down the middle with the brain removed. Label the falx cerebri, falx cerebelli and tentorium cerebelli. Draw the sinuses and number the way blood drains. In a corner, draw the three meninges and the spaces between them.</p></div><div class="pr"><h3>B. Problem: Subdural hematoma</h3><p>An older adult falls, and a bridging vein tears. Mark the vein. Shade where the blood collects. Name why signs can come days or weeks later. Draw the shape of the blood. List the loss of function.</p><p>Now do the same for these. Bleeding or a problem in each of these: epidural space, subarachnoid space, meninges infected, superior sagittal sinus clot, tentorium notch, tumor of the arachnoid.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 5 note sheet 17 of 42</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">167</div><p class="up">Comp</p></div><div><p class="topic up">Meninges, ventricles and blood-brain barrier</p><h2 class="t" id="h167">Cranial meninges and dural reflections</h2>
+<p class="can"><b>You should be able to:</b> Identify the dura, arachnoid, and pia mater and the dural reflections falx cerebri, falx cerebelli, and tentorium cerebelli, and trace dural venous sinus drainage from the superior sagittal sinus to the internal jugular vein.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw the skull cut down the middle with the brain removed. Label the falx cerebri, falx cerebelli and tentorium cerebelli. Draw the sinuses and number the way blood drains. In a corner, draw the three meninges and the spaces between them.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Subdural hematoma</h3><p>An older adult falls, and a bridging vein tears. Mark the vein. Shade where the blood collects. Name why signs can come days or weeks later. Draw the shape of the blood. List the loss of function.</p><p>Now do the same for these: Bleeding or a problem in each of these: epidural space, subarachnoid space, meninges infected, superior sagittal sinus clot, tentorium notch, tumor of the arachnoid.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p><p class="up">Also a lab skill</p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 5 answers page.</p>
+<div class="ft"><span>BIO 004 Module 5 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 17 of 42</span></div>
 </section>
 <section class="sheet" id="c168" aria-labelledby="h168">
-<div class="run"><span>Module 5 · Brain dump sheet 18 of 42</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Meninges and CSF</p><h2 class="t" id="h168">Competency&nbsp;168: Spinal meninges and meningeal spaces</h2>
-<p class="can"><b>You should be able to:</b> Identify the spinal meninges, the denticulate ligaments and filum terminale, and distinguish the epidural, subdural, and subarachnoid spaces by location and contents.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw a vertebra cut across with the cord inside. Label the epidural space, dura, arachnoid, subarachnoid space and pia from the outside in. Draw a denticulate ligament. Draw the filum terminale to the coccyx. Name what is in each space.</p></div><div class="pr"><h3>B. Problem: Epidural abscess</h3><p>Bacteria from the skin reach the spine. Pus fills the epidural space at T8. Mark it. Draw the cord. Shade the body below. Name why it is an emergency. List the loss of function.</p><p>Now do the same for these. A problem in each of these: medicine in the epidural space, medicine in the subarachnoid space, dura leaks, subarachnoid space infected, filum terminale too tight.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 5 note sheet 18 of 42</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">168</div><p class="up">Comp</p></div><div><p class="topic up">Meninges, ventricles and blood-brain barrier</p><h2 class="t" id="h168">Spinal meninges and meningeal spaces</h2>
+<p class="can"><b>You should be able to:</b> Identify the spinal meninges, the denticulate ligaments and filum terminale, and distinguish the epidural, subdural, and subarachnoid spaces by location and contents.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw a vertebra cut across with the cord inside. Label the epidural space, dura, arachnoid, subarachnoid space and pia from the outside in. Draw a denticulate ligament. Draw the filum terminale to the coccyx. Name what is in each space.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Epidural abscess</h3><p>Bacteria from the skin reach the spine. Pus fills the epidural space at T8. Mark it. Draw the cord. Shade the body below. Name why it is an emergency. List the loss of function.</p><p>Now do the same for these: Problem in each of these: medicine in the epidural space, medicine in the subarachnoid space, dura leaks, subarachnoid space infected, filum terminale too tight.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p><p class="up">Also a lab skill</p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 5 answers page.</p>
+<div class="ft"><span>BIO 004 Module 5 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 18 of 42</span></div>
 </section>
 <section class="sheet" id="c169" aria-labelledby="h169">
-<div class="run"><span>Module 5 · Brain dump sheet 19 of 42</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Meninges and CSF</p><h2 class="t" id="h169">Competency&nbsp;169: Cord termination and lumbar puncture</h2>
-<p class="can"><b>You should be able to:</b> Identify the conus medullaris, cauda equina, and lumbar cistern and list in order the layers a lumbar puncture needle crosses from skin to subarachnoid space.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw the lower spine from the side with the cord inside. Label the conus medullaris, cauda equina, filum terminale and lumbar cistern. Draw a needle between L3 and L4. Label every layer it goes through, in order.</p></div><div class="pr"><h3>B. Problem: Cauda equina squeezed</h3><p>A large disc at L4 to L5 pushes straight back into the canal. Mark it. Name the roots it squeezes. Shade the skin that goes numb. List the loss of function.</p><p>Now do the same for these. A problem at each of these: conus medullaris, one root pushed by a disc, needle placed at T12, needle with high skull pressure from a tumor, blood in the CSF.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 5 note sheet 19 of 42</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">169</div><p class="up">Comp</p></div><div><p class="topic up">Meninges, ventricles and blood-brain barrier</p><h2 class="t" id="h169">Cord termination and lumbar puncture</h2>
+<p class="can"><b>You should be able to:</b> Identify the conus medullaris, cauda equina, and lumbar cistern and list in order the layers a lumbar puncture needle crosses from skin to subarachnoid space.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw the lower spine from the side with the cord inside. Label the conus medullaris, cauda equina, filum terminale and lumbar cistern. Draw a needle between L3 and L4. Label every layer it goes through, in order.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Cauda equina squeezed</h3><p>A large disc at L4 to L5 pushes straight back into the canal. Mark it. Name the roots it squeezes. Shade the skin that goes numb. List the loss of function.</p><p>Now do the same for these: Problem at each of these: conus medullaris, one root pushed by a disc, needle placed at T12, needle with high skull pressure from a tumor, blood in the CSF.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p><p class="up">Also a lab skill</p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 5 answers page.</p>
+<div class="ft"><span>BIO 004 Module 5 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 19 of 42</span></div>
 </section>
 <section class="sheet" id="c170" aria-labelledby="h170">
-<div class="run"><span>Module 5 · Brain dump sheet 20 of 42</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Meninges and CSF</p><h2 class="t" id="h170">Competency&nbsp;170: Ventricular system</h2>
-<p class="can"><b>You should be able to:</b> Identify the lateral, third, and fourth ventricles and the central canal and describe how the interventricular foramina, cerebral aqueduct, and fourth ventricle apertures connect them.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw the side of the brain with the ventricles inside. Label the lateral ventricles, interventricular foramina, third ventricle, cerebral aqueduct, fourth ventricle, apertures and central canal. Name the part of the brain around each one. Name the lining.</p></div><div class="pr"><h3>B. Problem: Interventricular foramen blocked</h3><p>A cyst blocks the left interventricular foramen. Mark it. Shade the ventricle that swells. Name which ones stay normal. Draw what it does to the brain around it. List the loss of function.</p><p>Now do the same for these. A block at each of these: third ventricle, cerebral aqueduct, fourth ventricle apertures, arachnoid granulations. Also central canal gets large.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 5 note sheet 20 of 42</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">170</div><p class="up">Comp</p></div><div><p class="topic up">Meninges, ventricles and blood-brain barrier</p><h2 class="t" id="h170">Ventricular system</h2>
+<p class="can"><b>You should be able to:</b> Identify the lateral, third, and fourth ventricles and the central canal and describe how the interventricular foramina, cerebral aqueduct, and fourth ventricle apertures connect them.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw the side of the brain with the ventricles inside. Label the lateral ventricles, interventricular foramina, third ventricle, cerebral aqueduct, fourth ventricle, apertures and central canal. Name the part of the brain around each one. Name the lining.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Interventricular foramen blocked</h3><p>A cyst blocks the left interventricular foramen. Mark it. Shade the ventricle that swells. Name which ones stay normal. Draw what it does to the brain around it. List the loss of function.</p><p>Now do the same for these: Block at each of these: third ventricle, cerebral aqueduct, fourth ventricle apertures, arachnoid granulations. Also central canal gets large.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p><p class="up">Also a lab skill</p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 5 answers page.</p>
+<div class="ft"><span>BIO 004 Module 5 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 20 of 42</span></div>
 </section>
 <section class="sheet" id="c171" aria-labelledby="h171">
-<div class="run"><span>Module 5 · Brain dump sheet 21 of 42</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Meninges and CSF</p><h2 class="t" id="h171">Competency&nbsp;171: CSF production and circulation</h2>
-<p class="can"><b>You should be able to:</b> Trace CSF from production at the choroid plexus through the ventricles and subarachnoid space to reabsorption at the arachnoid granulations.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw the brain and upper cord cut down the middle. Draw the choroid plexus. Number the path of CSF from the lateral ventricles to the blood. Name the cells that make it. Name what CSF does.</p></div><div class="pr"><h3>B. Problem: CSF cannot get back into the blood</h3><p>Meningitis scars the arachnoid granulations. Mark them. Shade every space that fills. Draw the brain. Name why every ventricle gets large. List the loss of function.</p><p>Now do the same for these. A problem at each of these: choroid plexus tumor, aqueduct blocked, CSF leaks from the nose, too little CSF, CSF infected.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 5 note sheet 21 of 42</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">171</div><p class="up">Comp</p></div><div><p class="topic up">Meninges, ventricles and blood-brain barrier</p><h2 class="t" id="h171">CSF production and circulation</h2>
+<p class="can"><b>You should be able to:</b> Trace CSF from production at the choroid plexus through the ventricles and subarachnoid space to reabsorption at the arachnoid granulations.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw the brain and upper cord cut down the middle. Draw the choroid plexus. Number the path of CSF from the lateral ventricles to the blood. Name the cells that make it. Name what CSF does.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: CSF cannot get back into the blood</h3><p>Meningitis scars the arachnoid granulations. Mark them. Shade every space that fills. Draw the brain. Name why every ventricle gets large. List the loss of function.</p><p>Now do the same for these: Problem at each of these: choroid plexus tumor, aqueduct blocked, CSF leaks from the nose, too little CSF, CSF infected.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p><p class="up">Also a lab skill</p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 5 answers page.</p>
+<div class="ft"><span>BIO 004 Module 5 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 21 of 42</span></div>
 </section>
 <section class="sheet" id="c172" aria-labelledby="h172">
-<div class="run"><span>Module 5 · Brain dump sheet 22 of 42</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Meninges and CSF</p><h2 class="t" id="h172">Competency&nbsp;172: Blood-brain barrier structure</h2>
-<p class="can"><b>You should be able to:</b> Name the three structural components of the blood-brain barrier the tight-junctioned capillary endothelium, the basement membrane, and the astrocyte end-feet.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw a brain capillary cut across. Label the endothelial cells, tight junctions, basement membrane and astrocyte feet. Draw a neuron outside. Draw what gets through and what does not.</p></div><div class="pr"><h3>B. Problem: Tight junctions open</h3><p>A stroke damages the capillaries in one part of the brain. Mark the tight junctions. Draw what leaks out. Draw what happens to the brain inside the skull. List the loss of function.</p><p>Now do the same for these. A problem with each part: astrocyte feet, glucose carrier, barrier in meningitis, barrier around a tumor, areas with no barrier, newborn with high bilirubin.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 5 note sheet 22 of 42</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">172</div><p class="up">Comp</p></div><div><p class="topic up">Meninges, ventricles and blood-brain barrier</p><h2 class="t" id="h172">Blood-brain barrier structure</h2>
+<p class="can"><b>You should be able to:</b> Name the three structural components of the blood-brain barrier the tight-junctioned capillary endothelium, the basement membrane, and the astrocyte end-feet.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw a brain capillary cut across. Label the endothelial cells, tight junctions, basement membrane and astrocyte feet. Draw a neuron outside. Draw what gets through and what does not.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Tight junctions open</h3><p>A stroke damages the capillaries in one part of the brain. Mark the tight junctions. Draw what leaks out. Draw what happens to the brain inside the skull. List the loss of function.</p><p>Now do the same for these: Problem with each part: astrocyte feet, glucose carrier, barrier in meningitis, barrier around a tumor, areas with no barrier, newborn with high bilirubin.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p><p class="up">Also a lab skill</p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 5 answers page.</p>
+<div class="ft"><span>BIO 004 Module 5 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 22 of 42</span></div>
 </section>
 <section class="sheet" id="c173" aria-labelledby="h173">
-<div class="run"><span>Module 5 · Brain dump sheet 23 of 42</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Functional organization and nervous tissue</p><h2 class="t" id="h173">Competency&nbsp;173: Nervous system divisions</h2>
-<p class="can"><b>You should be able to:</b> Outline the organization of the nervous system into CNS and PNS and its somatic, autonomic, and enteric motor divisions.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw a tree. Start with the nervous system. Split it into the CNS and PNS. Split the PNS into sensory and motor. Split motor into somatic, autonomic and enteric. Split autonomic into sympathetic and parasympathetic. Name what each one controls.</p></div><div class="pr"><h3>B. Problem: PNS attacked, CNS spared</h3><p>In Guillain-Barre syndrome, the immune system attacks the myelin of the PNS. Mark the part of your tree. Name what still works. Draw a body and shade it in the order it gets weak. List the loss of function.</p><p>Now do the same for these. One division lost at a time: CNS on one side, sensory, somatic motor, sympathetic, parasympathetic, enteric.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 5 note sheet 23 of 42</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">173</div><p class="up">Comp</p></div><div><p class="topic up">Nervous tissue</p><h2 class="t" id="h173">Nervous system divisions</h2>
+<p class="can"><b>You should be able to:</b> Outline the organization of the nervous system into CNS and PNS and its somatic, autonomic, and enteric motor divisions.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw a tree. Start with the nervous system. Split it into the CNS and PNS. Split the PNS into sensory and motor. Split motor into somatic, autonomic and enteric. Split autonomic into sympathetic and parasympathetic. Name what each one controls.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: PNS attacked, CNS spared</h3><p>In Guillain-Barre syndrome, the immune system attacks the myelin of the PNS. Mark the part of your tree. Name what still works. Draw a body and shade it in the order it gets weak. List the loss of function.</p><p>Now do the same for these: One division lost at a time: CNS on one side, sensory, somatic motor, sympathetic, parasympathetic, enteric.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 5 answers page.</p>
+<div class="ft"><span>BIO 004 Module 5 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 23 of 42</span></div>
 </section>
 <section class="sheet" id="c174" aria-labelledby="h174">
-<div class="run"><span>Module 5 · Brain dump sheet 24 of 42</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Functional organization and nervous tissue</p><h2 class="t" id="h174">Competency&nbsp;174: Neuron structure</h2>
-<p class="can"><b>You should be able to:</b> Identify the cell body, dendrites, axon, axon hillock, Nissl bodies, and axon terminals of a neuron and state the direction a signal travels through them.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw a multipolar neuron. Label the cell body, nucleus, Nissl bodies, dendrites, axon hillock, axon, axon terminals and synaptic bulbs. Draw arrows for the signal. Name the job of each part.</p></div><div class="pr"><h3>B. Problem: Axon cut</h3><p>A cut on the wrist goes through the axons of the median nerve. Mark the cut on one neuron. Name where the cell body is. Draw what happens to the piece past the cut. Draw what the cell body does. List the loss of function.</p><p>Now do the same for these. A problem with each part: dendrites, cell body, axon hillock, axon transport, myelin, terminals.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 5 note sheet 24 of 42</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">174</div><p class="up">Comp</p></div><div><p class="topic up">Nervous tissue</p><h2 class="t" id="h174">Neuron structure</h2>
+<p class="can"><b>You should be able to:</b> Identify the cell body, dendrites, axon, axon hillock, Nissl bodies, and axon terminals of a neuron and state the direction a signal travels through them.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw a multipolar neuron. Label the cell body, nucleus, Nissl bodies, dendrites, axon hillock, axon, axon terminals and synaptic bulbs. Draw arrows for the signal. Name the job of each part.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Axon cut</h3><p>A cut on the wrist goes through the axons of the median nerve. Mark the cut on one neuron. Name where the cell body is. Draw what happens to the piece past the cut. Draw what the cell body does. List the loss of function.</p><p>Now do the same for these: Problem with each part: dendrites, cell body, axon hillock, axon transport, myelin, terminals.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p><p class="up">Also a lab skill</p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 5 answers page.</p>
+<div class="ft"><span>BIO 004 Module 5 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 24 of 42</span></div>
 </section>
 <section class="sheet" id="c175" aria-labelledby="h175">
-<div class="run"><span>Module 5 · Brain dump sheet 25 of 42</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Functional organization and nervous tissue</p><h2 class="t" id="h175">Competency&nbsp;175: Synapse structures</h2>
-<p class="can"><b>You should be able to:</b> Identify the components of a chemical synapse including synaptic end bulbs, synaptic vesicles, and synaptic cleft, and name the three synapse types by the site they contact.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw an axon terminal and the next cell. Label the synaptic bulb, vesicles, neurotransmitter, synaptic cleft and receptors. Number what happens. Draw the three places an axon can end on another neuron.</p></div><div class="pr"><h3>B. Problem: Botulism</h3><p>A person eats food with botulinum toxin. Vesicles cannot release acetylcholine. Mark the step. Draw the muscle. Name which muscles go first. List the loss of function.</p><p>Now do the same for these. A problem at each step: calcium cannot enter, receptors blocked, neurotransmitter not broken down, not taken back up, brakes not released.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 5 note sheet 25 of 42</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">175</div><p class="up">Comp</p></div><div><p class="topic up">Nervous tissue</p><h2 class="t" id="h175">Synapse structures</h2>
+<p class="can"><b>You should be able to:</b> Identify the components of a chemical synapse including synaptic end bulbs, synaptic vesicles, and synaptic cleft, and name the three synapse types by the site they contact.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw an axon terminal and the next cell. Label the synaptic bulb, vesicles, neurotransmitter, synaptic cleft and receptors. Number what happens. Draw the three places an axon can end on another neuron.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Botulism</h3><p>A person eats food with botulinum toxin. Vesicles cannot release acetylcholine. Mark the step. Draw the muscle. Name which muscles go first. List the loss of function.</p><p>Now do the same for these: Problem at each step: calcium cannot enter, receptors blocked, neurotransmitter not broken down, not taken back up, brakes not released.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p><p class="up">Also a lab skill</p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 5 answers page.</p>
+<div class="ft"><span>BIO 004 Module 5 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 25 of 42</span></div>
 </section>
 <section class="sheet" id="c176" aria-labelledby="h176">
-<div class="run"><span>Module 5 · Brain dump sheet 26 of 42</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Functional organization and nervous tissue</p><h2 class="t" id="h176">Competency&nbsp;176: Neuron classification</h2>
-<p class="can"><b>You should be able to:</b> Classify neurons structurally as multipolar, bipolar, or unipolar and functionally as sensory, motor, or interneuron with an example of each.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw a multipolar, bipolar and unipolar neuron. Label the dendrites, cell body and axon. Write how many processes leave the cell body. Name where each is found and whether it is sensory, motor or an interneuron. Add a Purkinje cell and a pyramidal cell.</p></div><div class="pr"><h3>B. Problem: Shingles</h3><p>The chickenpox virus has been asleep in a dorsal root ganglion at T6. It wakes up. Mark the neuron type. Draw the path of the virus to the skin. Shade the skin. List the loss of function.</p><p>Now do the same for these. Loss of each of these: lower motor neurons, interneurons in the cord, bipolar cells in the inner ear, bipolar cells for smell, Purkinje cells, pyramidal cells.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 5 note sheet 26 of 42</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">176</div><p class="up">Comp</p></div><div><p class="topic up">Nervous tissue</p><h2 class="t" id="h176">Neuron classification</h2>
+<p class="can"><b>You should be able to:</b> Classify neurons structurally as multipolar, bipolar, or unipolar and functionally as sensory, motor, or interneuron with an example of each.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw a multipolar, bipolar and unipolar neuron. Label the dendrites, cell body and axon. Write how many processes leave the cell body. Name where each is found and whether it is sensory, motor or an interneuron. Add a Purkinje cell and a pyramidal cell.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Shingles</h3><p>The chickenpox virus has been asleep in a dorsal root ganglion at T6. It wakes up. Mark the neuron type. Draw the path of the virus to the skin. Shade the skin. List the loss of function.</p><p>Now do the same for these: Loss of each of these: lower motor neurons, interneurons in the cord, bipolar cells in the inner ear, bipolar cells for smell, Purkinje cells, pyramidal cells.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p><p class="up">Also a lab skill</p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 5 answers page.</p>
+<div class="ft"><span>BIO 004 Module 5 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 26 of 42</span></div>
 </section>
 <section class="sheet" id="c177" aria-labelledby="h177">
-<div class="run"><span>Module 5 · Brain dump sheet 27 of 42</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Functional organization and nervous tissue</p><h2 class="t" id="h177">Competency&nbsp;177: Neuroglia identification</h2>
-<p class="can"><b>You should be able to:</b> Name the four CNS glia and two PNS glia and describe the support role each one performs.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw a piece of the CNS with a neuron, a capillary and the edge of a ventricle. Draw and label the four CNS glial cells. In a second box, draw the two PNS glial cells. Name the job of each.</p></div><div class="pr"><h3>B. Problem: Multiple sclerosis</h3><p>In multiple sclerosis, the immune system attacks one kind of glial cell. Mark it. Draw one axon before and after. Name why PNS nerves are spared. List the loss of function.</p><p>Now do the same for these. A problem with each cell: astrocyte, microglia, ependymal cell, Schwann cell, satellite cell.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 5 note sheet 27 of 42</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">177</div><p class="up">Comp</p></div><div><p class="topic up">Nervous tissue</p><h2 class="t" id="h177">Neuroglia identification</h2>
+<p class="can"><b>You should be able to:</b> Name the four CNS glia and two PNS glia and describe the support role each one performs.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw a piece of the CNS with a neuron, a capillary and the edge of a ventricle. Draw and label the four CNS glial cells. In a second box, draw the two PNS glial cells. Name the job of each.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Multiple sclerosis</h3><p>In multiple sclerosis, the immune system attacks one kind of glial cell. Mark it. Draw one axon before and after. Name why PNS nerves are spared. List the loss of function.</p><p>Now do the same for these: Problem with each cell: astrocyte, microglia, ependymal cell, Schwann cell, satellite cell.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p><p class="up">Also a lab skill</p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 5 answers page.</p>
+<div class="ft"><span>BIO 004 Module 5 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 27 of 42</span></div>
 </section>
 <section class="sheet" id="c178" aria-labelledby="h178">
-<div class="run"><span>Module 5 · Brain dump sheet 28 of 42</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Functional organization and nervous tissue</p><h2 class="t" id="h178">Competency&nbsp;178: Myelination and regeneration</h2>
-<p class="can"><b>You should be able to:</b> Describe the myelin sheath, nodes of Ranvier, and neurolemma and contrast PNS and CNS myelination by the glial cell involved and by regeneration potential.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw a PNS axon with Schwann cells. Label the myelin, nodes of Ranvier and neurolemma. Beside it, draw one oligodendrocyte wrapping several CNS axons. Cut both. Draw which one grows back and name why.</p></div><div class="pr"><h3>B. Problem: Same cut, two places</h3><p>One person cuts the ulnar nerve at the elbow. Another cuts the spinal cord at T10. Mark both. Draw each axon six months later. Name what comes back. List the loss of function that stays.</p><p>Now do the same for these. A problem with each part: nodes of Ranvier, myelin in the PNS, myelin in the CNS, neurolemma tube missing, cell body dies, axon crushed but tube whole.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 5 note sheet 28 of 42</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">178</div><p class="up">Comp</p></div><div><p class="topic up">Nervous tissue</p><h2 class="t" id="h178">Myelination and regeneration</h2>
+<p class="can"><b>You should be able to:</b> Describe the myelin sheath, nodes of Ranvier, and neurolemma and contrast PNS and CNS myelination by the glial cell involved and by regeneration potential.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw a PNS axon with Schwann cells. Label the myelin, nodes of Ranvier and neurolemma. Beside it, draw one oligodendrocyte wrapping several CNS axons. Cut both. Draw which one grows back and name why.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Same cut, two places</h3><p>One person cuts the ulnar nerve at the elbow. Another cuts the spinal cord at T10. Mark both. Draw each axon six months later. Name what comes back. List the loss of function that stays.</p><p>Now do the same for these: Problem with each part: nodes of Ranvier, myelin in the PNS, myelin in the CNS, neurolemma tube missing, cell body dies, axon crushed but tube whole.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p><p class="up">Also a lab skill</p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 5 answers page.</p>
+<div class="ft"><span>BIO 004 Module 5 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 28 of 42</span></div>
 </section>
 <section class="sheet" id="c179" aria-labelledby="h179">
-<div class="run"><span>Module 5 · Brain dump sheet 29 of 42</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Gross anatomy and neuronal integration</p><h2 class="t" id="h179">Competency&nbsp;179: CNS and PNS tissue terms</h2>
-<p class="can"><b>You should be able to:</b> Define nucleus, ganglion, tract, and nerve and state whether each names a cluster of cell bodies or a bundle of axons in the CNS or PNS.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw a grid. Put CNS and PNS across the top. Put cell bodies and axons down the side. Write nucleus, ganglion, tract and nerve in the right boxes. Draw each one. Give one example of each.</p></div><div class="pr"><h3>B. Problem: Same signal, four places</h3><p>A person cannot feel the right index finger. Draw the path from the finger to the brain. Mark four places it could be cut: nerve, ganglion, tract and nucleus. Name how each one looks different.</p><p>Now do the same for these. Damage to each of these: facial nerve, trigeminal ganglion, corticospinal tract, red nucleus, celiac ganglion.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 5 note sheet 29 of 42</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">179</div><p class="up">Comp</p></div><div><p class="topic up">Nervous tissue</p><h2 class="t" id="h179">CNS and PNS tissue terms</h2>
+<p class="can"><b>You should be able to:</b> Define nucleus, ganglion, tract, and nerve and state whether each names a cluster of cell bodies or a bundle of axons in the CNS or PNS.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw a grid. Put CNS and PNS across the top. Put cell bodies and axons down the side. Write nucleus, ganglion, tract and nerve in the right boxes. Draw each one. Give one example of each.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Same signal, four places</h3><p>A person cannot feel the right index finger. Draw the path from the finger to the brain. Mark four places it could be cut: nerve, ganglion, tract and nucleus. Name how each one looks different.</p><p>Now do the same for these: Damage to each of these: facial nerve, trigeminal ganglion, corticospinal tract, red nucleus, celiac ganglion.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 5 answers page.</p>
+<div class="ft"><span>BIO 004 Module 5 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 29 of 42</span></div>
 </section>
 <section class="sheet" id="c180" aria-labelledby="h180">
-<div class="run"><span>Module 5 · Brain dump sheet 30 of 42</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Gross anatomy and neuronal integration</p><h2 class="t" id="h180">Competency&nbsp;180: Gray and white matter</h2>
-<p class="can"><b>You should be able to:</b> Distinguish gray matter from white matter by composition and locate each in the brain and the spinal cord.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw the spinal cord cut across and a slice of the cerebrum. Shade the gray matter one way and the white matter another. Label the cortex, the horns and the central canal. Add the cerebellum. Name what each is made of.</p></div><div class="pr"><h3>B. Problem: Center of the cord damaged</h3><p>An older adult falls forward and the neck bends back hard. The center of the cervical cord is bruised. Mark it. Name gray or white. Shade the body. Name why the arms are worse than the legs. List the loss of function.</p><p>Now do the same for these. Damage to each of these: ventral horn, dorsal horn, white matter of the cord, cortex, white matter of the cerebrum, deep gray nuclei.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 5 note sheet 30 of 42</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">180</div><p class="up">Comp</p></div><div><p class="topic up">Nervous tissue</p><h2 class="t" id="h180">Gray and white matter</h2>
+<p class="can"><b>You should be able to:</b> Distinguish gray matter from white matter by composition and locate each in the brain and the spinal cord.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw the spinal cord cut across and a slice of the cerebrum. Shade the gray matter one way and the white matter another. Label the cortex, the horns and the central canal. Add the cerebellum. Name what each is made of.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Center of the cord damaged</h3><p>An older adult falls forward and the neck bends back hard. The center of the cervical cord is bruised. Mark it. Name gray or white. Shade the body. Name why the arms are worse than the legs. List the loss of function.</p><p>Now do the same for these: Damage to each of these: ventral horn, dorsal horn, white matter of the cord, cortex, white matter of the cerebrum, deep gray nuclei.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p><p class="up">Also a lab skill</p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 5 answers page.</p>
+<div class="ft"><span>BIO 004 Module 5 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 30 of 42</span></div>
 </section>
 <section class="sheet" id="c181" aria-labelledby="h181">
-<div class="run"><span>Module 5 · Brain dump sheet 31 of 42</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Gross anatomy and neuronal integration</p><h2 class="t" id="h181">Competency&nbsp;181: Reflex arc components</h2>
-<p class="can"><b>You should be able to:</b> Name the five components of a reflex arc in order from receptor to effector and trace a signal through them.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw a tendon being tapped at the knee, the spinal cord and the quadriceps. Draw and number the five parts of the reflex. Draw arrows for the signal. Name the cord level.</p></div><div class="pr"><h3>B. Problem: Knee reflex is gone</h3><p>You tap the right knee, and nothing happens. The left is normal. Draw an X on every part of the arc that could be the cause. Write how you would tell a sensory problem from a motor one. List the loss of function.</p><p>Now do the same for these. Reflex changes at each of these: biceps, triceps, ankle, upper cord cut, right after a cord injury, sensory nerves in diabetes.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 5 note sheet 31 of 42</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">181</div><p class="up">Comp</p></div><div><p class="topic up">Nervous tissue</p><h2 class="t" id="h181">Reflex arc components</h2>
+<p class="can"><b>You should be able to:</b> Name the five components of a reflex arc in order from receptor to effector and trace a signal through them.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw a tendon being tapped at the knee, the spinal cord and the quadriceps. Draw and number the five parts of the reflex. Draw arrows for the signal. Name the cord level.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Knee reflex is gone</h3><p>You tap the right knee, and nothing happens. The left is normal. Draw an X on every part of the arc that could be the cause. Write how you would tell a sensory problem from a motor one. List the loss of function.</p><p>Now do the same for these: Reflex changes at each of these: biceps, triceps, ankle, upper cord cut, right after a cord injury, sensory nerves in diabetes.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 5 answers page.</p>
+<div class="ft"><span>BIO 004 Module 5 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 31 of 42</span></div>
 </section>
 <section class="sheet" id="c182" aria-labelledby="h182">
-<div class="run"><span>Module 5 · Brain dump sheet 32 of 42</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Gross anatomy and neuronal integration</p><h2 class="t" id="h182">Competency&nbsp;182: Types of reflexes</h2>
-<p class="can"><b>You should be able to:</b> Compare somatic versus autonomic, monosynaptic versus polysynaptic, and innate versus learned reflexes and give an example of each.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw a table with somatic, autonomic, monosynaptic, polysynaptic, innate and learned. Write what each name is based on. Give one example of each. Draw the arc for one monosynaptic and one polysynaptic reflex.</p></div><div class="pr"><h3>B. Problem: Pupil does not react</h3><p>You shine a light in the right eye. Neither pupil gets small. You shine it in the left eye. Both get small. Draw the arc. Mark the part that is broken. List the loss of function.</p><p>Now do the same for these. Loss of each reflex: withdrawal, stretch, blink when the cornea is touched, gag, pupil on one side, bladder emptying, sucking in a newborn.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 5 note sheet 32 of 42</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">182</div><p class="up">Comp</p></div><div><p class="topic up">Nervous tissue</p><h2 class="t" id="h182">Types of reflexes</h2>
+<p class="can"><b>You should be able to:</b> Compare somatic versus autonomic, monosynaptic versus polysynaptic, and innate versus learned reflexes and give an example of each.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw a table with somatic, autonomic, monosynaptic, polysynaptic, innate and learned. Write what each name is based on. Give one example of each. Draw the arc for one monosynaptic and one polysynaptic reflex.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Pupil does not react</h3><p>You shine a light in the right eye. Neither pupil gets small. You shine it in the left eye. Both get small. Draw the arc. Mark the part that is broken. List the loss of function.</p><p>Now do the same for these: Loss of each reflex: withdrawal, stretch, blink when the cornea is touched, gag, pupil on one side, bladder emptying, sucking in a newborn.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 5 answers page.</p>
+<div class="ft"><span>BIO 004 Module 5 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 32 of 42</span></div>
 </section>
 <section class="sheet" id="c183" aria-labelledby="h183">
-<div class="run"><span>Module 5 · Brain dump sheet 33 of 42</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Gross anatomy and neuronal integration</p><h2 class="t" id="h183">Competency&nbsp;183: Neuronal pools and pathways</h2>
-<p class="can"><b>You should be able to:</b> Describe convergence and divergence circuits and distinguish ascending pathways, descending pathways, and decussation.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw a converging circuit and a diverging circuit. Give one example of each. Draw the brain and cord with one pathway going up and one going down. Show where each one crosses. Name each crossing.</p></div><div class="pr"><h3>B. Problem: Half of the cord cut</h3><p>A knife cuts the right half of the spinal cord at T10. Mark it. Draw the three pathways and where each one crosses. Shade the body for each loss. List the loss of function.</p><p>Now do the same for these. Damage to one pathway or circuit: corticospinal in the brain, corticospinal in the neck, fine touch pathway, pain pathway, diverging pain signals.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 5 note sheet 33 of 42</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">183</div><p class="up">Comp</p></div><div><p class="topic up">Nervous tissue</p><h2 class="t" id="h183">Neuronal pools and pathways</h2>
+<p class="can"><b>You should be able to:</b> Describe convergence and divergence circuits and distinguish ascending pathways, descending pathways, and decussation.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw a converging circuit and a diverging circuit. Give one example of each. Draw the brain and cord with one pathway going up and one going down. Show where each one crosses. Name each crossing.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Half of the cord cut</h3><p>A knife cuts the right half of the spinal cord at T10. Mark it. Draw the three pathways and where each one crosses. Shade the body for each loss. List the loss of function.</p><p>Now do the same for these: Damage to one pathway or circuit: corticospinal in the brain, corticospinal in the neck, fine touch pathway, pain pathway, diverging pain signals.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 5 answers page.</p>
+<div class="ft"><span>BIO 004 Module 5 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 33 of 42</span></div>
 </section>
 <section class="sheet" id="c184" aria-labelledby="h184">
-<div class="run"><span>Module 5 · Brain dump sheet 34 of 42</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Spinal cord</p><h2 class="t" id="h184">Competency&nbsp;184: Spinal cord external anatomy</h2>
-<p class="can"><b>You should be able to:</b> Identify the cervical and lumbar enlargements, conus medullaris, cauda equina, filum terminale, anterior median fissure, and posterior median sulcus.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw the whole cord from the back inside the vertebral column. Label the two enlargements, conus medullaris, cauda equina and filum terminale. Write the levels. Draw the cord cut across and label the two grooves.</p></div><div class="pr"><h3>B. Problem: Cord cut at T4</h3><p>A motorcycle crash cuts the cord at T4. Mark it. Shade the body below. Name which enlargement still works. Name what happens to the bladder. List the loss of function.</p><p>Now do the same for these. A cut or damage at each of these: above C3, C6, T10, lumbar enlargement, conus medullaris, cauda equina.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 5 note sheet 34 of 42</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">184</div><p class="up">Comp</p></div><div><p class="topic up">Spinal cord and spinal nerves</p><h2 class="t" id="h184">Spinal cord external anatomy</h2>
+<p class="can"><b>You should be able to:</b> Identify the cervical and lumbar enlargements, conus medullaris, cauda equina, filum terminale, anterior median fissure, and posterior median sulcus.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw the whole cord from the back inside the vertebral column. Label the two enlargements, conus medullaris, cauda equina and filum terminale. Write the levels. Draw the cord cut across and label the two grooves.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Cord cut at T4</h3><p>A motorcycle crash cuts the cord at T4. Mark it. Shade the body below. Name which enlargement still works. Name what happens to the bladder. List the loss of function.</p><p>Now do the same for these: Cut or damage at each of these: above C3, C6, T10, lumbar enlargement, conus medullaris, cauda equina.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p><p class="up">Also a lab skill</p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 5 answers page.</p>
+<div class="ft"><span>BIO 004 Module 5 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 34 of 42</span></div>
 </section>
 <section class="sheet" id="c185" aria-labelledby="h185">
-<div class="run"><span>Module 5 · Brain dump sheet 35 of 42</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Spinal cord</p><h2 class="t" id="h185">Competency&nbsp;185: Roots, rootlets, and root ganglion</h2>
-<p class="can"><b>You should be able to:</b> Identify the rootlets, posterior and anterior roots, posterior root ganglion, and intervertebral foramen and state which root carries sensory versus motor axons.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw the cord cut across with rootlets, both roots, the root ganglion and the spinal nerve. Label the intervertebral foramen. Mark each root sensory or motor. Draw arrows for the signals. Name where the cell bodies are.</p></div><div class="pr"><h3>B. Problem: Posterior root cut, then anterior root cut</h3><p>Draw the C6 level twice. Cut the posterior root in the first. Cut the anterior root in the second. Shade what is lost in each one. Name how you would tell them apart.</p><p>Now do the same for these. A problem at each of these: root squeezed by a disc, root ganglion infected, rootlets torn off the cord, foramen narrow, whole spinal nerve cut.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 5 note sheet 35 of 42</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">185</div><p class="up">Comp</p></div><div><p class="topic up">Spinal cord and spinal nerves</p><h2 class="t" id="h185">Roots, rootlets, and root ganglion</h2>
+<p class="can"><b>You should be able to:</b> Identify the rootlets, posterior and anterior roots, posterior root ganglion, and intervertebral foramen and state which root carries sensory versus motor axons.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw the cord cut across with rootlets, both roots, the root ganglion and the spinal nerve. Label the intervertebral foramen. Mark each root sensory or motor. Draw arrows for the signals. Name where the cell bodies are.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Posterior root cut, then anterior root cut</h3><p>Draw the C6 level twice. Cut the posterior root in the first. Cut the anterior root in the second. Shade what is lost in each one. Name how you would tell them apart.</p><p>Now do the same for these: Problem at each of these: root squeezed by a disc, root ganglion infected, rootlets torn off the cord, foramen narrow, whole spinal nerve cut.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p><p class="up">Also a lab skill</p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 5 answers page.</p>
+<div class="ft"><span>BIO 004 Module 5 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 35 of 42</span></div>
 </section>
 <section class="sheet" id="c187" aria-labelledby="h187">
-<div class="run"><span>Module 5 · Brain dump sheet 36 of 42</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Peripheral nervous system</p><h2 class="t" id="h187">Competency&nbsp;187: Nerve connective tissue wrappings</h2>
-<p class="can"><b>You should be able to:</b> Identify the axon, fascicle, endoneurium, perineurium, and epineurium of a peripheral nerve and state the level each layer wraps.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw a nerve cut across with several fascicles. Zoom in on one fascicle. Label the axons, endoneurium, perineurium and epineurium. Name what each one wraps. Name the tissue and the job of each.</p></div><div class="pr"><h3>B. Problem: Three injuries to one nerve</h3><p>Draw the radial nerve three times. In the first, squeeze it. In the second, crush the axons but leave the wrappings. In the third, cut it all. Name which one heals best and why. List the loss of function.</p><p>Now do the same for these. A problem with each part: endoneurium scarred, perineurium broken, epineurial vessels blocked, swelling in the carpal tunnel, tumor in a nerve.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 5 note sheet 36 of 42</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">187</div><p class="up">Comp</p></div><div><p class="topic up">Spinal cord and spinal nerves</p><h2 class="t" id="h187">Nerve connective tissue wrappings</h2>
+<p class="can"><b>You should be able to:</b> Identify the axon, fascicle, endoneurium, perineurium, and epineurium of a peripheral nerve and state the level each layer wraps.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw a nerve cut across with several fascicles. Zoom in on one fascicle. Label the axons, endoneurium, perineurium and epineurium. Name what each one wraps. Name the tissue and the job of each.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Three injuries to one nerve</h3><p>Draw the radial nerve three times. In the first, squeeze it. In the second, crush the axons but leave the wrappings. In the third, cut it all. Name which one heals best and why. List the loss of function.</p><p>Now do the same for these: Problem with each part: endoneurium scarred, perineurium broken, epineurial vessels blocked, swelling in the carpal tunnel, tumor in a nerve.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p><p class="up">Also a lab skill</p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 5 answers page.</p>
+<div class="ft"><span>BIO 004 Module 5 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 36 of 42</span></div>
 </section>
 <section class="sheet" id="c188" aria-labelledby="h188">
-<div class="run"><span>Module 5 · Brain dump sheet 37 of 42</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Peripheral nervous system</p><h2 class="t" id="h188">Competency&nbsp;188: Spinal nerves and rami</h2>
-<p class="can"><b>You should be able to:</b> State the count of the 31 spinal nerve pairs by region and identify the posterior ramus, anterior ramus, meningeal branch, and rami communicantes by the territory each supplies.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw the cord cut across with one spinal nerve. Label the posterior ramus, anterior ramus, meningeal branch and rami communicantes. Draw an arrow to what each one supplies. Write how many pairs are in each region.</p></div><div class="pr"><h3>B. Problem: Anterior ramus cut at T6</h3><p>Surgery on the chest cuts the anterior ramus of T6 on the right. Mark it. Name the nerve it becomes. Shade the skin. Name what the back can still feel and why. List the loss of function.</p><p>Now do the same for these. A problem with each of these: posterior ramus, anterior ramus of C5, meningeal branch, rami communicantes, whole spinal nerve at S1.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 5 note sheet 37 of 42</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">188</div><p class="up">Comp</p></div><div><p class="topic up">Spinal cord and spinal nerves</p><h2 class="t" id="h188">Spinal nerves and rami</h2>
+<p class="can"><b>You should be able to:</b> State the count of the 31 spinal nerve pairs by region and identify the posterior ramus, anterior ramus, meningeal branch, and rami communicantes by the territory each supplies.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw the cord cut across with one spinal nerve. Label the posterior ramus, anterior ramus, meningeal branch and rami communicantes. Draw an arrow to what each one supplies. Write how many pairs are in each region.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Anterior ramus cut at T6</h3><p>Surgery on the chest cuts the anterior ramus of T6 on the right. Mark it. Name the nerve it becomes. Shade the skin. Name what the back can still feel and why. List the loss of function.</p><p>Now do the same for these: Problem with each of these: posterior ramus, anterior ramus of C5, meningeal branch, rami communicantes, whole spinal nerve at S1.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p><p class="up">Also a lab skill</p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 5 answers page.</p>
+<div class="ft"><span>BIO 004 Module 5 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 37 of 42</span></div>
 </section>
 <section class="sheet" id="c189" aria-labelledby="h189">
-<div class="run"><span>Module 5 · Brain dump sheet 38 of 42</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Peripheral nervous system</p><h2 class="t" id="h189">Competency&nbsp;189: Sensory receptor classification</h2>
-<p class="can"><b>You should be able to:</b> Classify sensory receptors by stimulus, location, and structure and match named receptors such as tactile corpuscles, lamellar corpuscles, and muscle spindles to their location and stimulus.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw a block of skin with a hair and a muscle with its tendon under it. Draw and label the eight receptors in your notes where they belong. Name what each one detects. Mark each one exteroceptor or proprioceptor.</p></div><div class="pr"><h3>B. Problem: Diabetes damages the feet</h3><p>High blood sugar has damaged the longest sensory nerves for years. Mark the receptors that no longer send signals. Draw the foot. Draw what happens after the person steps on a tack. List the loss of function.</p><p>Now do the same for these. Loss of one receptor at a time: free nerve endings, tactile corpuscle, lamellar corpuscle, muscle spindle, tendon organ. Also receptors in the carotid artery.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 5 note sheet 38 of 42</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">189</div><p class="up">Comp</p></div><div><p class="topic up">Spinal cord and spinal nerves</p><h2 class="t" id="h189">Sensory receptor classification</h2>
+<p class="can"><b>You should be able to:</b> Classify sensory receptors by stimulus, location, and structure and match named receptors such as tactile corpuscles, lamellar corpuscles, and muscle spindles to their location and stimulus.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw a block of skin with a hair and a muscle with its tendon under it. Draw and label the eight receptors in your notes where they belong. Name what each one detects. Mark each one exteroceptor or proprioceptor.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Diabetes damages the feet</h3><p>High blood sugar has damaged the longest sensory nerves for years. Mark the receptors that no longer send signals. Draw the foot. Draw what happens after the person steps on a tack. List the loss of function.</p><p>Now do the same for these: Loss of one receptor at a time: free nerve endings, tactile corpuscle, lamellar corpuscle, muscle spindle, tendon organ. Also receptors in the carotid artery.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p><p class="up">Also a lab skill</p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 5 answers page.</p>
+<div class="ft"><span>BIO 004 Module 5 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 38 of 42</span></div>
 </section>
 <section class="sheet" id="c190" aria-labelledby="h190">
-<div class="run"><span>Module 5 · Brain dump sheet 39 of 42</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Cranial nerves</p><h2 class="t" id="h190">Competency&nbsp;190: Cranial nerves</h2>
-<p class="can"><b>You should be able to:</b> Name the twelve cranial nerves in order, classify each as sensory, motor, or mixed, and match each to its primary function and skull foramen.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw the brain and brainstem from below. Draw and label all twelve cranial nerves. Mark each one sensory, motor or both. Write the main job and the skull opening for each one.</p></div><div class="pr"><h3>B. Problem: Tumor at the jugular foramen</h3><p>A tumor fills the left jugular foramen. Mark it. Name the three nerves. Name one test for each nerve. Draw the palate and the shoulders. List the loss of function.</p><p>Now do the same for these. Loss of each nerve, one at a time: I, II, III, IV, V, VI, VII, VIII, IX, X, XI, XII.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 5 note sheet 39 of 42</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">190</div><p class="up">Comp</p></div><div><p class="topic up">Cranial nerves, plexuses and autonomic nerves</p><h2 class="t" id="h190">Cranial nerves</h2>
+<p class="can"><b>You should be able to:</b> Name the twelve cranial nerves in order, classify each as sensory, motor, or mixed, and match each to its primary function and skull foramen.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw the brain and brainstem from below. Draw and label all twelve cranial nerves. Mark each one sensory, motor or both. Write the main job and the skull opening for each one.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Tumor at the jugular foramen</h3><p>A tumor fills the left jugular foramen. Mark it. Name the three nerves. Name one test for each nerve. Draw the palate and the shoulders. List the loss of function.</p><p>Now do the same for these: Loss of each nerve, one at a time: I, II, III, IV, V, VI, VII, VIII, IX, X, XI, XII.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p><p class="up">Also a lab skill</p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 5 answers page.</p>
+<div class="ft"><span>BIO 004 Module 5 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 39 of 42</span></div>
 </section>
 <section class="sheet" id="c191" aria-labelledby="h191">
-<div class="run"><span>Module 5 · Brain dump sheet 40 of 42</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Nerve plexuses</p><h2 class="t" id="h191">Competency&nbsp;191: Nerve plexuses</h2>
-<p class="can"><b>You should be able to:</b> Name the cervical, brachial, lumbar, sacral, and coccygeal plexuses with the spinal nerves that form each and predict the body region affected if a given plexus is damaged.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw the cord with the spinal nerves on one side. Bracket and label the five plexuses. Write the roots of each. Name one main nerve and the area it serves. Draw the intercostal nerves and name why they are different.</p></div><div class="pr"><h3>B. Problem: Sacral plexus squeezed</h3><p>A tumor in the pelvis presses on the right sacral plexus. Mark it. Name the largest nerve that comes from it. Shade the skin. Name the muscles that get weak. List the loss of function.</p><p>Now do the same for these. Damage to each of these: cervical plexus, phrenic nerve, brachial plexus, lumbar plexus, pudendal nerve, one intercostal nerve.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 5 note sheet 40 of 42</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">191</div><p class="up">Comp</p></div><div><p class="topic up">Cranial nerves, plexuses and autonomic nerves</p><h2 class="t" id="h191">Nerve plexuses</h2>
+<p class="can"><b>You should be able to:</b> Name the cervical, brachial, lumbar, sacral, and coccygeal plexuses with the spinal nerves that form each and predict the body region affected if a given plexus is damaged.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw the cord with the spinal nerves on one side. Bracket and label the five plexuses. Write the roots of each. Name one main nerve and the area it serves. Draw the intercostal nerves and name why they are different.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Sacral plexus squeezed</h3><p>A tumor in the pelvis presses on the right sacral plexus. Mark it. Name the largest nerve that comes from it. Shade the skin. Name the muscles that get weak. List the loss of function.</p><p>Now do the same for these: Damage to each of these: cervical plexus, phrenic nerve, brachial plexus, lumbar plexus, pudendal nerve, one intercostal nerve.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p><p class="up">Also a lab skill</p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 5 answers page.</p>
+<div class="ft"><span>BIO 004 Module 5 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 40 of 42</span></div>
 </section>
 <section class="sheet" id="c192" aria-labelledby="h192">
-<div class="run"><span>Module 5 · Brain dump sheet 41 of 42</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Autonomic nervous system</p><h2 class="t" id="h192">Competency&nbsp;192: Autonomic two-neuron pathway</h2>
-<p class="can"><b>You should be able to:</b> Contrast the somatic and autonomic motor systems and trace the two-neuron pathway through a preganglionic neuron, autonomic ganglion, and postganglionic neuron to an effector.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw a somatic pathway and an autonomic pathway side by side. Label every cell body, axon and synapse. Mark which axons have myelin. Write the effector for each. Write the neurotransmitter at each synapse if it is in your notes.</p></div><div class="pr"><h3>B. Problem: Ganglion synapse blocked</h3><p>A drug blocks the synapse in every autonomic ganglion. Mark it on your drawing. Name what still works. Name what happens to the heart, pupils, gut and blood pressure. List the loss of function.</p><p>Now do the same for these. A problem at each part: preganglionic neuron, postganglionic neuron, acetylcholine receptors on the effectors blocked, beta receptors on the heart blocked, somatic neuron.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 5 note sheet 41 of 42</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">192</div><p class="up">Comp</p></div><div><p class="topic up">Cranial nerves, plexuses and autonomic nerves</p><h2 class="t" id="h192">Autonomic two-neuron pathway</h2>
+<p class="can"><b>You should be able to:</b> Contrast the somatic and autonomic motor systems and trace the two-neuron pathway through a preganglionic neuron, autonomic ganglion, and postganglionic neuron to an effector.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw a somatic pathway and an autonomic pathway side by side. Label every cell body, axon and synapse. Mark which axons have myelin. Write the effector for each. Write the neurotransmitter at each synapse if it is in your notes.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Ganglion synapse blocked</h3><p>A drug blocks the synapse in every autonomic ganglion. Mark it on your drawing. Name what still works. Name what happens to the heart, pupils, gut and blood pressure. List the loss of function.</p><p>Now do the same for these: Problem at each part: preganglionic neuron, postganglionic neuron, acetylcholine receptors on the effectors blocked, beta receptors on the heart blocked, somatic neuron.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 5 answers page.</p>
+<div class="ft"><span>BIO 004 Module 5 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 41 of 42</span></div>
 </section>
 <section class="sheet" id="c193" aria-labelledby="h193">
-<div class="run"><span>Module 5 · Brain dump sheet 42 of 42</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Autonomic nervous system</p><h2 class="t" id="h193">Competency&nbsp;193: Autonomic ganglia and divisions</h2>
-<p class="can"><b>You should be able to:</b> Compare the sympathetic and parasympathetic divisions by CNS origin and ganglion location and identify the sympathetic trunk, prevertebral ganglia, terminal ganglia, and autonomic and enteric plexuses.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw the brainstem and cord with the sympathetic trunk beside it. Bracket where each division leaves the CNS. Draw the three kinds of ganglia. Place the cardiac, celiac and hypogastric plexuses. Name what each division does to the heart, pupil, gut and bladder.</p></div><div class="pr"><h3>B. Problem: Horner syndrome</h3><p>A tumor at the top of the left lung squeezes the sympathetic trunk. Mark it. Draw the path from T1 to the eye. Draw both eyes in a dark room. List the loss of function.</p><p>Now do the same for these. Loss at each of these: vagus nerve, S2 to S4, celiac ganglion, hypogastric plexus, CN III parasympathetic fibers, whole sympathetic outflow.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 5 note sheet 42 of 42</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">193</div><p class="up">Comp</p></div><div><p class="topic up">Cranial nerves, plexuses and autonomic nerves</p><h2 class="t" id="h193">Autonomic ganglia and divisions</h2>
+<p class="can"><b>You should be able to:</b> Compare the sympathetic and parasympathetic divisions by CNS origin and ganglion location and identify the sympathetic trunk, prevertebral ganglia, terminal ganglia, and autonomic and enteric plexuses.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw the brainstem and cord with the sympathetic trunk beside it. Bracket where each division leaves the CNS. Draw the three kinds of ganglia. Place the cardiac, celiac and hypogastric plexuses. Name what each division does to the heart, pupil, gut and bladder.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Horner syndrome</h3><p>A tumor at the top of the left lung squeezes the sympathetic trunk. Mark it. Draw the path from T1 to the eye. Draw both eyes in a dark room. List the loss of function.</p><p>Now do the same for these: Loss at each of these: vagus nerve, S2 to S4, celiac ganglion, hypogastric plexus, CN III parasympathetic fibers, whole sympathetic outflow.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 5 answers page.</p>
+<div class="ft"><span>BIO 004 Module 5 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 42 of 42</span></div>
 </section>
 </main>
 <script>

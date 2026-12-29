@@ -1,8 +1,8 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>BIO 004 Module 4 Brain Dump Sheets · Spring 2027</title>
+<title>BIO 004 Module 4 Note Sheets: Normal and Problem Prompts</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Plus+Jakarta+Sans:wght@300;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <style>@font-face{font-family:'Plain Digits';src:url(fonts/plain-digits-400.ttf) format('truetype');font-weight:100 599;unicode-range:U+30-39;size-adjust:94%;font-display:block}
 @font-face{font-family:'Plain Digits';src:url(fonts/plain-digits-700.ttf) format('truetype');font-weight:600 900;unicode-range:U+30-39;size-adjust:94%;font-display:block}</style>
 <style>
@@ -24,285 +24,339 @@ h1{font-family:'Plus Jakarta Sans',sans-serif;font-weight:300;font-size:clamp(34
 .toc a{display:flex;gap:12px;padding:7px 0;min-height:24px;color:#1B1B1D;text-decoration:none}.toc a:hover{text-decoration:underline}
 .toc b{min-width:34px}
 .sheet{border-top:1px solid #8E8E93;margin-top:44px;padding-top:26px}
-.run{display:flex;justify-content:space-between;gap:20px;font-size:14px;color:#4A4A4F;margin:0 0 14px}
-.nd{display:none}
-.cols{display:grid;grid-template-columns:300px 1fr;gap:22px}
-.topic{font-size:14px;color:#6F2D23;font-weight:700;margin:0 0 4px}
-h2.t{font-size:23px;line-height:1.2;font-weight:600}
-.num{display:inline-block;border:1.5px solid #1B1B1D;border-radius:7px;padding:3px 10px;font-size:17px;font-weight:700;margin:0 0 10px}
-.can{margin:8px 0 14px}
-.pick{font-weight:700;margin:0 0 8px}
-.pr{border:1px solid #55555A;border-radius:8px;padding:12px 14px;margin:0 0 10px}
-.pr h3{font-size:16px;font-weight:700}.pr p{margin:6px 0 0}
-.box{border:1.5px solid #1B1B1D;border-radius:8px;min-height:380px;padding:10px 14px;display:flex;flex-direction:column;justify-content:space-between}
-.box p{margin:0;font-size:14px;color:#4A4A4F}.box p:first-child{font-weight:700;color:#1B1B1D}.box p+p{text-align:right}
-.passes{margin:12px 0 0;font-size:15px}.passes span{display:inline-block;margin-right:16px}.passes i{display:inline-block;width:52px;border-bottom:1.2px solid #1B1B1D}
-.ft{display:none}
+.up{font-weight:700;text-transform:uppercase;letter-spacing:.14em;font-size:13px;margin:0}
+.run{display:flex;justify-content:space-between;gap:20px;border-top:1px solid #1B1B1D;border-bottom:1px solid #1B1B1D;padding:5px 0 12px}
+.nd,.ft,.prt{display:none}
+.rule{border-left:1px solid #1B1B1D;padding:2px 0 2px 12px;margin:10px 0 16px;font-size:15px}
+.cols{display:grid;grid-template-columns:320px 1fr;gap:20px}
+.head{display:grid;grid-template-columns:52px 1fr;gap:16px}
+.num{border:1.5px solid #1B1B1D;border-radius:4px;height:50px;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:22px}
+.num+.up{font-size:11px;text-align:center;margin-top:5px}.topic{font-size:12px}
+h2.t{font-family:'Plain Digits','Plus Jakarta Sans',sans-serif;font-size:23px;line-height:1.25;font-weight:500;margin:4px 0 6px}
+.can{margin:0;font-size:16px}
+.pick{margin:18px 0 10px}
+.pr{border:1.5px solid #1B1B1D;border-radius:4px;padding:10px 14px 12px 50px;margin:0 0 10px;position:relative}
+.ck{width:15px;height:15px;border:1.5px solid #1B1B1D;border-radius:3px;position:absolute;left:12px;top:14px}
+.ab{position:absolute;left:33px;top:9px;font-size:16px;letter-spacing:0}
+.pr h3{font-family:'Plain Digits','Atkinson Hyperlegible',sans-serif;font-size:12.5px;line-height:1.5;letter-spacing:.11em;font-weight:700;text-transform:uppercase;padding-top:2px}
+.pr p{margin:4px 0 0;font-size:15px}.pr div p+p{margin-top:8px}
+.box{border:1.5px solid #1B1B1D;border-radius:4px;min-height:420px;display:flex;flex-direction:column;justify-content:space-between;align-items:flex-start}
+.box .up{background:#1B1B1D;color:#fff;padding:3px 14px;font-size:12px}.box .sp{margin:0;padding:0 12px 8px;font-size:14px;align-self:flex-end}
+.passes{border-top:1px dotted #1B1B1D;padding-top:10px;margin-top:14px}.passes .up{margin:0 0 10px;font-size:12.5px}.passes i{display:inline-block;width:70px;border-bottom:1px solid #1B1B1D;margin-left:10px}
+.chk{border-top:1px solid #1B1B1D;margin:12px 0 0;padding-top:8px;font-size:14px}
 @media(max-width:760px){.cols{grid-template-columns:1fr}.toc{columns:1}.box{min-height:300px}}
-@page{size:letter;margin:.5in .55in .45in}
+@page{size:letter;margin:.49in .5in .35in}
 @media print{
  body{font-size:9.6pt;line-height:1.38}main{max-width:none;padding:0}
  .skip,.pdf{display:none}
  .cover{height:9.9in;padding-top:.35in}h1{font-size:40pt}.topics{font-size:13pt}
  .eb,.topic{color:#1B1B1D}.toc{column-gap:.35in}.toc a{padding:3.1pt 0;gap:8pt;min-height:0}.toc.long a{padding:1.6pt 0}.cover h2{margin:18pt 0 5pt;font-size:12.5pt}
- .sheet{border:0;margin:0;padding:0;break-before:page;height:9.95in;display:flex;flex-direction:column}
- .run{font-size:8pt;border-bottom:1px solid #1B1B1D;padding-bottom:7pt;margin:0 0 9pt;color:#1B1B1D}
- .nd{display:block}.nd i{display:inline-block;width:1.25in;border-bottom:1px solid #1B1B1D;margin:0 10pt 0 5pt}
- .cols{flex:1;grid-template-columns:2.35in 1fr;gap:.17in;min-height:0}
- .topic{font-size:8pt}.num{font-size:12pt;margin:0 0 6pt}h2.t{font-size:14pt}
- .can{margin:5pt 0 9pt}.pick{margin:0 0 5pt}
- .pr{padding:6pt 8pt;margin:0 0 6pt}.pr h3{font-size:9.6pt}.pr p{margin:3pt 0 0}
- .box{min-height:0;padding:7pt 9pt}.box p{font-size:8pt}
- .passes{font-size:9pt;margin:8pt 0 0}
- .long .cols{grid-template-columns:2.6in 1fr}.long .cols>div:first-child{font-size:8.9pt;line-height:1.33}.long .pr h3{font-size:9pt}.long h2.t{font-size:13pt}
- .longer .cols{grid-template-columns:2.85in 1fr}.longer .cols>div:first-child{font-size:8.6pt;line-height:1.3}
- .ft{display:flex;justify-content:space-between;font-size:8pt;margin:7pt 0 0;color:#1B1B1D}
+ .cover{display:none}
+ .sheet{border:0;margin:0;padding:0;break-before:page;height:10.15in;display:flex;flex-direction:column}.cover+.sheet{break-before:auto}
+ .up{font-size:7.3pt;letter-spacing:.13em}.run .prt{display:block;font:inherit;letter-spacing:inherit}.run .prt+span{display:none}.nd{display:flex;gap:10pt}.nd i{display:inline-block;width:1.4in;border-bottom:1px solid #1B1B1D;margin-left:4pt}.nd span+span i{width:.92in}
+ .run{padding:.5pt 0 7.5pt}.rule{font-size:7.8pt;line-height:1.35;margin:4.5pt 0 7pt;padding:1.5pt 0 1.5pt 7pt}
+ .cols{flex:1;grid-template-columns:2.3in 1fr;gap:.14in;min-height:0}.side{display:flex;flex-direction:column}
+ .head{grid-template-columns:.37in 1fr;gap:.12in}.num{height:.36in;font-size:14pt;border-width:1.1px;border-radius:3px}.num+.up{font-size:6pt;margin-top:3pt}
+ .topic{font-size:6.3pt}h2.t{font-size:12.6pt;line-height:1.12;margin:3pt 0 4pt;text-wrap:wrap}.can{font-size:7.9pt;line-height:1.3}
+ .pick{font-size:6.8pt;margin:10pt 0 6pt}
+ .pr{border-width:1.1px;border-radius:3px;padding:4pt 6pt 5pt 22pt;margin:0 0 5pt}.ck{width:7.5pt;height:7.5pt;border-width:1px;border-radius:2px;left:5pt;top:6pt}.ab{left:14pt;top:4pt;font-size:8.4pt;line-height:1.35}
+ .pr h3{font-size:6.3pt;line-height:1.4;padding-top:1.4pt}.pr p{font-size:7.4pt;line-height:1.28;margin:2pt 0 0}.pr div p+p{margin-top:4pt}
+ .box{min-height:0;border-width:1.1px;border-radius:3px}.box .up{font-size:6.6pt;padding:2pt 7pt}.box .sp{font-size:6.9pt;padding:0 6pt 3pt}
+ .passes{margin-top:auto;padding-top:6pt}.passes .up{font-size:7pt;margin:0 0 7pt}.passes .up:last-child{margin-bottom:0}.passes i{width:.45in;margin-left:6pt}
+ .chk{font-size:7.4pt;margin:6pt 0 0;padding-top:4pt}
+ .ft{display:flex;justify-content:space-between;font:8pt 'Plain Digits','Plus Jakarta Sans',sans-serif;margin:15pt 0 0}
 }
 </style></head><body>
 <a class="skip" href="#c128">Skip to the first sheet</a>
 <main>
 <section class="cover" aria-labelledby="top">
 <p class="eb">BIO 004 · Human Anatomy · Spring 2027</p>
-<h1 id="top">Module 4 Brain Dump Sheets</h1>
+<h1 id="top">Module 4 Note Sheets</h1>
 <p class="topics">Endocrine · Urinary · Reproductive</p>
 <p class="sub">Midterm Exam IV, Mon May 3. One sheet per competency, 23 sheets. Dr. Sharilyn Rennie</p>
 <a class="pdf" href="BIO004-Unit4-Note-Sheet-Packet.pdf" target="_blank" rel="noopener">Print these sheets (PDF)</a>
 <h2>How to use them</h2>
-<ol class="how"><li>Draw A, the normal anatomy, in the box from your notes. Use one color.</li>
+<ol class="how"><li>Before the video, draw A, the normal anatomy, from your notes. Use one color.</li>
 <li>Draw B, the problem. Show what changed and what function is lost.</li>
-<li>After the video, add and fix things in a second color, in the same box.</li><li>Check your drawings against your notes.</li></ol>
+<li>After the video, add and fix things in a second color, in the same box.</li><li>Check your drawings on the Module 4 answers page.</li></ol>
 <p class="sub">Draw, do not write sentences. Words go inside the drawing as labels, or in little boxes joined by arrows. Your own paper or a tablet works too.</p>
 <h2>What is inside</h2><ul class="toc"><li><a href="#c128"><b>128</b> Major endocrine glands and locations</a></li><li><a href="#c129"><b>129</b> Pituitary gross anatomy and lobes</a></li><li><a href="#c130"><b>130</b> Thyroid and parathyroid anatomy</a></li><li><a href="#c131"><b>131</b> Adrenal gland zones</a></li><li><a href="#c132"><b>132</b> Pancreas, gonads, and organs with endocrine tissue</a></li><li><a href="#c133"><b>133</b> Kidney gross anatomy and layers</a></li><li><a href="#c134"><b>134</b> Internal kidney regions</a></li><li><a href="#c135"><b>135</b> Nephron structure</a></li><li><a href="#c136"><b>136</b> Cortical vs juxtamedullary nephrons</a></li><li><a href="#c137"><b>137</b> JGA and filtration membrane</a></li><li><a href="#c138"><b>138</b> Kidney blood supply pathway</a></li><li><a href="#c139"><b>139</b> Ureters, bladder, urethra and urine path</a></li><li><a href="#c140"><b>140</b> Clinical anatomy of urinary disorders</a></li><li><a href="#c141"><b>141</b> Scrotum and testis structure</a></li><li><a href="#c142"><b>142</b> Sperm duct system and pathway</a></li><li><a href="#c143"><b>143</b> Sperm cell structure</a></li><li><a href="#c144"><b>144</b> Accessory glands and penis</a></li><li><a href="#c145"><b>145</b> Clinical anatomy of male disorders</a></li><li><a href="#c146"><b>146</b> Ovary structure and follicle stages</a></li><li><a href="#c147"><b>147</b> Uterine tubes and ovum pathway</a></li><li><a href="#c148"><b>148</b> Uterus regions, ligaments, and wall</a></li><li><a href="#c149"><b>149</b> Vagina and external genitalia</a></li><li><a href="#c150"><b>150</b> Mammary gland structure</a></li></ul>
 </section>
 <section class="sheet" id="c128" aria-labelledby="h128">
-<div class="run"><span>Module 4 · Brain dump sheet 1 of 23</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Endocrine</p><h2 class="t" id="h128">Competency&nbsp;128: Major endocrine glands and locations</h2>
-<p class="can"><b>You should be able to:</b> Name the major endocrine glands and locate each one in the body from the hypothalamus to the gonads.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw a body outline. Place every endocrine gland in your notes. Label each one. Name one main hormone for each. Name what makes a gland endocrine.</p></div><div class="pr"><h3>B. Problem: Pituitary gland destroyed</h3><p>A tumor destroys the whole anterior pituitary. Mark it. Draw an arrow to each gland that loses its signal. Cross out the hormones that drop. List the loss of function for each one.</p><p>Now do the same for these. One gland lost at a time: pineal, thyroid, parathyroids, adrenal glands, pancreatic islets, ovaries, testes.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><h1 class="prt">BIO 004 · Module 4 note sheet 1 of 23</h1><span>BIO 004 · Module 4 note sheet 1 of 23</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">128</div><p class="up">Comp</p></div><div><p class="topic up">Endocrine system</p><h2 class="t" id="h128">Major endocrine glands and locations</h2>
+<p class="can"><b>You should be able to:</b> Name the major endocrine glands and locate each one in the body from the hypothalamus to the gonads.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw a body outline. Place every endocrine gland in your notes. Label each one. Name one main hormone for each. Name what makes a gland endocrine.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Pituitary gland destroyed</h3><p>A tumor destroys the whole anterior pituitary. Mark it. Draw an arrow to each gland that loses its signal. Cross out the hormones that drop. List the loss of function for each one.</p><p>Now do the same for these: One gland lost at a time: pineal, thyroid, parathyroids, adrenal glands, pancreatic islets, ovaries, testes.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 4 answers page.</p>
+<div class="ft"><span>BIO 004 Module 4 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 1 of 23</span></div>
 </section>
 <section class="sheet" id="c129" aria-labelledby="h129">
-<div class="run"><span>Module 4 · Brain dump sheet 2 of 23</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Endocrine</p><h2 class="t" id="h129">Competency&nbsp;129: Pituitary gross anatomy and lobes</h2>
-<p class="can"><b>You should be able to:</b> Describe the pituitary in the sella turcica, its infundibulum link to the hypothalamus, and compare the anterior and posterior lobes by tissue type.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw the hypothalamus and pituitary cut down the middle. Label the sella turcica, infundibulum, anterior lobe and posterior lobe. Draw how the hypothalamus connects to each lobe. Name the tissue of each and the hormones it releases.</p></div><div class="pr"><h3>B. Problem: Posterior lobe damaged</h3><p>A head injury damages the infundibulum and posterior lobe. Mark it. Name the two hormones that drop. Draw what happens in the kidney. List the loss of function.</p><p>Now do the same for these. Too much or too little of each: growth hormone too high in an adult, ACTH too high, prolactin too high, TSH lost, blood supply lost after birth. Also tumor pushing up on the optic chiasm.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 4 note sheet 2 of 23</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">129</div><p class="up">Comp</p></div><div><p class="topic up">Endocrine system</p><h2 class="t" id="h129">Pituitary gross anatomy and lobes</h2>
+<p class="can"><b>You should be able to:</b> Describe the pituitary in the sella turcica, its infundibulum link to the hypothalamus, and compare the anterior and posterior lobes by tissue type.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw the hypothalamus and pituitary cut down the middle. Label the sella turcica, infundibulum, anterior lobe and posterior lobe. Draw how the hypothalamus connects to each lobe. Name the tissue of each and the hormones it releases.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Posterior lobe damaged</h3><p>A head injury damages the infundibulum and posterior lobe. Mark it. Name the two hormones that drop. Draw what happens in the kidney. List the loss of function.</p><p>Now do the same for these: Too much or too little of each: growth hormone too high in an adult, ACTH too high, prolactin too high, TSH lost, blood supply lost after birth. Also tumor pushing up on the optic chiasm.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p><p class="up">Also a lab skill</p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 4 answers page.</p>
+<div class="ft"><span>BIO 004 Module 4 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 2 of 23</span></div>
 </section>
 <section class="sheet" id="c130" aria-labelledby="h130">
-<div class="run"><span>Module 4 · Brain dump sheet 3 of 23</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Endocrine</p><h2 class="t" id="h130">Competency&nbsp;130: Thyroid and parathyroid anatomy</h2>
-<p class="can"><b>You should be able to:</b> Identify the thyroid lobes, isthmus, follicles, colloid, follicular and parafollicular cells, and the parathyroid chief and oxyphil cells.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw the neck from the front with the thyroid in place. Label the lobes and isthmus. Draw the back view with the four parathyroids. Zoom in on one follicle. Label the follicular cells, colloid and parafollicular cells. Name what each cell makes.</p></div><div class="pr"><h3>B. Problem: Parathyroids removed by accident</h3><p>A surgeon removes the thyroid, and all four parathyroids come out with it. Mark them. Name the cell and the hormone. Name what happens to blood calcium. Draw the hand. List the loss of function.</p><p>Now do the same for these. A problem with each of these: follicular cells too active, follicular cells attacked, no iodine, parafollicular cells lost, parathyroid tumor, large thyroid pressing back.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 4 note sheet 3 of 23</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">130</div><p class="up">Comp</p></div><div><p class="topic up">Endocrine system</p><h2 class="t" id="h130">Thyroid and parathyroid anatomy</h2>
+<p class="can"><b>You should be able to:</b> Identify the thyroid lobes, isthmus, follicles, colloid, follicular and parafollicular cells, and the parathyroid chief and oxyphil cells.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw the neck from the front with the thyroid in place. Label the lobes and isthmus. Draw the back view with the four parathyroids. Zoom in on one follicle. Label the follicular cells, colloid and parafollicular cells. Name what each cell makes.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Parathyroids removed by accident</h3><p>A surgeon removes the thyroid, and all four parathyroids come out with it. Mark them. Name the cell and the hormone. Name what happens to blood calcium. Draw the hand. List the loss of function.</p><p>Now do the same for these: Problem with each of these: follicular cells too active, follicular cells attacked, no iodine, parafollicular cells lost, parathyroid tumor, large thyroid pressing back.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p><p class="up">Also a lab skill</p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 4 answers page.</p>
+<div class="ft"><span>BIO 004 Module 4 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 3 of 23</span></div>
 </section>
 <section class="sheet" id="c131" aria-labelledby="h131">
-<div class="run"><span>Module 4 · Brain dump sheet 4 of 23</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Endocrine</p><h2 class="t" id="h131">Competency&nbsp;131: Adrenal gland zones</h2>
-<p class="can"><b>You should be able to:</b> Identify the adrenal cortex zones in order and the adrenal medulla with its chromaffin cells.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw an adrenal gland on top of a kidney. Cut it in half. Label the capsule, the three zones of the cortex in order and the medulla. Name the hormone of each. Draw what the cells look like in each zone.</p></div><div class="pr"><h3>B. Problem: Cortex destroyed</h3><p>In Addison disease, the immune system destroys the cortex of both glands. Mark the zones. Name the hormones that drop. Name what happens to salt, sugar and blood pressure. List the loss of function.</p><p>Now do the same for these. A problem in each zone: glomerulosa too active, fasciculata too active, reticularis too active, medulla tumor, one gland removed.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 4 note sheet 4 of 23</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">131</div><p class="up">Comp</p></div><div><p class="topic up">Endocrine system</p><h2 class="t" id="h131">Adrenal gland zones</h2>
+<p class="can"><b>You should be able to:</b> Identify the adrenal cortex zones in order and the adrenal medulla with its chromaffin cells.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw an adrenal gland on top of a kidney. Cut it in half. Label the capsule, the three zones of the cortex in order and the medulla. Name the hormone of each. Draw what the cells look like in each zone.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Cortex destroyed</h3><p>In Addison disease, the immune system destroys the cortex of both glands. Mark the zones. Name the hormones that drop. Name what happens to salt, sugar and blood pressure. List the loss of function.</p><p>Now do the same for these: Problem in each zone: glomerulosa too active, fasciculata too active, reticularis too active, medulla tumor, one gland removed.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p><p class="up">Also a lab skill</p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 4 answers page.</p>
+<div class="ft"><span>BIO 004 Module 4 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 4 of 23</span></div>
 </section>
 <section class="sheet" id="c132" aria-labelledby="h132">
-<div class="run"><span>Module 4 · Brain dump sheet 5 of 23</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Endocrine</p><h2 class="t" id="h132">Competency&nbsp;132: Pancreas, gonads, and organs with endocrine tissue</h2>
-<p class="can"><b>You should be able to:</b> Locate the pancreatic islets and gonads and name other organs such as the heart, kidneys, and skin that contain endocrine tissue.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw a body outline. Place the pancreatic islets and the gonads. Then place the heart, kidneys, skin, fat, stomach, small intestine and thymus. Name one hormone from each and what it does.</p></div><div class="pr"><h3>B. Problem: Kidneys fail</h3><p>Both kidneys fail. The patient&#x27;s blood is cleaned by a machine, but the hormones are still missing. Mark the kidneys. Name each hormone lost. Draw what happens in the marrow and bone. List the loss of function.</p><p>Now do the same for these. Hormone lost or changed in each of these: beta cells, alpha cells, ovaries, testes, heart stretched, skin without sun, fat without leptin, stomach gastrin too high.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 4 note sheet 5 of 23</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">132</div><p class="up">Comp</p></div><div><p class="topic up">Endocrine system</p><h2 class="t" id="h132">Pancreas, gonads, and organs with endocrine tissue</h2>
+<p class="can"><b>You should be able to:</b> Locate the pancreatic islets and gonads and name other organs such as the heart, kidneys, and skin that contain endocrine tissue.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw a body outline. Place the pancreatic islets and the gonads. Then place the heart, kidneys, skin, fat, stomach, small intestine and thymus. Name one hormone from each and what it does.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Kidneys fail</h3><p>Both kidneys fail. The patient&#x27;s blood is cleaned by a machine, but the hormones are still missing. Mark the kidneys. Name each hormone lost. Draw what happens in the marrow and bone. List the loss of function.</p><p>Now do the same for these: Hormone lost or changed in each of these: beta cells, alpha cells, ovaries, testes, heart stretched, skin without sun, fat without leptin, stomach gastrin too high.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 4 answers page.</p>
+<div class="ft"><span>BIO 004 Module 4 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 5 of 23</span></div>
 </section>
 <section class="sheet" id="c133" aria-labelledby="h133">
-<div class="run"><span>Module 4 · Brain dump sheet 6 of 23</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Urinary</p><h2 class="t" id="h133">Competency&nbsp;133: Kidney gross anatomy and layers</h2>
-<p class="can"><b>You should be able to:</b> Describe the location and tissue layers of the kidney and identify the hilum, capsule, adipose capsule, and renal fascia.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw the back wall of the abdomen from T12 to L3 with both kidneys. Label the hilum and everything that goes through it. Label the three layers around the kidney from the inside out. Name the job of each layer. Name why the right kidney sits lower.</p></div><div class="pr"><h3>B. Problem: Kidney drops</h3><p>A person loses a large amount of weight very fast, and the right kidney drops. Mark the layer that got thin. Draw the kidney lying down and standing up. Draw the ureter. List the loss of function.</p><p>Now do the same for these. A problem with each part: renal capsule, renal artery, renal vein, ureter at the hilum, infection in the adipose capsule, one kidney removed.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 4 note sheet 6 of 23</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">133</div><p class="up">Comp</p></div><div><p class="topic up">Urinary system</p><h2 class="t" id="h133">Kidney gross anatomy and layers</h2>
+<p class="can"><b>You should be able to:</b> Describe the location and tissue layers of the kidney and identify the hilum, capsule, adipose capsule, and renal fascia.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw the back wall of the abdomen from T12 to L3 with both kidneys. Label the hilum and everything that goes through it. Label the three layers around the kidney from the inside out. Name the job of each layer. Name why the right kidney sits lower.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Kidney drops</h3><p>A person loses a large amount of weight very fast, and the right kidney drops. Mark the layer that got thin. Draw the kidney lying down and standing up. Draw the ureter. List the loss of function.</p><p>Now do the same for these: Problem with each part: renal capsule, renal artery, renal vein, ureter at the hilum, infection in the adipose capsule, one kidney removed.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p><p class="up">Also a lab skill</p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 4 answers page.</p>
+<div class="ft"><span>BIO 004 Module 4 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 6 of 23</span></div>
 </section>
 <section class="sheet" id="c134" aria-labelledby="h134">
-<div class="run"><span>Module 4 · Brain dump sheet 7 of 23</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Urinary</p><h2 class="t" id="h134">Competency&nbsp;134: Internal kidney regions</h2>
-<p class="can"><b>You should be able to:</b> Identify the cortex, medulla, renal columns, pyramids, papillae, parenchyma, calyces, and renal pelvis on a sectioned kidney.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw a kidney cut in half from top to bottom. Label the cortex, medulla, pyramids, columns, papillae, minor and major calyces, renal pelvis and ureter. Shade the parenchyma. Draw arrows for urine.</p></div><div class="pr"><h3>B. Problem: Stone fills the renal pelvis</h3><p>A large stone blocks the renal pelvis of the left kidney. Mark it. Shade every space behind it. Draw what happens to the parenchyma over months. List the loss of function.</p><p>Now do the same for these. A problem in each of these: cortex, medulla, papillae, one minor calyx, renal column.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 4 note sheet 7 of 23</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">134</div><p class="up">Comp</p></div><div><p class="topic up">Urinary system</p><h2 class="t" id="h134">Internal kidney regions</h2>
+<p class="can"><b>You should be able to:</b> Identify the cortex, medulla, renal columns, pyramids, papillae, parenchyma, calyces, and renal pelvis on a sectioned kidney.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw a kidney cut in half from top to bottom. Label the cortex, medulla, pyramids, columns, papillae, minor and major calyces, renal pelvis and ureter. Shade the parenchyma. Draw arrows for urine.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Stone fills the renal pelvis</h3><p>A large stone blocks the renal pelvis of the left kidney. Mark it. Shade every space behind it. Draw what happens to the parenchyma over months. List the loss of function.</p><p>Now do the same for these: Problem in each of these: cortex, medulla, papillae, one minor calyx, renal column.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p><p class="up">Also a lab skill</p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 4 answers page.</p>
+<div class="ft"><span>BIO 004 Module 4 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 7 of 23</span></div>
 </section>
 <section class="sheet" id="c135" aria-labelledby="h135">
-<div class="run"><span>Module 4 · Brain dump sheet 8 of 23</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Urinary</p><h2 class="t" id="h135">Competency&nbsp;135: Nephron structure</h2>
-<p class="can"><b>You should be able to:</b> Identify the renal corpuscle, glomerulus, glomerular capsule, podocytes, PCT, nephron loop, DCT, and collecting duct of a nephron.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw one nephron and its collecting duct. Label the glomerulus, glomerular capsule, podocytes, capsular space, proximal tubule, nephron loop, distal tubule and collecting duct. Name the epithelium and job of each part. Draw arrows for the filtrate.</p></div><div class="pr"><h3>B. Problem: Podocytes damaged</h3><p>A child&#x27;s podocytes lose their foot processes. Mark them. Draw what gets through the filter now. Draw the child&#x27;s face in the morning. List the loss of function.</p><p>Now do the same for these. A problem with each part: glomerulus, proximal tubule, nephron loop, distal tubule, collecting duct.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 4 note sheet 8 of 23</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">135</div><p class="up">Comp</p></div><div><p class="topic up">Urinary system</p><h2 class="t" id="h135">Nephron structure</h2>
+<p class="can"><b>You should be able to:</b> Identify the renal corpuscle, glomerulus, glomerular capsule, podocytes, PCT, nephron loop, DCT, and collecting duct of a nephron.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw one nephron and its collecting duct. Label the glomerulus, glomerular capsule, podocytes, capsular space, proximal tubule, nephron loop, distal tubule and collecting duct. Name the epithelium and job of each part. Draw arrows for the filtrate.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Podocytes damaged</h3><p>A child&#x27;s podocytes lose their foot processes. Mark them. Draw what gets through the filter now. Draw the child&#x27;s face in the morning. List the loss of function.</p><p>Now do the same for these: Problem with each part: glomerulus, proximal tubule, nephron loop, distal tubule, collecting duct.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p><p class="up">Also a lab skill</p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 4 answers page.</p>
+<div class="ft"><span>BIO 004 Module 4 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 8 of 23</span></div>
 </section>
 <section class="sheet" id="c136" aria-labelledby="h136">
-<div class="run"><span>Module 4 · Brain dump sheet 9 of 23</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Urinary</p><h2 class="t" id="h136">Competency&nbsp;136: Cortical vs juxtamedullary nephrons</h2>
-<p class="can"><b>You should be able to:</b> Compare cortical and juxtamedullary nephrons by loop depth and associated capillary beds.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw a strip of kidney with the cortex on top and the medulla below. Draw a cortical nephron and a juxtamedullary nephron side by side. Add the capillaries around each loop. Write the percent of each. Name the job of each.</p></div><div class="pr"><h3>B. Problem: Long loops damaged</h3><p>Sickled red blood cells plug the vasa recta. Mark the vessels. Name the type of nephron. Draw the urine on a hot day with no water to drink. List the loss of function.</p><p>Now do the same for these. Cortical nephrons lost, peritubular capillaries lost, medulla washed out, half of all nephrons lost, no ADH.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 4 note sheet 9 of 23</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">136</div><p class="up">Comp</p></div><div><p class="topic up">Urinary system</p><h2 class="t" id="h136">Cortical vs juxtamedullary nephrons</h2>
+<p class="can"><b>You should be able to:</b> Compare cortical and juxtamedullary nephrons by loop depth and associated capillary beds.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw a strip of kidney with the cortex on top and the medulla below. Draw a cortical nephron and a juxtamedullary nephron side by side. Add the capillaries around each loop. Write the percent of each. Name the job of each.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Long loops damaged</h3><p>Sickled red blood cells plug the vasa recta. Mark the vessels. Name the type of nephron. Draw the urine on a hot day with no water to drink. List the loss of function.</p><p>Now do the same for these: Cortical nephrons lost, peritubular capillaries lost, medulla washed out, half of all nephrons lost, no ADH.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p><p class="up">Also a lab skill</p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 4 answers page.</p>
+<div class="ft"><span>BIO 004 Module 4 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 9 of 23</span></div>
 </section>
 <section class="sheet" id="c137" aria-labelledby="h137">
-<div class="run"><span>Module 4 · Brain dump sheet 10 of 23</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Urinary</p><h2 class="t" id="h137">Competency&nbsp;137: JGA and filtration membrane</h2>
-<p class="can"><b>You should be able to:</b> Identify the juxtaglomerular apparatus, macula densa, and JG cells, and name the three layers of the filtration membrane and what each holds back.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw a renal corpuscle with its two arterioles and the distal tubule touching them. Label the macula densa, JG cells and juxtaglomerular apparatus. Zoom in on the filter. Label its three layers. Draw what each layer stops.</p></div><div class="pr"><h3>B. Problem: Renal artery too narrow</h3><p>The left renal artery is narrow. Mark the cells that sense low pressure. Name what they release. Draw what happens to the pressure in the whole body. List the loss of function.</p><p>Now do the same for these. A problem with each part: macula densa, endothelium, basement membrane, slit membranes, efferent arteriole.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 4 note sheet 10 of 23</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">137</div><p class="up">Comp</p></div><div><p class="topic up">Urinary system</p><h2 class="t" id="h137">JGA and filtration membrane</h2>
+<p class="can"><b>You should be able to:</b> Identify the juxtaglomerular apparatus, macula densa, and JG cells, and name the three layers of the filtration membrane and what each holds back.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw a renal corpuscle with its two arterioles and the distal tubule touching them. Label the macula densa, JG cells and juxtaglomerular apparatus. Zoom in on the filter. Label its three layers. Draw what each layer stops.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Renal artery too narrow</h3><p>The left renal artery is narrow. Mark the cells that sense low pressure. Name what they release. Draw what happens to the pressure in the whole body. List the loss of function.</p><p>Now do the same for these: Problem with each part: macula densa, endothelium, basement membrane, slit membranes, efferent arteriole.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p><p class="up">Also a lab skill</p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 4 answers page.</p>
+<div class="ft"><span>BIO 004 Module 4 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 10 of 23</span></div>
 </section>
 <section class="sheet" id="c138" aria-labelledby="h138">
-<div class="run"><span>Module 4 · Brain dump sheet 11 of 23</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Urinary</p><h2 class="t" id="h138">Competency&nbsp;138: Kidney blood supply pathway</h2>
-<p class="can"><b>You should be able to:</b> Trace blood through the kidney from the renal artery to the renal vein, naming each vessel in order.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw a kidney cut in half. Draw the blood vessels from the renal artery to the renal vein. Number them in order. Name where each one runs. Mark the two capillary beds.</p></div><div class="pr"><h3>B. Problem: Clot in a segmental artery</h3><p>A clot from the heart lodges in one segmental artery. Mark it. Shade the part of the kidney it feeds. Name why the rest of the kidney cannot help. List the loss of function.</p><p>Now do the same for these. A problem in each of these: renal artery, arcuate arteries, afferent arteriole, glomerulus, peritubular capillaries, renal vein.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 4 note sheet 11 of 23</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">138</div><p class="up">Comp</p></div><div><p class="topic up">Urinary system</p><h2 class="t" id="h138">Kidney blood supply pathway</h2>
+<p class="can"><b>You should be able to:</b> Trace blood through the kidney from the renal artery to the renal vein, naming each vessel in order.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw a kidney cut in half. Draw the blood vessels from the renal artery to the renal vein. Number them in order. Name where each one runs. Mark the two capillary beds.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Clot in a segmental artery</h3><p>A clot from the heart lodges in one segmental artery. Mark it. Shade the part of the kidney it feeds. Name why the rest of the kidney cannot help. List the loss of function.</p><p>Now do the same for these: Problem in each of these: renal artery, arcuate arteries, afferent arteriole, glomerulus, peritubular capillaries, renal vein.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p><p class="up">Also a lab skill</p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 4 answers page.</p>
+<div class="ft"><span>BIO 004 Module 4 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 11 of 23</span></div>
 </section>
 <section class="sheet" id="c139" aria-labelledby="h139">
-<div class="run"><span>Module 4 · Brain dump sheet 12 of 23</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Urinary</p><h2 class="t" id="h139">Competency&nbsp;139: Ureters, bladder, urethra and urine path</h2>
-<p class="can"><b>You should be able to:</b> Trace urine from the collecting duct to the outside and identify the ureter, bladder wall layers, trigone, detrusor, sphincters, and male and female urethra.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw a kidney, ureter and bladder cut open. Number the path of urine from the collecting duct to the outside. Label the trigone, detrusor and two sphincters. Draw the male and female urethra side by side.</p></div><div class="pr"><h3>B. Problem: Stone in the ureter</h3><p>A stone gets stuck where the ureter enters the bladder. Mark it. Name the other two narrow spots. Draw what backs up. Draw where the pain goes. List the loss of function.</p><p>Now do the same for these. A problem with each of these: detrusor weak, detrusor too active, trigone infected, external sphincter weak, prostatic urethra squeezed, membranous urethra torn.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 4 note sheet 12 of 23</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">139</div><p class="up">Comp</p></div><div><p class="topic up">Urinary system</p><h2 class="t" id="h139">Ureters, bladder, urethra and urine path</h2>
+<p class="can"><b>You should be able to:</b> Trace urine from the collecting duct to the outside and identify the ureter, bladder wall layers, trigone, detrusor, sphincters, and male and female urethra.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw a kidney, ureter and bladder cut open. Number the path of urine from the collecting duct to the outside. Label the trigone, detrusor and two sphincters. Draw the male and female urethra side by side.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Stone in the ureter</h3><p>A stone gets stuck where the ureter enters the bladder. Mark it. Name the other two narrow spots. Draw what backs up. Draw where the pain goes. List the loss of function.</p><p>Now do the same for these: Problem with each of these: detrusor weak, detrusor too active, trigone infected, external sphincter weak, prostatic urethra squeezed, membranous urethra torn.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p><p class="up">Also a lab skill</p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 4 answers page.</p>
+<div class="ft"><span>BIO 004 Module 4 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 12 of 23</span></div>
 </section>
 <section class="sheet" id="c140" aria-labelledby="h140">
-<div class="run"><span>Module 4 · Brain dump sheet 13 of 23</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Urinary</p><h2 class="t" id="h140">Competency&nbsp;140: Clinical anatomy of urinary disorders</h2>
-<p class="can"><b>You should be able to:</b> Relate urinary disorders such as nephroptosis, kidney stones, and UTI to the anatomical structure or pathway each one affects.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw the urinary tract from the kidneys to the urethra. Put each disorder in your notes on the structure it affects. Draw one small picture of what each one does.</p></div><div class="pr"><h3>B. Problem: Bladder infection climbs</h3><p>A woman has a bladder infection that is not treated. Draw the path of the bacteria. Name each structure in order. Name why it is more common in women. Mark the kidney. List the loss of function at each stop.</p><p>Now do the same for these. Nephroptosis, kidney stone, glomerulonephritis, polycystic kidney disease, sudden kidney failure, long-term kidney failure.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 4 note sheet 13 of 23</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">140</div><p class="up">Comp</p></div><div><p class="topic up">Urinary system</p><h2 class="t" id="h140">Clinical anatomy of urinary disorders</h2>
+<p class="can"><b>You should be able to:</b> Relate urinary disorders such as nephroptosis, kidney stones, and UTI to the anatomical structure or pathway each one affects.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw the urinary tract from the kidneys to the urethra. Put each disorder in your notes on the structure it affects. Draw one small picture of what each one does.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Bladder infection climbs</h3><p>A woman has a bladder infection that is not treated. Draw the path of the bacteria. Name each structure in order. Name why it is more common in women. Mark the kidney. List the loss of function at each stop.</p><p>Now do the same for these: Nephroptosis, kidney stone, glomerulonephritis, polycystic kidney disease, sudden kidney failure, long-term kidney failure.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 4 answers page.</p>
+<div class="ft"><span>BIO 004 Module 4 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 13 of 23</span></div>
 </section>
 <section class="sheet" id="c141" aria-labelledby="h141">
-<div class="run"><span>Module 4 · Brain dump sheet 14 of 23</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Male reproductive</p><h2 class="t" id="h141">Competency&nbsp;141: Scrotum and testis structure</h2>
-<p class="can"><b>You should be able to:</b> Identify the scrotum, dartos and cremaster muscles, tunica layers, seminiferous tubules, sustentacular and interstitial cells, rete testis, and efferent ductules.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw the scrotum with one testis cut open. Label the dartos, cremaster, tunica vaginalis, tunica albuginea, seminiferous tubules, rete testis and efferent ductules. Zoom in on one tubule. Label the sustentacular and interstitial cells. Name the job of each.</p></div><div class="pr"><h3>B. Problem: Testis twists</h3><p>A teenager wakes up with sudden, severe pain in the left testis. It twisted on its cord. Mark the twist. Name what is squeezed. Draw what happens to the testis. List the loss of function.</p><p>Now do the same for these. A problem with each part: cremaster and dartos, tunica vaginalis, seminiferous tubules, sustentacular cells, interstitial cells, efferent ductules.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 4 note sheet 14 of 23</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">141</div><p class="up">Comp</p></div><div><p class="topic up">Male reproductive system</p><h2 class="t" id="h141">Scrotum and testis structure</h2>
+<p class="can"><b>You should be able to:</b> Identify the scrotum, dartos and cremaster muscles, tunica layers, seminiferous tubules, sustentacular and interstitial cells, rete testis, and efferent ductules.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw the scrotum with one testis cut open. Label the dartos, cremaster, tunica vaginalis, tunica albuginea, seminiferous tubules, rete testis and efferent ductules. Zoom in on one tubule. Label the sustentacular and interstitial cells. Name the job of each.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Testis twists</h3><p>A teenager wakes up with sudden, severe pain in the left testis. It twisted on its cord. Mark the twist. Name what is squeezed. Draw what happens to the testis. List the loss of function.</p><p>Now do the same for these: Problem with each part: cremaster and dartos, tunica vaginalis, seminiferous tubules, sustentacular cells, interstitial cells, efferent ductules.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p><p class="up">Also a lab skill</p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 4 answers page.</p>
+<div class="ft"><span>BIO 004 Module 4 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 14 of 23</span></div>
 </section>
 <section class="sheet" id="c142" aria-labelledby="h142">
-<div class="run"><span>Module 4 · Brain dump sheet 15 of 23</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Male reproductive</p><h2 class="t" id="h142">Competency&nbsp;142: Sperm duct system and pathway</h2>
-<p class="can"><b>You should be able to:</b> Trace the path of sperm from the seminiferous tubules to the outside, naming the epididymis, ductus deferens, ejaculatory duct, urethra, and spermatic cord contents.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw a side view of the male pelvis. Number the path of sperm from the seminiferous tubules to the outside. Draw the spermatic cord cut across and label what is in it. Name what happens at each stop.</p></div><div class="pr"><h3>B. Problem: Vasectomy</h3><p>Both ductus deferens are cut and tied. Mark the cuts. Draw where the sperm stop. Name what still comes out. Name what happens to testosterone and why. List the loss of function.</p><p>Now do the same for these. A problem at each of these: epididymis, one ductus deferens, ejaculatory ducts, spermatic cord veins, urethra, ductus deferens missing.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 4 note sheet 15 of 23</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">142</div><p class="up">Comp</p></div><div><p class="topic up">Male reproductive system</p><h2 class="t" id="h142">Sperm duct system and pathway</h2>
+<p class="can"><b>You should be able to:</b> Trace the path of sperm from the seminiferous tubules to the outside, naming the epididymis, ductus deferens, ejaculatory duct, urethra, and spermatic cord contents.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw a side view of the male pelvis. Number the path of sperm from the seminiferous tubules to the outside. Draw the spermatic cord cut across and label what is in it. Name what happens at each stop.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Vasectomy</h3><p>Both ductus deferens are cut and tied. Mark the cuts. Draw where the sperm stop. Name what still comes out. Name what happens to testosterone and why. List the loss of function.</p><p>Now do the same for these: Problem at each of these: epididymis, one ductus deferens, ejaculatory ducts, spermatic cord veins, urethra, ductus deferens missing.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p><p class="up">Also a lab skill</p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 4 answers page.</p>
+<div class="ft"><span>BIO 004 Module 4 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 15 of 23</span></div>
 </section>
 <section class="sheet" id="c143" aria-labelledby="h143">
-<div class="run"><span>Module 4 · Brain dump sheet 16 of 23</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Male reproductive</p><h2 class="t" id="h143">Competency&nbsp;143: Sperm cell structure</h2>
-<p class="can"><b>You should be able to:</b> Identify the head, acrosome, neck, middle piece, principal piece, and end piece of a sperm cell.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw one large sperm cell. Label the head, nucleus, acrosome, neck, middle piece, principal piece and end piece. Name what each part holds or does.</p></div><div class="pr"><h3>B. Problem: No acrosome</h3><p>A man&#x27;s sperm have round heads with no acrosome. Mark what is missing. Draw the sperm at the oocyte. Name what it can still do. List the loss of function.</p><p>Now do the same for these. A problem with each part: nucleus, neck, middle piece, principal piece.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 4 note sheet 16 of 23</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">143</div><p class="up">Comp</p></div><div><p class="topic up">Male reproductive system</p><h2 class="t" id="h143">Sperm cell structure</h2>
+<p class="can"><b>You should be able to:</b> Identify the head, acrosome, neck, middle piece, principal piece, and end piece of a sperm cell.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw one large sperm cell. Label the head, nucleus, acrosome, neck, middle piece, principal piece and end piece. Name what each part holds or does.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: No acrosome</h3><p>A man&#x27;s sperm have round heads with no acrosome. Mark what is missing. Draw the sperm at the oocyte. Name what it can still do. List the loss of function.</p><p>Now do the same for these: Problem with each part: nucleus, neck, middle piece, principal piece.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p><p class="up">Also a lab skill</p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 4 answers page.</p>
+<div class="ft"><span>BIO 004 Module 4 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 16 of 23</span></div>
 </section>
 <section class="sheet" id="c144" aria-labelledby="h144">
-<div class="run"><span>Module 4 · Brain dump sheet 17 of 23</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Male reproductive</p><h2 class="t" id="h144">Competency&nbsp;144: Accessory glands and penis</h2>
-<p class="can"><b>You should be able to:</b> Name the seminal vesicles, prostate, and bulbourethral glands and identify the root, body, glans, prepuce, and three erectile columns of the penis.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw the seminal vesicles, prostate and bulbourethral glands around the urethra. Name what each one adds. Draw the penis from the side and cut across. Label the root, body, glans, prepuce and three erectile columns.</p></div><div class="pr"><h3>B. Problem: Blood cannot fill the penis</h3><p>A man with diabetes has narrow arteries and damaged nerves. Mark the columns that do not fill. Draw a normal one and this one. Name what else this could warn of. List the loss of function.</p><p>Now do the same for these. A problem with each of these: seminal vesicles, prostate, bulbourethral glands, corpora cavernosa stay full, corpus spongiosum, prepuce.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 4 note sheet 17 of 23</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">144</div><p class="up">Comp</p></div><div><p class="topic up">Male reproductive system</p><h2 class="t" id="h144">Accessory glands and penis</h2>
+<p class="can"><b>You should be able to:</b> Name the seminal vesicles, prostate, and bulbourethral glands and identify the root, body, glans, prepuce, and three erectile columns of the penis.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw the seminal vesicles, prostate and bulbourethral glands around the urethra. Name what each one adds. Draw the penis from the side and cut across. Label the root, body, glans, prepuce and three erectile columns.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Blood cannot fill the penis</h3><p>A man with diabetes has narrow arteries and damaged nerves. Mark the columns that do not fill. Draw a normal one and this one. Name what else this could warn of. List the loss of function.</p><p>Now do the same for these: Problem with each of these: seminal vesicles, prostate, bulbourethral glands, corpora cavernosa stay full, corpus spongiosum, prepuce.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p><p class="up">Also a lab skill</p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 4 answers page.</p>
+<div class="ft"><span>BIO 004 Module 4 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 17 of 23</span></div>
 </section>
 <section class="sheet" id="c145" aria-labelledby="h145">
-<div class="run"><span>Module 4 · Brain dump sheet 18 of 23</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Male reproductive</p><h2 class="t" id="h145">Competency&nbsp;145: Clinical anatomy of male disorders</h2>
-<p class="can"><b>You should be able to:</b> Relate male reproductive disorders such as cryptorchidism and benign prostatic hyperplasia to the affected structure and its position.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw a side view of the male pelvis with the testis, inguinal canal, prostate and urethra. Put each disorder in your notes on the structure it affects. Draw one small picture of each.</p></div><div class="pr"><h3>B. Problem: Prostate gets large</h3><p>A 70 year old man gets up four times a night to urinate. The inner part of the prostate has grown. Mark it. Draw the urethra. Draw the bladder wall. List the loss of function.</p><p>Now do the same for these. Cryptorchidism, hydrocele, varicocele, inguinal hernia, prostate cancer, testicular cancer.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 4 note sheet 18 of 23</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">145</div><p class="up">Comp</p></div><div><p class="topic up">Male reproductive system</p><h2 class="t" id="h145">Clinical anatomy of male disorders</h2>
+<p class="can"><b>You should be able to:</b> Relate male reproductive disorders such as cryptorchidism and benign prostatic hyperplasia to the affected structure and its position.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw a side view of the male pelvis with the testis, inguinal canal, prostate and urethra. Put each disorder in your notes on the structure it affects. Draw one small picture of each.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Prostate gets large</h3><p>A 70 year old man gets up four times a night to urinate. The inner part of the prostate has grown. Mark it. Draw the urethra. Draw the bladder wall. List the loss of function.</p><p>Now do the same for these: Cryptorchidism, hydrocele, varicocele, inguinal hernia, prostate cancer, testicular cancer.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 4 answers page.</p>
+<div class="ft"><span>BIO 004 Module 4 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 18 of 23</span></div>
 </section>
 <section class="sheet" id="c146" aria-labelledby="h146">
-<div class="run"><span>Module 4 · Brain dump sheet 19 of 23</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Female reproductive</p><h2 class="t" id="h146">Competency&nbsp;146: Ovary structure and follicle stages</h2>
-<p class="can"><b>You should be able to:</b> Identify the ovary layers, ligaments, and follicle stages including the corpus luteum and corpus albicans.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw the uterus with one ovary cut open. Label the ligaments and the layers of the ovary. In the cortex, draw the follicle stages in order. Number them. Mark where the oocyte leaves. Name the hormone of each stage.</p></div><div class="pr"><h3>B. Problem: Ovulation does not happen</h3><p>A woman has polycystic ovary syndrome (PCOS). Many follicles start, but none releases an oocyte. Mark where the sequence stops. Cross out what never forms. Name the hormone that is low. List the loss of function.</p><p>Now do the same for these. A problem with each part: primordial follicles run out, mature follicle does not burst, corpus luteum fails early, ovary twists, surface epithelium, one ovary removed.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 4 note sheet 19 of 23</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">146</div><p class="up">Comp</p></div><div><p class="topic up">Female reproductive system</p><h2 class="t" id="h146">Ovary structure and follicle stages</h2>
+<p class="can"><b>You should be able to:</b> Identify the ovary layers, ligaments, and follicle stages including the corpus luteum and corpus albicans.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw the uterus with one ovary cut open. Label the ligaments and the layers of the ovary. In the cortex, draw the follicle stages in order. Number them. Mark where the oocyte leaves. Name the hormone of each stage.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Ovulation does not happen</h3><p>A woman has polycystic ovary syndrome (PCOS). Many follicles start, but none releases an oocyte. Mark where the sequence stops. Cross out what never forms. Name the hormone that is low. List the loss of function.</p><p>Now do the same for these: Problem with each part: primordial follicles run out, mature follicle does not burst, corpus luteum fails early, ovary twists, surface epithelium, one ovary removed.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p><p class="up">Also a lab skill</p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 4 answers page.</p>
+<div class="ft"><span>BIO 004 Module 4 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 19 of 23</span></div>
 </section>
 <section class="sheet" id="c147" aria-labelledby="h147">
-<div class="run"><span>Module 4 · Brain dump sheet 20 of 23</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Female reproductive</p><h2 class="t" id="h147">Competency&nbsp;147: Uterine tubes and ovum pathway</h2>
-<p class="can"><b>You should be able to:</b> Trace the oocyte from the ovary to the uterus, naming the fimbriae, infundibulum, ampulla, and isthmus.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw the uterus with one tube and ovary. Label the fimbriae, infundibulum, ampulla and isthmus. Number the path of the oocyte. Star where fertilization happens. Draw the lining. Name the two things that move the oocyte.</p></div><div class="pr"><h3>B. Problem: Ectopic pregnancy</h3><p>An embryo implants in the ampulla. Mark it. Draw the wall of the tube next to the wall of the uterus. Draw what happens as it grows. Name where the blood goes. List the loss of function.</p><p>Now do the same for these. A problem with each part: fimbriae stuck, cilia lost, isthmus blocked, tube filled with pus, both tubes cut, one tube removed.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 4 note sheet 20 of 23</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">147</div><p class="up">Comp</p></div><div><p class="topic up">Female reproductive system</p><h2 class="t" id="h147">Uterine tubes and ovum pathway</h2>
+<p class="can"><b>You should be able to:</b> Trace the oocyte from the ovary to the uterus, naming the fimbriae, infundibulum, ampulla, and isthmus.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw the uterus with one tube and ovary. Label the fimbriae, infundibulum, ampulla and isthmus. Number the path of the oocyte. Star where fertilization happens. Draw the lining. Name the two things that move the oocyte.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Ectopic pregnancy</h3><p>An embryo implants in the ampulla. Mark it. Draw the wall of the tube next to the wall of the uterus. Draw what happens as it grows. Name where the blood goes. List the loss of function.</p><p>Now do the same for these: Problem with each part: fimbriae stuck, cilia lost, isthmus blocked, tube filled with pus, both tubes cut, one tube removed.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p><p class="up">Also a lab skill</p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 4 answers page.</p>
+<div class="ft"><span>BIO 004 Module 4 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 20 of 23</span></div>
 </section>
 <section class="sheet" id="c148" aria-labelledby="h148">
-<div class="run"><span>Module 4 · Brain dump sheet 21 of 23</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Female reproductive</p><h2 class="t" id="h148">Competency&nbsp;148: Uterus regions, ligaments, and wall</h2>
-<p class="can"><b>You should be able to:</b> Name the regions and supporting ligaments of the uterus and identify the perimetrium, myometrium, and endometrium.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw the uterus cut open from the front. Label the fundus, body, cervix, internal and external os. Label the three layers of the wall. Add the four ligaments. Zoom in on the endometrium and label its two layers.</p></div><div class="pr"><h3>B. Problem: Uterus drops</h3><p>After several births, a woman feels a bulge in the vagina. The uterus has dropped. Mark the ligaments and muscles that failed. Draw the uterus before and after. Draw the bladder. List the loss of function.</p><p>Now do the same for these. A problem with each part: endometrium grows outside the uterus, myometrium grows lumps, basal layer scarred, cervix opens too early, cervix covering, perimetrium.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 4 note sheet 21 of 23</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">148</div><p class="up">Comp</p></div><div><p class="topic up">Female reproductive system</p><h2 class="t" id="h148">Uterus regions, ligaments, and wall</h2>
+<p class="can"><b>You should be able to:</b> Name the regions and supporting ligaments of the uterus and identify the perimetrium, myometrium, and endometrium.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw the uterus cut open from the front. Label the fundus, body, cervix, internal and external os. Label the three layers of the wall. Add the four ligaments. Zoom in on the endometrium and label its two layers.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Uterus drops</h3><p>After several births, a woman feels a bulge in the vagina. The uterus has dropped. Mark the ligaments and muscles that failed. Draw the uterus before and after. Draw the bladder. List the loss of function.</p><p>Now do the same for these: Problem with each part: endometrium grows outside the uterus, myometrium grows lumps, basal layer scarred, cervix opens too early, cervix covering, perimetrium.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p><p class="up">Also a lab skill</p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 4 answers page.</p>
+<div class="ft"><span>BIO 004 Module 4 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 21 of 23</span></div>
 </section>
 <section class="sheet" id="c149" aria-labelledby="h149">
-<div class="run"><span>Module 4 · Brain dump sheet 22 of 23</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Female reproductive</p><h2 class="t" id="h149">Competency&nbsp;149: Vagina and external genitalia</h2>
-<p class="can"><b>You should be able to:</b> Identify the vagina, fornix, hymen, and the vulvar structures including the clitoris, vestibule, labia, and greater vestibular glands.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw the vulva from below. Label the mons pubis, labia majora and minora, clitoris, vestibule, urethral opening, vaginal opening, hymen and greater vestibular glands. Outline the perineum. Add a side view of the vagina and label the fornix.</p></div><div class="pr"><h3>B. Problem: Torn perineum</h3><p>During a birth, the perineum tears from the vagina back to the anus. Mark the tear. Name the muscles it goes through. Draw it at four depths. List the loss of function if it reaches the anus.</p><p>Now do the same for these. A problem with each part: greater vestibular gland, hymen with no opening, vaginal epithelium after menopause, labia, clitoris, posterior fornix.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 4 note sheet 22 of 23</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">149</div><p class="up">Comp</p></div><div><p class="topic up">Female reproductive system</p><h2 class="t" id="h149">Vagina and external genitalia</h2>
+<p class="can"><b>You should be able to:</b> Identify the vagina, fornix, hymen, and the vulvar structures including the clitoris, vestibule, labia, and greater vestibular glands.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw the vulva from below. Label the mons pubis, labia majora and minora, clitoris, vestibule, urethral opening, vaginal opening, hymen and greater vestibular glands. Outline the perineum. Add a side view of the vagina and label the fornix.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Torn perineum</h3><p>During a birth, the perineum tears from the vagina back to the anus. Mark the tear. Name the muscles it goes through. Draw it at four depths. List the loss of function if it reaches the anus.</p><p>Now do the same for these: Problem with each part: greater vestibular gland, hymen with no opening, vaginal epithelium after menopause, labia, clitoris, posterior fornix.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p><p class="up">Also a lab skill</p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 4 answers page.</p>
+<div class="ft"><span>BIO 004 Module 4 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 22 of 23</span></div>
 </section>
 <section class="sheet" id="c150" aria-labelledby="h150">
-<div class="run"><span>Module 4 · Brain dump sheet 23 of 23</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Female reproductive</p><h2 class="t" id="h150">Competency&nbsp;150: Mammary gland structure</h2>
-<p class="can"><b>You should be able to:</b> Identify the lobes, lobules, alveoli, lactiferous ducts, nipple, areola, and suspensory ligaments of the mammary gland.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw a side view of a breast cut open over the chest muscles. Label the lobes, lobules, alveoli, lactiferous ducts, nipple, areola and suspensory ligaments. Draw arrows for milk. Name the two hormones and what each one does.</p></div><div class="pr"><h3>B. Problem: Breast cancer</h3><p>A cancer starts in a duct in the upper outer breast. Mark it. Draw what happens to a suspensory ligament. Draw what happens to the skin. Draw where the cells go first. List the loss of function.</p><p>Now do the same for these. A problem with each part: lactiferous duct blocked, lobule infected, prolactin low, oxytocin low, suspensory ligaments stretched, areolar skin with a scaly rash.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 4 note sheet 23 of 23</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">150</div><p class="up">Comp</p></div><div><p class="topic up">Female reproductive system</p><h2 class="t" id="h150">Mammary gland structure</h2>
+<p class="can"><b>You should be able to:</b> Identify the lobes, lobules, alveoli, lactiferous ducts, nipple, areola, and suspensory ligaments of the mammary gland.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw a side view of a breast cut open over the chest muscles. Label the lobes, lobules, alveoli, lactiferous ducts, nipple, areola and suspensory ligaments. Draw arrows for milk. Name the two hormones and what each one does.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Breast cancer</h3><p>A cancer starts in a duct in the upper outer breast. Mark it. Draw what happens to a suspensory ligament. Draw what happens to the skin. Draw where the cells go first. List the loss of function.</p><p>Now do the same for these: Problem with each part: lactiferous duct blocked, lobule infected, prolactin low, oxytocin low, suspensory ligaments stretched, areolar skin with a scaly rash.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p><p class="up">Also a lab skill</p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 4 answers page.</p>
+<div class="ft"><span>BIO 004 Module 4 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 23 of 23</span></div>
 </section>
 </main>
 <script>

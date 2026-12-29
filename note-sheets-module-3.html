@@ -1,8 +1,8 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>BIO 004 Module 3 Brain Dump Sheets · Spring 2027</title>
+<title>BIO 004 Module 3 Note Sheets: Normal and Problem Prompts</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Plus+Jakarta+Sans:wght@300;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <style>@font-face{font-family:'Plain Digits';src:url(fonts/plain-digits-400.ttf) format('truetype');font-weight:100 599;unicode-range:U+30-39;size-adjust:94%;font-display:block}
 @font-face{font-family:'Plain Digits';src:url(fonts/plain-digits-700.ttf) format('truetype');font-weight:600 900;unicode-range:U+30-39;size-adjust:94%;font-display:block}</style>
 <style>
@@ -24,515 +24,615 @@ h1{font-family:'Plus Jakarta Sans',sans-serif;font-weight:300;font-size:clamp(34
 .toc a{display:flex;gap:12px;padding:7px 0;min-height:24px;color:#1B1B1D;text-decoration:none}.toc a:hover{text-decoration:underline}
 .toc b{min-width:34px}
 .sheet{border-top:1px solid #8E8E93;margin-top:44px;padding-top:26px}
-.run{display:flex;justify-content:space-between;gap:20px;font-size:14px;color:#4A4A4F;margin:0 0 14px}
-.nd{display:none}
-.cols{display:grid;grid-template-columns:300px 1fr;gap:22px}
-.topic{font-size:14px;color:#6F2D23;font-weight:700;margin:0 0 4px}
-h2.t{font-size:23px;line-height:1.2;font-weight:600}
-.num{display:inline-block;border:1.5px solid #1B1B1D;border-radius:7px;padding:3px 10px;font-size:17px;font-weight:700;margin:0 0 10px}
-.can{margin:8px 0 14px}
-.pick{font-weight:700;margin:0 0 8px}
-.pr{border:1px solid #55555A;border-radius:8px;padding:12px 14px;margin:0 0 10px}
-.pr h3{font-size:16px;font-weight:700}.pr p{margin:6px 0 0}
-.box{border:1.5px solid #1B1B1D;border-radius:8px;min-height:380px;padding:10px 14px;display:flex;flex-direction:column;justify-content:space-between}
-.box p{margin:0;font-size:14px;color:#4A4A4F}.box p:first-child{font-weight:700;color:#1B1B1D}.box p+p{text-align:right}
-.passes{margin:12px 0 0;font-size:15px}.passes span{display:inline-block;margin-right:16px}.passes i{display:inline-block;width:52px;border-bottom:1.2px solid #1B1B1D}
-.ft{display:none}
+.up{font-weight:700;text-transform:uppercase;letter-spacing:.14em;font-size:13px;margin:0}
+.run{display:flex;justify-content:space-between;gap:20px;border-top:1px solid #1B1B1D;border-bottom:1px solid #1B1B1D;padding:5px 0 12px}
+.nd,.ft,.prt{display:none}
+.rule{border-left:1px solid #1B1B1D;padding:2px 0 2px 12px;margin:10px 0 16px;font-size:15px}
+.cols{display:grid;grid-template-columns:320px 1fr;gap:20px}
+.head{display:grid;grid-template-columns:52px 1fr;gap:16px}
+.num{border:1.5px solid #1B1B1D;border-radius:4px;height:50px;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:22px}
+.num+.up{font-size:11px;text-align:center;margin-top:5px}.topic{font-size:12px}
+h2.t{font-family:'Plain Digits','Plus Jakarta Sans',sans-serif;font-size:23px;line-height:1.25;font-weight:500;margin:4px 0 6px}
+.can{margin:0;font-size:16px}
+.pick{margin:18px 0 10px}
+.pr{border:1.5px solid #1B1B1D;border-radius:4px;padding:10px 14px 12px 50px;margin:0 0 10px;position:relative}
+.ck{width:15px;height:15px;border:1.5px solid #1B1B1D;border-radius:3px;position:absolute;left:12px;top:14px}
+.ab{position:absolute;left:33px;top:9px;font-size:16px;letter-spacing:0}
+.pr h3{font-family:'Plain Digits','Atkinson Hyperlegible',sans-serif;font-size:12.5px;line-height:1.5;letter-spacing:.11em;font-weight:700;text-transform:uppercase;padding-top:2px}
+.pr p{margin:4px 0 0;font-size:15px}.pr div p+p{margin-top:8px}
+.box{border:1.5px solid #1B1B1D;border-radius:4px;min-height:420px;display:flex;flex-direction:column;justify-content:space-between;align-items:flex-start}
+.box .up{background:#1B1B1D;color:#fff;padding:3px 14px;font-size:12px}.box .sp{margin:0;padding:0 12px 8px;font-size:14px;align-self:flex-end}
+.passes{border-top:1px dotted #1B1B1D;padding-top:10px;margin-top:14px}.passes .up{margin:0 0 10px;font-size:12.5px}.passes i{display:inline-block;width:70px;border-bottom:1px solid #1B1B1D;margin-left:10px}
+.chk{border-top:1px solid #1B1B1D;margin:12px 0 0;padding-top:8px;font-size:14px}
 @media(max-width:760px){.cols{grid-template-columns:1fr}.toc{columns:1}.box{min-height:300px}}
-@page{size:letter;margin:.5in .55in .45in}
+@page{size:letter;margin:.49in .5in .35in}
 @media print{
  body{font-size:9.6pt;line-height:1.38}main{max-width:none;padding:0}
  .skip,.pdf{display:none}
  .cover{height:9.9in;padding-top:.35in}h1{font-size:40pt}.topics{font-size:13pt}
  .eb,.topic{color:#1B1B1D}.toc{column-gap:.35in}.toc a{padding:3.1pt 0;gap:8pt;min-height:0}.toc.long a{padding:1.6pt 0}.cover h2{margin:18pt 0 5pt;font-size:12.5pt}
- .sheet{border:0;margin:0;padding:0;break-before:page;height:9.95in;display:flex;flex-direction:column}
- .run{font-size:8pt;border-bottom:1px solid #1B1B1D;padding-bottom:7pt;margin:0 0 9pt;color:#1B1B1D}
- .nd{display:block}.nd i{display:inline-block;width:1.25in;border-bottom:1px solid #1B1B1D;margin:0 10pt 0 5pt}
- .cols{flex:1;grid-template-columns:2.35in 1fr;gap:.17in;min-height:0}
- .topic{font-size:8pt}.num{font-size:12pt;margin:0 0 6pt}h2.t{font-size:14pt}
- .can{margin:5pt 0 9pt}.pick{margin:0 0 5pt}
- .pr{padding:6pt 8pt;margin:0 0 6pt}.pr h3{font-size:9.6pt}.pr p{margin:3pt 0 0}
- .box{min-height:0;padding:7pt 9pt}.box p{font-size:8pt}
- .passes{font-size:9pt;margin:8pt 0 0}
- .long .cols{grid-template-columns:2.6in 1fr}.long .cols>div:first-child{font-size:8.9pt;line-height:1.33}.long .pr h3{font-size:9pt}.long h2.t{font-size:13pt}
- .longer .cols{grid-template-columns:2.85in 1fr}.longer .cols>div:first-child{font-size:8.6pt;line-height:1.3}
- .ft{display:flex;justify-content:space-between;font-size:8pt;margin:7pt 0 0;color:#1B1B1D}
+ .cover{display:none}
+ .sheet{border:0;margin:0;padding:0;break-before:page;height:10.15in;display:flex;flex-direction:column}.cover+.sheet{break-before:auto}
+ .up{font-size:7.3pt;letter-spacing:.13em}.run .prt{display:block;font:inherit;letter-spacing:inherit}.run .prt+span{display:none}.nd{display:flex;gap:10pt}.nd i{display:inline-block;width:1.4in;border-bottom:1px solid #1B1B1D;margin-left:4pt}.nd span+span i{width:.92in}
+ .run{padding:.5pt 0 7.5pt}.rule{font-size:7.8pt;line-height:1.35;margin:4.5pt 0 7pt;padding:1.5pt 0 1.5pt 7pt}
+ .cols{flex:1;grid-template-columns:2.3in 1fr;gap:.14in;min-height:0}.side{display:flex;flex-direction:column}
+ .head{grid-template-columns:.37in 1fr;gap:.12in}.num{height:.36in;font-size:14pt;border-width:1.1px;border-radius:3px}.num+.up{font-size:6pt;margin-top:3pt}
+ .topic{font-size:6.3pt}h2.t{font-size:12.6pt;line-height:1.12;margin:3pt 0 4pt;text-wrap:wrap}.can{font-size:7.9pt;line-height:1.3}
+ .pick{font-size:6.8pt;margin:10pt 0 6pt}
+ .pr{border-width:1.1px;border-radius:3px;padding:4pt 6pt 5pt 22pt;margin:0 0 5pt}.ck{width:7.5pt;height:7.5pt;border-width:1px;border-radius:2px;left:5pt;top:6pt}.ab{left:14pt;top:4pt;font-size:8.4pt;line-height:1.35}
+ .pr h3{font-size:6.3pt;line-height:1.4;padding-top:1.4pt}.pr p{font-size:7.4pt;line-height:1.28;margin:2pt 0 0}.pr div p+p{margin-top:4pt}
+ .box{min-height:0;border-width:1.1px;border-radius:3px}.box .up{font-size:6.6pt;padding:2pt 7pt}.box .sp{font-size:6.9pt;padding:0 6pt 3pt}
+ .passes{margin-top:auto;padding-top:6pt}.passes .up{font-size:7pt;margin:0 0 7pt}.passes .up:last-child{margin-bottom:0}.passes i{width:.45in;margin-left:6pt}
+ .chk{font-size:7.4pt;margin:6pt 0 0;padding-top:4pt}
+ .ft{display:flex;justify-content:space-between;font:8pt 'Plain Digits','Plus Jakarta Sans',sans-serif;margin:15pt 0 0}
 }
 </style></head><body>
 <a class="skip" href="#c66">Skip to the first sheet</a>
 <main>
 <section class="cover" aria-labelledby="top">
 <p class="eb">BIO 004 · Human Anatomy · Spring 2027</p>
-<h1 id="top">Module 3 Brain Dump Sheets</h1>
+<h1 id="top">Module 3 Note Sheets</h1>
 <p class="topics">Muscle · Vessels · Lymphatic · Respiratory · Digestive</p>
 <p class="sub">Midterm Exam III, Mon Apr 12. One sheet per competency, 46 sheets. Dr. Sharilyn Rennie</p>
 <a class="pdf" href="BIO004-Unit3-Note-Sheet-Packet.pdf" target="_blank" rel="noopener">Print these sheets (PDF)</a>
 <h2>How to use them</h2>
-<ol class="how"><li>Draw A, the normal anatomy, in the box from your notes. Use one color.</li>
+<ol class="how"><li>Before the video, draw A, the normal anatomy, from your notes. Use one color.</li>
 <li>Draw B, the problem. Show what changed and what function is lost.</li>
-<li>After the video, add and fix things in a second color, in the same box.</li><li>Check your drawings against your notes.</li></ol>
+<li>After the video, add and fix things in a second color, in the same box.</li><li>Check your drawings on the Module 3 answers page.</li></ol>
 <p class="sub">Draw, do not write sentences. Words go inside the drawing as labels, or in little boxes joined by arrows. Your own paper or a tablet works too.</p>
 <h2>What is inside</h2><ul class="toc long"><li><a href="#c66"><b>66</b> Three tunics of a vessel wall</a></li><li><a href="#c67"><b>67</b> The five vessel types</a></li><li><a href="#c68"><b>68</b> Kinds of artery, capillary, and vein</a></li><li><a href="#c69"><b>69</b> Circulatory routes, portal systems, and anastomoses</a></li><li><a href="#c70"><b>70</b> Vessel wall disorders, arterial and venous</a></li><li><a href="#c71"><b>71</b> Fetal circulation, shunts, and adult remnants</a></li><li><a href="#c72"><b>72</b> Connective tissue coverings</a></li><li><a href="#c73"><b>73</b> Levels of organization</a></li><li><a href="#c74"><b>74</b> Muscle fiber internal structure</a></li><li><a href="#c75"><b>75</b> Sarcomere bands and filaments</a></li><li><a href="#c76"><b>76</b> Myofilament and structural proteins</a></li><li><a href="#c77"><b>77</b> Three muscle tissue types</a></li><li><a href="#c78"><b>78</b> Fascicle arrangement patterns</a></li><li><a href="#c79"><b>79</b> Muscle roles and naming</a></li><li><a href="#c80"><b>80</b> Lever systems</a></li><li><a href="#c95"><b>95</b> Muscles of the neck</a></li><li><a href="#c96"><b>96</b> Extraocular muscles</a></li><li><a href="#c97"><b>97</b> Upper and lower tracts, conducting and respiratory zones</a></li><li><a href="#c98"><b>98</b> Nose, nasal cavity, and pharynx</a></li><li><a href="#c99"><b>99</b> Larynx</a></li><li><a href="#c100"><b>100</b> Trachea and bronchial tree</a></li><li><a href="#c101"><b>101</b> Lungs and pleurae</a></li><li><a href="#c102"><b>102</b> Respiratory zone and alveolar structure</a></li><li><a href="#c103"><b>103</b> Thoracic wall and diaphragm</a></li><li><a href="#c104"><b>104</b> Respiratory disorders by structure affected</a></li><li><a href="#c105"><b>105</b> Lymph pathway</a></li><li><a href="#c106"><b>106</b> Vessel and node structure</a></li><li><a href="#c107"><b>107</b> Primary and secondary organs</a></li><li><a href="#c108"><b>108</b> Lymphatic disorders</a></li><li><a href="#c109"><b>109</b> Four-layer gut wall</a></li><li><a href="#c110"><b>110</b> Enteric nerve plexuses</a></li><li><a href="#c111"><b>111</b> Peritoneum and folds</a></li><li><a href="#c112"><b>112</b> Retroperitoneal organs</a></li><li><a href="#c113"><b>113</b> Mouth, pharynx, esophagus</a></li><li><a href="#c114"><b>114</b> Major canal sphincters</a></li><li><a href="#c115"><b>115</b> Stomach regions and features</a></li><li><a href="#c116"><b>116</b> Small intestine and surface area</a></li><li><a href="#c117"><b>117</b> Large intestine features</a></li><li><a href="#c118"><b>118</b> Trace the pathway of food</a></li><li><a href="#c119"><b>119</b> Clinical anatomy of canal disorders</a></li><li><a href="#c120"><b>120</b> Teeth and tongue</a></li><li><a href="#c121"><b>121</b> Salivary glands</a></li><li><a href="#c122"><b>122</b> Liver gross and lobule anatomy</a></li><li><a href="#c123"><b>123</b> Gallbladder and bile pathway</a></li><li><a href="#c124"><b>124</b> Pancreas structure</a></li><li><a href="#c125"><b>125</b> Clinical anatomy of accessory disorders</a></li></ul>
 </section>
 <section class="sheet" id="c66" aria-labelledby="h66">
-<div class="run"><span>Module 3 · Brain dump sheet 1 of 46</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Cardiovascular</p><h2 class="t" id="h66">Competency&nbsp;66: Three tunics of a vessel wall</h2>
-<p class="can"><b>You should be able to:</b> Name the three tunics of a vessel wall, state the tissue each contains, and explain which layer forms a capillary wall.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw an artery cut across. Label the three tunics, the two elastic laminae, the vasa vasorum and the lumen. Name the tissue of each tunic. Beside it, draw a capillary and label the one layer it has. Name why it has only one.</p></div><div class="pr"><h3>B. Problem: Aortic dissection</h3><p>The tunica intima of the aorta tears. Blood pushes into the wall. Mark the tear. Shade where the blood goes. Draw what happens to the true lumen. List the loss of function.</p><p>Now do the same for these. Endothelium damaged, elastic fibers weak, smooth muscle too tight, collagen made wrong, vasa vasorum blocked, capillary basement membrane thick.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><h1 class="prt">BIO 004 · Module 3 note sheet 1 of 46</h1><span>BIO 004 · Module 3 note sheet 1 of 46</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">66</div><p class="up">Comp</p></div><div><p class="topic up">Blood vessels</p><h2 class="t" id="h66">Three tunics of a vessel wall</h2>
+<p class="can"><b>You should be able to:</b> Name the three tunics of a vessel wall, state the tissue each contains, and explain which layer forms a capillary wall.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw an artery cut across. Label the three tunics, the two elastic laminae, the vasa vasorum and the lumen. Name the tissue of each tunic. Beside it, draw a capillary and label the one layer it has. Name why it has only one.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Aortic dissection</h3><p>The tunica intima of the aorta tears. Blood pushes into the wall. Mark the tear. Shade where the blood goes. Draw what happens to the true lumen. List the loss of function.</p><p>Now do the same for these: Endothelium damaged, elastic fibers weak, smooth muscle too tight, collagen made wrong, vasa vasorum blocked, capillary basement membrane thick.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p><p class="up">Also a lab skill</p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 3 answers page.</p>
+<div class="ft"><span>BIO 004 Module 3 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 1 of 46</span></div>
 </section>
 <section class="sheet" id="c67" aria-labelledby="h67">
-<div class="run"><span>Module 3 · Brain dump sheet 2 of 46</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Cardiovascular</p><h2 class="t" id="h67">Competency&nbsp;67: The five vessel types</h2>
-<p class="can"><b>You should be able to:</b> Compare arteries, arterioles, capillaries, venules, and veins by wall structure, direction of flow, and role.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw five vessels cut across in the order blood reaches them. Draw each wall at its true thickness. Label the tunics in each. Draw the direction of flow. Name the job of each vessel.</p></div><div class="pr"><h3>B. Problem: All the arterioles widen</h3><p>In septic shock, arterioles all over the body widen. Mark the vessel type. Draw one before and after. Draw what happens to the pressure in the arteries. List the loss of function.</p><p>Now do the same for these. Artery blocked, artery cut, arterioles too narrow, capillaries leak, venules inflamed, vein blocked, vein cut.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 3 note sheet 2 of 46</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">67</div><p class="up">Comp</p></div><div><p class="topic up">Blood vessels</p><h2 class="t" id="h67">The five vessel types</h2>
+<p class="can"><b>You should be able to:</b> Compare arteries, arterioles, capillaries, venules, and veins by wall structure, direction of flow, and role.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw five vessels cut across in the order blood reaches them. Draw each wall at its true thickness. Label the tunics in each. Draw the direction of flow. Name the job of each vessel.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: All the arterioles widen</h3><p>In septic shock, arterioles all over the body widen. Mark the vessel type. Draw one before and after. Draw what happens to the pressure in the arteries. List the loss of function.</p><p>Now do the same for these: Artery blocked, artery cut, arterioles too narrow, capillaries leak, venules inflamed, vein blocked, vein cut.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p><p class="up">Also a lab skill</p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 3 answers page.</p>
+<div class="ft"><span>BIO 004 Module 3 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 2 of 46</span></div>
 </section>
 <section class="sheet" id="c68" aria-labelledby="h68">
-<div class="run"><span>Module 3 · Brain dump sheet 3 of 46</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Cardiovascular</p><h2 class="t" id="h68">Competency&nbsp;68: Kinds of artery, capillary, and vein</h2>
-<p class="can"><b>You should be able to:</b> Distinguish elastic and muscular arteries, continuous, fenestrated, and sinusoid capillaries, and identify venous valves and their supporting features.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw an elastic artery and a muscular artery. Draw the three kinds of capillary. Draw a vein with a valve and skeletal muscle on both sides. Name one place you find each. Name what makes each one different.</p></div><div class="pr"><h3>B. Problem: Failed venous valves</h3><p>The valves in the great saphenous vein stop closing. Mark them. Draw which way the blood goes when the person stands. Draw what happens to the vein. List the loss of function.</p><p>Now do the same for these. Aorta stiffens, muscular artery blocked, brain capillaries leak, kidney capillaries leak protein, liver sinusoids lose their pores, calf muscles do not move.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 3 note sheet 3 of 46</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">68</div><p class="up">Comp</p></div><div><p class="topic up">Blood vessels</p><h2 class="t" id="h68">Kinds of artery, capillary, and vein</h2>
+<p class="can"><b>You should be able to:</b> Distinguish elastic and muscular arteries, continuous, fenestrated, and sinusoid capillaries, and identify venous valves and their supporting features.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw an elastic artery and a muscular artery. Draw the three kinds of capillary. Draw a vein with a valve and skeletal muscle on both sides. Name one place you find each. Name what makes each one different.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Failed venous valves</h3><p>The valves in the great saphenous vein stop closing. Mark them. Draw which way the blood goes when the person stands. Draw what happens to the vein. List the loss of function.</p><p>Now do the same for these: Aorta stiffens, muscular artery blocked, brain capillaries leak, kidney capillaries leak protein, liver sinusoids lose their pores, calf muscles do not move.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p><p class="up">Also a lab skill</p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 3 answers page.</p>
+<div class="ft"><span>BIO 004 Module 3 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 3 of 46</span></div>
 </section>
 <section class="sheet" id="c69" aria-labelledby="h69">
-<div class="run"><span>Module 3 · Brain dump sheet 4 of 46</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Cardiovascular</p><h2 class="t" id="h69">Competency&nbsp;69: Circulatory routes, portal systems, and anastomoses</h2>
-<p class="can"><b>You should be able to:</b> Describe the pulmonary and systemic circuits and identify portal systems and anastomoses as alternate circulatory arrangements.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw the pulmonary circuit and the systemic circuit as two loops. Add the hepatic portal system. Label the two capillary beds. Beside it, draw an arterial anastomosis. Name what each arrangement is for.</p></div><div class="pr"><h3>B. Problem: Portal vein pressure too high</h3><p>The liver is scarred, and blood cannot get through it. Mark the liver. Draw where the blood backs up. Draw the other ways it goes to get back to the heart. List the loss of function.</p><p>Now do the same for these. Pulmonary circuit pressure too high, systemic circuit pressure too high, pituitary portal vessels cut, end artery blocked, palmar arch missing its second supply.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 3 note sheet 4 of 46</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">69</div><p class="up">Comp</p></div><div><p class="topic up">Blood vessels</p><h2 class="t" id="h69">Circulatory routes, portal systems, and anastomoses</h2>
+<p class="can"><b>You should be able to:</b> Describe the pulmonary and systemic circuits and identify portal systems and anastomoses as alternate circulatory arrangements.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw the pulmonary circuit and the systemic circuit as two loops. Add the hepatic portal system. Label the two capillary beds. Beside it, draw an arterial anastomosis. Name what each arrangement is for.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Portal vein pressure too high</h3><p>The liver is scarred, and blood cannot get through it. Mark the liver. Draw where the blood backs up. Draw the other ways it goes to get back to the heart. List the loss of function.</p><p>Now do the same for these: Pulmonary circuit pressure too high, systemic circuit pressure too high, pituitary portal vessels cut, end artery blocked, palmar arch missing its second supply.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 3 answers page.</p>
+<div class="ft"><span>BIO 004 Module 3 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 4 of 46</span></div>
 </section>
 <section class="sheet" id="c70" aria-labelledby="h70">
-<div class="run"><span>Module 3 · Brain dump sheet 5 of 46</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Cardiovascular</p><h2 class="t" id="h70">Competency&nbsp;70: Vessel wall disorders, arterial and venous</h2>
-<p class="can"><b>You should be able to:</b> Describe atherosclerosis and how it changes an artery wall, and name common arterial and venous disorders by the structure each affects.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw a healthy artery and the same artery with atherosclerosis. Label the endothelium, the plaque, the fibrous cap and the narrowed lumen. Number the steps that got it there. Name the layer where plaque builds up.</p></div><div class="pr"><h3>B. Problem: Plaque breaks open</h3><p>A plaque in the left internal carotid artery breaks open. Draw what forms on it. Draw where a piece can travel. Name the side of the body that is affected. List the loss of function.</p><p>Now do the same for these. Aneurysm, peripheral artery disease, artery blocked by a clot from the heart, vasculitis, deep vein thrombosis, varicose veins, superficial vein inflamed.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 3 note sheet 5 of 46</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">70</div><p class="up">Comp</p></div><div><p class="topic up">Blood vessels</p><h2 class="t" id="h70">Vessel wall disorders, arterial and venous</h2>
+<p class="can"><b>You should be able to:</b> Describe atherosclerosis and how it changes an artery wall, and name common arterial and venous disorders by the structure each affects.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw a healthy artery and the same artery with atherosclerosis. Label the endothelium, the plaque, the fibrous cap and the narrowed lumen. Number the steps that got it there. Name the layer where plaque builds up.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Plaque breaks open</h3><p>A plaque in the left internal carotid artery breaks open. Draw what forms on it. Draw where a piece can travel. Name the side of the body that is affected. List the loss of function.</p><p>Now do the same for these: Aneurysm, peripheral artery disease, artery blocked by a clot from the heart, vasculitis, deep vein thrombosis, varicose veins, superficial vein inflamed.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 3 answers page.</p>
+<div class="ft"><span>BIO 004 Module 3 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 5 of 46</span></div>
 </section>
 <section class="sheet" id="c71" aria-labelledby="h71">
-<div class="run"><span>Module 3 · Brain dump sheet 6 of 46</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Cardiovascular</p><h2 class="t" id="h71">Competency&nbsp;71: Fetal circulation, shunts, and adult remnants</h2>
-<p class="can"><b>You should be able to:</b> Identify the fetal vessels and three shunts, state how each reroutes blood, and name the adult remnant each becomes.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw the fetal heart, liver and umbilical vessels. Label the umbilical vein, two umbilical arteries and the three shunts. Draw arrows for the way blood goes. Name what each shunt skips. Name what each one becomes in the adult.</p></div><div class="pr"><h3>B. Problem: Ductus arteriosus stays open</h3><p>A premature baby is born, and the ductus arteriosus does not close. Mark it. Draw the way blood goes through it now. Name why it changed direction. List the loss of function.</p><p>Now do the same for these. Foramen ovale stays open, foramen ovale closes too early, ductus venosus stays open, ductus arteriosus closes before birth, umbilical vein squeezed, only one umbilical artery.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 3 note sheet 6 of 46</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">71</div><p class="up">Comp</p></div><div><p class="topic up">Blood vessels</p><h2 class="t" id="h71">Fetal circulation, shunts, and adult remnants</h2>
+<p class="can"><b>You should be able to:</b> Identify the fetal vessels and three shunts, state how each reroutes blood, and name the adult remnant each becomes.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw the fetal heart, liver and umbilical vessels. Label the umbilical vein, two umbilical arteries and the three shunts. Draw arrows for the way blood goes. Name what each shunt skips. Name what each one becomes in the adult.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Ductus arteriosus stays open</h3><p>A premature baby is born, and the ductus arteriosus does not close. Mark it. Draw the way blood goes through it now. Name why it changed direction. List the loss of function.</p><p>Now do the same for these: Foramen ovale stays open, foramen ovale closes too early, ductus venosus stays open, ductus arteriosus closes before birth, umbilical vein squeezed, only one umbilical artery.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p><p class="up">Also a lab skill</p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 3 answers page.</p>
+<div class="ft"><span>BIO 004 Module 3 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 6 of 46</span></div>
 </section>
 <section class="sheet" id="c72" aria-labelledby="h72">
-<div class="run"><span>Module 3 · Brain dump sheet 7 of 46</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Muscle structure</p><h2 class="t" id="h72">Competency&nbsp;72: Connective tissue coverings</h2>
-<p class="can"><b>You should be able to:</b> Name the epimysium, perimysium, and endomysium and trace how the three sheaths merge into the tendon that anchors muscle to bone.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw a skeletal muscle cut across. Label the epimysium, perimysium and endomysium and what each one wraps. Draw the end of the muscle. Show how the three join to make the tendon. Attach it to bone.</p></div><div class="pr"><h3>B. Problem: Biceps tendon torn</h3><p>The long head of the biceps tears off at the shoulder. Mark the tear. Draw what the muscle does. Name why the muscle still contracts. List the loss of function.</p><p>Now do the same for these. Bleeding inside the epimysium, perimysium torn, endomysium replaced by scar, deep fascia too tight, Achilles tendon torn.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 3 note sheet 7 of 46</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">72</div><p class="up">Comp</p></div><div><p class="topic up">Muscle structure</p><h2 class="t" id="h72">Connective tissue coverings</h2>
+<p class="can"><b>You should be able to:</b> Name the epimysium, perimysium, and endomysium and trace how the three sheaths merge into the tendon that anchors muscle to bone.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw a skeletal muscle cut across. Label the epimysium, perimysium and endomysium and what each one wraps. Draw the end of the muscle. Show how the three join to make the tendon. Attach it to bone.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Biceps tendon torn</h3><p>The long head of the biceps tears off at the shoulder. Mark the tear. Draw what the muscle does. Name why the muscle still contracts. List the loss of function.</p><p>Now do the same for these: Bleeding inside the epimysium, perimysium torn, endomysium replaced by scar, deep fascia too tight, Achilles tendon torn.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p><p class="up">Also a lab skill</p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 3 answers page.</p>
+<div class="ft"><span>BIO 004 Module 3 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 7 of 46</span></div>
 </section>
 <section class="sheet" id="c73" aria-labelledby="h73">
-<div class="run"><span>Module 3 · Brain dump sheet 8 of 46</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Muscle structure</p><h2 class="t" id="h73">Competency&nbsp;73: Levels of organization</h2>
-<p class="can"><b>You should be able to:</b> Order the nested levels of skeletal muscle from whole muscle through fascicle, fiber, and myofibril down to the myofilament.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw five zoomed pictures in order: whole muscle, fascicle, muscle fiber, myofibril, myofilaments. Label each one. Name what wraps it. Name what it is made of.</p></div><div class="pr"><h3>B. Problem: Muscle shrinks in a cast</h3><p>A leg is in a cast for six weeks. Name what gets smaller and what stays about the same at each level. Draw one muscle fiber before and after. List the loss of function.</p><p>Now do the same for these. Damage at each level: whole muscle, fascicle, fiber, myofibril, myofilament.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 3 note sheet 8 of 46</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">73</div><p class="up">Comp</p></div><div><p class="topic up">Muscle structure</p><h2 class="t" id="h73">Levels of organization</h2>
+<p class="can"><b>You should be able to:</b> Order the nested levels of skeletal muscle from whole muscle through fascicle, fiber, and myofibril down to the myofilament.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw five zoomed pictures in order: whole muscle, fascicle, muscle fiber, myofibril, myofilaments. Label each one. Name what wraps it. Name what it is made of.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Muscle shrinks in a cast</h3><p>A leg is in a cast for six weeks. Name what gets smaller and what stays about the same at each level. Draw one muscle fiber before and after. List the loss of function.</p><p>Now do the same for these: Damage at each level: whole muscle, fascicle, fiber, myofibril, myofilament.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 3 answers page.</p>
+<div class="ft"><span>BIO 004 Module 3 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 8 of 46</span></div>
 </section>
 <section class="sheet" id="c74" aria-labelledby="h74">
-<div class="run"><span>Module 3 · Brain dump sheet 9 of 46</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Muscle structure</p><h2 class="t" id="h74">Competency&nbsp;74: Muscle fiber internal structure</h2>
-<p class="can"><b>You should be able to:</b> Identify the sarcolemma, sarcoplasm, myonuclei, myofibrils, sarcoplasmic reticulum, terminal cisternae, T tubules, and triad of a muscle fiber.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw one skeletal muscle fiber with a piece cut out. Label the sarcolemma, sarcoplasm, myonuclei, myofibrils, sarcoplasmic reticulum, terminal cisternae and T tubules. Zoom in on one triad. Name the job of each part.</p></div><div class="pr"><h3>B. Problem: Calcium will not stop leaking out</h3><p>A patient has malignant hyperthermia. A drug used to put them to sleep makes the sarcoplasmic reticulum dump its calcium. Mark where it leaks. Draw what the myofibrils do. Name what the cell runs out of. List the loss of function.</p><p>Now do the same for these. Sarcolemma tears, T tubules do not carry the signal, mitochondria fail, glycogen cannot be used, nucleus gives a wrong instruction.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 3 note sheet 9 of 46</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">74</div><p class="up">Comp</p></div><div><p class="topic up">Muscle structure</p><h2 class="t" id="h74">Muscle fiber internal structure</h2>
+<p class="can"><b>You should be able to:</b> Identify the sarcolemma, sarcoplasm, myonuclei, myofibrils, sarcoplasmic reticulum, terminal cisternae, T tubules, and triad of a muscle fiber.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw one skeletal muscle fiber with a piece cut out. Label the sarcolemma, sarcoplasm, myonuclei, myofibrils, sarcoplasmic reticulum, terminal cisternae and T tubules. Zoom in on one triad. Name the job of each part.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Calcium will not stop leaking out</h3><p>A patient has malignant hyperthermia. A drug used to put them to sleep makes the sarcoplasmic reticulum dump its calcium. Mark where it leaks. Draw what the myofibrils do. Name what the cell runs out of. List the loss of function.</p><p>Now do the same for these: Sarcolemma tears, T tubules do not carry the signal, mitochondria fail, glycogen cannot be used, nucleus gives a wrong instruction.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p><p class="up">Also a lab skill</p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 3 answers page.</p>
+<div class="ft"><span>BIO 004 Module 3 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 9 of 46</span></div>
 </section>
 <section class="sheet" id="c75" aria-labelledby="h75">
-<div class="run"><span>Module 3 · Brain dump sheet 10 of 46</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Muscle structure</p><h2 class="t" id="h75">Competency&nbsp;75: Sarcomere bands and filaments</h2>
-<p class="can"><b>You should be able to:</b> Diagram a sarcomere and name the Z disc, A band, I band, H zone, M line, and zone of overlap, stating which filaments occupy each region.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw one sarcomere from Z disc to Z disc. Label the Z discs, M line, A band, I band, H zone and zone of overlap. Name the filaments in each. Draw it again, contracted. Mark what gets narrower.</p></div><div class="pr"><h3>B. Problem: Muscle stretched too far</h3><p>A sarcomere is stretched until the thick and thin filaments barely overlap. Draw it next to a normal one. Mark which bands got wider. Name why it makes less force. List the loss of function.</p><p>Now do the same for these. Sarcomere too short, Z disc broken, thick filaments lost, sarcomeres lost end to end, no ATP.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 3 note sheet 10 of 46</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">75</div><p class="up">Comp</p></div><div><p class="topic up">Muscle structure</p><h2 class="t" id="h75">Sarcomere bands and filaments</h2>
+<p class="can"><b>You should be able to:</b> Diagram a sarcomere and name the Z disc, A band, I band, H zone, M line, and zone of overlap, stating which filaments occupy each region.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw one sarcomere from Z disc to Z disc. Label the Z discs, M line, A band, I band, H zone and zone of overlap. Name the filaments in each. Draw it again, contracted. Mark what gets narrower.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Muscle stretched too far</h3><p>A sarcomere is stretched until the thick and thin filaments barely overlap. Draw it next to a normal one. Mark which bands got wider. Name why it makes less force. List the loss of function.</p><p>Now do the same for these: Sarcomere too short, Z disc broken, thick filaments lost, sarcomeres lost end to end, no ATP.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p><p class="up">Also a lab skill</p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 3 answers page.</p>
+<div class="ft"><span>BIO 004 Module 3 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 10 of 46</span></div>
 </section>
 <section class="sheet" id="c76" aria-labelledby="h76">
-<div class="run"><span>Module 3 · Brain dump sheet 11 of 46</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Muscle structure</p><h2 class="t" id="h76">Competency&nbsp;76: Myofilament and structural proteins</h2>
-<p class="can"><b>You should be able to:</b> Distinguish thick from thin filaments by protein and anchor point and identify the roles of titin, nebulin, alpha-actinin, myomesin, and dystrophin.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw half a sarcomere up close. Label myosin, actin, titin, nebulin, alpha-actinin and myomesin where each one sits. Draw the edge of the fiber and add dystrophin. Name the job of each.</p></div><div class="pr"><h3>B. Problem: No dystrophin</h3><p>A boy with Duchenne muscular dystrophy makes no dystrophin. Mark where it should be. Draw what happens to the sarcolemma when the fiber contracts. Draw the muscle years later. List the loss of function.</p><p>Now do the same for these. A problem with each of these: myosin, actin, titin, nebulin, alpha-actinin, myomesin.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 3 note sheet 11 of 46</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">76</div><p class="up">Comp</p></div><div><p class="topic up">Muscle structure</p><h2 class="t" id="h76">Myofilament and structural proteins</h2>
+<p class="can"><b>You should be able to:</b> Distinguish thick from thin filaments by protein and anchor point and identify the roles of titin, nebulin, alpha-actinin, myomesin, and dystrophin.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw half a sarcomere up close. Label myosin, actin, titin, nebulin, alpha-actinin and myomesin where each one sits. Draw the edge of the fiber and add dystrophin. Name the job of each.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: No dystrophin</h3><p>A boy with Duchenne muscular dystrophy makes no dystrophin. Mark where it should be. Draw what happens to the sarcolemma when the fiber contracts. Draw the muscle years later. List the loss of function.</p><p>Now do the same for these: Problem with each of these: myosin, actin, titin, nebulin, alpha-actinin, myomesin.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 3 answers page.</p>
+<div class="ft"><span>BIO 004 Module 3 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 11 of 46</span></div>
 </section>
 <section class="sheet" id="c77" aria-labelledby="h77">
-<div class="run"><span>Module 3 · Brain dump sheet 12 of 46</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Muscle structure</p><h2 class="t" id="h77">Competency&nbsp;77: Three muscle tissue types</h2>
-<p class="can"><b>You should be able to:</b> Compare skeletal, cardiac, and smooth muscle by location, striations, control, and cell features including intercalated discs.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw skeletal, cardiac and smooth muscle side by side. Label the nuclei, striations and any intercalated discs. Name where each one is found. Name voluntary or involuntary.</p></div><div class="pr"><h3>B. Problem: Myasthenia gravis</h3><p>In myasthenia gravis, antibodies block the receptors where nerves signal skeletal muscle. Mark which of the three tissues is affected. Name why the other two are spared. Draw the face at the end of the day. List the loss of function.</p><p>Now do the same for these. Duchenne muscular dystrophy, heart attack, asthma, bowel stops moving after surgery, motor nerve cut, uterus does not contract after birth.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 3 note sheet 12 of 46</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">77</div><p class="up">Comp</p></div><div><p class="topic up">Muscle structure</p><h2 class="t" id="h77">Three muscle tissue types</h2>
+<p class="can"><b>You should be able to:</b> Compare skeletal, cardiac, and smooth muscle by location, striations, control, and cell features including intercalated discs.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw skeletal, cardiac and smooth muscle side by side. Label the nuclei, striations and any intercalated discs. Name where each one is found. Name voluntary or involuntary.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Myasthenia gravis</h3><p>In myasthenia gravis, antibodies block the receptors where nerves signal skeletal muscle. Mark which of the three tissues is affected. Name why the other two are spared. Draw the face at the end of the day. List the loss of function.</p><p>Now do the same for these: Duchenne muscular dystrophy, heart attack, asthma, bowel stops moving after surgery, motor nerve cut, uterus does not contract after birth.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p><p class="up">Also a lab skill</p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 3 answers page.</p>
+<div class="ft"><span>BIO 004 Module 3 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 12 of 46</span></div>
 </section>
 <section class="sheet" id="c78" aria-labelledby="h78">
-<div class="run"><span>Module 3 · Brain dump sheet 13 of 46</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Fascicle arrangement</p><h2 class="t" id="h78">Competency&nbsp;78: Fascicle arrangement patterns</h2>
-<p class="can"><b>You should be able to:</b> Identify parallel, fusiform, circular, convergent, and pennate fascicle patterns and give an example muscle for each, relating architecture to power versus range of motion.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw one small muscle for each pattern: parallel, fusiform, circular, convergent, unipennate, bipennate, multipennate. Draw the fascicles as lines. Name one muscle for each. Mark which ones favor power and which favor range.</p></div><div class="pr"><h3>B. Problem: Rectus femoris torn</h3><p>A sprinter tears the rectus femoris in the front of the thigh. Draw its fascicle pattern. Mark the tear. Name power or range. Name the two joints it crosses. List the loss of function.</p><p>Now do the same for these. Damage to a muscle of each pattern: sartorius, biceps brachii, orbicularis oris, orbicularis oculi, pectoralis major, extensor digitorum longus, deltoid.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 3 note sheet 13 of 46</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">78</div><p class="up">Comp</p></div><div><p class="topic up">Fascicle arrangement</p><h2 class="t" id="h78">Fascicle arrangement patterns</h2>
+<p class="can"><b>You should be able to:</b> Identify parallel, fusiform, circular, convergent, and pennate fascicle patterns and give an example muscle for each, relating architecture to power versus range of motion.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw one small muscle for each pattern: parallel, fusiform, circular, convergent, unipennate, bipennate, multipennate. Draw the fascicles as lines. Name one muscle for each. Mark which ones favor power and which favor range.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Rectus femoris torn</h3><p>A sprinter tears the rectus femoris in the front of the thigh. Draw its fascicle pattern. Mark the tear. Name power or range. Name the two joints it crosses. List the loss of function.</p><p>Now do the same for these: Damage to a muscle of each pattern: sartorius, biceps brachii, orbicularis oris, orbicularis oculi, pectoralis major, extensor digitorum longus, deltoid.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 3 answers page.</p>
+<div class="ft"><span>BIO 004 Module 3 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 13 of 46</span></div>
 </section>
 <section class="sheet" id="c79" aria-labelledby="h79">
-<div class="run"><span>Module 3 · Brain dump sheet 14 of 46</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Fascicle arrangement</p><h2 class="t" id="h79">Competency&nbsp;79: Muscle roles and naming</h2>
-<p class="can"><b>You should be able to:</b> Classify agonist, antagonist, synergist, and fixator roles in a movement and decode a muscle name from its direction, size, shape, location, action, origins, or attachments.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw an arm bending at the elbow. Label the agonist, antagonist, a synergist and a fixator. Draw which way each one pulls. Then write four muscle names and break each one into its parts. Name what each part tells you.</p></div><div class="pr"><h3>B. Problem: Triceps does not work</h3><p>A nerve injury high in the arm stops the triceps. Name its role when the elbow straightens. Name its role when the elbow bends. Draw what the arm can still do. Name what can straighten the elbow without it. List the loss of function.</p><p>Now do the same for these. One role lost at a time: agonist weak, antagonist too tight, antagonist lost, synergist lost, fixator lost.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 3 note sheet 14 of 46</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">79</div><p class="up">Comp</p></div><div><p class="topic up">Fascicle arrangement</p><h2 class="t" id="h79">Muscle roles and naming</h2>
+<p class="can"><b>You should be able to:</b> Classify agonist, antagonist, synergist, and fixator roles in a movement and decode a muscle name from its direction, size, shape, location, action, origins, or attachments.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw an arm bending at the elbow. Label the agonist, antagonist, a synergist and a fixator. Draw which way each one pulls. Then write four muscle names and break each one into its parts. Name what each part tells you.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Triceps does not work</h3><p>A nerve injury high in the arm stops the triceps. Name its role when the elbow straightens. Name its role when the elbow bends. Draw what the arm can still do. Name what can straighten the elbow without it. List the loss of function.</p><p>Now do the same for these: One role lost at a time: agonist weak, antagonist too tight, antagonist lost, synergist lost, fixator lost.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 3 answers page.</p>
+<div class="ft"><span>BIO 004 Module 3 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 14 of 46</span></div>
 </section>
 <section class="sheet" id="c80" aria-labelledby="h80">
-<div class="run"><span>Module 3 · Brain dump sheet 15 of 46</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Fascicle arrangement</p><h2 class="t" id="h80">Competency&nbsp;80: Lever systems</h2>
-<p class="can"><b>You should be able to:</b> Identify the fulcrum, effort, and load of a lever and classify first-, second-, and third-class levers with a body example of each.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw a first, second and third class lever as seesaws. Label the fulcrum, effort and load. Beside each one, draw the body example. Name the joint, the muscle and the load. Name what each class is good for.</p></div><div class="pr"><h3>B. Problem: Achilles tendon torn</h3><p>A person jumps, hears a pop and cannot stand on the toes. Draw the lever. Name the class. Mark the part that is lost: fulcrum, effort or load. List the loss of function.</p><p>Now do the same for these. Neck extensors weak, triceps torn, biceps torn, quadriceps weak, elbow joint worn, load moved farther from the elbow.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 3 note sheet 15 of 46</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">80</div><p class="up">Comp</p></div><div><p class="topic up">Fascicle arrangement</p><h2 class="t" id="h80">Lever systems</h2>
+<p class="can"><b>You should be able to:</b> Identify the fulcrum, effort, and load of a lever and classify first-, second-, and third-class levers with a body example of each.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw a first, second and third class lever as seesaws. Label the fulcrum, effort and load. Beside each one, draw the body example. Name the joint, the muscle and the load. Name what each class is good for.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Achilles tendon torn</h3><p>A person jumps, hears a pop and cannot stand on the toes. Draw the lever. Name the class. Mark the part that is lost: fulcrum, effort or load. List the loss of function.</p><p>Now do the same for these: Neck extensors weak, triceps torn, biceps torn, quadriceps weak, elbow joint worn, load moved farther from the elbow.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 3 answers page.</p>
+<div class="ft"><span>BIO 004 Module 3 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 15 of 46</span></div>
 </section>
 <section class="sheet" id="c95" aria-labelledby="h95">
-<div class="run"><span>Module 3 · Brain dump sheet 16 of 46</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Head and neck muscles</p><h2 class="t" id="h95">Competency&nbsp;95: Muscles of the neck</h2>
-<p class="can"><b>You should be able to:</b> Identify the sternocleidomastoid, the scalenes, and the suprahyoid and infrahyoid muscles of the neck on a specimen or model.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw the neck from the front with the hyoid bone and thyroid cartilage. Draw and label the sternocleidomastoid, scalenes, suprahyoid group and infrahyoid group. Shade the anterior and posterior triangles. Name the action of each.</p></div><div class="pr"><h3>B. Problem: Tight sternocleidomastoid</h3><p>A baby is born with a short, tight right sternocleidomastoid. Mark the muscle. Draw which way the head tilts. Draw which way the chin points. List the loss of function.</p><p>Now do the same for these. One group at a time: sternocleidomastoid lost, scalenes too tight, suprahyoids weak, infrahyoids weak, muscles between the ribs and neck overused in lung disease.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 3 note sheet 16 of 46</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">95</div><p class="up">Comp</p></div><div><p class="topic up">Head and neck lab muscles</p><h2 class="t" id="h95">Muscles of the neck</h2>
+<p class="can"><b>You should be able to:</b> Identify the sternocleidomastoid, the scalenes, and the suprahyoid and infrahyoid muscles of the neck on a specimen or model.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw the neck from the front with the hyoid bone and thyroid cartilage. Draw and label the sternocleidomastoid, scalenes, suprahyoid group and infrahyoid group. Shade the anterior and posterior triangles. Name the action of each.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Tight sternocleidomastoid</h3><p>A baby is born with a short, tight right sternocleidomastoid. Mark the muscle. Draw which way the head tilts. Draw which way the chin points. List the loss of function.</p><p>Now do the same for these: One group at a time: sternocleidomastoid lost, scalenes too tight, suprahyoids weak, infrahyoids weak, muscles between the ribs and neck overused in lung disease.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p><p class="up">Also a lab skill</p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 3 answers page.</p>
+<div class="ft"><span>BIO 004 Module 3 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 16 of 46</span></div>
 </section>
 <section class="sheet" id="c96" aria-labelledby="h96">
-<div class="run"><span>Module 3 · Brain dump sheet 17 of 46</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Head and neck muscles</p><h2 class="t" id="h96">Competency&nbsp;96: Extraocular muscles</h2>
-<p class="can"><b>You should be able to:</b> Identify the four rectus and two oblique extraocular muscles and the levator palpebrae superioris on a specimen or model.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw the right eye from the front with the six muscles attached. Draw an arrow for the way each one turns the eye. Draw the eyelid and add the levator palpebrae superioris. Name the nerve for each muscle.</p></div><div class="pr"><h3>B. Problem: CN VI stops working</h3><p>The right CN VI stops working. Mark the muscle. Draw both eyes looking straight ahead. Draw both eyes trying to look right. Name what the person sees. List the loss of function.</p><p>Now do the same for these. Each of these: medial rectus, superior rectus, inferior rectus, superior oblique, inferior oblique, levator palpebrae superioris, all of CN III.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 3 note sheet 17 of 46</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">96</div><p class="up">Comp</p></div><div><p class="topic up">Cranial nerves, plexuses and autonomic nerves</p><h2 class="t" id="h96">Extraocular muscles</h2>
+<p class="can"><b>You should be able to:</b> Identify the four rectus and two oblique extraocular muscles and the levator palpebrae superioris on a specimen or model.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw the right eye from the front with the six muscles attached. Draw an arrow for the way each one turns the eye. Draw the eyelid and add the levator palpebrae superioris. Name the nerve for each muscle.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: CN VI stops working</h3><p>The right CN VI stops working. Mark the muscle. Draw both eyes looking straight ahead. Draw both eyes trying to look right. Name what the person sees. List the loss of function.</p><p>Now do the same for these: Same for each: medial rectus, superior rectus, inferior rectus, superior oblique, inferior oblique, levator palpebrae superioris, all of CN III.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p><p class="up">Also a lab skill</p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 3 answers page.</p>
+<div class="ft"><span>BIO 004 Module 3 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 17 of 46</span></div>
 </section>
 <section class="sheet" id="c97" aria-labelledby="h97">
-<div class="run"><span>Module 3 · Brain dump sheet 18 of 46</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Respiratory</p><h2 class="t" id="h97">Competency&nbsp;97: Upper and lower tracts, conducting and respiratory zones</h2>
-<p class="can"><b>You should be able to:</b> Distinguish the upper and lower respiratory tracts and the conducting and respiratory zones, and assign the major airway structures to each.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw the airway from the nose to the alveoli. Draw a line between the upper and lower tracts. Shade the conducting zone one way and the respiratory zone another. Label every structure. Name the job of each zone.</p></div><div class="pr"><h3>B. Problem: Food stuck in the larynx</h3><p>A child chokes on a grape. It lodges in the larynx. Mark it. Name the tract and the zone. Shade everything past it that gets no air. List the loss of function.</p><p>Now do the same for these. A problem at each of these: nasal cavity, pharynx, trachea, one main bronchus, bronchioles, alveoli.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 3 note sheet 18 of 46</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">97</div><p class="up">Comp</p></div><div><p class="topic up">Respiratory system</p><h2 class="t" id="h97">Upper and lower tracts, conducting and respiratory zones</h2>
+<p class="can"><b>You should be able to:</b> Distinguish the upper and lower respiratory tracts and the conducting and respiratory zones, and assign the major airway structures to each.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw the airway from the nose to the alveoli. Draw a line between the upper and lower tracts. Shade the conducting zone one way and the respiratory zone another. Label every structure. Name the job of each zone.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Food stuck in the larynx</h3><p>A child chokes on a grape. It lodges in the larynx. Mark it. Name the tract and the zone. Shade everything past it that gets no air. List the loss of function.</p><p>Now do the same for these: Problem at each of these: nasal cavity, pharynx, trachea, one main bronchus, bronchioles, alveoli.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p><p class="up">Also a lab skill</p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 3 answers page.</p>
+<div class="ft"><span>BIO 004 Module 3 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 18 of 46</span></div>
 </section>
 <section class="sheet" id="c98" aria-labelledby="h98">
-<div class="run"><span>Module 3 · Brain dump sheet 19 of 46</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Respiratory</p><h2 class="t" id="h98">Competency&nbsp;98: Nose, nasal cavity, and pharynx</h2>
-<p class="can"><b>You should be able to:</b> Identify the parts of the nasal cavity, paranasal sinuses, and the three regions of the pharynx.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw the head cut down the middle. Label the parts of the nasal cavity and the sinuses you can see. Label the three regions of the pharynx and what opens into each. Name the epithelium of each region. Name what the conchae do.</p></div><div class="pr"><h3>B. Problem: Swollen adenoids</h3><p>A child&#x27;s pharyngeal tonsil is very large. Mark it. Name the region. Draw the two openings it blocks. List the loss of function.</p><p>Now do the same for these. A problem at each of these: septum, conchae, olfactory epithelium, sinus opening, palatine tonsils, laryngopharynx.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 3 note sheet 19 of 46</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">98</div><p class="up">Comp</p></div><div><p class="topic up">Respiratory system</p><h2 class="t" id="h98">Nose, nasal cavity, and pharynx</h2>
+<p class="can"><b>You should be able to:</b> Identify the parts of the nasal cavity, paranasal sinuses, and the three regions of the pharynx.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw the head cut down the middle. Label the parts of the nasal cavity and the sinuses you can see. Label the three regions of the pharynx and what opens into each. Name the epithelium of each region. Name what the conchae do.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Swollen adenoids</h3><p>A child&#x27;s pharyngeal tonsil is very large. Mark it. Name the region. Draw the two openings it blocks. List the loss of function.</p><p>Now do the same for these: Problem at each of these: septum, conchae, olfactory epithelium, sinus opening, palatine tonsils, laryngopharynx.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p><p class="up">Also a lab skill</p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 3 answers page.</p>
+<div class="ft"><span>BIO 004 Module 3 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 19 of 46</span></div>
 </section>
 <section class="sheet" id="c99" aria-labelledby="h99">
-<div class="run"><span>Module 3 · Brain dump sheet 20 of 46</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Respiratory</p><h2 class="t" id="h99">Competency&nbsp;99: Larynx</h2>
-<p class="can"><b>You should be able to:</b> Identify the cartilages and folds of the larynx, including the thyroid and cricoid cartilages, epiglottis, arytenoids, vocal cords, and glottis.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw the larynx from the front and from above. Label the cartilages in the front view. Label the folds and the opening in the top view. Name the job of each part.</p></div><div class="pr"><h3>B. Problem: One vocal fold does not move</h3><p>During thyroid surgery, the left recurrent laryngeal nerve is cut. Mark the fold. Draw the glottis when the patient tries to speak. Draw it when they swallow. List the loss of function.</p><p>Now do the same for these. A problem with each of these: both vocal folds, epiglottis, arytenoid, thyroid cartilage, cricoid cartilage, vocal fold covering.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 3 note sheet 20 of 46</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">99</div><p class="up">Comp</p></div><div><p class="topic up">Respiratory system</p><h2 class="t" id="h99">Larynx</h2>
+<p class="can"><b>You should be able to:</b> Identify the cartilages and folds of the larynx, including the thyroid and cricoid cartilages, epiglottis, arytenoids, vocal cords, and glottis.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw the larynx from the front and from above. Label the cartilages in the front view. Label the folds and the opening in the top view. Name the job of each part.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: One vocal fold does not move</h3><p>During thyroid surgery, the left recurrent laryngeal nerve is cut. Mark the fold. Draw the glottis when the patient tries to speak. Draw it when they swallow. List the loss of function.</p><p>Now do the same for these: Problem with each of these: both vocal folds, epiglottis, arytenoid, thyroid cartilage, cricoid cartilage, vocal fold covering.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p><p class="up">Also a lab skill</p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 3 answers page.</p>
+<div class="ft"><span>BIO 004 Module 3 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 20 of 46</span></div>
 </section>
 <section class="sheet" id="c100" aria-labelledby="h100">
-<div class="run"><span>Module 3 · Brain dump sheet 21 of 46</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Respiratory</p><h2 class="t" id="h100">Competency&nbsp;100: Trachea and bronchial tree</h2>
-<p class="can"><b>You should be able to:</b> Trace air through the trachea and bronchial tree in order from the trachea and carina down to the terminal bronchioles.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw the trachea and bronchial tree. Label each branch in order from the trachea to the terminal bronchioles. Mark the carina. Draw the cartilage at each level. Name what happens to cartilage and smooth muscle as the tubes get smaller.</p></div><div class="pr"><h3>B. Problem: Peanut in the airway</h3><p>A toddler inhales a peanut. Mark the side it most likely goes down in an adult. Name why. Shade the part of the lung past it. Draw what happens to that part. List the loss of function.</p><p>Now do the same for these. A problem at each of these: tracheal cartilage, cilia, main bronchus, bronchi widened, bronchioles tightened, bronchioles swollen in a baby.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 3 note sheet 21 of 46</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">100</div><p class="up">Comp</p></div><div><p class="topic up">Respiratory system</p><h2 class="t" id="h100">Trachea and bronchial tree</h2>
+<p class="can"><b>You should be able to:</b> Trace air through the trachea and bronchial tree in order from the trachea and carina down to the terminal bronchioles.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw the trachea and bronchial tree. Label each branch in order from the trachea to the terminal bronchioles. Mark the carina. Draw the cartilage at each level. Name what happens to cartilage and smooth muscle as the tubes get smaller.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Peanut in the airway</h3><p>A toddler inhales a peanut. Mark the side it most likely goes down in an adult. Name why. Shade the part of the lung past it. Draw what happens to that part. List the loss of function.</p><p>Now do the same for these: Problem at each of these: tracheal cartilage, cilia, main bronchus, bronchi widened, bronchioles tightened, bronchioles swollen in a baby.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p><p class="up">Also a lab skill</p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 3 answers page.</p>
+<div class="ft"><span>BIO 004 Module 3 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 21 of 46</span></div>
 </section>
 <section class="sheet" id="c101" aria-labelledby="h101">
-<div class="run"><span>Module 3 · Brain dump sheet 22 of 46</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Respiratory</p><h2 class="t" id="h101">Competency&nbsp;101: Lungs and pleurae</h2>
-<p class="can"><b>You should be able to:</b> Identify the lobes, fissures, and surfaces of each lung and the parietal and visceral pleurae with the pleural cavity.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw both lungs from the front. Label the lobes, fissures, apex, base, hilum and cardiac notch. Draw the two pleurae and the space between them. Name what the pleural fluid does.</p></div><div class="pr"><h3>B. Problem: Collapsed lung</h3><p>A knife goes between two ribs on the right. Air enters the pleural cavity. Mark the hole. Shade the air. Draw the lung before and after. Name why the left lung is fine. List the loss of function.</p><p>Now do the same for these. Fluid in the pleural cavity, blood in the pleural cavity, pleura inflamed, right middle lobe infected, left lower lobe removed, tumor at the apex.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 3 note sheet 22 of 46</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">101</div><p class="up">Comp</p></div><div><p class="topic up">Respiratory system</p><h2 class="t" id="h101">Lungs and pleurae</h2>
+<p class="can"><b>You should be able to:</b> Identify the lobes, fissures, and surfaces of each lung and the parietal and visceral pleurae with the pleural cavity.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw both lungs from the front. Label the lobes, fissures, apex, base, hilum and cardiac notch. Draw the two pleurae and the space between them. Name what the pleural fluid does.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Collapsed lung</h3><p>A knife goes between two ribs on the right. Air enters the pleural cavity. Mark the hole. Shade the air. Draw the lung before and after. Name why the left lung is fine. List the loss of function.</p><p>Now do the same for these: Fluid in the pleural cavity, blood in the pleural cavity, pleura inflamed, right middle lobe infected, left lower lobe removed, tumor at the apex.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p><p class="up">Also a lab skill</p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 3 answers page.</p>
+<div class="ft"><span>BIO 004 Module 3 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 22 of 46</span></div>
 </section>
 <section class="sheet" id="c102" aria-labelledby="h102">
-<div class="run"><span>Module 3 · Brain dump sheet 23 of 46</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Respiratory</p><h2 class="t" id="h102">Competency&nbsp;102: Respiratory zone and alveolar structure</h2>
-<p class="can"><b>You should be able to:</b> Describe the structure of an alveolus and identify the type I and type II alveolar cells, alveolar macrophages, respiratory membrane, and pulmonary capillaries.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw a cluster of alveoli with a pulmonary capillary. Zoom in on one wall. Label the type I cell, type II cell, macrophage and respiratory membrane. Draw arrows for oxygen and carbon dioxide. Name the job of each cell.</p></div><div class="pr"><h3>B. Problem: No surfactant</h3><p>A baby is born at 27 weeks. The type II cells do not make enough surfactant. Mark the cell. Draw the alveoli when the baby breathes out. Draw the next breath in. List the loss of function.</p><p>Now do the same for these. Alveolar walls destroyed, alveoli filled with pus, alveoli filled with watery fluid, membrane thick with scar, capillary blocked by a clot, macrophages overloaded with dust.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 3 note sheet 23 of 46</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">102</div><p class="up">Comp</p></div><div><p class="topic up">Respiratory system</p><h2 class="t" id="h102">Respiratory zone and alveolar structure</h2>
+<p class="can"><b>You should be able to:</b> Describe the structure of an alveolus and identify the type I and type II alveolar cells, alveolar macrophages, respiratory membrane, and pulmonary capillaries.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw a cluster of alveoli with a pulmonary capillary. Zoom in on one wall. Label the type I cell, type II cell, macrophage and respiratory membrane. Draw arrows for oxygen and carbon dioxide. Name the job of each cell.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: No surfactant</h3><p>A baby is born at 27 weeks. The type II cells do not make enough surfactant. Mark the cell. Draw the alveoli when the baby breathes out. Draw the next breath in. List the loss of function.</p><p>Now do the same for these: Alveolar walls destroyed, alveoli filled with pus, alveoli filled with watery fluid, membrane thick with scar, capillary blocked by a clot, macrophages overloaded with dust.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p><p class="up">Also a lab skill</p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 3 answers page.</p>
+<div class="ft"><span>BIO 004 Module 3 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 23 of 46</span></div>
 </section>
 <section class="sheet" id="c103" aria-labelledby="h103">
-<div class="run"><span>Module 3 · Brain dump sheet 24 of 46</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Respiratory</p><h2 class="t" id="h103">Competency&nbsp;103: Thoracic wall and diaphragm</h2>
-<p class="can"><b>You should be able to:</b> Identify the diaphragm, the intercostal muscles, and the three structures passing through the diaphragm at T8, T10, and T12.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw the diaphragm from below. Mark the three openings. Name the level and what goes through each. Draw the external and internal intercostals between two ribs. Draw the chest breathing in and breathing out. Name the nerves.</p></div><div class="pr"><h3>B. Problem: Phrenic nerve cut</h3><p>The left phrenic nerve is cut during chest surgery. Mark the half of the diaphragm that is lost. Draw it when the patient breathes in. Name where that nerve starts. List the loss of function.</p><p>Now do the same for these. Both phrenic nerves lost, intercostals lost, stomach pushes through the esophageal hiatus, hole in the diaphragm at birth, vena cava opening squeezed, aorta tears at T12.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 3 note sheet 24 of 46</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">103</div><p class="up">Comp</p></div><div><p class="topic up">Respiratory system</p><h2 class="t" id="h103">Thoracic wall and diaphragm</h2>
+<p class="can"><b>You should be able to:</b> Identify the diaphragm, the intercostal muscles, and the three structures passing through the diaphragm at T8, T10, and T12.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw the diaphragm from below. Mark the three openings. Name the level and what goes through each. Draw the external and internal intercostals between two ribs. Draw the chest breathing in and breathing out. Name the nerves.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Phrenic nerve cut</h3><p>The left phrenic nerve is cut during chest surgery. Mark the half of the diaphragm that is lost. Draw it when the patient breathes in. Name where that nerve starts. List the loss of function.</p><p>Now do the same for these: Both phrenic nerves lost, intercostals lost, stomach pushes through the esophageal hiatus, hole in the diaphragm at birth, vena cava opening squeezed, aorta tears at T12.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p><p class="up">Also a lab skill</p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 3 answers page.</p>
+<div class="ft"><span>BIO 004 Module 3 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 24 of 46</span></div>
 </section>
 <section class="sheet" id="c104" aria-labelledby="h104">
-<div class="run"><span>Module 3 · Brain dump sheet 25 of 46</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Respiratory</p><h2 class="t" id="h104">Competency&nbsp;104: Respiratory disorders by structure affected</h2>
-<p class="can"><b>You should be able to:</b> Name common respiratory disorders and state which airway, alveolar, or pleural structure each one affects.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw one lung with a large airway, a small airway, a cluster of alveoli and the pleura. Beside each one, write the disorders in your notes that affect it. Draw one small picture of what each disorder does.</p></div><div class="pr"><h3>B. Problem: Asthma attack</h3><p>Pollen sets off an asthma attack. Mark the structure. Draw the airway cut across, before and during. Label the three things that narrow it. Name which is harder, breathing in or out. List the loss of function.</p><p>Now do the same for these. Chronic bronchitis, emphysema, pneumonia, tuberculosis, cystic fibrosis, pulmonary embolism, pneumothorax, lung cancer.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 3 note sheet 25 of 46</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">104</div><p class="up">Comp</p></div><div><p class="topic up">Respiratory system</p><h2 class="t" id="h104">Respiratory disorders by structure affected</h2>
+<p class="can"><b>You should be able to:</b> Name common respiratory disorders and state which airway, alveolar, or pleural structure each one affects.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw one lung with a large airway, a small airway, a cluster of alveoli and the pleura. Beside each one, write the disorders in your notes that affect it. Draw one small picture of what each disorder does.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Asthma attack</h3><p>Pollen sets off an asthma attack. Mark the structure. Draw the airway cut across, before and during. Label the three things that narrow it. Name which is harder, breathing in or out. List the loss of function.</p><p>Now do the same for these: Chronic bronchitis, emphysema, pneumonia, tuberculosis, cystic fibrosis, pulmonary embolism, pneumothorax, lung cancer.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 3 answers page.</p>
+<div class="ft"><span>BIO 004 Module 3 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 25 of 46</span></div>
 </section>
 <section class="sheet" id="c105" aria-labelledby="h105">
-<div class="run"><span>Module 3 · Brain dump sheet 26 of 46</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Lymphatic system</p><h2 class="t" id="h105">Competency&nbsp;105: Lymph pathway</h2>
-<p class="can"><b>You should be able to:</b> Define lymph and trace its one-way route from lymphatic capillaries through collecting vessels, nodes, trunks, and ducts back to the subclavian veins.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw a body outline. Trace lymph from a tissue in the foot back to the blood. Label each vessel in order. Shade the part of the body each duct drains. Name what lymph is.</p></div><div class="pr"><h3>B. Problem: Thoracic duct cut</h3><p>During neck surgery, the thoracic duct is cut on the left. Mark it. Shade the part of the body it drains. Draw where the lymph goes. Name why it looks milky. List the loss of function.</p><p>Now do the same for these. A block at each of these: lymphatic capillaries, collecting vessels of the leg, axillary nodes, right lymphatic duct, valves, intestinal lymphatics.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 3 note sheet 26 of 46</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">105</div><p class="up">Comp</p></div><div><p class="topic up">Lymphatic system</p><h2 class="t" id="h105">Lymph pathway</h2>
+<p class="can"><b>You should be able to:</b> Define lymph and trace its one-way route from lymphatic capillaries through collecting vessels, nodes, trunks, and ducts back to the subclavian veins.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw a body outline. Trace lymph from a tissue in the foot back to the blood. Label each vessel in order. Shade the part of the body each duct drains. Name what lymph is.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Thoracic duct cut</h3><p>During neck surgery, the thoracic duct is cut on the left. Mark it. Shade the part of the body it drains. Draw where the lymph goes. Name why it looks milky. List the loss of function.</p><p>Now do the same for these: Block at each of these: lymphatic capillaries, collecting vessels of the leg, axillary nodes, right lymphatic duct, valves, intestinal lymphatics.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 3 answers page.</p>
+<div class="ft"><span>BIO 004 Module 3 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 26 of 46</span></div>
 </section>
 <section class="sheet" id="c106" aria-labelledby="h106">
-<div class="run"><span>Module 3 · Brain dump sheet 27 of 46</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Lymphatic system</p><h2 class="t" id="h106">Competency&nbsp;106: Vessel and node structure</h2>
-<p class="can"><b>You should be able to:</b> Describe the structure of lymphatic capillaries, valved collecting vessels, and a lymph node including capsule, cortex, medulla, hilum, and afferent and efferent vessels.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw a lymphatic capillary, a collecting vessel and a lymph node. Label the flaps, valves, capsule, cortex, follicles, medulla, sinuses, hilum, afferent and efferent vessels. Draw arrows for the flow. Name what lives in the cortex and the medulla.</p></div><div class="pr"><h3>B. Problem: Cancer in the first node</h3><p>Breast cancer cells break loose and enter the lymph. Mark where they get into a lymphatic capillary. Draw the way to the node. Mark where they stop first. Name why the surgeon removes this node. List the loss of function.</p><p>Now do the same for these. A problem with each part: capillary flaps, valves, cortex follicles, T cells in the cortex, medulla, afferent vessels, efferent vessels.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 3 note sheet 27 of 46</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">106</div><p class="up">Comp</p></div><div><p class="topic up">Lymphatic system</p><h2 class="t" id="h106">Vessel and node structure</h2>
+<p class="can"><b>You should be able to:</b> Describe the structure of lymphatic capillaries, valved collecting vessels, and a lymph node including capsule, cortex, medulla, hilum, and afferent and efferent vessels.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw a lymphatic capillary, a collecting vessel and a lymph node. Label the flaps, valves, capsule, cortex, follicles, medulla, sinuses, hilum, afferent and efferent vessels. Draw arrows for the flow. Name what lives in the cortex and the medulla.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Cancer in the first node</h3><p>Breast cancer cells break loose and enter the lymph. Mark where they get into a lymphatic capillary. Draw the way to the node. Mark where they stop first. Name why the surgeon removes this node. List the loss of function.</p><p>Now do the same for these: Problem with each part: capillary flaps, valves, cortex follicles, T cells in the cortex, medulla, afferent vessels, efferent vessels.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p><p class="up">Also a lab skill</p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 3 answers page.</p>
+<div class="ft"><span>BIO 004 Module 3 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 27 of 46</span></div>
 </section>
 <section class="sheet" id="c107" aria-labelledby="h107">
-<div class="run"><span>Module 3 · Brain dump sheet 28 of 46</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Lymphatic system</p><h2 class="t" id="h107">Competency&nbsp;107: Primary and secondary organs</h2>
-<p class="can"><b>You should be able to:</b> Sort red bone marrow, thymus, lymph nodes, spleen, tonsils, and MALT into primary and secondary lymphoid organs with location and role.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw a body outline. Place the red bone marrow, thymus, lymph nodes, spleen, tonsils and MALT. Mark each one primary or secondary. Name the job of each.</p></div><div class="pr"><h3>B. Problem: Ruptured spleen</h3><p>A driver hits the steering wheel, and the spleen ruptures. It has to come out. Mark it. Draw where the blood goes. Name what other organs take over. List the loss of function that stays after surgery.</p><p>Now do the same for these. Loss of each of these: red bone marrow, thymus before birth, lymph nodes in the armpit, palatine tonsils, MALT in the small intestine.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 3 note sheet 28 of 46</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">107</div><p class="up">Comp</p></div><div><p class="topic up">Lymphatic system</p><h2 class="t" id="h107">Primary and secondary organs</h2>
+<p class="can"><b>You should be able to:</b> Sort red bone marrow, thymus, lymph nodes, spleen, tonsils, and MALT into primary and secondary lymphoid organs with location and role.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw a body outline. Place the red bone marrow, thymus, lymph nodes, spleen, tonsils and MALT. Mark each one primary or secondary. Name the job of each.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Ruptured spleen</h3><p>A driver hits the steering wheel, and the spleen ruptures. It has to come out. Mark it. Draw where the blood goes. Name what other organs take over. List the loss of function that stays after surgery.</p><p>Now do the same for these: Loss of each of these: red bone marrow, thymus before birth, lymph nodes in the armpit, palatine tonsils, MALT in the small intestine.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 3 answers page.</p>
+<div class="ft"><span>BIO 004 Module 3 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 28 of 46</span></div>
 </section>
 <section class="sheet" id="c108" aria-labelledby="h108">
-<div class="run"><span>Module 3 · Brain dump sheet 29 of 46</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Lymphatic system</p><h2 class="t" id="h108">Competency&nbsp;108: Lymphatic disorders</h2>
-<p class="can"><b>You should be able to:</b> Name edema, lymphedema, lymphadenopathy, lymphoma, splenomegaly, and tonsillitis and identify the structure each one affects.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw a body outline. Mark where each disorder in your notes shows up: edema, lymphedema, lymphadenopathy, lymphoma, splenomegaly, tonsillitis. Beside each one, name the structure and draw what it looks like.</p></div><div class="pr"><h3>B. Problem: Lymphedema after breast surgery</h3><p>A patient has the right axillary nodes removed. A year later, the right arm swells. Mark what is missing. Draw where the lymph stops. Draw both arms. Name why the arm gets infected easily. List the loss of function.</p><p>Now do the same for these. Edema from a weak heart, swollen node from an infection, lymphoma, large spleen, tonsillitis.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 3 note sheet 29 of 46</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">108</div><p class="up">Comp</p></div><div><p class="topic up">Lymphatic system</p><h2 class="t" id="h108">Lymphatic disorders</h2>
+<p class="can"><b>You should be able to:</b> Name edema, lymphedema, lymphadenopathy, lymphoma, splenomegaly, and tonsillitis and identify the structure each one affects.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw a body outline. Mark where each disorder in your notes shows up: edema, lymphedema, lymphadenopathy, lymphoma, splenomegaly, tonsillitis. Beside each one, name the structure and draw what it looks like.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Lymphedema after breast surgery</h3><p>A patient has the right axillary nodes removed. A year later, the right arm swells. Mark what is missing. Draw where the lymph stops. Draw both arms. Name why the arm gets infected easily. List the loss of function.</p><p>Now do the same for these: Edema from a weak heart, swollen node from an infection, lymphoma, large spleen, tonsillitis.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 3 answers page.</p>
+<div class="ft"><span>BIO 004 Module 3 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 29 of 46</span></div>
 </section>
 <section class="sheet" id="c109" aria-labelledby="h109">
-<div class="run"><span>Module 3 · Brain dump sheet 30 of 46</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Digestive: alimentary canal</p><h2 class="t" id="h109">Competency&nbsp;109: Four-layer gut wall</h2>
-<p class="can"><b>You should be able to:</b> Name the four layers of the alimentary canal wall from lumen outward and state the dominant tissue of each.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw a tube of gut cut across. Label the four layers from the lumen out. Label the three parts of the mucosa and the two layers of muscle. Name the tissue and the job of each layer.</p></div><div class="pr"><h3>B. Problem: Ulcer goes through the wall</h3><p>An ulcer in the duodenum gets deeper. Draw it at three depths: in the mucosa, in the submucosa, and through the serosa. Name what is lost or damaged at each depth. List the loss of function at the last one.</p><p>Now do the same for these. Loss of each layer: epithelium, lamina propria, submucosa, circular muscle, longitudinal muscle, serosa.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 3 note sheet 30 of 46</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">109</div><p class="up">Comp</p></div><div><p class="topic up">Alimentary canal</p><h2 class="t" id="h109">Four-layer gut wall</h2>
+<p class="can"><b>You should be able to:</b> Name the four layers of the alimentary canal wall from lumen outward and state the dominant tissue of each.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw a tube of gut cut across. Label the four layers from the lumen out. Label the three parts of the mucosa and the two layers of muscle. Name the tissue and the job of each layer.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Ulcer goes through the wall</h3><p>An ulcer in the duodenum gets deeper. Draw it at three depths: in the mucosa, in the submucosa, and through the serosa. Name what is lost or damaged at each depth. List the loss of function at the last one.</p><p>Now do the same for these: Loss of each layer: epithelium, lamina propria, submucosa, circular muscle, longitudinal muscle, serosa.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p><p class="up">Also a lab skill</p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 3 answers page.</p>
+<div class="ft"><span>BIO 004 Module 3 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 30 of 46</span></div>
 </section>
 <section class="sheet" id="c110" aria-labelledby="h110">
-<div class="run"><span>Module 3 · Brain dump sheet 31 of 46</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Digestive: alimentary canal</p><h2 class="t" id="h110">Competency&nbsp;110: Enteric nerve plexuses</h2>
-<p class="can"><b>You should be able to:</b> Locate the submucosal and myenteric plexuses in the gut wall and match each to the wall layer it sits within.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw the gut wall cut lengthwise. Place the submucosal plexus and the myenteric plexus in the right layers. Name what each one controls. Draw how the vagus and sympathetic nerves connect to them.</p></div><div class="pr"><h3>B. Problem: No nerve cells in the end of the colon</h3><p>A newborn has no enteric nerve cells in the last part of the colon. Mark where they are missing. Draw that part of the colon. Draw the part before it. List the loss of function.</p><p>Now do the same for these. Myenteric plexus lost in the esophagus, submucosal plexus lost, nerves damaged by diabetes, vagus cut, opioids slow the plexus.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 3 note sheet 31 of 46</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">110</div><p class="up">Comp</p></div><div><p class="topic up">Alimentary canal</p><h2 class="t" id="h110">Enteric nerve plexuses</h2>
+<p class="can"><b>You should be able to:</b> Locate the submucosal and myenteric plexuses in the gut wall and match each to the wall layer it sits within.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw the gut wall cut lengthwise. Place the submucosal plexus and the myenteric plexus in the right layers. Name what each one controls. Draw how the vagus and sympathetic nerves connect to them.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: No nerve cells in the end of the colon</h3><p>A newborn has no enteric nerve cells in the last part of the colon. Mark where they are missing. Draw that part of the colon. Draw the part before it. List the loss of function.</p><p>Now do the same for these: Myenteric plexus lost in the esophagus, submucosal plexus lost, nerves damaged by diabetes, vagus cut, opioids slow the plexus.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p><p class="up">Also a lab skill</p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 3 answers page.</p>
+<div class="ft"><span>BIO 004 Module 3 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 31 of 46</span></div>
 </section>
 <section class="sheet" id="c111" aria-labelledby="h111">
-<div class="run"><span>Module 3 · Brain dump sheet 32 of 46</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Digestive: alimentary canal</p><h2 class="t" id="h111">Competency&nbsp;111: Peritoneum and folds</h2>
-<p class="can"><b>You should be able to:</b> Identify the parietal and visceral peritoneum, the peritoneal cavity, and the five folds greater omentum, lesser omentum, falciform ligament, mesentery, and mesocolon and state what each fold connects.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw the abdomen from the side, cut down the middle. Draw the peritoneum as one line. Label the parietal layer, visceral layer and cavity. Label the five folds. Name what each fold connects.</p></div><div class="pr"><h3>B. Problem: Twisted mesentery</h3><p>A loop of small intestine twists around its mesentery. Mark the twist. Name what runs in the mesentery. Draw what happens to the loop. List the loss of function.</p><p>Now do the same for these. A problem with each of these: parietal peritoneum, peritoneal cavity, greater omentum, lesser omentum, falciform ligament, mesocolon.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 3 note sheet 32 of 46</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">111</div><p class="up">Comp</p></div><div><p class="topic up">Alimentary canal</p><h2 class="t" id="h111">Peritoneum and folds</h2>
+<p class="can"><b>You should be able to:</b> Identify the parietal and visceral peritoneum, the peritoneal cavity, and the five folds greater omentum, lesser omentum, falciform ligament, mesentery, and mesocolon and state what each fold connects.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw the abdomen from the side, cut down the middle. Draw the peritoneum as one line. Label the parietal layer, visceral layer and cavity. Label the five folds. Name what each fold connects.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Twisted mesentery</h3><p>A loop of small intestine twists around its mesentery. Mark the twist. Name what runs in the mesentery. Draw what happens to the loop. List the loss of function.</p><p>Now do the same for these: Problem with each of these: parietal peritoneum, peritoneal cavity, greater omentum, lesser omentum, falciform ligament, mesocolon.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p><p class="up">Also a lab skill</p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 3 answers page.</p>
+<div class="ft"><span>BIO 004 Module 3 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 32 of 46</span></div>
 </section>
 <section class="sheet" id="c112" aria-labelledby="h112">
-<div class="run"><span>Module 3 · Brain dump sheet 33 of 46</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Digestive: alimentary canal</p><h2 class="t" id="h112">Competency&nbsp;112: Retroperitoneal organs</h2>
-<p class="can"><b>You should be able to:</b> Distinguish retroperitoneal organs from intraperitoneal ones and name the kidneys, pancreas, duodenum, and parts of the colon as retroperitoneal.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw the abdomen cut across at the level of the kidneys. Draw the peritoneum as one line. Put each organ in front of it or behind it. Label them. Name the retroperitoneal organs in your notes.</p></div><div class="pr"><h3>B. Problem: Blood behind the peritoneum</h3><p>A fall injures the left kidney. It bleeds. Mark the kidney. Shade where the blood goes. Name why the belly feels soft at first. Draw where a bruise might show later. List the loss of function.</p><p>Now do the same for these. A problem in each of these: pancreas, duodenum, ascending colon, ureter, abdominal aorta. Compare with the stomach.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 3 note sheet 33 of 46</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">112</div><p class="up">Comp</p></div><div><p class="topic up">Alimentary canal</p><h2 class="t" id="h112">Retroperitoneal organs</h2>
+<p class="can"><b>You should be able to:</b> Distinguish retroperitoneal organs from intraperitoneal ones and name the kidneys, pancreas, duodenum, and parts of the colon as retroperitoneal.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw the abdomen cut across at the level of the kidneys. Draw the peritoneum as one line. Put each organ in front of it or behind it. Label them. Name the retroperitoneal organs in your notes.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Blood behind the peritoneum</h3><p>A fall injures the left kidney. It bleeds. Mark the kidney. Shade where the blood goes. Name why the belly feels soft at first. Draw where a bruise might show later. List the loss of function.</p><p>Now do the same for these: Problem in each of these: pancreas, duodenum, ascending colon, ureter, abdominal aorta. Compare with the stomach.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p><p class="up">Also a lab skill</p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 3 answers page.</p>
+<div class="ft"><span>BIO 004 Module 3 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 33 of 46</span></div>
 </section>
 <section class="sheet" id="c113" aria-labelledby="h113">
-<div class="run"><span>Module 3 · Brain dump sheet 34 of 46</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Digestive: alimentary canal</p><h2 class="t" id="h113">Competency&nbsp;113: Mouth, pharynx, esophagus</h2>
-<p class="can"><b>You should be able to:</b> Identify the oral cavity boundaries, hard and soft palate, uvula, fauces, tonsils, the three pharyngeal regions, and the esophagus with its hiatus.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw the mouth from the front and the head from the side. Label the palate, uvula, fauces and tonsils. Label the three regions of the pharynx and the esophagus. Mark the hiatus. Draw what each part does during a swallow.</p></div><div class="pr"><h3>B. Problem: Stroke weakens the swallow</h3><p>After a stroke, the muscles of the throat are weak. Mark the muscles that raise the palate and the larynx. Draw where liquid goes when the patient swallows. List the loss of function.</p><p>Now do the same for these. A problem with each of these: hard palate, soft palate, palatine tonsils, upper esophagus, lower esophagus, esophageal hiatus.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 3 note sheet 34 of 46</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">113</div><p class="up">Comp</p></div><div><p class="topic up">Alimentary canal</p><h2 class="t" id="h113">Mouth, pharynx, esophagus</h2>
+<p class="can"><b>You should be able to:</b> Identify the oral cavity boundaries, hard and soft palate, uvula, fauces, tonsils, the three pharyngeal regions, and the esophagus with its hiatus.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw the mouth from the front and the head from the side. Label the palate, uvula, fauces and tonsils. Label the three regions of the pharynx and the esophagus. Mark the hiatus. Draw what each part does during a swallow.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Stroke weakens the swallow</h3><p>After a stroke, the muscles of the throat are weak. Mark the muscles that raise the palate and the larynx. Draw where liquid goes when the patient swallows. List the loss of function.</p><p>Now do the same for these: Problem with each of these: hard palate, soft palate, palatine tonsils, upper esophagus, lower esophagus, esophageal hiatus.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p><p class="up">Also a lab skill</p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 3 answers page.</p>
+<div class="ft"><span>BIO 004 Module 3 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 34 of 46</span></div>
 </section>
 <section class="sheet" id="c114" aria-labelledby="h114">
-<div class="run"><span>Module 3 · Brain dump sheet 35 of 46</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Digestive: alimentary canal</p><h2 class="t" id="h114">Competency&nbsp;114: Major canal sphincters</h2>
-<p class="can"><b>You should be able to:</b> Locate the upper and lower esophageal, pyloric, ileocecal, and internal and external anal sphincters and state which regions each one separates.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw the alimentary canal as one long tube. Place each sphincter on it. Name the two regions each one separates. Mark each one smooth or skeletal muscle.</p></div><div class="pr"><h3>B. Problem: Pylorus too thick</h3><p>A 4 week old baby has a thick pyloric sphincter. Mark it. Name the two regions. Draw the stomach after a feeding. Name why the vomit is not green. List the loss of function.</p><p>Now do the same for these. A problem with each of these: upper esophageal, lower esophageal too loose, lower esophageal too tight, ileocecal valve, internal anal, external anal.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 3 note sheet 35 of 46</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">114</div><p class="up">Comp</p></div><div><p class="topic up">Alimentary canal</p><h2 class="t" id="h114">Major canal sphincters</h2>
+<p class="can"><b>You should be able to:</b> Locate the upper and lower esophageal, pyloric, ileocecal, and internal and external anal sphincters and state which regions each one separates.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw the alimentary canal as one long tube. Place each sphincter on it. Name the two regions each one separates. Mark each one smooth or skeletal muscle.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Pylorus too thick</h3><p>A 4 week old baby has a thick pyloric sphincter. Mark it. Name the two regions. Draw the stomach after a feeding. Name why the vomit is not green. List the loss of function.</p><p>Now do the same for these: Problem with each of these: upper esophageal, lower esophageal too loose, lower esophageal too tight, ileocecal valve, internal anal, external anal.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p><p class="up">Also a lab skill</p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 3 answers page.</p>
+<div class="ft"><span>BIO 004 Module 3 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 35 of 46</span></div>
 </section>
 <section class="sheet" id="c115" aria-labelledby="h115">
-<div class="run"><span>Module 3 · Brain dump sheet 36 of 46</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Digestive: alimentary canal</p><h2 class="t" id="h115">Competency&nbsp;115: Stomach regions and features</h2>
-<p class="can"><b>You should be able to:</b> Identify the cardia, fundus, body, pyloric part, curvatures, rugae, and the three-layered muscularis of the stomach.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw the stomach. Label the regions, curvatures and rugae. Cut a window in the wall and draw the three muscle layers in the right directions. Name the job of each part.</p></div><div class="pr"><h3>B. Problem: Stomach removed</h3><p>A patient has the whole stomach removed because of cancer. Name what connects to the small intestine now. List every job that is lost. Name the vitamin that needs a protein from the stomach. List the loss of function.</p><p>Now do the same for these. A problem with each part: cardia, fundus above the diaphragm, parietal cells, mucous lining, muscle of the antrum, body wall full of cancer.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 3 note sheet 36 of 46</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">115</div><p class="up">Comp</p></div><div><p class="topic up">Alimentary canal</p><h2 class="t" id="h115">Stomach regions and features</h2>
+<p class="can"><b>You should be able to:</b> Identify the cardia, fundus, body, pyloric part, curvatures, rugae, and the three-layered muscularis of the stomach.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw the stomach. Label the regions, curvatures and rugae. Cut a window in the wall and draw the three muscle layers in the right directions. Name the job of each part.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Stomach removed</h3><p>A patient has the whole stomach removed because of cancer. Name what connects to the small intestine now. List every job that is lost. Name the vitamin that needs a protein from the stomach. List the loss of function.</p><p>Now do the same for these: Problem with each part: cardia, fundus above the diaphragm, parietal cells, mucous lining, muscle of the antrum, body wall full of cancer.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p><p class="up">Also a lab skill</p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 3 answers page.</p>
+<div class="ft"><span>BIO 004 Module 3 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 36 of 46</span></div>
 </section>
 <section class="sheet" id="c116" aria-labelledby="h116">
-<div class="run"><span>Module 3 · Brain dump sheet 37 of 46</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Digestive: alimentary canal</p><h2 class="t" id="h116">Competency&nbsp;116: Small intestine and surface area</h2>
-<p class="can"><b>You should be able to:</b> Identify the duodenum, jejunum, and ileum and name the circular folds, villi, lacteal, and microvilli as features that expand absorptive surface area.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw the small intestine. Label the duodenum, jejunum and ileum. Zoom in three times: circular fold, villus, microvilli. Label the capillary and lacteal in the villus. Name what each part of the intestine absorbs.</p></div><div class="pr"><h3>B. Problem: Flat villi</h3><p>A patient with celiac disease eats wheat. The immune system damages the villi. Mark the villi. Draw the wall before and after. Name what happens to the surface area. List the loss of function.</p><p>Now do the same for these. Loss of each of these: duodenum, jejunum, ileum, lacteals, microvilli enzymes, Peyer&#x27;s patches.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 3 note sheet 37 of 46</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">116</div><p class="up">Comp</p></div><div><p class="topic up">Alimentary canal</p><h2 class="t" id="h116">Small intestine and surface area</h2>
+<p class="can"><b>You should be able to:</b> Identify the duodenum, jejunum, and ileum and name the circular folds, villi, lacteal, and microvilli as features that expand absorptive surface area.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw the small intestine. Label the duodenum, jejunum and ileum. Zoom in three times: circular fold, villus, microvilli. Label the capillary and lacteal in the villus. Name what each part of the intestine absorbs.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Flat villi</h3><p>A patient with celiac disease eats wheat. The immune system damages the villi. Mark the villi. Draw the wall before and after. Name what happens to the surface area. List the loss of function.</p><p>Now do the same for these: Loss of each of these: duodenum, jejunum, ileum, lacteals, microvilli enzymes, Peyer&#x27;s patches.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p><p class="up">Also a lab skill</p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 3 answers page.</p>
+<div class="ft"><span>BIO 004 Module 3 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 37 of 46</span></div>
 </section>
 <section class="sheet" id="c117" aria-labelledby="h117">
-<div class="run"><span>Module 3 · Brain dump sheet 38 of 46</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Digestive: alimentary canal</p><h2 class="t" id="h117">Competency&nbsp;117: Large intestine features</h2>
-<p class="can"><b>You should be able to:</b> Identify the cecum, appendix, four parts of the colon, rectum, and anal canal along with the teniae coli, haustra, and omental appendices.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw the large intestine as a frame around the small intestine. Label the cecum, appendix, four parts of the colon, two flexures, rectum and anal canal. Label the teniae coli, haustra and omental appendices. Name the job of the large intestine.</p></div><div class="pr"><h3>B. Problem: Appendicitis</h3><p>A hard piece of stool blocks the appendix. Mark it. Draw what happens inside. Mark where the pain starts and where it moves. Name why it moves. List what happens if it bursts.</p><p>Now do the same for these. A problem in each of these: cecum, ascending colon, transverse colon, descending colon, sigmoid colon, rectum, haustra and teniae.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 3 note sheet 38 of 46</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">117</div><p class="up">Comp</p></div><div><p class="topic up">Alimentary canal</p><h2 class="t" id="h117">Large intestine features</h2>
+<p class="can"><b>You should be able to:</b> Identify the cecum, appendix, four parts of the colon, rectum, and anal canal along with the teniae coli, haustra, and omental appendices.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw the large intestine as a frame around the small intestine. Label the cecum, appendix, four parts of the colon, two flexures, rectum and anal canal. Label the teniae coli, haustra and omental appendices. Name the job of the large intestine.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Appendicitis</h3><p>A hard piece of stool blocks the appendix. Mark it. Draw what happens inside. Mark where the pain starts and where it moves. Name why it moves. List what happens if it bursts.</p><p>Now do the same for these: Problem in each of these: cecum, ascending colon, transverse colon, descending colon, sigmoid colon, rectum, haustra and teniae.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p><p class="up">Also a lab skill</p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 3 answers page.</p>
+<div class="ft"><span>BIO 004 Module 3 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 38 of 46</span></div>
 </section>
 <section class="sheet" id="c118" aria-labelledby="h118">
-<div class="run"><span>Module 3 · Brain dump sheet 39 of 46</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Digestive: alimentary canal</p><h2 class="t" id="h118">Competency&nbsp;118: Trace the pathway of food</h2>
-<p class="can"><b>You should be able to:</b> Trace a bite of food through every named segment of the alimentary canal in order from mouth to anus.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw the whole alimentary canal. Number each segment in order as a bite of food goes from mouth to anus. Label each sphincter. Mark where bile and pancreatic juice enter. Name one thing that happens at each stop.</p></div><div class="pr"><h3>B. Problem: Blocked small intestine</h3><p>A scar band blocks the ileum. Mark it on your path. Shade every segment that fills up. Name what still passes at first. List the loss of function.</p><p>Now do the same for these. A block at each of these: esophagus, pylorus, duodenum past the bile duct, sigmoid colon, anus at birth.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 3 note sheet 39 of 46</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">118</div><p class="up">Comp</p></div><div><p class="topic up">Alimentary canal</p><h2 class="t" id="h118">Trace the pathway of food</h2>
+<p class="can"><b>You should be able to:</b> Trace a bite of food through every named segment of the alimentary canal in order from mouth to anus.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw the whole alimentary canal. Number each segment in order as a bite of food goes from mouth to anus. Label each sphincter. Mark where bile and pancreatic juice enter. Name one thing that happens at each stop.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Blocked small intestine</h3><p>A scar band blocks the ileum. Mark it on your path. Shade every segment that fills up. Name what still passes at first. List the loss of function.</p><p>Now do the same for these: Block at each of these: esophagus, pylorus, duodenum past the bile duct, sigmoid colon, anus at birth.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p><p class="up">Also a lab skill</p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 3 answers page.</p>
+<div class="ft"><span>BIO 004 Module 3 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 39 of 46</span></div>
 </section>
 <section class="sheet" id="c119" aria-labelledby="h119">
-<div class="run"><span>Module 3 · Brain dump sheet 40 of 46</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Digestive: alimentary canal</p><h2 class="t" id="h119">Competency&nbsp;119: Clinical anatomy of canal disorders</h2>
-<p class="can"><b>You should be able to:</b> Match GERD, hiatal hernia, peptic ulcer, appendicitis, diverticulosis, IBD, hemorrhoids, and colorectal cancer to the canal structure each one affects.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw the alimentary canal. Mark where each disorder in your notes happens. Beside each one, draw what the wall looks like and name the layer.</p></div><div class="pr"><h3>B. Problem: Colon cancer</h3><p>A polyp in the sigmoid colon turns into cancer. Draw it at three stages: in the mucosa, through the wall, in the liver. Name the layers it goes through. Name the vessel that takes it to the liver. List the loss of function.</p><p>Now do the same for these. GERD, hiatal hernia, peptic ulcer, diverticulitis, Crohn disease, ulcerative colitis, hemorrhoids.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 3 note sheet 40 of 46</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">119</div><p class="up">Comp</p></div><div><p class="topic up">Alimentary canal</p><h2 class="t" id="h119">Clinical anatomy of canal disorders</h2>
+<p class="can"><b>You should be able to:</b> Match GERD, hiatal hernia, peptic ulcer, appendicitis, diverticulosis, IBD, hemorrhoids, and colorectal cancer to the canal structure each one affects.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw the alimentary canal. Mark where each disorder in your notes happens. Beside each one, draw what the wall looks like and name the layer.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Colon cancer</h3><p>A polyp in the sigmoid colon turns into cancer. Draw it at three stages: in the mucosa, through the wall, in the liver. Name the layers it goes through. Name the vessel that takes it to the liver. List the loss of function.</p><p>Now do the same for these: GERD, hiatal hernia, peptic ulcer, diverticulitis, Crohn disease, ulcerative colitis, hemorrhoids.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 3 answers page.</p>
+<div class="ft"><span>BIO 004 Module 3 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 40 of 46</span></div>
 </section>
 <section class="sheet" id="c120" aria-labelledby="h120">
-<div class="run"><span>Module 3 · Brain dump sheet 41 of 46</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Digestive: accessory organs</p><h2 class="t" id="h120">Competency&nbsp;120: Teeth and tongue</h2>
-<p class="can"><b>You should be able to:</b> Identify the teeth and tongue with the lingual frenulum, papillae, intrinsic and extrinsic muscles, and lingual glands.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw the upper teeth from below and label each type. Draw one tooth cut in half and label the layers. Draw the tongue from above and from the front, lifted. Label the papillae and the frenulum. Name the job of each type of tooth.</p></div><div class="pr"><h3>B. Problem: Cavity reaches the pulp</h3><p>A cavity starts on a molar. Draw it at three depths: enamel, dentin, pulp. Name what the patient feels at each depth. Draw where the infection goes next. List the loss of function.</p><p>Now do the same for these. A problem with each of these: enamel, periodontal ligament, incisors lost, molars lost, short lingual frenulum, papillae smooth, hypoglossal nerve.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 3 note sheet 41 of 46</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">120</div><p class="up">Comp</p></div><div><p class="topic up">Accessory digestive organs</p><h2 class="t" id="h120">Teeth and tongue</h2>
+<p class="can"><b>You should be able to:</b> Identify the teeth and tongue with the lingual frenulum, papillae, intrinsic and extrinsic muscles, and lingual glands.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw the upper teeth from below and label each type. Draw one tooth cut in half and label the layers. Draw the tongue from above and from the front, lifted. Label the papillae and the frenulum. Name the job of each type of tooth.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Cavity reaches the pulp</h3><p>A cavity starts on a molar. Draw it at three depths: enamel, dentin, pulp. Name what the patient feels at each depth. Draw where the infection goes next. List the loss of function.</p><p>Now do the same for these: Problem with each of these: enamel, periodontal ligament, incisors lost, molars lost, short lingual frenulum, papillae smooth, hypoglossal nerve.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p><p class="up">Also a lab skill</p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 3 answers page.</p>
+<div class="ft"><span>BIO 004 Module 3 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 41 of 46</span></div>
 </section>
 <section class="sheet" id="c121" aria-labelledby="h121">
-<div class="run"><span>Module 3 · Brain dump sheet 42 of 46</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Digestive: accessory organs</p><h2 class="t" id="h121">Competency&nbsp;121: Salivary glands</h2>
-<p class="can"><b>You should be able to:</b> Locate the parotid, submandibular, and sublingual glands and state where the duct of each opens.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw the side of the face. Place the parotid, submandibular and sublingual glands. Draw the duct of each one to where it opens. Name the kind of saliva each one makes. Name the nerve.</p></div><div class="pr"><h3>B. Problem: Stone in the submandibular duct</h3><p>A stone blocks the left submandibular duct. Mark it. Draw the gland. Name what happens when the patient smells food. List the loss of function.</p><p>Now do the same for these. A problem with each of these: parotid gland infected, parotid duct cut, parotid tumor, sublingual gland blocked, all glands dry.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 3 note sheet 42 of 46</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">121</div><p class="up">Comp</p></div><div><p class="topic up">Accessory digestive organs</p><h2 class="t" id="h121">Salivary glands</h2>
+<p class="can"><b>You should be able to:</b> Locate the parotid, submandibular, and sublingual glands and state where the duct of each opens.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw the side of the face. Place the parotid, submandibular and sublingual glands. Draw the duct of each one to where it opens. Name the kind of saliva each one makes. Name the nerve.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Stone in the submandibular duct</h3><p>A stone blocks the left submandibular duct. Mark it. Draw the gland. Name what happens when the patient smells food. List the loss of function.</p><p>Now do the same for these: Problem with each of these: parotid gland infected, parotid duct cut, parotid tumor, sublingual gland blocked, all glands dry.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p><p class="up">Also a lab skill</p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 3 answers page.</p>
+<div class="ft"><span>BIO 004 Module 3 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 42 of 46</span></div>
 </section>
 <section class="sheet" id="c122" aria-labelledby="h122">
-<div class="run"><span>Module 3 · Brain dump sheet 43 of 46</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Digestive: accessory organs</p><h2 class="t" id="h122">Competency&nbsp;122: Liver gross and lobule anatomy</h2>
-<p class="can"><b>You should be able to:</b> Identify the four liver lobes, falciform ligament, and ligamentum teres, and name the hepatocytes, sinusoids, canaliculi, and portal triad of the lobule.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw the liver from the front and from below. Label the four lobes, falciform ligament and ligamentum teres. Zoom in on one lobule. Label the central vein, hepatocytes, sinusoids, canaliculi and portal triad. Draw arrows for blood and bile.</p></div><div class="pr"><h3>B. Problem: Cirrhosis</h3><p>Years of alcohol use fill the liver with scar. Mark the lobules. Draw a normal one and a scarred one. Name what happens to blood coming in. Name the jobs of the hepatocytes that are lost. List the loss of function.</p><p>Now do the same for these. A problem with each of these: hepatocytes killed by a virus, hepatocytes full of fat, canaliculi blocked, Kupffer cells lost, hepatic vein blocked, hepatic artery blocked, right lobe torn.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 3 note sheet 43 of 46</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">122</div><p class="up">Comp</p></div><div><p class="topic up">Accessory digestive organs</p><h2 class="t" id="h122">Liver gross and lobule anatomy</h2>
+<p class="can"><b>You should be able to:</b> Identify the four liver lobes, falciform ligament, and ligamentum teres, and name the hepatocytes, sinusoids, canaliculi, and portal triad of the lobule.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw the liver from the front and from below. Label the four lobes, falciform ligament and ligamentum teres. Zoom in on one lobule. Label the central vein, hepatocytes, sinusoids, canaliculi and portal triad. Draw arrows for blood and bile.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Cirrhosis</h3><p>Years of alcohol use fill the liver with scar. Mark the lobules. Draw a normal one and a scarred one. Name what happens to blood coming in. Name the jobs of the hepatocytes that are lost. List the loss of function.</p><p>Now do the same for these: Problem with each of these: hepatocytes killed by a virus, hepatocytes full of fat, canaliculi blocked, Kupffer cells lost, hepatic vein blocked, hepatic artery blocked, right lobe torn.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p><p class="up">Also a lab skill</p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 3 answers page.</p>
+<div class="ft"><span>BIO 004 Module 3 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 43 of 46</span></div>
 </section>
 <section class="sheet" id="c123" aria-labelledby="h123">
-<div class="run"><span>Module 3 · Brain dump sheet 44 of 46</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Digestive: accessory organs</p><h2 class="t" id="h123">Competency&nbsp;123: Gallbladder and bile pathway</h2>
-<p class="can"><b>You should be able to:</b> Identify the gallbladder regions and trace bile from the canaliculi through the hepatic, cystic, and common bile ducts to the hepatopancreatic ampulla and duodenum.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw the liver, gallbladder, duodenum and head of the pancreas. Label the fundus, body and neck of the gallbladder. Trace bile from the hepatocyte to the duodenum. Label each duct in order. Draw the way bile goes to be stored.</p></div><div class="pr"><h3>B. Problem: Stone in the common bile duct</h3><p>A gallstone is stuck in the common bile duct. Mark it. Shade every duct behind it. Name what cannot reach the duodenum. Draw the skin, urine and stool. List the loss of function.</p><p>Now do the same for these. A block at each of these: cystic duct, common hepatic duct, ampulla. Also gallbladder removed, gallbladder does not squeeze.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 3 note sheet 44 of 46</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">123</div><p class="up">Comp</p></div><div><p class="topic up">Accessory digestive organs</p><h2 class="t" id="h123">Gallbladder and bile pathway</h2>
+<p class="can"><b>You should be able to:</b> Identify the gallbladder regions and trace bile from the canaliculi through the hepatic, cystic, and common bile ducts to the hepatopancreatic ampulla and duodenum.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw the liver, gallbladder, duodenum and head of the pancreas. Label the fundus, body and neck of the gallbladder. Trace bile from the hepatocyte to the duodenum. Label each duct in order. Draw the way bile goes to be stored.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Stone in the common bile duct</h3><p>A gallstone is stuck in the common bile duct. Mark it. Shade every duct behind it. Name what cannot reach the duodenum. Draw the skin, urine and stool. List the loss of function.</p><p>Now do the same for these: Block at each of these: cystic duct, common hepatic duct, ampulla. Also gallbladder removed, gallbladder does not squeeze.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p><p class="up">Also a lab skill</p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 3 answers page.</p>
+<div class="ft"><span>BIO 004 Module 3 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 44 of 46</span></div>
 </section>
 <section class="sheet" id="c124" aria-labelledby="h124">
-<div class="run"><span>Module 3 · Brain dump sheet 45 of 46</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Digestive: accessory organs</p><h2 class="t" id="h124">Competency&nbsp;124: Pancreas structure</h2>
-<p class="can"><b>You should be able to:</b> Identify the head, body, and tail of the pancreas with its main and accessory ducts, major duodenal papilla, sphincter of Oddi, acini, and islets.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw the pancreas in the curve of the duodenum. Label the head, neck, body and tail. Draw the main and accessory ducts and the major duodenal papilla. Zoom in on an acinus and an islet. Name what each one makes and where it goes.</p></div><div class="pr"><h3>B. Problem: Cancer in the head of the pancreas</h3><p>A tumor grows in the head of the pancreas. Mark it. Name the duct that runs through it. Draw what backs up. Draw the skin and the gallbladder. List the loss of function.</p><p>Now do the same for these. A problem with each of these: acini, duct cells in cystic fibrosis, beta cells, alpha cells, tail, main duct.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span><span>Also a lab skill</span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 3 note sheet 45 of 46</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">124</div><p class="up">Comp</p></div><div><p class="topic up">Accessory digestive organs</p><h2 class="t" id="h124">Pancreas structure</h2>
+<p class="can"><b>You should be able to:</b> Identify the head, body, and tail of the pancreas with its main and accessory ducts, major duodenal papilla, sphincter of Oddi, acini, and islets.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw the pancreas in the curve of the duodenum. Label the head, neck, body and tail. Draw the main and accessory ducts and the major duodenal papilla. Zoom in on an acinus and an islet. Name what each one makes and where it goes.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Cancer in the head of the pancreas</h3><p>A tumor grows in the head of the pancreas. Mark it. Name the duct that runs through it. Draw what backs up. Draw the skin and the gallbladder. List the loss of function.</p><p>Now do the same for these: Problem with each of these: acini, duct cells in cystic fibrosis, beta cells, alpha cells, tail, main duct.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p><p class="up">Also a lab skill</p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 3 answers page.</p>
+<div class="ft"><span>BIO 004 Module 3 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 45 of 46</span></div>
 </section>
 <section class="sheet" id="c125" aria-labelledby="h125">
-<div class="run"><span>Module 3 · Brain dump sheet 46 of 46</span><span class="nd">Name<i></i>Date<i></i></span></div>
-<div class="cols"><div>
-<p class="topic">Digestive: accessory organs</p><h2 class="t" id="h125">Competency&nbsp;125: Clinical anatomy of accessory disorders</h2>
-<p class="can"><b>You should be able to:</b> Match gallstones, cholecystitis, hepatitis, cirrhosis, jaundice, pancreatitis, and mumps to the accessory organ each one affects and explain how a stone at the ampulla can block bile and pancreatic flow at once.</p>
-<p class="pick">Do both. A first, then B.</p><div class="pr"><h3>A. Normal</h3><p>Draw the liver, gallbladder, pancreas and salivary glands. Put each disorder in your notes on the organ it affects. Draw what each one does. Mark the one spot where a stone can block two organs.</p></div><div class="pr"><h3>B. Problem: Stone at the ampulla</h3><p>A gallstone stops at the hepatopancreatic ampulla. Mark it. Name the two ducts it blocks. Draw what backs up into the liver. Draw what happens in the pancreas. List the loss of function for each organ.</p><p>Now do the same for these. Gallstones in the gallbladder, cholecystitis, hepatitis, cirrhosis, jaundice from broken red blood cells, pancreatitis from alcohol, mumps.</p></div>
-<p class="passes"><span>Pass 1 color <i></i></span><span>Pass 2 color <i></i></span></p>
-</div><div class="box"><p>Draw it</p><p>Split the box up however the prompts need.</p></div></div>
-<div class="ft"><span>BIO 004 · Human Anatomy · Spring 2027</span><span>Dr. Sharilyn Rennie</span></div>
+<div class="run up"><span>BIO 004 · Module 3 note sheet 46 of 46</span><span class="nd"><span>Name<i></i></span><span>Date<i></i></span></span></div>
+<p class="rule">The box is <b>drawn</b>, not written. Do both prompts and divide the box however it needs. Words go inside the drawing, in labels and little boxes with arrows between them. Sentences running across the page do not count.</p>
+<div class="cols"><div class="side">
+<div class="head"><div><div class="num">125</div><p class="up">Comp</p></div><div><p class="topic up">Accessory digestive organs</p><h2 class="t" id="h125">Clinical anatomy of accessory disorders</h2>
+<p class="can"><b>You should be able to:</b> Match gallstones, cholecystitis, hepatitis, cirrhosis, jaundice, pancreatitis, and mumps to the accessory organ each one affects and explain how a stone at the ampulla can block bile and pancreatic flow at once.</p></div></div>
+<p class="pick up">Do both. A first, then B.</p><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">A</span> Normal</h3><p>Draw the liver, gallbladder, pancreas and salivary glands. Put each disorder in your notes on the organ it affects. Draw what each one does. Mark the one spot where a stone can block two organs.</p></div></div><div class="pr"><span class="ck" aria-hidden="true"></span><div><h3><span class="ab">B</span> Problem: Stone at the ampulla</h3><p>A gallstone stops at the hepatopancreatic ampulla. Mark it. Name the two ducts it blocks. Draw what backs up into the liver. Draw what happens in the pancreas. List the loss of function for each organ.</p><p>Now do the same for these: Gallstones in the gallbladder, cholecystitis, hepatitis, cirrhosis, jaundice from broken red blood cells, pancreatitis from alcohol, mumps.</p></div></div>
+<div class="passes"><p class="up">Pass 1 color<i></i></p><p class="up">Pass 2 color<i></i></p></div>
+</div><div class="box"><p class="up">Draw it</p><p class="sp">split it up however the prompt needs</p></div></div>
+<p class="chk">Pass 1 from the notes, before the video. Pass 2 in the second color, after it, in the same box. Then check it on the Module 3 answers page.</p>
+<div class="ft"><span>BIO 004 Module 3 Note Sheets, Dr. Sharilyn Rennie</span><span>Page 46 of 46</span></div>
 </section>
 </main>
 <script>
