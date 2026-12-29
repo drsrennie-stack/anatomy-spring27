@@ -96,7 +96,7 @@ def bones(rows, qs):
 <main><h1>The Skeleton</h1>
 <p class="by">BIO 004 Human Anatomy, Spring 2027 · Dr. Sharilyn Rennie · Chapters 7 and 8 · Competencies {a} to {b}, {total} questions</p>
 <ul class="how">
-<li>These bones are on Practical II, Wed Mar 3. Learn them on the models in lab and with your notes.</li>
+<li>These bones are on Practical II, Wed Mar 3, and Midterm II, Wed Mar 10. Learn them on the models in lab and with your notes.</li>
 <li>Each competency is written as a question. The smaller questions under it cover what you need to know to answer it.</li>
 <li>Answer on your own paper. Fill in the circle only when you can do it from memory.</li>
 </ul>
@@ -112,15 +112,11 @@ def bones(rows, qs):
 def main():
     qs = json.loads((ROOT / "packets/study-questions.json").read_text("utf8"))
     rows = list(csv.DictReader(open(ROOT / "bio004-solano-competencies-master.csv", encoding="utf-8-sig")))
-    before = None
-    for r in rows:  # a lecture competency without an exam date belongs to the module of the one before it
-        r["module"] = r["Lecture exam"] or (before if "LEC" in r["Type"] else "")
-        before = r["module"] or before
-    bone_rows = [r for r in rows if r["module"] and not r["Lecture exam"]]
+    bone_rows = [r for r in rows if r["Note"].startswith("Chapters 7 and 8")]
     bones(bone_rows, qs)
     body, jump, used, total = [], [], set(), 0
     for n, exam, date, _ in MODULES:
-        part, last, out = [r for r in rows if r["module"] == exam], None, []
+        part, last, out = [r for r in rows if r["Lecture exam"] == exam], None, []
         for r in part:
             k, name = r["Number"], topic(r["Topic"])
             q = qs[k]
@@ -132,11 +128,11 @@ def main():
             li = "".join(f"<li><span>{k}.{i}</span><span>{e(t)}</span></li>" for i, t in enumerate(q["questions"], 1))
             out.append(f'<div class="comp" id="c{k}"><p class="name">Competency {k} · {e(r["Competency"])}</p><h4>{e(q["ask"])}</h4><ol>{li}</ol></div>')
         jump.append(f'<li><a href="#m{n}">Module {n}</a></li>')
-        inside = [r["Number"] for r in part if not r["Lecture exam"]]
-        extra = f". Bones ({inside[0]} to {inside[-1]}) are on Practical II, Wed Mar 3." if inside else ""
+        inside = [r["Number"] for r in part if r["Note"].startswith("Chapters 7 and 8")]
+        extra = f". Bones ({inside[0]} to {inside[-1]}, Chapters 7 and 8) are also on Practical II, Wed Mar 3." if inside else ""
         body.append(f'<section class="mod{" first" if n == 1 else ""}" aria-labelledby="m{n}"><h2 id="m{n}">Module {n}</h2>'
                     f'<p class="when">{exam}, {date} · {len(part)} competencies{extra}</p><div class="two">{"".join(out)}</div></section>')
-    assert used == set(qs), "a competency has questions but no module, or the other way round"
+    assert used == set(qs), "a competency has questions but no lecture exam, or the other way round"
     page = f"""<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>BIO 004 Study Questions, Spring 2027</title>

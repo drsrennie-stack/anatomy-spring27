@@ -29,7 +29,7 @@ import print_pdf  # noqa: E402
 
 MODULES = [
     (1, "Midterm Exam I", "Wed Feb 10", "Foundations · Cell · Tissues · Skin"),
-    (2, "Midterm Exam II", "Wed Mar 10", "Bone · Joints · Blood · Heart"),
+    (2, "Midterm Exam II", "Wed Mar 10", "Bones · Joints · Blood · Heart"),
     (3, "Midterm Exam III", "Mon Apr 12", "Muscle · Vessels · Lymphatic · Respiratory · Digestive"),
     (4, "Midterm Exam IV", "Mon May 3", "Endocrine · Urinary · Reproductive"),
     (5, "Final Lecture Exam", "Wed May 26", "Nervous tissue · Brain · Spinal cord · Nerves · ANS"),
@@ -163,8 +163,8 @@ def build():
     groups, pairs, counts = load(), [], []
     packets = [(f"Module {n}", exam, f"{exam}, {date}", topics, f"note-sheets-module-{n}", f"BIO004-Unit{n}-Note-Sheet-Packet.pdf")
                for n, exam, date, topics in MODULES]
-    packets.append(("Lab", "Lab", "Bones, muscles, vessels and nerves you learn in lab",
-                    "Skeleton · Muscles · Vessels · Nerves · Spinal cord", "note-sheets-lab", "BIO004-Lab-Note-Sheet-Packet.pdf"))
+    packets.append(("Lab", "Lab", "Muscles, vessels and nerves you learn in lab",
+                    "Muscles · Vessels · Nerves · Spinal cord", "note-sheets-lab", "BIO004-Lab-Note-Sheet-Packet.pdf"))
     assert set(groups) == {p[1] for p in packets}
     for name, exam, when, topics, stem, pdf in packets:
         sheets = sorted(groups[exam], key=lambda s: (s["day"], s["n"]) if name == "Lab" else s["n"])
