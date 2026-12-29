@@ -105,7 +105,9 @@ def pages(shell):
                       "If you use a different textbook or other sources, it is your job to study at the level of my materials.")
                + para("You will draw a lot in here. Drawing a structure from memory shows you, and me, whether you really know it.")
                + para("This course moves fast. Do the work at home so class time can be practice. "
-                      "If you start to fall behind, come see me early. That is what office hours are for."))
+                      "If you start to fall behind, come see me early, and bring the work you have done. "
+                      "Office hours are not a second lecture. You show me what you are doing and how you are studying, "
+                      "and we make a plan for how you use your time and how you approach the material."))
     w += strip
     w += block(2, "Your first class", "Wednesday, January 20. Nothing is due before then.",
                bullets(["Come to the first class. If you miss it, you will be dropped.",
@@ -195,9 +197,11 @@ def pages(shell):
 
     # 7 Office hours
     hrs = [("Tuesday", "10 to 11 am"), ("Wednesday", "12 to 2 pm"), ("Thursday", "11 am to 12 pm")]
-    o = head(eb, "Office hours", "and contact", "You do not need an appointment. Bring your questions, or bring your work and study there.")
+    o = head(eb, "Office hours", "and contact", "You do not need an appointment. Bring the work you have done.")
     o += block(1, "Office hours", "Conference room across from Room 1127.",
                table("Office hours", ["Day", "Time"], [(d, t) for d, t in hrs])
+               + para("Office hours are not a second lecture. Bring your packets, notes and brain dumps, and show me how you are studying. "
+                      "Then we make a plan together: how you use your time and how you approach the material.")
                + para("If none of these times work, email me and we will set up an appointment."))
     o += block(2, "Email", "I reply within 48 to 72 hours on weekdays.",
                para("The best way to reach me is the Canvas Inbox. You can also email srennie@solano.edu.")
