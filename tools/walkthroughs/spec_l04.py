@@ -90,7 +90,7 @@ STEPS_BODY = [
     {"stop": "nerve", "n": 10, "img": "mn", "name": "Nucleus with its nucleolus", "mark": {"x": 93.5, "y": 71}, "arrow": {"x": 76.3, "y": 72}, "zoom": NE,
      "rows": [["Look:", "A large, pale, round **nucleus** with one dark dot inside, the **nucleolus**"],
               ["Tip:", "A visible nucleolus is a clue that you are looking at a neuron, not a glial cell"]]},
-    {"stop": "nerve", "n": 11, "img": "mn", "name": "Dendrite", "mark": {"x": 57.5, "y": 63}, "arrow": {"x": 74, "y": 62.5}, "zoom": NE,
+    {"stop": "nerve", "n": 11, "img": "mn", "name": "Dendrite", "mark": {"x": 93.5, "y": 92}, "arrow": {"x": 82.6, "y": 88}, "zoom": NE,
      "rows": [["Look:", "**Short, branching** processes coming off the cell body"],
               ["Direction:", "Carry signals **toward** the cell body"],
               ["How many:", "A multipolar neuron has **many** dendrites and **one** axon"]]},
