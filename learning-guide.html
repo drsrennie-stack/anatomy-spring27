@@ -315,7 +315,7 @@ html.ls-calm .todo .hint{font-size:15px}
   // Each to-do is a row with a colored circle icon, like the How to Study Science guide.
   // One page per topic holds the walkthrough and the full concept lecture, so each packet gets one video link.
   // Packets with a posted recording say "walkthrough video". Add the packet here when its recording goes live.
-  var REC = {'walkthroughs/walk-l04-muscle-nervous-packet.html':1};
+  var REC = {'walkthroughs/walk-l01-introduction-packet.html':1, 'walkthroughs/walk-l02-cell-packet.html':1, 'walkthroughs/walk-l04-muscle-nervous-packet.html':1};
   function VP(p, d, nm){
     var v = (d.pk||[]).length > 1 && VOF[p[0]] ? VOF[p[0]] : (d.v||[]), rec = REC[p[0]];
     return [{h:'SP:'+(v.length ? v[0][0] : p[0].replace('-packet.html','.html')), n:nm+(rec?' walkthrough video':' walkthrough'), hint:'Fill in your printed packet as you go. The numbers match.'+(v.length?' The full concept lecture is on the same page if you want it.':''), t:'cls', i:rec?'cam':'screen'},

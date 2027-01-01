@@ -21,6 +21,8 @@ TOPICS = {
 }
 SHARED = {"walk-l04-muscle-nervous": "Muscle and nervous tissue"}  # one walkthrough and packet for two topics
 REC = {  # walkthrough file: embed address of the recording
+    "walk-l01-introduction": "walkthroughs/video/walk-l01-introduction.mp4",
+    "walk-l02-cell": "walkthroughs/video/walk-l02-cell.mp4",
     "walk-l04-muscle-nervous": "walkthroughs/video/walk-l04-muscle-nervous.mp4",
 }
 NOTES = {  # walkthrough file: corrections shown under its recording
@@ -54,6 +56,7 @@ body.present .tv{display:none}
 @media (max-width:860px){.tv-g{grid-template-columns:1fr;gap:18px}}
 @media print{.tv{display:none}}
 </style>"""
+NARRATED = {"walk-l01-introduction", "walk-l02-cell"}  # has a page in walkthroughs/narrated/ (tools/add_narrated_page.py)
 def block(name, walk, pic, alt):
     e = html.escape; w = f"walkthroughs/{walk}.html"; rec = REC.get(walk)
     if rec and rec.endswith(".mp4"):
@@ -65,6 +68,9 @@ def block(name, walk, pic, alt):
     left = (f'<div class="tv-vid">{media}</div>' if rec else
             f'<a class="tv-pic" href="{w}" target="_top"><img src="{pic}" alt="{e(alt)}"><span>Open the walkthrough &#8594;</span></a>')
     extra = f'<a class="tv-a" href="{w}" target="_top">Online walkthrough<small>The same structures, at your own pace</small></a>' if rec else ''
+    if walk in NARRATED:
+        assert (ROOT/f"walkthroughs/narrated/{walk}.html").exists(), walk
+        extra = f'<a class="tv-a" href="walkthroughs/narrated/{walk}.html" target="_top">Same video, one box at a time<small>It stops after every box so you have time to write</small></a>' + extra
     return f"""<!-- tv:start --><section class="tv" aria-labelledby="tv-h">
 <p class="tv-k">Do this before class</p><h2 id="tv-h">Walkthrough{": " + SHARED[walk] if walk in SHARED else ""}</h2>
 <div class="tv-g"><div>{left}{NOTES.get(walk, '') if rec else ''}</div><div>
