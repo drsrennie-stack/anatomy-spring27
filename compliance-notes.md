@@ -40,3 +40,12 @@
 - axe-core, WCAG 2.0 to 2.2 A and AA rules, at 1280 and 360 pixels: no violations. No sideways scrolling at 360 pixels.
 - The Muscle and nervous walkthrough video has captions (walkthroughs/video/walk-l04-muscle-nervous.vtt), made by speech recognition and corrected for anatomy terms.
 - Known limits: the Loom lectures were not loaded in this check. No screen reader test has been done yet.
+
+## Introduction and Cell walkthrough videos (December 31, 2026)
+
+- Files: walkthroughs/video/walk-l01-introduction and walk-l02-cell (.mp4, .vtt, .jpg), walkthroughs/narrated/walk-l01-introduction.html and walk-l02-cell.html, week1- and cell-concept-videos.html, bio004-videos.html, learning-guide.html.
+- Captions on both videos and both narrated pages. They follow the words actually spoken. Made by speech recognition, checked against a second transcript, and corrected for anatomy terms.
+- Narrated pages: every control is a standard button, checkbox, slider or menu, 44 px tall, with a 3 px focus ring. The page pauses after each box and moves focus to the button that continues. Text contrast is 7.7:1 or more. No sideways scrolling at 390 pixels.
+- axe-core, WCAG 2.0 to 2.2 A and AA rules, at 1280 and 360 pixels: no violations on these pages and no sideways scrolling.
+- Known limits: the picture is one canvas, so screen reader users get the narration and captions, not the shapes. No one has listened from start to finish against the captions yet, and no screen reader test has been done.
+- Reviewer: Dr. Sharilyn Rennie (pending)

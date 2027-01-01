@@ -29,6 +29,8 @@ VIDEOS = {
         ("spinal-pns", "Spinal cord and peripheral nerves", HER, ["L27", "L28"]), ("cranial-nerves", "Cranial nerves", HER, ["L28"]),
         ("ans", "Autonomic nervous system", HER, ["L29"])],
 }
+# walkthrough recordings: topic page: (name, length, when). They sit at the top of the topic page; the old lecture is under them.
+WALK = {"week1": ("Introduction to anatomy", "36 minutes", "Finish it before class Mon Jan 25"), "cell": ("The cell", "26 minutes", "Finish it before class Mon Jan 25"), "muscle-tissue": ("Muscle and nervous tissue", "16 minutes", "Finish it before class Mon Feb 1")}
 LABDAYS = {"appendicular": ["2027-02-10", "2027-02-17"], "axial": ["2027-02-22", "2027-02-24"]}
 EXAM = {1: "Midterm Exam I", 2: "Midterm Exam II", 3: "Midterm Exam III", 4: "Midterm Exam IV", 5: "Final Lecture Exam"}
 TOPIC = {1: "Introduction, cells, tissues and skin", 2: "Bones, joints, blood and the heart",
@@ -77,7 +79,13 @@ for m, vids in VIDEOS.items():
     for f, n, kind, ls in vids:
         days = LABDAYS[f] if ls == "lab" else [d for d, r in rows.items() if r["Lesson"] in ls and block[r["Lecture exam block"]] == m]
         when = ("Lab " if ls == "lab" else "Class ") + join([nice(d) for d in days])
-        lis += (f'<li class="k-vid"><a href="{f + P}" target="_top"><span class="c">{CAM}</span><span class="tx">{escape(n)}'
+        if f in WALK and m == 1:
+            lis += (f'<li class="k-vid"><a href="{f + P}#tv-h" target="_top"><span class="c">{CAM}</span><span class="tx">{escape(WALK[f][0])}: walkthrough video'
+                    f'<span class="hint">{WALK[f][1]}. Fill in your packet as you watch. {WALK[f][2]}</span></span><span class="ar" aria-hidden="true">&#8594;</span></a></li>')
+        full = m == 1 and (f in WALK or f == "nervous-tissue")
+        anchor = ("#video" if f == "muscle-tissue" else "#lecvid-h") if full else ""
+        if full: n, kind = n + ": full concept lecture", "Optional. " + kind
+        lis += (f'<li class="k-vid"><a href="{f + P}{anchor}" target="_top"><span class="c">{CAM}</span><span class="tx">{escape(n)}'
                 f'<span class="hint">{escape(kind)}. {when}</span></span><span class="ar" aria-hidden="true">&#8594;</span></a></li>')
     steps += (f'<section class="step" id="m{m}" aria-labelledby="h{m}"><div><div class="shd"><span class="sn" aria-hidden="true">{m}</span><div>'
               f'<span class="eb">{EXAM[m]}, {nice(exam_day[EXAM[m]])}</span><h2 id="h{m}">Module {m}</h2></div></div><p class="why">{TOPIC[m]}</p></div>'
@@ -101,7 +109,7 @@ page = f"""{head}<style>
 <header class="hero">
   <div class="mark" aria-hidden="true"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="12" height="12" rx="2"/><path d="M15 10.5l6-3.5v10l-6-3.5z"/></svg></div>
   <h1>Lecture <span class="ls-acc">Videos</span></h1>
-  <p class="tagline">The full traditional concept lecture videos for the whole semester. Pick one and it opens.</p>
+  <p class="tagline">Walkthrough videos for filling in your packet, and the full concept lectures. Pick one and it opens.</p>
   <p class="meta">BIO 004 Human Anatomy · Spring 2027 · Dr. Sharilyn Rennie</p>
   <hr>
 </header>
