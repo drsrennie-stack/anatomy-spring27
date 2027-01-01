@@ -39,7 +39,7 @@ WVID = {}
 # Module 1 topic pages (PR 14): walkthrough first, full concept lecture under it on the same page.
 TOPIC = {"walk-l01": "week1-concept-videos.html", "walk-l02": "cell-concept-videos.html", "walk-l03": "tissues-concept-videos.html",
          "walk-l04": "muscle-tissue-concept-videos.html", "walk-l05": "integumentary-concept-videos.html"}
-RECORDED = {"walk-l04"}  # her walkthrough recording is live
+RECORDED = {"walk-l01", "walk-l02", "walk-l04"}  # her walkthrough recording is live
 EXTRA_LECTURE = {"walk-l04": [("Nervous tissue", "nervous-tissue-concept-videos.html")]}
 def packet_rows(pp, nm, vids):
     key = pp.split("/")[-1][:8]

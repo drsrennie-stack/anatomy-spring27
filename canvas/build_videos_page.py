@@ -27,6 +27,10 @@ VIDEOS = {
         ("spinal-pns", "Spinal cord and peripheral nerves", HER, ["L27", "L28"]), ("cranial-nerves", "Cranial nerves", HER, ["L28"]),
         ("ans", "Autonomic nervous system", HER, ["L29"])],
 }
+# Her recorded walkthroughs (memory note anatomy-spring27-narrated-walkthroughs-live). Each gets a row above its
+# full concept lecture row. Add a topic here when the next walkthrough is in her voice.
+WALK = {"week1": "Introduction to anatomy", "cell": "The cell", "muscle-tissue": "Muscle and nervous tissue"}
+LECANCHOR = {"week1": "#lecvid-h", "cell": "#lecvid-h", "muscle-tissue": "#video"}
 LABDAYS = {"appendicular": ["2027-02-10", "2027-02-17"], "axial": ["2027-02-22", "2027-02-24"]}
 EXAM = {1: "Midterm Exam I", 2: "Midterm Exam II", 3: "Midterm Exam III", 4: "Midterm Exam IV", 5: "Final Lecture Exam"}
 TOPIC = {1: "Introduction, cells, tissues and skin", 2: "Bones, joints, blood and the heart",
@@ -60,8 +64,12 @@ for m, vids in VIDEOS.items():
     for f, n, kind, ls in vids:
         days = LABDAYS[f] if ls == "lab" else [d for d, r in rows.items() if r["Lesson"] in ls and block.get(r["Lecture exam block"]) == m]
         when = ("For lab on " if ls == "lab" else "For class on ") + join([nice(d) for d in days])
+        if f in WALK and m == 1:
+            body += (f'<li style="border-bottom: 1px solid #e3e3e3; padding: 10px 0;">'
+                     f'<a href="{SP}{f}{P}#tv-h" target="_blank" rel="noopener" style="color: {C}; font-weight: bold;">{escape(WALK[f])} walkthrough video</a>'
+                     f'<br><span style="color: {G};">Dr. Rennie\'s walkthrough. Fill in your printed packet as you watch. {when}.</span></li>')
         body += (f'<li style="border-bottom: 1px solid #e3e3e3; padding: 10px 0;">'
-                 f'<a href="{SP}{f}{P}" target="_blank" rel="noopener" style="color: {C}; font-weight: bold;">{escape(n)}</a>'
+                 f'<a href="{SP}{f}{P}{LECANCHOR.get(f, "") if m == 1 else ""}" target="_blank" rel="noopener" style="color: {C}; font-weight: bold;">{escape(n) if f not in WALK or m != 1 else 'Full concept lecture: ' + escape(n)}</a>'
                  f'<br><span style="color: {G};">{escape(kind)}. {when}.</span></li>')
     body += '</ul>'
 body += '</div>'
