@@ -246,9 +246,9 @@ def healing():
 # ---- 8. three ways to biopsy skin ------------------------------------------------------------------------------
 def biopsy():
     b = skinblock(160, 1080, follicle=False)
-    b += P("M260 150 C300 172 380 172 420 150", "#fff", w=3, x='stroke-dasharray="10 8"')                 # shave: a thin top slice
+    b += P("M250 150 C285 240 395 240 430 150", "#fff", w=3, x='stroke-dasharray="10 8"')                 # shave: a thin top slice
     b += P("M580 150 V430 C580 446 660 446 660 430 V150", "#fff", w=3, x='stroke-dasharray="10 8"') + E(620, 150, 40, 10, "#fff", w=3)  # punch: a cylinder
-    b += P("M800 150 C840 300 940 300 980 150", "#fff", w=3, x='stroke-dasharray="10 8"') + P("M790 150 H990", w=3)                   # excision: a deep wedge
+    b += P("M800 150 C826 290 852 424 890 438 C928 424 954 290 980 150", "#fff", w=3, x='stroke-dasharray="10 8"') + P("M790 150 H990", w=3)                   # excision: a deep wedge
     hand("biopsy", 1240, 600, b)
 
 
